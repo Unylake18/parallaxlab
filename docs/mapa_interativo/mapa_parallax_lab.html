@@ -5,7 +5,7 @@
 /* Layout: céu cósmico fixo atrás; coluna única de vidro; barra fixa (busca, formato, status, vistas); visão geral em mosaico. Tema único escuro, no estilo das capas do canal. */
 :root{
   --void:#05060f; --ink:#0a0d1f; --glass:rgba(20,24,52,.62); --glass2:rgba(34,40,82,.55); --edge:rgba(140,160,255,.16); --edge2:rgba(140,160,255,.3);
-  --fg:#eef0ff; --muted:#98a0cc; --dim:#5d6494;
+  --fg:#eef0ff; --muted:#98a0cc; --dim:#7c84b8;
   --cyan:#3fe0ff; --mag:#ff4fd8; --grad:linear-gradient(100deg,#3fe0ff 0%,#8f7bff 50%,#ff4fd8 100%);
   --ok:#43f0a6; --prod:#ffc046; --plan:#8ea6ff;
   --f-display:"Space Grotesk",system-ui,sans-serif; --f-body:"Source Sans 3",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
@@ -503,6 +503,27 @@ body.editing .pv li.re{padding-right:12px}
 .emwhere a{font:600 12px var(--f-mono);color:var(--cyan)}
 .emerr{color:var(--prod);font:500 13px var(--f-body)}.emwait{color:var(--muted);font:500 13px var(--f-body)}
 
+
+/* Fase 1 do visual (2026-11-28): legibilidade. Rótulos de seção em Space Grotesk 12 px; textos de apoio em
+   Source Sans 13 px; monoespaçada só em códigos (números de módulo, IDs, atalhos), nunca abaixo de 11 px. */
+.eyebrow,.nowh,.liv b,.pick small,.pg>b,.plab,.anchor b,.f b,.dcl,.planh b,.pbk,.det b,.tipx b,.tcount,.nexth,.dscit b,.dsl,.emlist small,.ring small,.nm small{
+  font-family:var(--f-display);font-size:12px;font-weight:600;letter-spacing:.08em}
+.nowc small,.pb small,.chap,.tv,.dm,.pn small,.planh span,.pv small,.po small,.sph small,.nextc small,.legend,.rb small,.nd,.okv,.seg button small,.tab i,.rnota,.palf,.path span{
+  font-family:var(--f-body);font-size:13px;letter-spacing:0}
+.chap{font-weight:600;color:var(--muted)}
+.tile{font-size:12px}.tile sup{font-size:10px}
+.path button,.plb,.plb em,.kbd,.cmdk kbd,.pal kbd,.rb b{font-size:12px}
+.kind{font-size:11px}.kind em{font-size:10px}
+.pv small{letter-spacing:.02em}
+/* Filtros de situação: grade 2 × 2 na coluna lateral do computador, sem um item sozinho na segunda linha. */
+@media (min-width:1000px){#filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#filters .chip{justify-content:center}}
+/* Alvos de toque no celular: mínimo de 36 a 44 px nos botões pequenos. */
+@media (max-width:999px){
+  .path button{min-height:36px;min-width:44px;padding:6px 10px}
+  .bx{min-height:40px}
+  .f a,.go{display:inline-block;padding:6px 8px;margin:2px 0}
+  .chip{min-height:36px}
+}
 </style>
 
 <canvas id="sky" aria-hidden="true"></canvas>
