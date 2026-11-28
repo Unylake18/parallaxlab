@@ -89,6 +89,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
     confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
+    // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
+    confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
     // ementa → cobertura (Claude simulado)
     await p.click('[data-ementa]');
     await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');

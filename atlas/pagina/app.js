@@ -166,7 +166,7 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="emb" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
+  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';

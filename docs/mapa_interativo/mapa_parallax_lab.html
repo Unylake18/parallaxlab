@@ -488,8 +488,8 @@ body.editing .pv li.re{padding-right:12px}
 #dstx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
 .nowc small b.fz{font-weight:700;color:var(--prod)}
 .emwrap{display:none;margin:0 0 18px}body.has-sample .emwrap{display:block}
-.emb{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,79,216,.45);background:rgba(255,79,216,.06);color:var(--fg);font:600 14px var(--f-display);cursor:pointer}
-.emb small{display:block;margin-top:2px;font:500 12px var(--f-body);color:var(--muted)}
+.embtn{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,79,216,.45);background:rgba(255,79,216,.06);color:var(--fg);font:600 14px var(--f-display);cursor:pointer}
+.embtn small{display:block;margin-top:2px;font:500 12px var(--f-body);color:var(--muted)}
 .embox{width:min(760px,100%)}
 #emtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-body);resize:vertical}
 .emdiscs{display:flex;flex-wrap:wrap;gap:6px}
@@ -711,7 +711,7 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="emb" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
+  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
