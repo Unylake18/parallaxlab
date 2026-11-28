@@ -244,3 +244,8 @@ Render, QA, documentação e ações de Git devem ser proporcionais à etapa e a
 - Grade = quadradinhos iguais, sem linha grossa, #2B2558, traço 1,2, desenhada pelo Manim a partir dos eixos de cada cena (`papel(ax)` em `assets/calculo/papel.py`, mesma origem e unidade): alinha sozinha em qualquer escala. Passo 0,25 da unidade do gráfico; abaixo de 20 px em 1080p passa a 0,5 (depois 1); `passo=` força.
 - Dois painéis com escalas diferentes: uma grade por painel (`area=`), o resto liso. Sem gráfico: `papel()` na unidade padrão. A grade entra e sai com FadeIn/FadeOut, nunca com updater.
 - Substitui a regra de eixos presos (`eixos_no_papel` com encaixe, `janela`) de 2026-11-09. yt_0026 trocado já entregue; yt_0027–yt_0029 adotam na próxima rodada de cada um. Detalhe em `docs/padrao_video_longo.md` (seção "Série Cálculo I–IV").
+
+## 2026-11-27 — Duração-alvo dos longos e curto de divulgação
+
+- Decisão do Kaio: a duração-alvo dos longos passa a ser **15–20 min** para vídeo de teoria (antes 8–15 min) e **≈ 30 min** para vídeo de exercícios integradores (antes 25–30 min). Motivo: a média real do Cálculo III ficou entre 15 e 20 min por teoria e ≈ 30 min por exercícios; os 8 min nunca aconteceram e o planejamento não se prende mais a eles.
+- Todo vídeo longo terá um vídeo curto de divulgação, publicado **depois** da postagem do longo.

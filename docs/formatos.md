@@ -49,6 +49,8 @@ espaço para verificação, limites, comparação e aplicações.
 Não é: professor falando sobre slides, dashboard cheio, Reel esticado ou sequência de fórmulas
 estáticas. Não alongar um assunto artificialmente para atingir duração.
 
+Todo longo tem um curto de divulgação, publicado depois da postagem do longo (decisão de 2026-11-27, `docs/decisoes.md`).
+
 ### Naturezas
 
 **`teoria_visual`** — ensinar um conceito de forma progressiva e visual. Não precisa ser aula

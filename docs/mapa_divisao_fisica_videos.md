@@ -1,6 +1,6 @@
 # Física I–IV e Eletromagnetismo: divisão em vídeos (v2)
 
-Teoria em vídeos de 8–15 min (uma ideia por vídeo); exercícios e problemas complexos em vídeos de 25–30 min. ✓ = longo já existente (mantido como está; a divisão vale para os próximos). Cada vídeo lista o que será tratado. Gerado a partir do mapa interativo (docs/mapa_interativo/).
+Teoria em vídeos de 15–20 min (uma ideia por vídeo); exercícios e problemas complexos em vídeos de ≈ 30 min. ✓ = longo já existente (mantido como está; a divisão vale para os próximos). Cada vídeo lista o que será tratado. Gerado a partir do mapa interativo (docs/mapa_interativo/).
 
 ## Física I — Mecânica
 
