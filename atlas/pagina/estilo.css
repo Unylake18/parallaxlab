@@ -413,6 +413,7 @@ h1 span{background-size:200% 100%;animation:hue 9s ease-in-out infinite alternat
 .editbar[hidden],.editfab[hidden],.toast[hidden]{display:none!important}
 .pv li.pd>i{background:rgba(255,192,70,.16);border-color:var(--prod);color:var(--prod)}
 .okv.pr{color:var(--prod);border-color:rgba(255,192,70,.4);background:rgba(255,192,70,.08)}
+.okv.on{color:#9fd4ff}.okv a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .sg.pd{background:var(--prod)!important;box-shadow:0 0 6px var(--prod)}
 .stb{display:none}
 body.editing .pv li{position:relative;padding-right:118px}

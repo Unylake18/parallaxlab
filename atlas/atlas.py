@@ -7,6 +7,12 @@ Uso:
     uv run python atlas/atlas.py --emitir-ids    # dá atlas_id aos vídeos planejados novos e grava os JSON
     uv run python atlas/atlas.py --incorporar    # aplica dados/marcacoes_banco.json aos dados-base e esvazia o arquivo
 
+Status calculado do repositório (sempre, salvo --sem-repo): cada pasta videos_longos/yt_* ou videos/vid_* com
+ficha.md conta como "em produção"; está "entregue" se a ficha diz `situacao: entregue` (ou publicado) ou se a
+pasta está em videos/entregas_registro.json. `publicado: AAAA-MM-DD https://youtu.be/...` marca o vídeo no ar.
+Um curto com `divulga: yt_NNNN` fica ligado ao longo. Com `atlas_id:` a ficha liga o vídeo ao plano (e o cria no
+atlas se ainda não existir). O repositório só faz a situação avançar; para voltar, edite dados/videos.json.
+
 IDs estáveis (atlas_id): cada vídeo planejado de teoria tem "a" (ex.: "C3-3.11-T1") e cada plano tem "ea"
 com os IDs dos exercícios (ex.: ["C3-3.11-E1"]). Um ID nunca muda nem é reaproveitado: vídeo novo no meio
 de um módulo recebe o próximo número livre; vídeo removido vai para dados/ids_retirados.json.
@@ -43,6 +49,14 @@ NOME_SERIE = {"d4": "Física I", "d5": "Física II", "d6": "Física III", "d7": 
               "d13": "Álgebra Linear", "d14": "EDO", "d15": "EDP"}
 FICHAS = [RAIZ.parent / "videos_longos", RAIZ.parent / "videos"]
 RE_FICHA_AID = re.compile(r"atlas_id\**\s*:\**\s*`?([A-Za-z0-9.\-]+)`?")
+REGISTRO = RAIZ.parent / "videos" / "entregas_registro.json"
+GRAU = {"producao": 1, "entregue": 2}
+
+
+def _campo(txt: str, nome: str) -> str | None:
+    """Valor de um campo de ficha em qualquer estilo: `nome: x`, `- nome: x`, `- **nome:** `x``."""
+    m = re.search(rf"^[ \t]*[-*]?[ \t]*\**{nome}\**[ \t]*:\**[ \t]*(.+?)[ \t]*$", txt, re.M)
+    return m.group(1).strip().strip("`").strip() if m else None
 
 
 def _ler(p: Path):
@@ -184,12 +198,101 @@ def incorporar(data: dict, plans: dict, marcas: list[dict]) -> list[str]:
             if o.get("id") and v.get("n") == "ID provisório":
                 v["n"] = ""  # ID digitado pelo Kaio = confirmado
         else:
-            data["vids"].append({"id": vid, "t": item["t"], "m": mod["id"], "s": o["s"], "n": "",
-                                 "serie": NOME_SERIE.get(dk, ""), "k": "longo",
-                                 "c": _topic_idx(mod, item.get("d") or []) if is_t else []})
-        log.append(f"{o['slot']}: {vid} {o['s']}")
+            v = {"id": vid, "t": item["t"], "m": mod["id"], "s": o["s"], "n": "",
+                 "serie": NOME_SERIE.get(dk, ""), "k": "longo",
+                 "c": _topic_idx(mod, item.get("d") or []) if is_t else []}
+            data["vids"].append(v)
+        if o.get("url") and o["s"] == "entregue":
+            v["pub"] = {"d": (v.get("pub") or {}).get("d") or str(o.get("at", ""))[:10], "url": o["url"]}
+        log.append(f"{o['slot']}: {vid} {o['s']}" + (f" no ar {o['url']}" if o.get("url") else ""))
     data["vids"] = [v for v in data["vids"] if v["id"] not in drop]
     return log
+
+
+def unidades_repo() -> list[dict]:
+    """Uma entrada por pasta de vídeo do repositório (videos_longos/yt_*, videos/vid_*) com ficha.md."""
+    reg = _ler(REGISTRO) if REGISTRO.exists() else {}
+    out = []
+    for raiz in FICHAS:
+        for f in sorted(raiz.glob("*/ficha.md")):
+            m = re.match(r"((?:yt|vid)_\d{4})", f.parent.name)
+            if not m:
+                continue
+            txt = f.read_text(encoding="utf-8")
+            sit = (_campo(txt, "situacao") or "").lower()
+            pub = _campo(txt, "publicado")
+            u = {"id": m.group(1), "pasta": f.parent.name, "ficha": f, "a": _campo(txt, "atlas_id"),
+                 "divulga": _campo(txt, "divulga"), "pub": None,
+                 "s": "entregue" if sit in ("entregue", "publicado") or f.parent.name in reg else "producao",
+                 "fonte": f"ficha (situacao: {sit})" if sit else "registro de entregas" if f.parent.name in reg else "pasta no repo"}
+            if pub or sit == "publicado":
+                d = re.search(r"\d{4}-\d{2}-\d{2}", pub or "")
+                url = re.search(r"https://\S+", pub or "")
+                u["pub"] = {"d": d.group(0) if d else "", "url": url.group(0) if url else ""}
+                u["s"] = "entregue"
+            out.append(u)
+    return out
+
+
+def aplicar_repo(data: dict, plans: dict, unidades: list[dict]) -> tuple[list[str], list[str]]:
+    """Status calculado do repositório por cima dos dados-base. Só avança (nunca rebaixa) a situação."""
+    log, erros = [], []
+    vids = {v["id"]: v for v in data["vids"]}
+    itens = {}  # atlas_id -> (disciplina, disp, item, setter)
+    mods = {(d["key"], m["disp"]): m for d in data["discs"] for m in d["mods"]}
+    for k, plano in plans.items():
+        for disp, p in plano.items():
+            for it in p["t"]:
+                if isinstance(it, dict) and it.get("a"):
+                    itens[it["a"]] = (k, disp, it)
+            for i, a in enumerate(p.get("ea", [])):
+                itens[a] = (k, disp, (p, i))  # exercício: só vira item de "x" se uma ficha o ligar
+    for u in unidades:
+        v = vids.get(u["id"])
+        if u["a"]:
+            if u["a"] not in itens:
+                continue  # o validador acusa
+            k, disp, it = itens[u["a"]]
+            if isinstance(it, tuple):
+                p, i = it
+                x = (p.get("x") or [])
+                ok_atual = x[i].get("ok") if i < len(x) and isinstance(x[i], dict) else None
+                if ok_atual == u["id"]:
+                    it = x[i]
+                else:
+                    x = p.setdefault("x", [])
+                    while len(x) <= i:
+                        x.append("Integrador do módulo")
+                    if isinstance(x[i], str):
+                        x[i] = {"t": f"Exercícios integradores do módulo {disp}" if x[i] == "Integrador do módulo" else x[i]}
+                    it = x[i]
+            if it.get("ok") and it["ok"] != u["id"] and it["ok"] in vids:
+                erros.append(f"{u['pasta']}: atlas_id {u['a']} já está ligado a {it['ok']}")
+                continue
+            if it.get("ok") != u["id"]:
+                it["ok"] = u["id"]
+            if not v:
+                mod = mods[(k, disp)]
+                v = {"id": u["id"], "a": u["a"], "t": it["t"], "m": mod["id"], "s": u["s"], "n": "",
+                     "serie": NOME_SERIE.get(k, ""), "k": "longo",
+                     "c": _topic_idx(mod, it.get("d") or []) if "-T" in u["a"] else []}
+                data["vids"].append(v); vids[u["id"]] = v
+                log.append(f"{u['id']} ({u['a']}): novo, {u['s']} ({u['fonte']})")
+            v["a"] = u["a"]
+        if not v:
+            continue
+        if GRAU.get(u["s"], 0) > GRAU.get(v["s"], 0):
+            log.append(f"{u['id']}: {v['s']} → {u['s']} ({u['fonte']})")
+            v["s"] = u["s"]
+        if u["pub"] and v.get("pub") != u["pub"]:
+            v["pub"] = u["pub"]
+            log.append(f"{u['id']}: no ar {u['pub']['d']} {u['pub']['url']}".rstrip())
+        if u["divulga"] and v.get("k") == "curto":
+            alvo = re.match(r"(yt_\d{4})", u["divulga"])
+            if alvo and v.get("dv") != alvo.group(1):
+                v["dv"] = alvo.group(1)
+                log.append(f"{u['id']}: curto de divulgação de {alvo.group(1)}")
+    return log, erros
 
 
 def fichas_aid() -> dict[str, tuple[str, Path]]:
@@ -211,7 +314,8 @@ def tabela_ids(data: dict, plans: dict) -> str:
          "", "## Vídeos longos", "", "| Vídeo | atlas_id | Situação | Título |", "| --- | --- | --- | --- |"]
     for v in sorted(data["vids"], key=lambda v: v["id"]):
         if v["k"] == "longo":
-            L.append(f"| {v['id']} | {v.get('a', '')} | {v['s']} | {v['t']} |")
+            sit = f"no ar {v['pub'].get('d', '')}".strip() if v.get("pub") else v["s"]
+            L.append(f"| {v['id']} | {v.get('a', '')} | {sit} | {v['t']} |")
     L += ["", "## Módulos", "", "| Código | ID interno | Módulo |", "| --- | --- | --- |"]
     for d in data["discs"]:
         for m in d["mods"]:
@@ -347,6 +451,15 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
             erros.append(f"vídeo {v['id']}: atlas_id {v['a']} não existe no plano")
         if v["k"] == "longo" and not v.get("a"):
             avisos.append(f"longo {v['id']} sem atlas_id (não ligado a item do plano)")
+    curtos_de = {v.get("dv") for v in data["vids"] if v.get("dv")}
+    for v in data["vids"]:
+        pub = v.get("pub")
+        if pub and pub.get("url") and not pub["url"].startswith("https://"):
+            erros.append(f"vídeo {v['id']}: link de publicação não começa com https://")
+        if pub and v["k"] == "longo" and v["id"] not in curtos_de:
+            avisos.append(f"longo {v['id']} está no ar sem curto de divulgação")
+        if v.get("dv") and v["dv"] not in vids:
+            erros.append(f"curto {v['id']}: divulga {v['dv']}, que não está no atlas")
     for vid, (a, f) in fichas_aid().items():
         v = vids.get(vid)
         if a not in aids:
@@ -373,6 +486,7 @@ def main() -> None:
     ap.add_argument("--validar", action="store_true", help="só valida, não gera")
     ap.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
     ap.add_argument("--igual", type=Path, help="confere que a página gerada é igual a este arquivo")
+    ap.add_argument("--sem-repo", action="store_true", help="não aplica o status calculado das fichas e entregas")
     ap.add_argument("--emitir-ids", action="store_true", help="dá atlas_id aos vídeos planejados que não têm")
     ap.add_argument("--incorporar", action="store_true",
                     help="aplica dados/marcacoes_banco.json aos dados-base e esvazia a lista")
@@ -390,7 +504,14 @@ def main() -> None:
         novos = emitir_ids(data, plans)
         print(f"{len(novos)} atlas_id novos")
         gravar(data, plans)
+    if not a.sem_repo:
+        log, erros_repo = aplicar_repo(data, plans, unidades_repo())
+        for x in log:
+            print("repo:", x)
+    else:
+        erros_repo = []
     erros, avisos = validar(data, plans)
+    erros = erros_repo + erros
     for x in avisos:
         print("aviso:", x)
     for x in erros:

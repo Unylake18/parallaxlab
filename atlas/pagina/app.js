@@ -13,7 +13,10 @@ let OV = {};
 const SLAB = {sem:'Sem vídeo', producao:'Em produção', entregue:'Entregue'};
 const slotState = (slot, ok) => OV[slot] ? OV[slot].s : ok ? ((VID1(ok) || {}).s || 'entregue') : 'sem';
 const stb = (slot, ok) => { const st = slotState(slot, ok); return `<button type="button" class="stb s-${st}" data-slot="${esc(slot)}" aria-label="Situação: ${SLAB[st]}. Mudar">${SLAB[st]}</button>`; };
-const okTag = id => { const v = VID1(id); return `<span class="okv${v && v.s === 'producao' ? ' pr' : ''}">${v && v.s === 'entregue' ? '✓ entregue' : 'em produção'}: ${id.split('_')[1] ? id.replace('_', ' ') : id}</span>`; };
+const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace('_', ' ') : x; const pub = v && v.s === 'entregue' && v.pub;
+  const url = pub && /^https:\/\//.test(pub.url || '') ? pub.url : '';
+  const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
+  return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção'}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
   ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','mq','fe']],
   ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','pe','d14','d15','fm','fc']],
@@ -414,7 +417,8 @@ function applyOV(){
     let v = DATA.vids.find(x => x.id === id);
     if (!v && prev) { v = DATA.vids.find(x => x.id === prev); if (v) v.id = id; }
     if (v) v.s = o.s;
-    else DATA.vids.push({id, t: item.t, m: mod.id, s: o.s, n: '', serie: FAM[dk] || '', k: 'longo', c: isT ? topicIdx(mod, item.d || []) : []});
+    else { v = {id, t: item.t, m: mod.id, s: o.s, n: '', serie: FAM[dk] || '', k: 'longo', c: isT ? topicIdx(mod, item.d || []) : []}; DATA.vids.push(v); }
+    if (o.url && o.s === 'entregue') v.pub = {d: (v.pub && v.pub.d) || String(o.at || '').slice(0, 10), url: o.url};
   });
   DATA.vids = DATA.vids.filter(v => !drop.has(v.id));
   Object.keys(VBY).forEach(k => delete VBY[k]); DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
@@ -447,7 +451,7 @@ function nextH(){
   const col = db.collection('status');
   let timer = setTimeout(() => toast('As marcações ainda não carregaram; mostrando o plano base.'), 10000);
   col.onSnapshot(snap => { if (!snap.metadata.fromCache) clearTimeout(timer);
-    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : ''}; });
+    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
     OV = nv; applyOV(); rerender(); },
     () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
   if (!can) return;
@@ -470,25 +474,31 @@ function nextH(){
     pop.querySelectorAll('[data-st]').forEach(b => b.setAttribute('aria-pressed', b.dataset.st === pick));
     const okId = (li && li.querySelector('.okv')) ? (OV[slot] && OV[slot].id) || baseState(slot).id : (OV[slot] && OV[slot].id) || '';
     $('#spid').value = okId && !okId.startsWith('novo_') ? okId : '';
+    const bv = BASE.vids.find(v => v.id === (st.id || okId)); $('#spurl').value = (OV[slot] && OV[slot].url) || (bv && bv.pub && bv.pub.url) || '';
     pop.hidden = false; const w = pop.offsetWidth, h = pop.offsetHeight;
     let x = Math.min(innerWidth - w - 12, Math.max(12, r.right - w)), y = r.bottom + 8; if (y + h > innerHeight - 12) y = Math.max(12, r.top - h - 8);
     pop.style.left = x + 'px'; pop.style.top = y + 'px'; }
   pop.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; pick = b.dataset.st; pop.querySelectorAll('[data-st]').forEach(z => z.setAttribute('aria-pressed', z === b)); });
   let busy = false;
-  async function save(st, id){ if (!cur || busy) return; busy = true; const slot = cur, ref = col.doc(docId(slot)), base = baseState(slot);
+  async function save(st, id, url){ if (!cur || busy) return; const slot = cur, ref = col.doc(docId(slot)), base = baseState(slot);
     const clean = String(id || '').trim().replace(/\s+/g, '_').slice(0, 24);
-    try { if (st === base.s && (!clean || clean === base.id)) await ref.delete();
+    const link = st === 'entregue' ? String(url || '').trim().slice(0, 200) : '';
+    if (link && !/^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(link)) { toast('O link precisa ser do YouTube (https://youtu.be/…).'); return; }
+    const bv = BASE.vids.find(v => v.id === (clean || base.id)), blink = (bv && bv.pub && bv.pub.url) || '';
+    busy = true;
+    try { if (st === base.s && (!clean || clean === base.id) && link === blink) await ref.delete();
       else { const it = (() => { const [dk, disp, sl] = slot.split('|'), pl = (BASE.plans[dk] || {})[disp], n = +sl.slice(1) - 1, q = sl[0] === 'T' ? pl.t[n] : (pl.x || [])[n]; return typeof q === 'string' ? q : (q && q.t) || 'Integrador do módulo'; })();
-        await ref.set({slot, s: st, id: clean, t: it, at: new Date().toISOString()}); }
-      toast(st === 'entregue' ? 'Marcado como entregue ✓' : st === 'producao' ? 'Marcado em produção' : 'Voltou para sem vídeo');
+        await ref.set({slot, s: st, id: clean, t: it, at: new Date().toISOString(), ...(link ? {url: link} : {})}); }
+      toast(link ? 'Marcado como no ar ▶' : st === 'entregue' ? 'Marcado como entregue ✓' : st === 'producao' ? 'Marcado em produção' : 'Voltou para sem vídeo');
       pop.hidden = true;
     } catch(e) { toast(e && e.code === 'invalid_argument' ? 'Sem permissão para marcar aqui.' : 'Não salvou; tente de novo.'); }
     busy = false; }
-  $('#spsave').addEventListener('click', () => save(pick, $('#spid').value));
-  $('#spid').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); save(pick, $('#spid').value); } });
+  const doSave = () => save(pick, $('#spid').value, $('#spurl').value);
+  $('#spsave').addEventListener('click', doSave);
+  ['#spid', '#spurl'].forEach(q => $(q).addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); doSave(); } }));
   $('#sprev').addEventListener('click', async () => { if (!cur || busy) return; busy = true; try { await col.doc(docId(cur)).delete(); toast('Voltou ao plano original'); pop.hidden = true; } catch(e){ toast('Não salvou; tente de novo.'); } busy = false; });
   document.addEventListener('click', e => { const b = e.target.closest('.stb'); if (b) { e.preventDefault(); e.stopPropagation(); openPop(b, b.dataset.slot); return; }
     if (!pop.hidden && !e.target.closest('#stpop')) pop.hidden = true; }, true);
   addEventListener('keydown', e => { if (e.key === 'Escape') pop.hidden = true; });
-  addEventListener('scroll', () => { if (!pop.hidden && Math.abs(scrollY - popY) > 80 && document.activeElement !== $('#spid')) pop.hidden = true; }, {passive: true});
+  addEventListener('scroll', () => { if (!pop.hidden && Math.abs(scrollY - popY) > 80 && document.activeElement !== $('#spid') && document.activeElement !== $('#spurl')) pop.hidden = true; }, {passive: true});
 })();

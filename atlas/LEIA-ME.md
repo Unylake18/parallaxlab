@@ -14,6 +14,7 @@ atlas/
   IDS.md                gerado: vídeos longos × atlas_id e módulos × ID interno
   pagina/               estrutura.html, estilo.css e app.js (com __DATA__ e __PLANS__ preenchidos no build)
   testes/fumaca.js      teste no navegador (1280 e 390 px) com o banco simulado
+  testes/test_atlas.py  regras (status do repo, atlas_id, marcações): python -m unittest atlas/testes/test_atlas.py
 ```
 
 ## Uso
@@ -37,6 +38,26 @@ que não marca nada) só são listados.
 - Plano (`plano.<disp>`): `t` = vídeos de teoria (`{t, d, a}`, `{t, d, a, ok: yt_NNNN}` ou reaproveitamento `{t, r: '3.12-T1', u: '10.12', d}`), `e` = nº de exercícios, `ea` = atlas_id dos exercícios, `ed` = conteúdo de cada exercício, `x` = exercícios com vídeo (`{t, ok}`).
 - Vídeo: `id`, `a` atlas_id (longos), `t` título, `m` módulo interno, `s` entregue|producao, `k` longo|curto, `c` tópicos cobertos (`#i`, código da seção ou `all`).
 
+## Status vindo do repositório
+
+O build aplica por cima dos dados-base o que o repositório sabe (desligue com `--sem-repo`):
+
+| Sinal no repositório | Situação no atlas |
+| --- | --- |
+| pasta `videos_longos/yt_*` ou `videos/vid_*` com `ficha.md` | em produção |
+| `situacao: entregue` na ficha (o `videos/entregar.py` grava) ou entrada em `videos/entregas_registro.json` | entregue |
+| `publicado: AAAA-MM-DD https://youtu.be/...` ou `situacao: publicado` | entregue + selo "no ar" |
+| `divulga: yt_NNNN` na ficha de um curto | curto ligado ao longo |
+| `atlas_id:` na ficha | liga ao vídeo do plano (cria o vídeo no atlas se não existir) |
+
+Só avança: se o atlas já diz "entregue" e o repo diz "em produção", vale "entregue" (o repo pode estar
+atrasado em relação ao PC). Para voltar uma situação, edite `dados/videos.json`. Na página, o dono também
+marca "no ar" colando o link do YouTube no botão "Marcar vídeos". Longo no ar sem curto de divulgação gera aviso.
+
+Depois de `videos/entregar.py vid_NNNN` (sem `--dry-run`) a ficha ganha `situacao: entregue` e o atlas é
+regerado. A GitHub Action `.github/workflows/atlas.yml` roda as regras, o build, confere que a página gerada
+está no commit e faz o teste de fumaça.
+
 ## atlas_id
 
 Prefixo da disciplina (F1–F4, EM, C1–C4, AL, EDO, EDP, MA, MQ, FE, FM, FC, MS, GA, PE) + número exibido do
@@ -48,5 +69,5 @@ As fichas dos longos levam `atlas_id:` logo depois de `formato:`; o build confer
 
 Extraído byte a byte da versão 53 publicada (2026-11-27): o build reproduz o HTML idêntico.
 Em 2026-11-28: atlas_id emitidos (1.045 vídeos planejados) e as 10 marcações do banco incorporadas aos dados-base.
-Próximas etapas: status calculado das fichas e de `videos/entregas_registro.json`, estado "publicado" e
-GitHub Action com validação e testes.
+Em 2026-11-28 (Fase 2): status calculado do repositório, selo "no ar" com link do YouTube, curto de
+divulgação ligado ao longo, gancho no `entregar.py` e GitHub Action.

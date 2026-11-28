@@ -62,6 +62,14 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
         await p.click('#spsave');
         await p.waitForTimeout(600);
       }
+      // marca como no ar com link do YouTube: aparece o selo "no ar"
+      const pil2 = await p.$('.m.open .pv > li .stb');
+      await pil2.click();
+      await p.click('#stpop [data-st="entregue"]');
+      await p.fill('#spurl', 'https://youtu.be/teste123');
+      await p.click('#spsave');
+      await p.waitForTimeout(600);
+      confere(await p.$('.m.open .okv.on a[href="https://youtu.be/teste123"]'), `${nome}: selo "no ar" com link não apareceu`);
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }

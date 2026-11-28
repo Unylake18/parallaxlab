@@ -1,0 +1,53 @@
+name: Atlas
+
+# Valida os dados do atlas, confere que a página gerada está atualizada no repositório
+# e roda os testes (regras em Python e teste de fumaça no navegador).
+on:
+  push:
+    paths:
+      - "atlas/**"
+      - "docs/mapa_interativo/**"
+      - "videos_longos/*/ficha.md"
+      - "videos/*/ficha.md"
+      - "videos/entregas_registro.json"
+      - ".github/workflows/atlas.yml"
+  pull_request:
+    paths:
+      - "atlas/**"
+      - "docs/mapa_interativo/**"
+      - "videos_longos/*/ficha.md"
+      - "videos/*/ficha.md"
+      - "videos/entregas_registro.json"
+      - ".github/workflows/atlas.yml"
+  workflow_dispatch:
+
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regras (unittest)
+        run: python -m unittest atlas/testes/test_atlas.py -v
+      - name: Validar e gerar
+        run: python atlas/atlas.py
+      - name: Página gerada está atualizada no repositório
+        run: |
+          git diff --exit-code -- docs/mapa_interativo/mapa_parallax_lab.html atlas/IDS.md \
+            || (echo "::error::Rode 'uv run python atlas/atlas.py' e faça commit da página gerada." && exit 1)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Teste de fumaça (1280 e 390 px)
+        run: |
+          npm install --no-save --no-package-lock playwright@1.48.2
+          npx playwright install --with-deps chromium
+          node atlas/testes/fumaca.js
+      - name: Guardar a página gerada
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-html
+          path: docs/mapa_interativo/mapa_parallax_lab.html

@@ -151,6 +151,12 @@ ver abaixo) · possíveis derivados curtos (opcional).
 `F1-1.12-E1`, `C3-3.11-T1`, `EM-7.2-T2`. O ID nunca muda; consulte `atlas/IDS.md`. `uv run python atlas/atlas.py --validar`
 acusa ficha com `atlas_id` inexistente ou diferente do atlas.
 
+**Status no atlas (curto e longo).** O atlas calcula a situação pelo repositório: pasta com `ficha.md` = em
+produção; `situacao: entregue` na ficha (gravado por `videos/entregar.py`) ou entrada em
+`videos/entregas_registro.json` = entregue. Campos opcionais, uma linha cada, perto de `formato:`:
+`situacao:` (`producao` | `entregue` | `publicado`) · `publicado: AAAA-MM-DD https://youtu.be/...` (vídeo no ar) ·
+`divulga: yt_NNNN` (só no curto de divulgação: o longo que ele divulga). O repositório só faz a situação avançar.
+
 **`solido_3d:` (curto e longo, opcional).** Ao planejar o vídeo, consulte
 `experimentos/blender/arsenal/catalogo.md` (arsenal de sólidos 3D em Blender, com padrão visual em
 `experimentos/blender/arsenal/estilo.json`). Registre o `id` do sólido escolhido (só `status: aprovado`) ou

@@ -17,6 +17,8 @@ extensão: «master - 0016.mp4». Dentro de cada entrega:
     texto/                 ficha, roteiro, publicação, revisão e texto da narração
     manifesto - 0016.json  origem de cada arquivo, tamanho, SHA-256 e dados do vídeo (resolução, fps, duração)
 Nada é movido nem apagado nas pastas de origem: é sempre cópia. Rodar de novo só copia o que mudou.
+Depois de entregar (sem --dry-run), grava `situacao: entregue` na ficha.md da unidade e regera o atlas
+(atlas/atlas.py); se o atlas acusar erro, a entrega continua valendo e o erro só é mostrado.
 Série, episódio e assunto vêm de videos/entregas_registro.json ou, se a unidade não estiver lá, da ficha.md
 ('Série pública: NOME · EP. N' e o título '# Assunto').
 """
@@ -193,6 +195,44 @@ def entregar(un, dry=False):
     return manifesto
 
 
+def marcar_situacao(un):
+    """Grava `situacao: entregue` na ficha (logo depois de atlas_id: ou formato:), se ainda não estiver."""
+    f = un / "ficha.md"
+    if not f.is_file():
+        return
+    txt = f.read_text(encoding="utf-8")
+    atual = re.search(r"^[ \t]*[-*]?[ \t]*\**situacao\**[ \t]*:\**[ \t]*`?(\w+)", txt, re.M)
+    if atual and atual.group(1).lower() in ("entregue", "publicado"):
+        return
+    if atual:
+        ini, fim = atual.span(1)
+        txt = txt[:ini] + "entregue" + txt[fim:]
+    else:
+        ref = None
+        for campo in ("atlas_id", "formato"):
+            ref = re.search(rf"^([ \t]*[-*]?[ \t]*)(\**){campo}(\**)[ \t]*:(\**).*$", txt, re.M)
+            if ref:
+                break
+        if not ref:
+            log(f"{un.name}: ficha sem atlas_id:/formato:; situacao não gravada")
+            return
+        pre, b1, b2, b3 = ref.groups()
+        txt = txt[:ref.end()] + f"\n{pre}{b1}situacao{b2}:{b3} entregue" + txt[ref.end():]
+    f.write_text(txt, encoding="utf-8")
+    log(f"{un.name}: ficha marcada com situacao: entregue")
+
+
+def atualizar_atlas():
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "atlas" / "atlas.py")], capture_output=True, text=True,
+                       encoding="utf-8", cwd=ROOT)
+    linhas = [x for x in (r.stdout + r.stderr).splitlines() if x.startswith(("repo:", "ERRO", "gerado"))]
+    for x in linhas:
+        log("atlas:", x)
+    if r.returncode:
+        log("atlas: não foi regerado (erro acima); a entrega continua valendo")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("unidade", nargs="?", help="vid_NNNN (ou prefixo do nome da pasta)")
@@ -221,7 +261,11 @@ def main():
     if not a.unidade:
         ap.error("informe a unidade (ex.: vid_0016) ou use --todos / --listar")
     un = achar_unidade(a.unidade)
-    if entregar(un, a.dry_run) and a.limpar:
+    feito = entregar(un, a.dry_run)
+    if feito and not a.dry_run:
+        marcar_situacao(un)
+        atualizar_atlas()
+    if feito and a.limpar:
         from limpar_rastro import limpar
         limpar(un, apagar=not a.dry_run)
 
