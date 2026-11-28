@@ -45,7 +45,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
     await p.click('#editfab');
-    await p.click('#cmdk');
+    // "Ir para…": Ctrl K no computador, botão Buscar da barra inferior no celular
+    if (nome === 'celular') await p.click('#bsearch'); else await p.keyboard.press('Control+k');
     await p.fill('#palq', 'teorema de stokes no espaco');
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1200);
@@ -85,7 +86,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }
-    await p.click('.crumb [data-tab="geral"]');
+    await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
     confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);

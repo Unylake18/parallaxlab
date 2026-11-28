@@ -158,7 +158,7 @@ function discView(d){
   const chips = `<div class="bchips" role="navigation" aria-label="Blocos"><button class="bx" data-expand="1">Expandir tudo</button><button class="bx" data-expand="0">Recolher</button>${d.blocks.map((b, i) => `<button data-blk="blk-${d.key}-${i}">${esc(b.name.replace(/^Cap\. (\d+) · /, '$1 · '))}</button>`).join('')}</div>`;
   const kl = {tudo:'com vídeo', longo:'com longo', curto:'com curto'}[state.k];
   const di = DATA.discs.findIndex(x => x.key === d.key), pv = DATA.discs[di-1], nx = DATA.discs[di+1];
-  const crumb = `<nav class="crumb"><button data-tab="geral">← Todas as disciplinas</button></nav>`;
+  const crumb = trail(FAM[d.key]);
   const pn = `<nav class="pn">${pv ? `<button data-tab="${pv.key}"><small>← Anterior</small>${esc(FAM[pv.key])}</button>` : '<span></span>'}${nx ? `<button data-tab="${nx.key}"><small>Próxima →</small>${esc(FAM[nx.key])}</button>` : '<span></span>'}</nav>`;
   return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
@@ -212,9 +212,15 @@ function renderNav(searching){
   $('#pick').innerHTML = `<span><small>Disciplina</small>${searching ? 'Resultados da busca' : esc(cur)}</span>${CHEV}`;
   const _p = `<div class="pgrid w3">${pbtn('geral','Início','painel do canal')}${pbtn('mapa','Mapa','todos os módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
     TRILHAS.map(([t,sub,ks]) => g(t, ks, ks.length === 1 ? 1 : 2)).join('') + `<div class="pgrid w1">${pbtn('avancadas','Outras possíveis','ainda sem módulos')}</div>`;
-  $('#panel').innerHTML = _p; $('#sheetBody').innerHTML = _p;
+  const dsel = !searching && DATA.discs.find(x => x.key === state.tab);
+  const idx = dsel ? `<div class="idx"><b class="idxh">Nesta disciplina</b>${dsel.blocks.map(b => `<div class="idxb">${esc(b.name)}</div>` + b.ids.filter(id => MODS[id]).map(id => { const bb = best(id), mm = MODS[id].m;
+    return `<button type="button" class="idxm" data-go="${id}"><span class="lamp ${bb ? ST[bb][0] : 'none'}"></span><i>${mm.disp}</i><span>${esc(mm.name)}</span></button>`; }).join('')).join('')}</div><details class="alld"><summary>Todas as disciplinas</summary>${_p}</details>` : '';
+  $('#panel').innerHTML = idx || _p; $('#sheetBody').innerHTML = _p;
   const t = state.tab, on = k => t === k ? ' aria-current="page"' : '';
   $('#bnav').innerHTML = `<button data-tab="geral"${on('geral')}>${IC.home}<span>Início</span></button><button id="bdisc" aria-expanded="false">${IC.grid}<span>Disciplinas</span></button><button data-tab="videos"${on('videos')}>${IC.play}<span>Vídeos</span></button><button id="bsearch">${IC.search}<span>Buscar</span></button>`;
+}
+function trail(label){
+  return `<nav class="trail" aria-label="Você está em"><button data-tab="geral">Início</button><span aria-hidden="true">›</span><b>${esc(label)}</b><span class="trm" id="trailm"></span></nav>`;
 }
 function render(){
   const q = norm(state.q.trim());
@@ -235,7 +241,9 @@ function render(){
   else if (state.tab === 'mapa') html = mapa();
   else if (state.tab === 'videos') { const vl = videosList(''); html = vl ? `<section class="view">${vl}</section>` : ''; }
   else html = discView(DATA.discs.find(x => x.key === state.tab));
+  if (html && !q && ['mapa', 'videos', 'avancadas'].includes(state.tab)) html = html.replace('<section class="view', trail({mapa:'Mapa dos módulos', videos:'Vídeos', avancadas:'Outras possíveis'}[state.tab]) + '<section class="view');
   $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
+  document.body.classList.toggle('compact', state.tab !== 'geral' || !!q);
 
 }
 let heroKey = '';
@@ -267,6 +275,9 @@ function toggle(m, open){
   m.classList.toggle('open', open);
   if (open) { try { history.replaceState(null, '', '#' + slug(m.dataset.uid)); } catch(e){} }
   m.querySelector('.mh').setAttribute('aria-expanded', open);
+  document.querySelectorAll('.idxm').forEach(b => { if (b.dataset.go === m.dataset.uid) b.classList.toggle('on', open); });
+  const tm = $('#trailm'), mm = MODS[m.dataset.uid];
+  if (tm && mm) { if (open) { tm.textContent = '› ' + mm.m.disp + ' ' + mm.m.name; tm.dataset.uid = m.dataset.uid; } else if (tm.dataset.uid === m.dataset.uid) { tm.textContent = ''; tm.dataset.uid = ''; } }
 }
 function go(id){
   const {d} = MODS[id];
@@ -288,7 +299,7 @@ document.addEventListener('click', e => {
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
   if (e.target.closest('#cmdk')) { pal(true); return; }
   const bd = e.target.closest('#bdisc'); if (bd) { sheet($('#sheet').hidden); return; }
-  if (e.target.closest('#bsearch')) { scrollTo({top:0,behavior:RM?'auto':'smooth'}); setTimeout(() => $('#q').focus(), 250); return; }
+  if (e.target.closest('#bsearch')) { pal(true); return; }
   const t = e.target.closest('[data-tab],[data-f],[data-go],[data-k],[data-toggle]'); if (!t) return;
   if (t.dataset.go) { e.preventDefault(); go(t.dataset.go); return; }
   if ('toggle' in t.dataset) { const m = t.closest('.m'); toggle(m, !m.classList.contains('open')); return; }
@@ -297,6 +308,7 @@ document.addEventListener('click', e => {
   if (t.dataset.tab) { setTab(t.dataset.tab); closeNav(); render(); scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); }
 });
 $('#q').addEventListener('input', e => { state.q = e.target.value; render(); });
+$('header h1').addEventListener('click', () => { if (document.body.classList.contains('compact')) { state.q = ''; $('#q').value = ''; setTab('geral'); render(); scrollTo({top: 0}); } });
 addEventListener('hashchange', () => { const t = location.hash.slice(1); if (SLUGS[t]) { go(SLUGS[t]); return; } if (t !== state.tab && TABS.some(x => x.k === t)) { setTab(t); render(); } });
 render();
 { const h = location.hash.slice(1); if (SLUGS[h]) go(SLUGS[h]); }
@@ -461,7 +473,7 @@ function nextH(){
     OV = nv; applyOV(); rerender(); },
     () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
   if (!can) return;
-  const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false;
+  const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false; $('.bar').insertBefore(fab, $('.bar .nav'));
   const setEdit = on => { document.body.classList.toggle('editing', on); fab.setAttribute('aria-pressed', on); bar.hidden = !on; fab.querySelector('span').textContent = on ? 'Concluir' : 'Marcar vídeos'; if (!on) pop.hidden = true;
     try { localStorage.setItem('pl-edit', on ? '1' : ''); } catch(e){} };
   fab.addEventListener('click', () => setEdit(!document.body.classList.contains('editing')));
