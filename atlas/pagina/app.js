@@ -107,6 +107,7 @@ function dots(id){
 function modHtml(m){
   const f = m.f, v = VS(m.id), DK = MODS[m.id].d.key, pl = planOf(DK, m.disp);
   let b = '';
+  b += `<button type="button" class="mlink" data-copy="${m.id}">Copiar referência do módulo</button>`;
   if (f['Âncora sugerida']) b += `<div class="anchor"><b>Pergunta-âncora</b>${fmt(f['Âncora sugerida'])}</div>`;
   if (m.topics.length) {
     const tv = VS(m.id).filter(x => x.c && x.k === 'longo');
@@ -169,7 +170,8 @@ function overview(){
   return `<section class="view">${nowH}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
 }
 function mapa(){
-  const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
+  let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
+  legend = legend.replace('Entregue</span>', '✓ Entregue</span>').replace('Em produção</span>', '◐ Em produção</span>');
   return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
@@ -299,6 +301,7 @@ $('#scrim').addEventListener('click', () => sheet(false));
 addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
+  const cp = e.target.closest('[data-copy]'); if (cp) { copiaRef(cp.dataset.copy); return; }
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
   if (e.target.closest('#cmdk')) { pal(true); return; }
   const bd = e.target.closest('#bdisc'); if (bd) { sheet($('#sheet').hidden); return; }
@@ -450,6 +453,15 @@ function applyOV(){
 function rerender(){ hero.done = true; const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
   render(); open.forEach(u => { const el = document.getElementById('m-' + u.replace(/\W/g,'_')); if (el) { el.classList.add('open'); el.querySelector('.mh').setAttribute('aria-expanded', 'true'); } });
   scrollTo(0, y); }
+const ATLAS_URL = 'https://claude.ai/artifact/TFdJzpBzZSEbuvUeHUng2j';
+function copiaRef(id){
+  const mm = MODS[id]; if (!mm) return;
+  const txt = `${SH[mm.d.key] || FAM[mm.d.key]} ${mm.m.disp} · ${mm.m.name} (Atlas Parallax: ${ATLAS_URL}#${slug(id)})`;
+  const ok = () => toast('Referência copiada: ' + (SH[mm.d.key] || FAM[mm.d.key]) + ' ' + mm.m.disp);
+  const reserva = () => { const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+    let feito = false; try { feito = document.execCommand('copy'); } catch(e){} ta.remove(); feito ? ok() : toast(txt); };
+  try { navigator.clipboard.writeText(txt).then(ok, reserva); } catch(e){ reserva(); }
+}
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2600); }
 
 /* Próximos da fila: primeiro vídeo sem marcação depois do último feito, em cada disciplina em andamento */
@@ -532,8 +544,9 @@ function fmtDia(iso){ const [y, m, d] = iso.split('-'); return `${+d}/${+m}`; }
 function ritmoH(){
   const DIA = 864e5, hoje = Date.now(), ent = DATA.vids.filter(v => v.s === 'entregue' && v.d && inK(v));
   if (!ent.length) return '';
-  const s0 = segunda(hoje), sem = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
-  const cont = sem.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const s0 = segunda(hoje), sem8 = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
+  const cont8 = sem8.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const ini = Math.min(4, Math.max(0, cont8.findIndex(c => c.length))), sem = sem8.slice(ini), cont = cont8.slice(ini);
   const max = Math.max(1, ...cont.map(c => c.length));
   const ult4 = ent.filter(v => Date.parse(v.d) >= hoje - 28 * DIA), media = ult4.length / 4;
   const barras = cont.map((c, i) => { const l = c.filter(v => v.k === 'longo').length, k = c.length - l;
@@ -542,7 +555,7 @@ function ritmoH(){
     const falta = slotsOf(d).filter(x => !x.ok || !VID1(x.ok) || VID1(x.ok).s !== 'entregue').length, semanas = falta / (n / 4);
     return `<li><span>${esc(SH[d.key] || FAM[d.key])}</span><span>${(n / 4).toFixed(1).replace('.', ',')} longos por semana · faltam ${falta}</span><b>${falta ? '≈ ' + fmtMes(hoje + semanas * 7 * DIA) : 'completa'}</b></li>`; }).filter(Boolean).join('');
   const aprox = ent.some(v => v.da);
-  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas 8 semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
+  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas ${sem.length} semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
 }
 function fmtMes(t){ const d = new Date(t); return ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
 

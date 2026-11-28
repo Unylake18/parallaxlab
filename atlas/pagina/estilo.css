@@ -585,3 +585,14 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 /* Lateral a partir de 880 px (cabe no painel de artefato do Claude no computador); entre 880 e 1100 px ela é mais estreita. */
 @media (min-width:880px) and (max-width:1099px){.wrap{grid-template-columns:280px minmax(0,1fr);column-gap:22px}.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:52px}}
 .sheet .idx{margin-bottom:6px}
+
+/* Fase 4 do visual (2026-11-28): acabamento. Situação também por ícone (não só pela cor), gradiente reservado
+   ao título e à ação principal, referência copiável por módulo. */
+.mapa .tile.ok b::after{content:" ✓"}
+.mapa .tile.prod b::after{content:" ◐"}
+.seg .pill{background:rgba(63,224,255,.16);box-shadow:inset 0 0 0 1px rgba(63,224,255,.55)}
+.seg button[aria-pressed="true"]{color:var(--fg)}
+.dc::before{opacity:.35}
+.mlink{float:right;margin:0 0 8px 12px;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
+.mlink:hover{border-color:var(--cyan);background:rgba(63,224,255,.08)}
+@media (max-width:879px){.mlink{float:none;display:block;margin:0 0 10px auto}}
