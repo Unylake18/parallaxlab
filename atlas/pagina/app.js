@@ -60,7 +60,7 @@ const SH0 = {d4:'Fís. I',d5:'Fís. II',d6:'Fís. III',d7:'Fís. IV',em:'Eletrom
 const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.'});
 const dsp = id => MODS[id].m.disp;
 const lbl = (id, from) => MODS[id].d.key === from ? dsp(id) : SH[MODS[id].d.key] + ' ' + dsp(id);
-const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
+const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'mapa',n:'Mapa'}, {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
 const ADV = [
   ['Física do Estado Sólido','Redes cristalinas, bandas, semicondutores e supercondutividade. Ref.: Kittel, Ashcroft & Mermin.'],
   ['Física Nuclear e de Partículas','Núcleo, decaimentos, modelo padrão. Ref.: Krane, Griffiths (Particles).'],
@@ -166,13 +166,17 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
+  return `<section class="view">${nowH}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+}
+function mapa(){
+  const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
+  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
-      const lab = m.disp;
+      const lab = `<b>${m.disp}</b><span>${esc(m.name)}</span>`;
       return `<button class="tile ${b ? ST[b][0] : ''}${off}" data-go="${m.id}" title="${esc(m.disp + ' ' + m.name)}" aria-label="${esc(m.disp + ' ' + m.name + (b ? ', ' + ST[b][1] : ', sem vídeo'))}">${lab}${n > 1 ? `<sup>${n}</sup>` : ''}</button>`; };
-    const tiles = d.blocks.map(b => `<div class="chap">${esc(b.name)}</div><div class="tiles">${b.ids.map(id => tile(MODS[id].m)).join('')}</div>`).join('');
+    const tiles = '<div class="cgs">' + d.blocks.map(b => `<div class="cg"><div class="chap">${esc(b.name)}</div><div class="tiles">${b.ids.map(id => tile(MODS[id].m)).join('')}</div></div>`).join('') + '</div>';
     return `<div class="ov"><div class="ovh"><button data-tab="${d.key}"><h3>${esc(d.name.split(' — ')[0])}</h3><p>${esc(d.name.split(' — ')[1] || '')}</p></button><span class="pct">${pct}%</span></div>${tiles}</div>`;
   }).join('') + '</section>';
 }
@@ -198,15 +202,15 @@ function discCards(){
   const D = k => DATA.discs.find(x => x.key === k);
   const G = TRILHAS;
   let num = 0; const card = k => { const d = D(k); num++; if (!d) return ''; const c = cover(d.mods), n = d.mods.length, pct = Math.round(100*c.entregue/n);
-    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dt">${esc(TAG[k] || d.tag || '')}</span><span class="dm">${planSum(k) ? `<span class="dpl">${planSum(k).t + planSum(k).e} vídeos no plano · ${hrs(planSum(k).min)}${planSum(k).r ? ' · ' + planSum(k).r + ' reaproveitados' : ''}</span>` : ''}<b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
-  return `<section class="dcs"><h2 class="sech">Disciplinas</h2>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
+    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}" title="${esc((TAG[k] || d.tag || '') + (planSum(k) ? ' · ' + (planSum(k).t + planSum(k).e) + ' vídeos no plano · ' + hrs(planSum(k).min) : ''))}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dm"><b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
+  return `<section class="dcs"><div class="sechr"><h2 class="sech">Disciplinas</h2><button type="button" class="maplk" data-tab="mapa">Mapa de todos os módulos →</button></div>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
 }
 function renderNav(searching){
   const D = k => DATA.discs.find(x => x.key === k);
   const g = (title, keys, w) => `<div class="pg"><b>${title}</b><div class="pgrid w${w}">${keys.map(k => pbtn(k, FAM[k].replace(/^(Física|Cálculo) /, '$1 '), `${D(k).mods.length} módulos`, D(k))).join('')}</div></div>`;
-  const cur = state.tab === 'geral' ? 'Visão geral' : state.tab === 'videos' ? 'Todos os vídeos' : state.tab === 'avancadas' ? 'Outras possíveis' : FAM[state.tab];
+  const cur = state.tab === 'geral' ? 'Início' : state.tab === 'mapa' ? 'Mapa dos módulos' : state.tab === 'videos' ? 'Todos os vídeos' : state.tab === 'avancadas' ? 'Outras possíveis' : FAM[state.tab];
   $('#pick').innerHTML = `<span><small>Disciplina</small>${searching ? 'Resultados da busca' : esc(cur)}</span>${CHEV}`;
-  const _p = `<div class="pgrid w2">${pbtn('geral','Visão geral','mosaico dos módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
+  const _p = `<div class="pgrid w3">${pbtn('geral','Início','painel do canal')}${pbtn('mapa','Mapa','todos os módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
     TRILHAS.map(([t,sub,ks]) => g(t, ks, ks.length === 1 ? 1 : 2)).join('') + `<div class="pgrid w1">${pbtn('avancadas','Outras possíveis','ainda sem módulos')}</div>`;
   $('#panel').innerHTML = _p; $('#sheetBody').innerHTML = _p;
   const t = state.tab, on = k => t === k ? ' aria-current="page"' : '';
@@ -228,6 +232,7 @@ function render(){
     html = html ? `<section class="view">${html}</section>` : '';
   } else if (state.tab === 'avancadas') html = `<section class="view"><div class="dh"><div><div><h2>Outras disciplinas possíveis</h2><p class="ref">Sem compromisso de produção e ainda sem módulos.</p></div></div></div><div class="adv">${ADV.map(a => `<div class="advc"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('')}</div></section>`;
   else if (state.tab === 'geral') html = overview();
+  else if (state.tab === 'mapa') html = mapa();
   else if (state.tab === 'videos') { const vl = videosList(''); html = vl ? `<section class="view">${vl}</section>` : ''; }
   else html = discView(DATA.discs.find(x => x.key === state.tab));
   $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
@@ -582,6 +587,8 @@ function textoYT(slot){
         const vids = pl ? pl.t.map((t, i) => isRe(t) ? '' : `${m.disp}-T${i + 1} ${limpa(t.t || t)}`).filter(Boolean).join('; ') : '';
         return `cod=${m.id} | ${SH[k] || FAM[k]} ${m.disp} ${limpa(m.name)} | tópicos: ${m.topics.map(t => limpa(t).slice(0, 160)).join('; ')}${vids ? ' | vídeos: ' + vids : ''}`; }).join('\n'); }).join('\n');
   }
+  // os diálogos saem de .wrap (contexto de empilhamento z-index 1), senão o rodapé e a barra inferior passam por cima
+  ['#emdlg', '#dsdlg'].forEach(sel => { const el = $(sel); if (el) document.body.appendChild(el); });
   $('#emgo').addEventListener('click', async () => {
     const txt = $('#emtx').value.trim(), keys = [...lista.querySelectorAll('input:checked')].map(i => i.value), out = $('#emres');
     if (!sample) { out.innerHTML = '<p class="emerr">Esta conferência precisa estar logado no Claude e permitir que a página consulte o Claude.</p>'; return; }
