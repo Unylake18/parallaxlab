@@ -1,0 +1,633 @@
+{
+ "disciplina": {
+  "key": "fe",
+  "num": 0,
+  "name": "Física Estatística",
+  "intro": [],
+  "ordem": "",
+  "livros": "Salinas, Introdução à Física Estatística · Schroeder, An Introduction to Thermal Physics · Reif · Pathria & Beale · Callen",
+  "tag": "Do átomo ao gás: como o muito pequeno vira calor, pressão e entropia.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fundamentos",
+    "ids": [
+     "FE 1.1",
+     "FE 1.2",
+     "FE 1.3",
+     "FE 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Gases ideais",
+    "ids": [
+     "FE 1.5",
+     "FE 1.6",
+     "FE 1.7",
+     "FE 1.8",
+     "FE 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Interações e transições",
+    "ids": [
+     "FE 1.10",
+     "FE 1.11",
+     "FE 1.12",
+     "FE 1.13"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FE 1.1",
+    "name": "Termodinâmica revisitada",
+    "novo": false,
+    "topics": [
+     "potenciais termodinâmicos: `U`, `H`, `F`, `G`;",
+     "relações de Maxwell;",
+     "condições de equilíbrio e estabilidade;",
+     "terceira lei e entropia na `T → 0`."
+    ],
+    "f": {
+     "Pré-requisitos": "5.9; 5.10; 5.11; 9.10.",
+     "Âncora sugerida": "“Que potencial termodinâmico usar quando só a temperatura é controlada?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FE 1.2",
+    "name": "Microcanônico e entropia de Boltzmann",
+    "novo": false,
+    "topics": [
+     "microestados e macroestados;",
+     "probabilidade a priori e ensemble microcanônico;",
+     "entropia `S = k ln Ω`;",
+     "cálculo para o sólido de Einstein e o gás ideal."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.1; MA 1.9; PE 1.2.",
+     "Âncora sugerida": "“Por que o calor flui do quente para o frio, só contando estados?”",
+     "Pontes": "5.11."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FE 1.3",
+    "name": "Ensemble canônico",
+    "novo": false,
+    "topics": [
+     "fator de Boltzmann e função de partição;",
+     "energia livre `F = −kT ln Z`;",
+     "equipartição da energia;",
+     "paramagneto, osciladores e calor específico."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.2.",
+     "Âncora sugerida": "“Como uma única soma, a função de partição, guarda toda a termodinâmica?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FE 1.4",
+    "name": "Ensemble grande-canônico",
+    "novo": false,
+    "topics": [
+     "troca de partículas e potencial químico;",
+     "função de partição grande;",
+     "flutuações do número de partículas;",
+     "equivalência dos ensembles."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.3.",
+     "Âncora sugerida": "“O que é o potencial químico, de verdade?”"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FE 1.5",
+    "name": "Gás ideal clássico",
+    "novo": false,
+    "topics": [
+     "distribuição de Maxwell–Boltzmann;",
+     "paradoxo de Gibbs e indistinguibilidade;",
+     "equação de estado e energia livre;",
+     "mistura de gases."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.3; 5.8.",
+     "Âncora sugerida": "“Por que misturar dois gases iguais não aumenta a entropia?”"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FE 1.6",
+    "name": "Estatísticas quânticas",
+    "novo": false,
+    "topics": [
+     "bósons e férmions e a ocupação média;",
+     "distribuições de Fermi–Dirac e Bose–Einstein;",
+     "limite clássico e temperatura quântica;",
+     "princípio de Pauli na estatística."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.4; MQ 1.12.",
+     "Âncora sugerida": "“Por que os mesmos átomos se comportam tão diferente a baixas temperaturas?”",
+     "Pontes": "MQ 1.12."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FE 1.7",
+    "name": "Gás de Fermi",
+    "novo": false,
+    "topics": [
+     "gás de elétrons a `T = 0`: energia de Fermi;",
+     "calor específico dos elétrons num metal;",
+     "pressão de degenerescência;",
+     "anãs brancas e estrelas de nêutrons (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.6.",
+     "Âncora sugerida": "“O que segura uma anã branca de colapsar?”"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FE 1.8",
+    "name": "Corpo negro e fônons",
+    "novo": false,
+    "topics": [
+     "gás de fótons e lei de Planck;",
+     "lei de Stefan–Boltzmann e deslocamento de Wien;",
+     "modelos de Einstein e de Debye para sólidos;",
+     "radiação cósmica de fundo."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.6; 7.7.",
+     "Âncora sugerida": "“Como a estatística de bósons resolve a catástrofe do ultravioleta?”",
+     "Pontes": "7.7."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FE 1.9",
+    "name": "Condensação de Bose–Einstein",
+    "novo": false,
+    "topics": [
+     "temperatura crítica de um gás ideal de bósons;",
+     "fração condensada;",
+     "superfluidez e átomos frios (extensão);",
+     "laser e condensado: o que têm em comum."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.6; MQ 1.12.",
+     "Âncora sugerida": "“Como milhões de átomos acabam num único estado?”",
+     "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FE 1.10",
+    "name": "Gases reais e interação",
+    "novo": false,
+    "topics": [
+     "expansão do virial;",
+     "equação de van der Waals e modelo de rede;",
+     "potencial de Lennard–Jones;",
+     "condensação e ponto crítico."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.5.",
+     "Âncora sugerida": "“Por que a equação de van der Waals prevê o líquido?”"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "FE 1.11",
+    "name": "Transições de fase e modelo de Ising",
+    "novo": false,
+    "topics": [
+     "classificação de transições;",
+     "campo médio e magnetização espontânea;",
+     "modelo de Ising: solução em 1D;",
+     "transição em 2D (Onsager, sem demonstrar)."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.3; FE 1.10.",
+     "Âncora sugerida": "“Como interações locais produzem um ímã de repente?”",
+     "Pontes": "FC 1.7."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FE 1.12",
+    "name": "Fenômenos críticos",
+    "novo": false,
+    "topics": [
+     "expoentes críticos e universalidade;",
+     "teoria de Landau;",
+     "escala e grupo de renormalização (introdução);",
+     "opalescência crítica."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.11.",
+     "Âncora sugerida": "“Por que sistemas totalmente diferentes se comportam igual perto do ponto crítico?”"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FE 1.13",
+    "name": "Flutuações e fora do equilíbrio",
+    "novo": false,
+    "topics": [
+     "movimento browniano e equação de Langevin;",
+     "relação de Einstein e difusão;",
+     "teorema da flutuação–dissipação;",
+     "processos estocásticos básicos."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.3; 14.5; PE 1.12.",
+     "Âncora sugerida": "“Por que o grão de pólen treme na água, e o que isso diz sobre os átomos?”",
+     "Pontes": "15.2."
+    },
+    "disp": "1.13"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Potenciais termodinâmicos U, H, F e G",
+     "d": [
+      "Potenciais termodinâmicos: `U`, `H`, `F`, `G`"
+     ]
+    },
+    {
+     "t": "Relações de Maxwell",
+     "d": [
+      "Relações de Maxwell"
+     ]
+    },
+    {
+     "t": "Equilíbrio, estabilidade e a terceira lei",
+     "d": [
+      "Condições de equilíbrio e estabilidade",
+      "Terceira lei e entropia na `T → 0`"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potenciais termodinâmicos: `U`, `H`, `F`, `G`",
+     "Relações de Maxwell",
+     "Condições de equilíbrio e estabilidade",
+     "Terceira lei e entropia na `T → 0`"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Microestados, macroestados e o ensemble microcanônico",
+     "d": [
+      "Microestados e macroestados",
+      "Probabilidade a priori e ensemble microcanônico"
+     ]
+    },
+    {
+     "t": "Entropia S = k ln Ω: sólido de Einstein e gás ideal",
+     "d": [
+      "Entropia `S = k ln Ω`",
+      "Cálculo para o sólido de Einstein e o gás ideal"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Microestados e macroestados",
+     "Probabilidade a priori e ensemble microcanônico",
+     "Entropia `S = k ln Ω`",
+     "Cálculo para o sólido de Einstein e o gás ideal"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Fator de Boltzmann e função de partição",
+     "d": [
+      "Fator de Boltzmann e função de partição"
+     ]
+    },
+    {
+     "t": "Energia livre e equipartição",
+     "d": [
+      "Energia livre `F = −kT ln Z`",
+      "Equipartição da energia"
+     ]
+    },
+    {
+     "t": "Paramagneto, osciladores e calor específico",
+     "d": [
+      "Paramagneto, osciladores e calor específico"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fator de Boltzmann e função de partição",
+     "Energia livre `F = −kT ln Z`",
+     "Equipartição da energia",
+     "Paramagneto, osciladores e calor específico"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Potencial químico e ensemble grande-canônico",
+     "d": [
+      "Troca de partículas e potencial químico",
+      "Função de partição grande"
+     ]
+    },
+    {
+     "t": "Flutuações e equivalência dos ensembles",
+     "d": [
+      "Flutuações do número de partículas",
+      "Equivalência dos ensembles"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Troca de partículas e potencial químico",
+     "Função de partição grande",
+     "Flutuações do número de partículas",
+     "Equivalência dos ensembles"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Maxwell–Boltzmann pelo ensemble canônico",
+     "d": [
+      "Distribuição de Maxwell–Boltzmann"
+     ]
+    },
+    {
+     "t": "Paradoxo de Gibbs e indistinguibilidade",
+     "d": [
+      "Paradoxo de Gibbs e indistinguibilidade",
+      "Equação de estado e energia livre",
+      "Mistura de gases"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Distribuição de Maxwell–Boltzmann",
+     "Paradoxo de Gibbs e indistinguibilidade",
+     "Equação de estado e energia livre",
+     "Mistura de gases"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Ocupação média de bósons e férmions",
+     "d": [
+      "Bósons e férmions e a ocupação média"
+     ]
+    },
+    {
+     "t": "Fermi–Dirac, Bose–Einstein e o limite clássico",
+     "d": [
+      "Distribuições de Fermi–Dirac e Bose–Einstein",
+      "Limite clássico e temperatura quântica",
+      "Princípio de Pauli na estatística"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Bósons e férmions e a ocupação média",
+     "Distribuições de Fermi–Dirac e Bose–Einstein",
+     "Limite clássico e temperatura quântica",
+     "Princípio de Pauli na estatística"
+    ]
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Gás de Fermi: energia de Fermi",
+     "d": [
+      "Gás de elétrons a `T = 0`: energia de Fermi"
+     ]
+    },
+    {
+     "t": "Elétrons num metal e pressão de degenerescência",
+     "d": [
+      "Calor específico dos elétrons num metal",
+      "Pressão de degenerescência"
+     ]
+    },
+    {
+     "t": "Complemento: anãs brancas e estrelas de nêutrons",
+     "d": [
+      "Anãs brancas e estrelas de nêutrons (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gás de elétrons a `T = 0`: energia de Fermi",
+     "Calor específico dos elétrons num metal",
+     "Pressão de degenerescência",
+     "Anãs brancas e estrelas de nêutrons (extensão)"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Gás de fótons: Planck, Stefan–Boltzmann e Wien",
+     "d": [
+      "Gás de fótons e lei de Planck",
+      "Lei de Stefan–Boltzmann e deslocamento de Wien"
+     ]
+    },
+    {
+     "t": "Sólidos: modelos de Einstein e Debye",
+     "d": [
+      "Modelos de Einstein e de Debye para sólidos",
+      "Radiação cósmica de fundo"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gás de fótons e lei de Planck",
+     "Lei de Stefan–Boltzmann e deslocamento de Wien",
+     "Modelos de Einstein e de Debye para sólidos",
+     "Radiação cósmica de fundo"
+    ]
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Condensação de Bose–Einstein: temperatura crítica",
+     "d": [
+      "Temperatura crítica de um gás ideal de bósons",
+      "Fração condensada"
+     ]
+    },
+    {
+     "t": "Superfluidez, átomos frios e laser",
+     "d": [
+      "Superfluidez e átomos frios (extensão)",
+      "Laser e condensado: o que têm em comum"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "tema de fronteira: pode sair como vídeo avulso antes da base"
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Gases reais: virial e van der Waals",
+     "d": [
+      "Expansão do virial",
+      "Equação de van der Waals e modelo de rede"
+     ]
+    },
+    {
+     "t": "Lennard–Jones, condensação e ponto crítico",
+     "d": [
+      "Potencial de Lennard–Jones",
+      "Condensação e ponto crítico"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Expansão do virial",
+     "Equação de van der Waals e modelo de rede",
+     "Potencial de Lennard–Jones",
+     "Condensação e ponto crítico"
+    ]
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Transições de fase e campo médio",
+     "d": [
+      "Classificação de transições",
+      "Campo médio e magnetização espontânea"
+     ]
+    },
+    {
+     "t": "Modelo de Ising em 1D e 2D",
+     "d": [
+      "Modelo de Ising: solução em 1D",
+      "Transição em 2D (Onsager, sem demonstrar)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Classificação de transições",
+     "Campo médio e magnetização espontânea",
+     "Modelo de Ising: solução em 1D",
+     "Transição em 2D (Onsager, sem demonstrar)"
+    ]
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Expoentes críticos, universalidade e Landau",
+     "d": [
+      "Expoentes críticos e universalidade",
+      "Teoria de Landau"
+     ]
+    },
+    {
+     "t": "Renormalização: introdução visual",
+     "d": [
+      "Escala e grupo de renormalização (introdução)",
+      "Opalescência crítica"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Expoentes críticos e universalidade",
+     "Teoria de Landau",
+     "Escala e grupo de renormalização (introdução)",
+     "Opalescência crítica"
+    ]
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Movimento browniano e equação de Langevin",
+     "d": [
+      "Movimento browniano e equação de Langevin"
+     ]
+    },
+    {
+     "t": "Difusão, relação de Einstein e flutuação–dissipação",
+     "d": [
+      "Relação de Einstein e difusão",
+      "Teorema da flutuação–dissipação",
+      "Processos estocásticos básicos"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Movimento browniano e equação de Langevin",
+     "Relação de Einstein e difusão",
+     "Teorema da flutuação–dissipação",
+     "Processos estocásticos básicos"
+    ]
+   ]
+  }
+ }
+}

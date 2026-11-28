@@ -1,0 +1,506 @@
+{
+ "disciplina": {
+  "key": "fc",
+  "num": 0,
+  "name": "Física Experimental e Computacional",
+  "intro": [],
+  "ordem": "",
+  "livros": "Taylor, Introdução à Análise de Erros · Bevington & Robinson · Newman, Computational Physics · Giordano & Nakanishi, Computational Physics",
+  "tag": "Medir, ajustar e simular: o laboratório e o computador como ferramentas.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Experimental",
+    "ids": [
+     "FC 1.1",
+     "FC 1.2",
+     "FC 1.3",
+     "FC 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Computacional",
+    "ids": [
+     "FC 1.5",
+     "FC 1.6",
+     "FC 1.7",
+     "FC 1.8",
+     "FC 1.9",
+     "FC 1.10"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FC 1.1",
+    "name": "Medidas e incertezas",
+    "novo": false,
+    "topics": [
+     "erro, precisão e exatidão;",
+     "incertezas de tipo A e B;",
+     "algarismos significativos;",
+     "histogramas e a distribuição normal."
+    ],
+    "f": {
+     "Pré-requisitos": "8.2; PE 1.1.",
+     "Âncora sugerida": "“Quanto vale uma medida sem a sua incerteza?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FC 1.2",
+    "name": "Propagação de erros e ajuste de curvas",
+    "novo": false,
+    "topics": [
+     "propagação de incertezas;",
+     "mínimos quadrados e ajuste linear;",
+     "`χ²` e qualidade do ajuste;",
+     "ajustes não lineares."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.1; 9.10.",
+     "Âncora sugerida": "“Como saber se uma lei física realmente descreve os dados?”"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FC 1.3",
+    "name": "Instrumentação e sinais",
+    "novo": false,
+    "topics": [
+     "sensores, osciloscópio e circuitos de aquisição;",
+     "ruído e relação sinal–ruído;",
+     "amostragem e teorema de Nyquist;",
+     "filtros."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.1; 6.6.",
+     "Âncora sugerida": "“Por que um sinal parece ‘inventar’ frequências quando amostrado devagar?”",
+     "Pontes": "5.5."
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FC 1.4",
+    "name": "Análise de Fourier de dados",
+    "novo": false,
+    "topics": [
+     "transformada discreta e FFT;",
+     "espectros e janelamento;",
+     "filtragem e ruído;",
+     "ressonâncias experimentais."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.3; FM 1.12.",
+     "Âncora sugerida": "“Como achar a nota escondida num sinal cheio de ruído?”",
+     "Pontes": "5.5."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FC 1.5",
+    "name": "EDOs numéricas",
+    "novo": false,
+    "topics": [
+     "métodos de Euler e de Runge–Kutta;",
+     "estabilidade e erro;",
+     "integradores simpléticos (Verlet);",
+     "oscilador, pêndulo e órbitas planetárias."
+    ],
+    "f": {
+     "Pré-requisitos": "14.17; 8.7; MA 1.3.",
+     "Âncora sugerida": "“Por que um integrador ‘ruim’ faz a Terra espiralar para fora?”",
+     "Pontes": "4.13."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FC 1.6",
+    "name": "Raízes, interpolação e integração numérica",
+    "novo": false,
+    "topics": [
+     "zeros de funções;",
+     "interpolação e splines;",
+     "quadraturas (trapézio, Simpson, gaussiana);",
+     "diferenciação numérica."
+    ],
+    "f": {
+     "Pré-requisitos": "8.11; 8.7.",
+     "Âncora sugerida": "“Quando integrar numericamente é mais confiável do que a fórmula?”"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FC 1.7",
+    "name": "Monte Carlo e Metropolis",
+    "novo": false,
+    "topics": [
+     "números pseudoaleatórios;",
+     "integração Monte Carlo;",
+     "algoritmo de Metropolis;",
+     "modelo de Ising simulado."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.3; FE 1.11.",
+     "Âncora sugerida": "“Como um computador ‘vê’ a transição de fase?”",
+     "Pontes": "FE 1.11."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FC 1.8",
+    "name": "Autovalores e Schrödinger numérico",
+    "novo": false,
+    "topics": [
+     "diagonalização de matrizes;",
+     "método do tiro e diferenças finitas;",
+     "poço, oscilador e hidrogênio numéricos;",
+     "evolução temporal de pacotes."
+    ],
+    "f": {
+     "Pré-requisitos": "13.5; MQ 1.2.",
+     "Âncora sugerida": "“Como achar os níveis de energia de um potencial sem solução fechada?”",
+     "Pontes": "MQ 1.3."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FC 1.9",
+    "name": "EDPs numéricas",
+    "novo": false,
+    "topics": [
+     "diferenças finitas;",
+     "equação do calor, da onda e de Laplace;",
+     "estabilidade e condição CFL;",
+     "relaxação para o potencial."
+    ],
+    "f": {
+     "Pré-requisitos": "15.1; 15.2; 15.3.",
+     "Âncora sugerida": "“Por que um passo de tempo grande demais faz a simulação explodir?”"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FC 1.10",
+    "name": "Dinâmica molecular",
+    "novo": false,
+    "topics": [
+     "potenciais interatômicos e forças;",
+     "integrador de Verlet e condições periódicas;",
+     "temperatura e pressão simuladas;",
+     "ponte com a mecânica estatística."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.5; FE 1.5.",
+     "Âncora sugerida": "“Como ver o movimento browniano emergindo de átomos simulados?”",
+     "Pontes": "FE 1.13."
+    },
+    "disp": "1.10"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Erro, precisão e incertezas A e B",
+     "d": [
+      "Erro, precisão e exatidão",
+      "Incertezas de tipo A e B"
+     ]
+    },
+    {
+     "t": "Algarismos significativos e histogramas",
+     "d": [
+      "Algarismos significativos",
+      "Histogramas e a distribuição normal"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Erro, precisão e exatidão",
+     "Incertezas de tipo A e B",
+     "Algarismos significativos",
+     "Histogramas e a distribuição normal"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Propagação de incertezas",
+     "d": [
+      "Propagação de incertezas"
+     ]
+    },
+    {
+     "t": "Mínimos quadrados e regressão linear",
+     "r": "1.11-T1",
+     "u": "PE 1.11",
+     "d": [
+      "Mesmo vídeo de Probabilidade e Estatística 1.11 (Regressão linear)"
+     ]
+    },
+    {
+     "t": "χ² e ajustes não lineares",
+     "d": [
+      "Mínimos quadrados e ajuste linear",
+      "`χ²` e qualidade do ajuste",
+      "Ajustes não lineares"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Propagação de incertezas",
+     "Mínimos quadrados e ajuste linear",
+     "`χ²` e qualidade do ajuste",
+     "Ajustes não lineares"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Sensores, osciloscópio e aquisição",
+     "d": [
+      "Sensores, osciloscópio e circuitos de aquisição"
+     ]
+    },
+    {
+     "t": "Ruído, amostragem e Nyquist",
+     "d": [
+      "Ruído e relação sinal–ruído",
+      "Amostragem e teorema de Nyquist"
+     ]
+    },
+    {
+     "t": "Filtros",
+     "d": [
+      "Filtros"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Sensores, osciloscópio e circuitos de aquisição",
+     "Ruído e relação sinal–ruído",
+     "Amostragem e teorema de Nyquist",
+     "Filtros"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "FFT, espectros e janelamento",
+     "d": [
+      "Transformada discreta e FFT",
+      "Espectros e janelamento"
+     ]
+    },
+    {
+     "t": "Filtragem e ressonâncias experimentais",
+     "d": [
+      "Filtragem e ruído",
+      "Ressonâncias experimentais"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformada discreta e FFT",
+     "Espectros e janelamento",
+     "Filtragem e ruído",
+     "Ressonâncias experimentais"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Euler e Runge–Kutta",
+     "r": "1.17-T1",
+     "u": "14.17",
+     "d": [
+      "Mesmo vídeo de Equações Diferenciais Ordinárias 1.17 (Métodos numéricos)"
+     ]
+    },
+    {
+     "t": "Integradores simpléticos (Verlet)",
+     "d": [
+      "Métodos de Euler e de Runge–Kutta",
+      "Estabilidade e erro",
+      "Integradores simpléticos (Verlet)"
+     ]
+    },
+    {
+     "t": "Oscilador, pêndulo e órbitas simulados",
+     "d": [
+      "Oscilador, pêndulo e órbitas planetárias"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Métodos de Euler e de Runge–Kutta",
+     "Estabilidade e erro",
+     "Integradores simpléticos (Verlet)",
+     "Oscilador, pêndulo e órbitas planetárias"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Raízes e interpolação",
+     "d": [
+      "Zeros de funções",
+      "Interpolação e splines"
+     ]
+    },
+    {
+     "t": "Quadraturas e diferenciação numérica",
+     "d": [
+      "Quadraturas (trapézio, Simpson, gaussiana)",
+      "Diferenciação numérica"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Zeros de funções",
+     "Interpolação e splines",
+     "Quadraturas (trapézio, Simpson, gaussiana)",
+     "Diferenciação numérica"
+    ]
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Números aleatórios e integração Monte Carlo",
+     "d": [
+      "Números pseudoaleatórios",
+      "Integração Monte Carlo"
+     ]
+    },
+    {
+     "t": "Metropolis e Ising simulado",
+     "d": [
+      "Algoritmo de Metropolis",
+      "Modelo de Ising simulado"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Números pseudoaleatórios",
+     "Integração Monte Carlo",
+     "Algoritmo de Metropolis",
+     "Modelo de Ising simulado"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Diagonalização e o método do tiro",
+     "d": [
+      "Diagonalização de matrizes",
+      "Método do tiro e diferenças finitas"
+     ]
+    },
+    {
+     "t": "Schrödinger numérico: poço, oscilador e pacotes",
+     "d": [
+      "Poço, oscilador e hidrogênio numéricos",
+      "Evolução temporal de pacotes"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diagonalização de matrizes",
+     "Método do tiro e diferenças finitas",
+     "Poço, oscilador e hidrogênio numéricos",
+     "Evolução temporal de pacotes"
+    ]
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Diferenças finitas: calor, onda e Laplace",
+     "d": [
+      "Diferenças finitas",
+      "Equação do calor, da onda e de Laplace"
+     ]
+    },
+    {
+     "t": "Estabilidade, CFL e relaxação",
+     "d": [
+      "Estabilidade e condição CFL",
+      "Relaxação para o potencial"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diferenças finitas",
+     "Equação do calor, da onda e de Laplace",
+     "Estabilidade e condição CFL",
+     "Relaxação para o potencial"
+    ]
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Dinâmica molecular: forças, Verlet e condições periódicas",
+     "d": [
+      "Potenciais interatômicos e forças",
+      "Integrador de Verlet e condições periódicas"
+     ]
+    },
+    {
+     "t": "Temperatura e pressão simuladas",
+     "d": [
+      "Temperatura e pressão simuladas",
+      "Ponte com a mecânica estatística"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potenciais interatômicos e forças",
+     "Integrador de Verlet e condições periódicas",
+     "Temperatura e pressão simuladas",
+     "Ponte com a mecânica estatística"
+    ]
+   ]
+  }
+ }
+}

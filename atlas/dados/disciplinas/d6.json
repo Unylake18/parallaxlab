@@ -1,0 +1,921 @@
+{
+ "disciplina": {
+  "key": "d6",
+  "num": 6,
+  "name": "Física III — Eletricidade e Magnetismo",
+  "intro": [],
+  "blocks": [
+   {
+    "area": "Eletromagnetismo",
+    "name": "Eletrostática",
+    "ids": [
+     "6.1",
+     "6.2",
+     "6.3",
+     "6.4",
+     "6.5"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Circuitos",
+    "ids": [
+     "6.6",
+     "6.13"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Magnetostática",
+    "ids": [
+     "6.7",
+     "6.8",
+     "6.9",
+     "6.14"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Eletrodinâmica",
+    "ids": [
+     "6.10",
+     "6.11",
+     "6.12"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "6.1",
+    "name": "Carga elétrica e lei de Coulomb",
+    "novo": false,
+    "topics": [
+     "carga;",
+     "conservação e quantização da carga;",
+     "condutores, isolantes e eletrização por indução;",
+     "superposição;",
+     "força elétrica;",
+     "distribuições discretas;",
+     "simetria básica."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4; vetores (9.6).",
+     "Âncora sugerida": "“Por que um pente atritado atrai pedacinhos de papel neutros?”"
+    },
+    "disp": "3.1"
+   },
+   {
+    "id": "6.2",
+    "name": "Campo elétrico",
+    "novo": false,
+    "topics": [
+     "definição operacional;",
+     "linhas de campo;",
+     "superposição;",
+     "distribuições contínuas;",
+     "integração de elementos de carga;",
+     "anel;",
+     "disco;",
+     "haste;",
+     "eixo de simetria;",
+     "análise de máximos e limites;",
+     "dipolo elétrico e torque num campo uniforme;",
+     "carga em movimento num campo uniforme."
+    ],
+    "f": {
+     "Pré-requisitos": "6.1; 8.11.",
+     "Âncora sugerida": "“Onde o campo de um anel carregado é máximo, e por que no centro ele é zero?”"
+    },
+    "disp": "3.2"
+   },
+   {
+    "id": "6.3",
+    "name": "Lei de Gauss",
+    "novo": false,
+    "topics": [
+     "fluxo elétrico;",
+     "superfícies gaussianas;",
+     "simetria;",
+     "esfera;",
+     "cilindro;",
+     "plano;",
+     "densidades não uniformes;",
+     "quando Gauss ajuda e quando não ajuda."
+    ],
+    "f": {
+     "Pré-requisitos": "6.2; 10.9 ajuda.",
+     "Âncora sugerida": "“Por que o campo dentro de uma casca carregada é zero?”"
+    },
+    "disp": "3.3"
+   },
+   {
+    "id": "6.4",
+    "name": "Potencial elétrico",
+    "novo": false,
+    "topics": [
+     "energia potencial elétrica;",
+     "potencial;",
+     "`E=-∇V`;",
+     "diferença de potencial;",
+     "potencial de distribuições;",
+     "superfícies equipotenciais;",
+     "relação campo–potencial;",
+     "o elétron-volt."
+    ],
+    "f": {
+     "Pré-requisitos": "6.2, 4.8.",
+     "Âncora sugerida": "“Por que um passarinho pousa num fio de alta tensão sem levar choque?”"
+    },
+    "disp": "3.4"
+   },
+   {
+    "id": "6.5",
+    "name": "Condutores e capacitores",
+    "novo": false,
+    "topics": [
+     "equilíbrio eletrostático;",
+     "condutores;",
+     "cavidades;",
+     "blindagem eletrostática e gaiola de Faraday;",
+     "poder das pontas;",
+     "capacitância;",
+     "capacitores em série/paralelo;",
+     "energia armazenada;",
+     "dielétricos;",
+     "densidade de energia."
+    ],
+    "f": {
+     "Pré-requisitos": "6.3, 6.4.",
+     "Âncora sugerida": "“Por que um carro protege quem está dentro de um raio?” (é a lataria, não os pneus)."
+    },
+    "disp": "3.5"
+   },
+   {
+    "id": "6.6",
+    "name": "Corrente, resistência e circuitos DC",
+    "novo": false,
+    "topics": [
+     "corrente;",
+     "densidade de corrente;",
+     "resistência;",
+     "resistividade;",
+     "lei de Ohm;",
+     "potência;",
+     "fem e resistência interna;",
+     "associações;",
+     "leis de Kirchhoff;",
+     "amperímetro e voltímetro;",
+     "circuitos RC;",
+     "carga e descarga exponencial."
+    ],
+    "f": {
+     "Pré-requisitos": "6.4; 14.5 para o RC.",
+     "Âncora sugerida": "“Se as cargas andam menos de um milímetro por segundo no fio, por que a lâmpada acende na hora?”"
+    },
+    "disp": "3.6"
+   },
+   {
+    "id": "6.7",
+    "name": "Força magnética",
+    "novo": false,
+    "topics": [
+     "força de Lorentz;",
+     "movimento de partículas em campo magnético;",
+     "raio ciclotrônico;",
+     "hélices;",
+     "seletor de velocidades e espectrômetro de massa;",
+     "efeito Hall;",
+     "força em fios;",
+     "torque em espiras;",
+     "momento de dipolo magnético."
+    ],
+    "f": {
+     "Pré-requisitos": "6.2; produto vetorial (9.6).",
+     "Âncora sugerida": "“Como o efeito Hall descobre o sinal das cargas que formam a corrente?”"
+    },
+    "disp": "3.7"
+   },
+   {
+    "id": "6.8",
+    "name": "Campo magnético e Biot–Savart",
+    "novo": false,
+    "topics": [
+     "contribuição de elementos de corrente;",
+     "fio retilíneo;",
+     "arco;",
+     "espira;",
+     "eixo de uma espira;",
+     "superposição;",
+     "limites distante/próximo;",
+     "força entre fios paralelos (a antiga definição do ampère)."
+    ],
+    "f": {
+     "Pré-requisitos": "6.7; 8.11.",
+     "Âncora sugerida": "“Por que dois fios com correntes no mesmo sentido se atraem?”"
+    },
+    "disp": "3.8"
+   },
+   {
+    "id": "6.9",
+    "name": "Lei de Ampère",
+    "novo": false,
+    "topics": [
+     "circulação;",
+     "simetria;",
+     "fio infinito;",
+     "solenoide;",
+     "toroide;",
+     "aproximações de sistemas finitos;",
+     "relação com Biot–Savart."
+    ],
+    "f": {
+     "Pré-requisitos": "6.8; 10.6 ajuda.",
+     "Âncora sugerida": "“Por que o campo dentro de um solenoide longo é uniforme?”"
+    },
+    "disp": "3.9"
+   },
+   {
+    "id": "6.10",
+    "name": "Indução eletromagnética",
+    "novo": false,
+    "topics": [
+     "fluxo magnético;",
+     "lei de Faraday;",
+     "lei de Lenz;",
+     "fem de movimento;",
+     "espiras móveis;",
+     "geradores;",
+     "correntes induzidas;",
+     "correntes de Foucault e freio magnético;",
+     "transformador, em princípio."
+    ],
+    "f": {
+     "Pré-requisitos": "6.7, 6.9.",
+     "Âncora sugerida": "“Por que um ímã cai devagar dentro de um tubo de cobre?”"
+    },
+    "disp": "3.11"
+   },
+   {
+    "id": "6.11",
+    "name": "Indutância e circuitos com indutores",
+    "novo": false,
+    "topics": [
+     "autoindutância;",
+     "indutância mútua;",
+     "energia magnética;",
+     "RL;",
+     "LC;",
+     "RLC;",
+     "oscilações eletromagnéticas;",
+     "ressonância elétrica."
+    ],
+    "f": {
+     "Pré-requisitos": "6.10, 6.6; 14.9.",
+     "Âncora sugerida": "“Por que a corrente demora a subir num circuito com bobina?”",
+     "Pontes": "5.1–5.2 (o LC e o RLC são osciladores)."
+    },
+    "disp": "3.12"
+   },
+   {
+    "id": "6.12",
+    "name": "Maxwell e ondas eletromagnéticas",
+    "novo": false,
+    "topics": [
+     "corrente de deslocamento;",
+     "estrutura das equações de Maxwell;",
+     "campos elétrico e magnético acoplados;",
+     "propagação;",
+     "velocidade da luz;",
+     "energia;",
+     "vetor de Poynting em nível adequado."
+    ],
+    "f": {
+     "Pré-requisitos": "6.10, 6.11.",
+     "Âncora sugerida": "“Por que um capacitor carregando cria campo magnético entre as placas, onde não passa corrente?”"
+    },
+    "disp": "3.14"
+   },
+   {
+    "id": "6.13",
+    "name": "Circuitos de corrente alternada",
+    "novo": true,
+    "topics": [
+     "tensão e corrente senoidais; fasores;",
+     "reatâncias capacitiva e indutiva; impedância;",
+     "circuito RLC série com fonte senoidal; ressonância e largura de banda;",
+     "potência em CA, valor eficaz e fator de potência;",
+     "transformadores;",
+     "filtros simples (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "6.11; 8.16 (fórmula de Euler) ajuda.",
+     "Âncora sugerida": "“Se a tomada é de 127 V, por que a tensão chega a quase 180 V em cada ciclo?” (o valor eficaz é o pico dividido por √2).",
+     "Pontes": "5.2, 14.10."
+    },
+    "disp": "3.13"
+   },
+   {
+    "id": "6.14",
+    "name": "Magnetismo na matéria (introdutório)",
+    "novo": true,
+    "topics": [
+     "ímãs e dipolos magnéticos;",
+     "momento magnético de uma espira e do átomo;",
+     "diamagnetismo, paramagnetismo e ferromagnetismo;",
+     "domínios, histerese e temperatura de Curie;",
+     "lei de Gauss do magnetismo: não existe polo isolado."
+    ],
+    "f": {
+     "Pré-requisitos": "6.7, 6.9.",
+     "Âncora sugerida": "“Por que cortar um ímã ao meio dá dois ímãs, e não um polo norte solto?”"
+    },
+    "disp": "3.10"
+   }
+  ],
+  "ordem": "6.1 → 6.2 → 6.3 → 6.4 → 6.5 → 6.6 → 6.7 → 6.8 → 6.9 → 6.14 → 6.10 → 6.11 → 6.13 → 6.12."
+ },
+ "plano": {
+  "3.1": {
+   "t": [
+    {
+     "t": "Carga elétrica: conservação, quantização e eletrização — parte 1",
+     "d": [
+      "Carga",
+      "Conservação e quantização da carga",
+      "Condutores, isolantes e eletrização por indução"
+     ]
+    },
+    {
+     "t": "Carga elétrica: conservação, quantização e eletrização — parte 2",
+     "d": [
+      "Força elétrica",
+      "Distribuições discretas",
+      "Simetria básica"
+     ]
+    },
+    {
+     "t": "Lei de Coulomb e superposição",
+     "d": [
+      "Superposição"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Carga",
+     "Conservação e quantização da carga",
+     "Condutores, isolantes e eletrização por indução",
+     "Superposição",
+     "Força elétrica",
+     "Distribuições discretas",
+     "Simetria básica"
+    ]
+   ]
+  },
+  "3.2": {
+   "t": [
+    {
+     "t": "Campo elétrico, linhas e superposição",
+     "d": [
+      "Definição operacional",
+      "Linhas de campo",
+      "Superposição"
+     ]
+    },
+    {
+     "t": "Distribuições contínuas: anel, disco e haste — parte 1",
+     "d": [
+      "Distribuições contínuas",
+      "Integração de elementos de carga",
+      "Anel",
+      "Disco"
+     ]
+    },
+    {
+     "t": "Distribuições contínuas: anel, disco e haste — parte 2",
+     "d": [
+      "Haste",
+      "Eixo de simetria",
+      "Análise de máximos e limites"
+     ]
+    },
+    {
+     "t": "Dipolo e carga em campo uniforme",
+     "d": [
+      "Dipolo elétrico e torque num campo uniforme",
+      "Carga em movimento num campo uniforme"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição operacional",
+     "Linhas de campo",
+     "Superposição",
+     "Distribuições contínuas",
+     "Integração de elementos de carga",
+     "Anel",
+     "Disco",
+     "Haste"
+    ]
+   ]
+  },
+  "3.3": {
+   "t": [
+    {
+     "t": "Fluxo elétrico",
+     "d": [
+      "Fluxo elétrico"
+     ]
+    },
+    {
+     "t": "Lei de Gauss: esfera, cilindro e plano",
+     "d": [
+      "Superfícies gaussianas",
+      "Simetria",
+      "Esfera",
+      "Cilindro",
+      "Plano"
+     ]
+    },
+    {
+     "t": "Densidades não uniformes e limites do método",
+     "d": [
+      "Densidades não uniformes",
+      "Quando Gauss ajuda e quando não ajuda"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fluxo elétrico",
+     "Superfícies gaussianas",
+     "Simetria",
+     "Esfera",
+     "Cilindro",
+     "Plano",
+     "Densidades não uniformes",
+     "Quando Gauss ajuda e quando não ajuda"
+    ]
+   ]
+  },
+  "3.4": {
+   "t": [
+    {
+     "t": "Energia potencial elétrica e potencial",
+     "d": [
+      "Energia potencial elétrica",
+      "Potencial",
+      "`E=-∇V`",
+      "Diferença de potencial",
+      "Potencial de distribuições"
+     ]
+    },
+    {
+     "t": "E = −∇V e equipotenciais",
+     "d": [
+      "Superfícies equipotenciais"
+     ]
+    },
+    {
+     "t": "Potencial de distribuições e o elétron-volt",
+     "d": [
+      "Relação campo–potencial",
+      "O elétron-volt"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia potencial elétrica",
+     "Potencial",
+     "`E=-∇V`",
+     "Diferença de potencial",
+     "Potencial de distribuições",
+     "Superfícies equipotenciais",
+     "Relação campo–potencial",
+     "O elétron-volt"
+    ]
+   ]
+  },
+  "3.5": {
+   "t": [
+    {
+     "t": "Condutores em equilíbrio, cavidades e blindagem",
+     "d": [
+      "Equilíbrio eletrostático",
+      "Condutores",
+      "Cavidades",
+      "Blindagem eletrostática e gaiola de Faraday",
+      "Poder das pontas"
+     ]
+    },
+    {
+     "t": "Capacitância e associações",
+     "d": [
+      "Capacitância",
+      "Capacitores em série/paralelo"
+     ]
+    },
+    {
+     "t": "Energia e densidade de energia",
+     "d": [
+      "Energia armazenada",
+      "Densidade de energia"
+     ]
+    },
+    {
+     "t": "Dielétricos",
+     "d": [
+      "Dielétricos"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equilíbrio eletrostático",
+     "Condutores",
+     "Cavidades",
+     "Blindagem eletrostática e gaiola de Faraday",
+     "Poder das pontas",
+     "Capacitância",
+     "Capacitores em série/paralelo",
+     "Energia armazenada"
+    ]
+   ]
+  },
+  "3.6": {
+   "t": [
+    {
+     "t": "Corrente, resistência e lei de Ohm",
+     "d": [
+      "Corrente",
+      "Densidade de corrente",
+      "Resistência",
+      "Resistividade",
+      "Lei de Ohm"
+     ]
+    },
+    {
+     "t": "Potência, fem e resistência interna",
+     "d": [
+      "Potência",
+      "Fem e resistência interna"
+     ]
+    },
+    {
+     "t": "Associações e leis de Kirchhoff",
+     "d": [
+      "Associações",
+      "Leis de Kirchhoff",
+      "Amperímetro e voltímetro"
+     ]
+    },
+    {
+     "t": "Circuitos RC",
+     "d": [
+      "Circuitos RC",
+      "Carga e descarga exponencial"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: Ohm, associações e Kirchhoff · E2: RC e circuitos complexos",
+   "ed": [
+    [
+     "Corrente",
+     "Densidade de corrente",
+     "Resistência",
+     "Resistividade",
+     "Lei de Ohm",
+     "Potência"
+    ],
+    [
+     "Fem e resistência interna",
+     "Associações",
+     "Leis de Kirchhoff",
+     "Amperímetro e voltímetro",
+     "Circuitos RC",
+     "Carga e descarga exponencial"
+    ]
+   ]
+  },
+  "3.7": {
+   "t": [
+    {
+     "t": "Força de Lorentz e movimento ciclotrônico",
+     "d": [
+      "Força de Lorentz",
+      "Movimento de partículas em campo magnético",
+      "Raio ciclotrônico",
+      "Hélices"
+     ]
+    },
+    {
+     "t": "Seletor de velocidades, espectrômetro e efeito Hall",
+     "d": [
+      "Seletor de velocidades e espectrômetro de massa",
+      "Efeito Hall"
+     ]
+    },
+    {
+     "t": "Força em fios e torque em espiras",
+     "d": [
+      "Força em fios",
+      "Torque em espiras",
+      "Momento de dipolo magnético"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Força de Lorentz",
+     "Movimento de partículas em campo magnético",
+     "Raio ciclotrônico",
+     "Hélices",
+     "Seletor de velocidades e espectrômetro de massa",
+     "Efeito Hall",
+     "Força em fios",
+     "Torque em espiras"
+    ]
+   ]
+  },
+  "3.8": {
+   "t": [
+    {
+     "t": "Lei de Biot–Savart",
+     "d": [
+      "Contribuição de elementos de corrente"
+     ]
+    },
+    {
+     "t": "Fio, arco e espira — parte 1",
+     "d": [
+      "Fio retilíneo",
+      "Arco",
+      "Espira"
+     ]
+    },
+    {
+     "t": "Fio, arco e espira — parte 2",
+     "d": [
+      "Eixo de uma espira",
+      "Superposição",
+      "Limites distante/próximo"
+     ]
+    },
+    {
+     "t": "Força entre fios paralelos",
+     "d": [
+      "Força entre fios paralelos (a antiga definição do ampère)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Contribuição de elementos de corrente",
+     "Fio retilíneo",
+     "Arco",
+     "Espira",
+     "Eixo de uma espira",
+     "Superposição",
+     "Limites distante/próximo",
+     "Força entre fios paralelos (a antiga definição do ampère)"
+    ]
+   ]
+  },
+  "3.9": {
+   "t": [
+    {
+     "t": "Circulação e lei de Ampère",
+     "d": [
+      "Circulação",
+      "Simetria"
+     ]
+    },
+    {
+     "t": "Fio, solenoide e toroide",
+     "d": [
+      "Fio infinito",
+      "Solenoide",
+      "Toroide",
+      "Aproximações de sistemas finitos"
+     ]
+    },
+    {
+     "t": "Ampère × Biot–Savart",
+     "d": [
+      "Relação com Biot–Savart"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Circulação",
+     "Simetria",
+     "Fio infinito",
+     "Solenoide",
+     "Toroide",
+     "Aproximações de sistemas finitos",
+     "Relação com Biot–Savart"
+    ]
+   ]
+  },
+  "3.10": {
+   "t": [
+    {
+     "t": "Dipolos e momento magnético atômico",
+     "d": [
+      "Ímãs e dipolos magnéticos",
+      "Momento magnético de uma espira e do átomo"
+     ]
+    },
+    {
+     "t": "Dia-, para- e ferromagnetismo; histerese e Curie",
+     "d": [
+      "Diamagnetismo, paramagnetismo e ferromagnetismo",
+      "Domínios, histerese e temperatura de Curie",
+      "Lei de Gauss do magnetismo: não existe polo isolado"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "módulo introdutório; problemas qualitativos no próprio vídeo"
+  },
+  "3.11": {
+   "t": [
+    {
+     "t": "Fluxo magnético e lei de Faraday",
+     "d": [
+      "Fluxo magnético",
+      "Lei de Faraday"
+     ]
+    },
+    {
+     "t": "Lei de Lenz e fem de movimento",
+     "d": [
+      "Lei de Lenz",
+      "Fem de movimento",
+      "Espiras móveis"
+     ]
+    },
+    {
+     "t": "Geradores, correntes de Foucault e transformadores",
+     "d": [
+      "Geradores",
+      "Correntes induzidas",
+      "Correntes de Foucault e freio magnético",
+      "Transformador, em princípio"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fluxo magnético",
+     "Lei de Faraday",
+     "Lei de Lenz",
+     "Fem de movimento",
+     "Espiras móveis",
+     "Geradores",
+     "Correntes induzidas",
+     "Correntes de Foucault e freio magnético"
+    ]
+   ]
+  },
+  "3.12": {
+   "t": [
+    {
+     "t": "Autoindutância, mútua e energia magnética",
+     "d": [
+      "Autoindutância",
+      "Indutância mútua",
+      "Energia magnética"
+     ]
+    },
+    {
+     "t": "Circuitos RL",
+     "d": [
+      "RL"
+     ]
+    },
+    {
+     "t": "LC e RLC: oscilações eletromagnéticas",
+     "d": [
+      "LC",
+      "RLC",
+      "Oscilações eletromagnéticas",
+      "Ressonância elétrica"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Autoindutância",
+     "Indutância mútua",
+     "Energia magnética",
+     "RL",
+     "LC",
+     "RLC",
+     "Oscilações eletromagnéticas",
+     "Ressonância elétrica"
+    ]
+   ]
+  },
+  "3.13": {
+   "t": [
+    {
+     "t": "Fasores, reatâncias e impedância",
+     "d": [
+      "Tensão e corrente senoidais; fasores",
+      "Reatâncias capacitiva e indutiva; impedância"
+     ]
+    },
+    {
+     "t": "RLC série e ressonância",
+     "d": [
+      "Circuito RLC série com fonte senoidal; ressonância e largura de banda"
+     ]
+    },
+    {
+     "t": "Potência em CA e fator de potência",
+     "d": [
+      "Potência em CA, valor eficaz e fator de potência",
+      "Transformadores",
+      "Filtros simples (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tensão e corrente senoidais; fasores",
+     "Reatâncias capacitiva e indutiva; impedância",
+     "Circuito RLC série com fonte senoidal; ressonância e largura de banda",
+     "Potência em CA, valor eficaz e fator de potência",
+     "Transformadores",
+     "Filtros simples (extensão)"
+    ]
+   ]
+  },
+  "3.14": {
+   "t": [
+    {
+     "t": "Corrente de deslocamento",
+     "d": [
+      "Corrente de deslocamento"
+     ]
+    },
+    {
+     "t": "Equações de Maxwell e ondas eletromagnéticas",
+     "d": [
+      "Estrutura das equações de Maxwell",
+      "Campos elétrico e magnético acoplados",
+      "Propagação",
+      "Velocidade da luz"
+     ]
+    },
+    {
+     "t": "Energia e vetor de Poynting",
+     "d": [
+      "Energia",
+      "Vetor de Poynting em nível adequado"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Corrente de deslocamento",
+     "Estrutura das equações de Maxwell",
+     "Campos elétrico e magnético acoplados",
+     "Propagação",
+     "Velocidade da luz",
+     "Energia",
+     "Vetor de Poynting em nível adequado"
+    ]
+   ]
+  }
+ }
+}

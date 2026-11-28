@@ -1,0 +1,819 @@
+{
+ "disciplina": {
+  "key": "d7",
+  "num": 7,
+  "name": "Física IV — Óptica, relatividade e física moderna",
+  "intro": [],
+  "blocks": [
+   {
+    "area": "Óptica",
+    "name": "Luz e óptica geométrica",
+    "ids": [
+     "7.1",
+     "7.2"
+    ]
+   },
+   {
+    "area": "Óptica",
+    "name": "Óptica ondulatória",
+    "ids": [
+     "7.3",
+     "7.4",
+     "7.5"
+    ]
+   },
+   {
+    "area": "Relatividade",
+    "name": "Relatividade especial",
+    "ids": [
+     "7.6"
+    ]
+   },
+   {
+    "area": "Física moderna",
+    "name": "Origens da física quântica",
+    "ids": [
+     "7.7",
+     "7.8",
+     "7.9"
+    ]
+   },
+   {
+    "area": "Física moderna",
+    "name": "Quântica introdutória",
+    "ids": [
+     "7.10",
+     "7.11"
+    ]
+   },
+   {
+    "area": "Física moderna",
+    "name": "Núcleo, partículas e sólidos",
+    "ids": [
+     "7.12",
+     "7.13"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "7.1",
+    "name": "Ondas eletromagnéticas e luz",
+    "novo": false,
+    "topics": [
+     "luz como onda eletromagnética;",
+     "intensidade;",
+     "pressão de radiação;",
+     "polarização;",
+     "espectro eletromagnético;",
+     "energia transportada."
+    ],
+    "f": {
+     "Pré-requisitos": "6.12, 5.3.",
+     "Âncora sugerida": "“A luz empurra?” (pressão de radiação e velas solares).",
+     "Pontes": "EM 9.2."
+    },
+    "disp": "4.1"
+   },
+   {
+    "id": "7.2",
+    "name": "Óptica geométrica",
+    "novo": false,
+    "topics": [
+     "reflexão;",
+     "refração;",
+     "lei de Snell;",
+     "reflexão total interna e fibra óptica;",
+     "dispersão e prismas;",
+     "arco-íris: o desvio mínimo;",
+     "princípio de Fermat;",
+     "espelhos;",
+     "lentes;",
+     "formação de imagens;",
+     "instrumentos ópticos;",
+     "aproximação paraxial;",
+     "miragens e índice de refração variável (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "7.1; 8.9 (Fermat como otimização).",
+     "Âncora sugerida": "“Por que a luz parece escolher o caminho mais rápido?” (com rigor: o tempo é estacionário, nem sempre mínimo).",
+     "Pontes": "EM 9.3."
+    },
+    "disp": "4.2"
+   },
+   {
+    "id": "7.3",
+    "name": "Interferência óptica",
+    "novo": false,
+    "topics": [
+     "diferença de caminho;",
+     "coerência;",
+     "dupla fenda;",
+     "filmes finos;",
+     "anéis de Newton;",
+     "interferômetros;",
+     "intensidade de interferência."
+    ],
+    "f": {
+     "Pré-requisitos": "5.4, 7.1.",
+     "Âncora sugerida": "“Por que uma bolha de sabão fica colorida?”"
+    },
+    "disp": "4.3"
+   },
+   {
+    "id": "7.4",
+    "name": "Difração",
+    "novo": false,
+    "topics": [
+     "fenda simples;",
+     "redes de difração;",
+     "limite de resolução;",
+     "critério de Rayleigh;",
+     "abertura circular, quando apropriado;",
+     "difração de Fraunhofer × Fresnel, qualitativo;",
+     "conexão Fourier–difração como extensão futura."
+    ],
+    "f": {
+     "Pré-requisitos": "7.3.",
+     "Âncora sugerida": "“Por que um telescópio maior enxerga detalhes menores?”",
+     "Pontes": "15.6."
+    },
+    "disp": "4.4"
+   },
+   {
+    "id": "7.5",
+    "name": "Polarização",
+    "novo": false,
+    "topics": [
+     "polarização linear;",
+     "polarizadores;",
+     "lei de Malus;",
+     "polarização por reflexão;",
+     "polarização por espalhamento: a luz do céu;",
+     "estados de polarização em nível introdutório;",
+     "birrefringência e atividade óptica (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "7.1.",
+     "Âncora sugerida": "“Por que óculos polarizados apagam o reflexo da água?”",
+     "Pontes": "EM 9.3 (ângulo de Brewster)."
+    },
+    "disp": "4.5"
+   },
+   {
+    "id": "7.6",
+    "name": "Relatividade especial",
+    "novo": false,
+    "topics": [
+     "postulados;",
+     "simultaneidade;",
+     "dilatação do tempo;",
+     "contração do comprimento;",
+     "transformações de Lorentz;",
+     "composição relativística de velocidades;",
+     "energia e momento relativísticos;",
+     "`E = mc²` e energia de ligação;",
+     "efeito Doppler relativístico;",
+     "paradoxo dos gêmeos;",
+     "diagramas espaço-tempo."
+    ],
+    "f": {
+     "Pré-requisitos": "4.2 (Galileu), 4.9.",
+     "Âncora sugerida": "“Por que dois observadores discordam sobre o que aconteceu ao mesmo tempo?”",
+     "Pontes": "EM 12.1, EM 12.2."
+    },
+    "disp": "4.6"
+   },
+   {
+    "id": "7.7",
+    "name": "Radiação térmica e nascimento da física quântica",
+    "novo": false,
+    "topics": [
+     "corpo negro;",
+     "lei de Planck;",
+     "Wien;",
+     "Stefan–Boltzmann;",
+     "catástrofe ultravioleta;",
+     "quantização."
+    ],
+    "f": {
+     "Pré-requisitos": "5.8, 7.1.",
+     "Âncora sugerida": "“Por que um metal aquecido fica vermelho antes de ficar branco?”"
+    },
+    "disp": "4.7"
+   },
+   {
+    "id": "7.8",
+    "name": "Fótons",
+    "novo": false,
+    "topics": [
+     "efeito fotoelétrico;",
+     "energia e momento do fóton;",
+     "espalhamento Compton;",
+     "dualidade onda-partícula."
+    ],
+    "f": {
+     "Pré-requisitos": "7.7, 7.6.",
+     "Âncora sugerida": "“Por que uma luz azul fraca arranca elétrons de certos metais e uma luz vermelha forte não?”"
+    },
+    "disp": "4.8"
+   },
+   {
+    "id": "7.9",
+    "name": "Ondas de matéria",
+    "novo": false,
+    "topics": [
+     "de Broglie;",
+     "interferência de matéria;",
+     "princípio de incerteza;",
+     "pacotes de onda em nível introdutório."
+    ],
+    "f": {
+     "Pré-requisitos": "7.8, 7.3.",
+     "Âncora sugerida": "“Como elétrons enviados um de cada vez formam uma figura de interferência?”"
+    },
+    "disp": "4.9"
+   },
+   {
+    "id": "7.10",
+    "name": "Introdução à equação de Schrödinger",
+    "novo": false,
+    "topics": [
+     "função de onda;",
+     "interpretação probabilística;",
+     "estados estacionários;",
+     "poço infinito;",
+     "barreiras;",
+     "tunelamento;",
+     "oscilador harmônico como extensão."
+    ],
+    "f": {
+     "Pré-requisitos": "7.9; 11.11; 4.8 (leitura por `U(x)`).",
+     "Âncora sugerida": "“Como uma partícula atravessa uma barreira para a qual não tem energia?”",
+     "Pontes": "4.8, 15.4."
+    },
+    "disp": "4.10"
+   },
+   {
+    "id": "7.11",
+    "name": "Estrutura atômica",
+    "novo": false,
+    "topics": [
+     "espectros;",
+     "modelo de Bohr como ponte histórica;",
+     "átomo de hidrogênio;",
+     "níveis de energia;",
+     "números quânticos em nível introdutório;",
+     "spin, princípio de exclusão e a tabela periódica."
+    ],
+    "f": {
+     "Pré-requisitos": "7.10.",
+     "Âncora sugerida": "“Por que cada elemento tem um código de barras de cores?”"
+    },
+    "disp": "4.11"
+   },
+   {
+    "id": "7.12",
+    "name": "Física nuclear e partículas — introdução",
+    "novo": false,
+    "topics": [
+     "radioatividade;",
+     "decaimento exponencial;",
+     "datação por carbono-14;",
+     "energia de ligação;",
+     "fissão;",
+     "fusão;",
+     "reações nucleares;",
+     "panorama introdutório de partículas, sem transformar o módulo em catálogo."
+    ],
+    "f": {
+     "Pré-requisitos": "7.6; 14.5.",
+     "Âncora sugerida": "“Como o carbono-14 diz a idade de um fóssil?”"
+    },
+    "disp": "4.12"
+   },
+   {
+    "id": "7.13",
+    "name": "Sólidos e semicondutores — introdução",
+    "novo": true,
+    "topics": [
+     "bandas de energia;",
+     "condutores, isolantes e semicondutores;",
+     "dopagem e junção p-n;",
+     "diodo, LED e célula solar (qualitativo);",
+     "laser e emissão estimulada."
+    ],
+    "f": {
+     "Pré-requisitos": "7.10, 7.11.",
+     "Âncora sugerida": "“Por que um semicondutor conduz melhor quando esquenta, ao contrário de um metal?”"
+    },
+    "disp": "4.13"
+   }
+  ],
+  "ordem": "a dos números, de 7.1 a 7.13."
+ },
+ "plano": {
+  "4.1": {
+   "t": [
+    {
+     "t": "Luz como onda eletromagnética e o espectro",
+     "d": [
+      "Luz como onda eletromagnética"
+     ]
+    },
+    {
+     "t": "Intensidade e pressão de radiação",
+     "d": [
+      "Intensidade",
+      "Pressão de radiação",
+      "Polarização",
+      "Espectro eletromagnético",
+      "Energia transportada"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 4.2"
+  },
+  "4.2": {
+   "t": [
+    {
+     "t": "Reflexão, refração e lei de Snell",
+     "d": [
+      "Reflexão",
+      "Refração",
+      "Lei de Snell"
+     ]
+    },
+    {
+     "t": "Reflexão total, fibra óptica, dispersão e arco-íris",
+     "d": [
+      "Reflexão total interna e fibra óptica",
+      "Dispersão e prismas",
+      "Arco-íris: o desvio mínimo"
+     ]
+    },
+    {
+     "t": "Princípio de Fermat",
+     "d": [
+      "Princípio de Fermat"
+     ]
+    },
+    {
+     "t": "Espelhos: formação de imagens",
+     "d": [
+      "Espelhos",
+      "Lentes",
+      "Formação de imagens"
+     ]
+    },
+    {
+     "t": "Lentes finas e aproximação paraxial",
+     "d": [
+      "Aproximação paraxial",
+      "Miragens e índice de refração variável (extensão)"
+     ]
+    },
+    {
+     "t": "Instrumentos ópticos",
+     "d": [
+      "Instrumentos ópticos"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: refração, prismas e Fermat (cobre 4.1) · E2: espelhos, lentes e instrumentos",
+   "ed": [
+    [
+     "Reflexão",
+     "Refração",
+     "Lei de Snell",
+     "Reflexão total interna e fibra óptica",
+     "Dispersão e prismas",
+     "Arco-íris: o desvio mínimo",
+     "Princípio de Fermat"
+    ],
+    [
+     "Espelhos",
+     "Lentes",
+     "Formação de imagens",
+     "Instrumentos ópticos",
+     "Aproximação paraxial",
+     "Miragens e índice de refração variável (extensão)"
+    ]
+   ]
+  },
+  "4.3": {
+   "t": [
+    {
+     "t": "Diferença de caminho e coerência",
+     "d": [
+      "Diferença de caminho",
+      "Coerência"
+     ]
+    },
+    {
+     "t": "Dupla fenda",
+     "d": [
+      "Dupla fenda"
+     ]
+    },
+    {
+     "t": "Filmes finos, anéis de Newton e interferômetros",
+     "d": [
+      "Filmes finos",
+      "Anéis de Newton",
+      "Interferômetros",
+      "Intensidade de interferência"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diferença de caminho",
+     "Coerência",
+     "Dupla fenda",
+     "Filmes finos",
+     "Anéis de Newton",
+     "Interferômetros",
+     "Intensidade de interferência"
+    ]
+   ]
+  },
+  "4.4": {
+   "t": [
+    {
+     "t": "Fenda simples",
+     "d": [
+      "Fenda simples"
+     ]
+    },
+    {
+     "t": "Redes de difração",
+     "d": [
+      "Redes de difração",
+      "Limite de resolução"
+     ]
+    },
+    {
+     "t": "Abertura circular e critério de Rayleigh",
+     "d": [
+      "Critério de Rayleigh",
+      "Abertura circular, quando apropriado",
+      "Difração de Fraunhofer × Fresnel, qualitativo",
+      "Conexão Fourier–difração como extensão futura"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fenda simples",
+     "Redes de difração",
+     "Limite de resolução",
+     "Critério de Rayleigh",
+     "Abertura circular, quando apropriado",
+     "Difração de Fraunhofer × Fresnel, qualitativo",
+     "Conexão Fourier–difração como extensão futura"
+    ]
+   ]
+  },
+  "4.5": {
+   "t": [
+    {
+     "t": "Polarização linear e lei de Malus",
+     "d": [
+      "Polarização linear",
+      "Polarizadores",
+      "Lei de Malus"
+     ]
+    },
+    {
+     "t": "Polarização por reflexão e espalhamento",
+     "d": [
+      "Polarização por reflexão",
+      "Polarização por espalhamento: a luz do céu",
+      "Estados de polarização em nível introdutório"
+     ]
+    },
+    {
+     "t": "Birrefringência e atividade óptica (extensão)",
+     "d": [
+      "Birrefringência e atividade óptica (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Polarização linear",
+     "Polarizadores",
+     "Lei de Malus",
+     "Polarização por reflexão",
+     "Polarização por espalhamento: a luz do céu",
+     "Estados de polarização em nível introdutório",
+     "Birrefringência e atividade óptica (extensão)"
+    ]
+   ]
+  },
+  "4.6": {
+   "t": [
+    {
+     "t": "Postulados e simultaneidade",
+     "d": [
+      "Postulados",
+      "Simultaneidade"
+     ]
+    },
+    {
+     "t": "Dilatação do tempo e contração do comprimento",
+     "d": [
+      "Dilatação do tempo",
+      "Contração do comprimento"
+     ]
+    },
+    {
+     "t": "Transformações de Lorentz e composição de velocidades",
+     "d": [
+      "Transformações de Lorentz",
+      "Composição relativística de velocidades"
+     ]
+    },
+    {
+     "t": "Diagramas espaço-tempo e paradoxo dos gêmeos",
+     "d": [
+      "Diagramas espaço-tempo"
+     ]
+    },
+    {
+     "t": "Momento, energia relativísticos e E = mc²",
+     "d": [
+      "Energia e momento relativísticos",
+      "`E = mc²` e energia de ligação"
+     ]
+    },
+    {
+     "t": "Efeito Doppler relativístico",
+     "d": [
+      "Efeito Doppler relativístico",
+      "Paradoxo dos gêmeos"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: cinemática relativística · E2: dinâmica relativística",
+   "ed": [
+    [
+     "Postulados",
+     "Simultaneidade",
+     "Dilatação do tempo",
+     "Contração do comprimento",
+     "Transformações de Lorentz",
+     "Composição relativística de velocidades"
+    ],
+    [
+     "Energia e momento relativísticos",
+     "`E = mc²` e energia de ligação",
+     "Efeito Doppler relativístico",
+     "Paradoxo dos gêmeos",
+     "Diagramas espaço-tempo"
+    ]
+   ]
+  },
+  "4.7": {
+   "t": [
+    {
+     "t": "Corpo negro e catástrofe ultravioleta",
+     "d": [
+      "Corpo negro",
+      "Lei de Planck",
+      "Wien",
+      "Stefan–Boltzmann",
+      "Catástrofe ultravioleta"
+     ]
+    },
+    {
+     "t": "Lei de Planck e quantização",
+     "d": [
+      "Quantização"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Corpo negro",
+     "Lei de Planck",
+     "Wien",
+     "Stefan–Boltzmann",
+     "Catástrofe ultravioleta",
+     "Quantização"
+    ]
+   ]
+  },
+  "4.8": {
+   "t": [
+    {
+     "t": "Efeito fotoelétrico",
+     "d": [
+      "Efeito fotoelétrico"
+     ]
+    },
+    {
+     "t": "Fóton, Compton e dualidade onda-partícula",
+     "d": [
+      "Energia e momento do fóton",
+      "Espalhamento Compton",
+      "Dualidade onda-partícula"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Efeito fotoelétrico",
+     "Energia e momento do fóton",
+     "Espalhamento Compton",
+     "Dualidade onda-partícula"
+    ]
+   ]
+  },
+  "4.9": {
+   "t": [
+    {
+     "t": "de Broglie e interferência de matéria",
+     "d": [
+      "De Broglie",
+      "Interferência de matéria"
+     ]
+    },
+    {
+     "t": "Incerteza e pacotes de onda",
+     "d": [
+      "Princípio de incerteza",
+      "Pacotes de onda em nível introdutório"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "De Broglie",
+     "Interferência de matéria",
+     "Princípio de incerteza",
+     "Pacotes de onda em nível introdutório"
+    ]
+   ]
+  },
+  "4.10": {
+   "t": [
+    {
+     "t": "Função de onda e interpretação probabilística",
+     "d": [
+      "Função de onda",
+      "Interpretação probabilística"
+     ]
+    },
+    {
+     "t": "Poço infinito e estados estacionários",
+     "d": [
+      "Estados estacionários",
+      "Poço infinito"
+     ]
+    },
+    {
+     "t": "Barreiras e tunelamento",
+     "d": [
+      "Barreiras",
+      "Tunelamento",
+      "Oscilador harmônico como extensão"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função de onda",
+     "Interpretação probabilística",
+     "Estados estacionários",
+     "Poço infinito",
+     "Barreiras",
+     "Tunelamento",
+     "Oscilador harmônico como extensão"
+    ]
+   ]
+  },
+  "4.11": {
+   "t": [
+    {
+     "t": "Espectros e modelo de Bohr",
+     "d": [
+      "Espectros",
+      "Modelo de Bohr como ponte histórica"
+     ]
+    },
+    {
+     "t": "Átomo de hidrogênio e números quânticos",
+     "d": [
+      "Átomo de hidrogênio",
+      "Níveis de energia",
+      "Números quânticos em nível introdutório"
+     ]
+    },
+    {
+     "t": "Spin, exclusão e tabela periódica",
+     "d": [
+      "Spin, princípio de exclusão e a tabela periódica"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Espectros",
+     "Modelo de Bohr como ponte histórica",
+     "Átomo de hidrogênio",
+     "Níveis de energia",
+     "Números quânticos em nível introdutório",
+     "Spin, princípio de exclusão e a tabela periódica"
+    ]
+   ]
+  },
+  "4.12": {
+   "t": [
+    {
+     "t": "Radioatividade e decaimento exponencial",
+     "d": [
+      "Radioatividade",
+      "Decaimento exponencial",
+      "Datação por carbono-14"
+     ]
+    },
+    {
+     "t": "Energia de ligação, fissão e fusão",
+     "d": [
+      "Energia de ligação",
+      "Fissão",
+      "Fusão",
+      "Reações nucleares"
+     ]
+    },
+    {
+     "t": "Panorama de partículas",
+     "d": [
+      "Panorama introdutório de partículas, sem transformar o módulo em catálogo"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Radioatividade",
+     "Decaimento exponencial",
+     "Datação por carbono-14",
+     "Energia de ligação",
+     "Fissão",
+     "Fusão",
+     "Reações nucleares",
+     "Panorama introdutório de partículas, sem transformar o módulo em catálogo"
+    ]
+   ]
+  },
+  "4.13": {
+   "t": [
+    {
+     "t": "Bandas de energia: condutores, isolantes e semicondutores",
+     "d": [
+      "Bandas de energia",
+      "Condutores, isolantes e semicondutores"
+     ]
+    },
+    {
+     "t": "Dopagem, junção p-n, diodo, LED e célula solar",
+     "d": [
+      "Dopagem e junção p-n",
+      "Diodo, LED e célula solar (qualitativo)"
+     ]
+    },
+    {
+     "t": "Laser e emissão estimulada",
+     "d": [
+      "Laser e emissão estimulada"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "módulo introdutório; problemas qualitativos no próprio vídeo"
+  }
+ }
+}

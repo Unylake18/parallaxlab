@@ -1,0 +1,854 @@
+{
+ "disciplina": {
+  "key": "d9",
+  "num": 9,
+  "name": "Cálculo II — Integral, curvas e várias variáveis",
+  "intro": [],
+  "blocks": [
+   {
+    "name": "Integral avançada",
+    "ids": [
+     "9.1",
+     "9.2",
+     "9.3",
+     "9.4"
+    ]
+   },
+   {
+    "name": "Equações diferenciais",
+    "ids": [
+     "9.5"
+    ]
+   },
+   {
+    "name": "O espaço ℝⁿ e curvas",
+    "ids": [
+     "9.6",
+     "9.7"
+    ]
+   },
+   {
+    "name": "Funções de várias variáveis",
+    "ids": [
+     "9.8",
+     "9.9",
+     "9.10",
+     "9.11",
+     "9.12",
+     "9.13",
+     "9.14"
+    ]
+   },
+   {
+    "name": "Aproximação, extremos e ajuste",
+    "ids": [
+     "9.15",
+     "9.16",
+     "9.17"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "9.1",
+    "disp": "2.1",
+    "name": "Funções integráveis",
+    "topics": [
+     "exemplos de funções integráveis e não integráveis;",
+     "critérios de integrabilidade (aprofundamento)."
+    ],
+    "f": {
+     "Pré-requisitos": "8.11, 8.12.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 1. Exercícios junto com 2.2."
+    }
+   },
+   {
+    "id": "9.2",
+    "disp": "2.2",
+    "name": "Função dada por integral",
+    "topics": [
+     "função dada por integral;",
+     "teorema do valor médio para integral;",
+     "Teorema Fundamental do Cálculo e existência de primitivas;",
+     "continuidade e derivabilidade da função integral."
+    ],
+    "f": {
+     "Pré-requisitos": "9.1, 8.10.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 2. Cobre também 2.1."
+    }
+   },
+   {
+    "id": "9.3",
+    "disp": "2.3",
+    "name": "Extensões do conceito de integral",
+    "topics": [
+     "integrais impróprias;",
+     "função dada por integral imprópria;",
+     "critério de comparação."
+    ],
+    "f": {
+     "Pré-requisitos": "9.2, 8.4.",
+     "Âncora sugerida": "“Como uma trombeta pode ter volume finito e área infinita?”",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 3."
+    }
+   },
+   {
+    "id": "9.4",
+    "disp": "2.4",
+    "name": "Aplicações à estatística",
+    "topics": [
+     "função densidade de probabilidade;",
+     "função de distribuição;",
+     "valor esperado e variância;",
+     "distribuição normal;",
+     "função de variável aleatória;",
+     "função gama e outras distribuições."
+    ],
+    "f": {
+     "Pré-requisitos": "9.3.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 4."
+    }
+   },
+   {
+    "id": "9.5",
+    "disp": "2.5",
+    "name": "Equações diferenciais lineares de 1ª e 2ª ordens, com coeficientes constantes",
+    "topics": [
+     "linear de 1ª ordem com coeficiente constante;",
+     "homogêneas de 2ª ordem;",
+     "números complexos e raízes complexas;",
+     "não homogêneas de 2ª ordem;",
+     "função de uma variável a valores complexos e e^{λt}."
+    ],
+    "f": {
+     "Pré-requisitos": "8.14, 8.12.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 5. Ponte com EDO 1.3 a 1.5.",
+     "Pontes": "14.6, 5.2."
+    }
+   },
+   {
+    "id": "9.6",
+    "disp": "2.6",
+    "name": "Os espaços ℝⁿ",
+    "topics": [
+     "o espaço vetorial ℝ²;",
+     "produto escalar e perpendicularismo;",
+     "norma de um vetor;",
+     "conjuntos abertos e pontos de acumulação;",
+     "extensão: planos e quádricas em ℝ³."
+    ],
+    "f": {
+     "Pré-requisitos": "geometria analítica básica; GA 1.1–GA 1.3.",
+     "Âncora sugerida": "“O que o produto vetorial mede de verdade?” (área orientada).",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 6. Exercícios junto com 2.7."
+    }
+   },
+   {
+    "id": "9.7",
+    "disp": "2.7",
+    "name": "Função de uma variável real a valores em ℝⁿ: curvas",
+    "topics": [
+     "curvas em ℝ² e ℝ³;",
+     "operações com funções a valores em ℝⁿ;",
+     "limite e continuidade;",
+     "derivada (velocidade e aceleração);",
+     "integral;",
+     "comprimento de curva."
+    ],
+    "f": {
+     "Pré-requisitos": "9.6, 8.7; 8.13 (coordenadas polares).",
+     "Âncora sugerida": "“Como medir quanto uma curva se dobra e se torce?”",
+     "Pontes": "4.2, 6.7 (a hélice da carga).",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 7. Cobre também 2.6."
+    }
+   },
+   {
+    "id": "9.8",
+    "disp": "2.8",
+    "name": "Funções de várias variáveis reais a valores reais",
+    "topics": [
+     "funções de duas variáveis: gráfico e curvas de nível;",
+     "funções de três variáveis e superfícies de nível."
+    ],
+    "f": {
+     "Pré-requisitos": "9.6, 8.3.",
+     "Âncora sugerida": "“Como ler um mapa de curvas de nível como se fosse a montanha?”",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 8. Exercícios junto com 2.9."
+    }
+   },
+   {
+    "id": "9.9",
+    "disp": "2.9",
+    "name": "Limite e continuidade",
+    "topics": [
+     "limite de funções de várias variáveis;",
+     "continuidade."
+    ],
+    "f": {
+     "Pré-requisitos": "9.8, 8.3.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 9. Cobre também 2.8."
+    }
+   },
+   {
+    "id": "9.10",
+    "disp": "2.10",
+    "name": "Derivadas parciais",
+    "topics": [
+     "derivadas parciais e interpretação geométrica;",
+     "funções de três ou mais variáveis."
+    ],
+    "f": {
+     "Pré-requisitos": "9.9, 8.7.",
+     "Âncora sugerida": "“O que é o plano tangente a uma superfície?”",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 10.",
+     "Pontes": "15.1."
+    }
+   },
+   {
+    "id": "9.11",
+    "disp": "2.11",
+    "name": "Funções diferenciáveis",
+    "topics": [
+     "função diferenciável: definição;",
+     "condição suficiente para diferenciabilidade;",
+     "plano tangente e reta normal;",
+     "diferencial;",
+     "o vetor gradiente."
+    ],
+    "f": {
+     "Pré-requisitos": "9.10.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 11."
+    }
+   },
+   {
+    "id": "9.12",
+    "disp": "2.12",
+    "name": "Regra da cadeia",
+    "topics": [
+     "regra da cadeia;",
+     "derivação de funções definidas implicitamente;",
+     "teorema das funções implícitas."
+    ],
+    "f": {
+     "Pré-requisitos": "9.11, 9.7.",
+     "Âncora sugerida": "“Como uma pequena mudança se espalha por uma cadeia de dependências?”",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 12."
+    }
+   },
+   {
+    "id": "9.13",
+    "disp": "2.13",
+    "name": "Gradiente e derivada direcional",
+    "topics": [
+     "gradiente de funções de duas e três variáveis: interpretação geométrica;",
+     "derivada direcional;",
+     "derivada direcional e gradiente."
+    ],
+    "f": {
+     "Pré-requisitos": "9.11, 9.12.",
+     "Âncora sugerida": "“Por que o gradiente aponta para a subida mais íngreme?”",
+     "Pontes": "4.8, 6.4.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 13."
+    }
+   },
+   {
+    "id": "9.14",
+    "disp": "2.14",
+    "name": "Derivadas parciais de ordens superiores",
+    "topics": [
+     "derivadas parciais de ordens superiores;",
+     "aplicações da regra da cadeia a ordens superiores."
+    ],
+    "f": {
+     "Pré-requisitos": "9.10, 9.11.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 14."
+    }
+   },
+   {
+    "id": "9.15",
+    "disp": "2.15",
+    "name": "Teorema do valor médio. Fórmula de Taylor com resto de Lagrange",
+    "topics": [
+     "teorema do valor médio;",
+     "funções com gradiente nulo e com o mesmo gradiente;",
+     "polinômio de Taylor de ordens 1 e 2;",
+     "fórmula de Taylor com resto de Lagrange."
+    ],
+    "f": {
+     "Pré-requisitos": "9.14, 8.15, 8.16.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 15."
+    }
+   },
+   {
+    "id": "9.16",
+    "disp": "2.16",
+    "name": "Máximos e mínimos",
+    "topics": [
+     "pontos de máximo e de mínimo;",
+     "condições necessárias;",
+     "condição suficiente para ponto crítico;",
+     "máximos e mínimos sobre conjunto compacto;",
+     "multiplicadores de Lagrange;",
+     "exemplos complementares."
+    ],
+    "f": {
+     "Pré-requisitos": "9.14, 9.15, 8.9.",
+     "Âncora sugerida": "“Por que, no ótimo com restrição, os dois gradientes ficam paralelos?”",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 16. E1: extremos livres e em compactos · E2: Lagrange."
+    }
+   },
+   {
+    "id": "9.17",
+    "disp": "2.17",
+    "name": "Mínimos quadrados: solução LSQ de um sistema linear",
+    "topics": [
+     "teorema de Pitágoras;",
+     "solução LSQ com uma e com duas ou mais incógnitas;",
+     "reta dos mínimos quadrados;",
+     "coeficiente de determinação e correlação;",
+     "plano dos mínimos quadrados e ajuste polinomial."
+    ],
+    "f": {
+     "Pré-requisitos": "9.16, 13.6.",
+     "Observação editorial": "Guidorizzi, vol. 2, cap. 17.",
+     "Pontes": "13.6, FC 1.2."
+    }
+   }
+  ],
+  "ordem": "9.1 → 9.2 → 9.3 → 9.4 → 9.5 → 9.6 → 9.7 → 9.8 → 9.9 → 9.10 → 9.11 → 9.12 → 9.13 → 9.14 → 9.15 → 9.16 → 9.17.",
+  "livros": "Guidorizzi, Um Curso de Cálculo, vol. 2 (6ª ed.)",
+  "tag": null
+ },
+ "plano": {
+  "2.1": {
+   "t": [
+    {
+     "t": "Exemplos de funções integráveis e não integráveis",
+     "d": [
+      "Exemplos de funções integráveis e não integráveis"
+     ]
+    },
+    {
+     "t": "Critérios de integrabilidade",
+     "d": [
+      "Critérios de integrabilidade (aprofundamento)"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 2.2"
+  },
+  "2.2": {
+   "t": [
+    {
+     "t": "Função dada por integral e valor médio para integral",
+     "d": [
+      "Função dada por integral",
+      "Teorema do valor médio para integral"
+     ]
+    },
+    {
+     "t": "TFC e existência de primitivas",
+     "d": [
+      "Teorema Fundamental do Cálculo e existência de primitivas"
+     ]
+    },
+    {
+     "t": "Continuidade e derivabilidade da função integral",
+     "d": [
+      "Continuidade e derivabilidade da função integral"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "cobre também 2.1",
+   "ed": [
+    [
+     "Função dada por integral",
+     "Teorema do valor médio para integral",
+     "Teorema Fundamental do Cálculo e existência de primitivas",
+     "Continuidade e derivabilidade da função integral"
+    ]
+   ]
+  },
+  "2.3": {
+   "t": [
+    {
+     "t": "Integrais impróprias: tipos e cálculo",
+     "d": [
+      "Integrais impróprias"
+     ]
+    },
+    {
+     "t": "Critério de comparação",
+     "d": [
+      "Critério de comparação"
+     ]
+    },
+    {
+     "t": "Função dada por integral imprópria",
+     "d": [
+      "Função dada por integral imprópria"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Integrais impróprias",
+     "Função dada por integral imprópria",
+     "Critério de comparação"
+    ]
+   ]
+  },
+  "2.4": {
+   "t": [
+    {
+     "t": "Densidade de probabilidade e distribuição",
+     "d": [
+      "Função densidade de probabilidade",
+      "Função de distribuição"
+     ]
+    },
+    {
+     "t": "Valor esperado e variância",
+     "d": [
+      "Valor esperado e variância"
+     ]
+    },
+    {
+     "t": "Distribuição normal",
+     "d": [
+      "Distribuição normal"
+     ]
+    },
+    {
+     "t": "Função gama e outras distribuições",
+     "d": [
+      "Função de variável aleatória",
+      "Função gama e outras distribuições"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função densidade de probabilidade",
+     "Função de distribuição",
+     "Valor esperado e variância",
+     "Distribuição normal",
+     "Função de variável aleatória",
+     "Função gama e outras distribuições"
+    ]
+   ]
+  },
+  "2.5": {
+   "t": [
+    {
+     "t": "Linear de 1ª ordem com coeficiente constante",
+     "r": "1.14-T2",
+     "u": "8.14",
+     "d": [
+      "Mesmo vídeo de Cálculo I 1.14 (Equações diferenciais de 1ª ordem: separáveis e lineares)"
+     ]
+    },
+    {
+     "t": "2ª ordem homogênea: raízes reais",
+     "d": [
+      "Linear de 1ª ordem com coeficiente constante",
+      "Homogêneas de 2ª ordem"
+     ]
+    },
+    {
+     "t": "Números complexos e raízes complexas",
+     "d": [
+      "Números complexos e raízes complexas"
+     ]
+    },
+    {
+     "t": "2ª ordem não homogênea",
+     "d": [
+      "Não homogêneas de 2ª ordem",
+      "Função de uma variável a valores complexos e e^{λt}"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "ponte com EDO 1.3 a 1.5",
+   "ed": [
+    [
+     "Linear de 1ª ordem com coeficiente constante",
+     "Homogêneas de 2ª ordem",
+     "Números complexos e raízes complexas",
+     "Não homogêneas de 2ª ordem",
+     "Função de uma variável a valores complexos e e^{λt}"
+    ]
+   ]
+  },
+  "2.6": {
+   "t": [
+    {
+     "t": "O espaço ℝ²: vetores, produto escalar e norma",
+     "r": "1.2-T1",
+     "u": "GA 1.2",
+     "d": [
+      "Mesmo vídeo de Geometria Analítica 1.2 (Produto escalar)"
+     ]
+    },
+    {
+     "t": "Conjuntos abertos e pontos de acumulação",
+     "d": [
+      "O espaço vetorial ℝ²",
+      "Produto escalar e perpendicularismo",
+      "Norma de um vetor",
+      "Conjuntos abertos e pontos de acumulação",
+      "Extensão: planos e quádricas em ℝ³"
+     ]
+    },
+    {
+     "t": "Planos e quádricas em ℝ³",
+     "r": "1.8-T2",
+     "u": "GA 1.8",
+     "d": [
+      "Mesmo vídeo de Geometria Analítica 1.8 (Superfícies e quádricas)"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 2.7"
+  },
+  "2.7": {
+   "t": [
+    {
+     "t": "Curvas em ℝ² e ℝ³",
+     "d": [
+      "Curvas em ℝ² e ℝ³",
+      "Operações com funções a valores em ℝⁿ"
+     ]
+    },
+    {
+     "t": "Limite, continuidade e derivada",
+     "d": [
+      "Limite e continuidade",
+      "Derivada (velocidade e aceleração)"
+     ]
+    },
+    {
+     "t": "Integral e comprimento de curva",
+     "d": [
+      "Integral",
+      "Comprimento de curva"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "cobre também 2.6",
+   "ed": [
+    [
+     "Curvas em ℝ² e ℝ³",
+     "Operações com funções a valores em ℝⁿ",
+     "Limite e continuidade",
+     "Derivada (velocidade e aceleração)",
+     "Integral",
+     "Comprimento de curva"
+    ]
+   ]
+  },
+  "2.8": {
+   "t": [
+    {
+     "t": "Duas variáveis: gráfico e curvas de nível",
+     "d": [
+      "Funções de duas variáveis: gráfico e curvas de nível"
+     ]
+    },
+    {
+     "t": "Três variáveis e superfícies de nível",
+     "d": [
+      "Funções de três variáveis e superfícies de nível"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 2.9"
+  },
+  "2.9": {
+   "t": [
+    {
+     "t": "Limite em várias variáveis",
+     "d": [
+      "Limite de funções de várias variáveis"
+     ]
+    },
+    {
+     "t": "Continuidade",
+     "d": [
+      "Continuidade"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "cobre também 2.8",
+   "ed": [
+    [
+     "Limite de funções de várias variáveis",
+     "Continuidade"
+    ]
+   ]
+  },
+  "2.10": {
+   "t": [
+    {
+     "t": "Derivadas parciais",
+     "d": [
+      "Derivadas parciais e interpretação geométrica"
+     ]
+    },
+    {
+     "t": "Três ou mais variáveis",
+     "d": [
+      "Funções de três ou mais variáveis"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Derivadas parciais e interpretação geométrica",
+     "Funções de três ou mais variáveis"
+    ]
+   ]
+  },
+  "2.11": {
+   "t": [
+    {
+     "t": "Diferenciabilidade: definição e condição suficiente",
+     "d": [
+      "Função diferenciável: definição",
+      "Condição suficiente para diferenciabilidade"
+     ]
+    },
+    {
+     "t": "Plano tangente e reta normal",
+     "d": [
+      "Plano tangente e reta normal"
+     ]
+    },
+    {
+     "t": "Diferencial",
+     "d": [
+      "Diferencial"
+     ]
+    },
+    {
+     "t": "O vetor gradiente",
+     "d": [
+      "O vetor gradiente"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função diferenciável: definição",
+     "Condição suficiente para diferenciabilidade",
+     "Plano tangente e reta normal",
+     "Diferencial",
+     "O vetor gradiente"
+    ]
+   ]
+  },
+  "2.12": {
+   "t": [
+    {
+     "t": "Regra da cadeia",
+     "d": [
+      "Regra da cadeia"
+     ]
+    },
+    {
+     "t": "Derivação implícita e teorema das funções implícitas",
+     "d": [
+      "Derivação de funções definidas implicitamente",
+      "Teorema das funções implícitas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Regra da cadeia",
+     "Derivação de funções definidas implicitamente",
+     "Teorema das funções implícitas"
+    ]
+   ]
+  },
+  "2.13": {
+   "t": [
+    {
+     "t": "Gradiente: interpretação geométrica",
+     "d": [
+      "Gradiente de funções de duas e três variáveis: interpretação geométrica"
+     ]
+    },
+    {
+     "t": "Derivada direcional",
+     "d": [
+      "Derivada direcional",
+      "Derivada direcional e gradiente"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gradiente de funções de duas e três variáveis: interpretação geométrica",
+     "Derivada direcional",
+     "Derivada direcional e gradiente"
+    ]
+   ]
+  },
+  "2.14": {
+   "t": [
+    {
+     "t": "Derivadas parciais de ordens superiores",
+     "d": [
+      "Derivadas parciais de ordens superiores"
+     ]
+    },
+    {
+     "t": "Regra da cadeia com ordens superiores",
+     "d": [
+      "Aplicações da regra da cadeia a ordens superiores"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Derivadas parciais de ordens superiores",
+     "Aplicações da regra da cadeia a ordens superiores"
+    ]
+   ]
+  },
+  "2.15": {
+   "t": [
+    {
+     "t": "Valor médio e funções com gradiente nulo",
+     "d": [
+      "Teorema do valor médio",
+      "Funções com gradiente nulo e com o mesmo gradiente"
+     ]
+    },
+    {
+     "t": "Polinômio de Taylor de ordens 1 e 2",
+     "d": [
+      "Polinômio de Taylor de ordens 1 e 2"
+     ]
+    },
+    {
+     "t": "Fórmula de Taylor com resto de Lagrange",
+     "d": [
+      "Fórmula de Taylor com resto de Lagrange"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema do valor médio",
+     "Funções com gradiente nulo e com o mesmo gradiente",
+     "Polinômio de Taylor de ordens 1 e 2",
+     "Fórmula de Taylor com resto de Lagrange"
+    ]
+   ]
+  },
+  "2.16": {
+   "t": [
+    {
+     "t": "Pontos críticos e condições necessárias",
+     "d": [
+      "Pontos de máximo e de mínimo",
+      "Condições necessárias"
+     ]
+    },
+    {
+     "t": "Condição suficiente (Hessiana)",
+     "d": [
+      "Condição suficiente para ponto crítico"
+     ]
+    },
+    {
+     "t": "Máximos e mínimos em conjuntos compactos",
+     "d": [
+      "Máximos e mínimos sobre conjunto compacto"
+     ]
+    },
+    {
+     "t": "Multiplicadores de Lagrange",
+     "d": [
+      "Multiplicadores de Lagrange",
+      "Exemplos complementares"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: extremos livres e em compactos · E2: Lagrange",
+   "ed": [
+    [
+     "Pontos de máximo e de mínimo",
+     "Condições necessárias",
+     "Condição suficiente para ponto crítico"
+    ],
+    [
+     "Máximos e mínimos sobre conjunto compacto",
+     "Multiplicadores de Lagrange",
+     "Exemplos complementares"
+    ]
+   ]
+  },
+  "2.17": {
+   "t": [
+    {
+     "t": "Solução LSQ de um sistema linear",
+     "d": [
+      "Teorema de Pitágoras",
+      "Solução LSQ com uma e com duas ou mais incógnitas"
+     ]
+    },
+    {
+     "t": "Reta dos mínimos quadrados e correlação",
+     "d": [
+      "Reta dos mínimos quadrados",
+      "Coeficiente de determinação e correlação"
+     ]
+    },
+    {
+     "t": "Plano e ajuste polinomial",
+     "d": [
+      "Plano dos mínimos quadrados e ajuste polinomial"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema de Pitágoras",
+     "Solução LSQ com uma e com duas ou mais incógnitas",
+     "Reta dos mínimos quadrados",
+     "Coeficiente de determinação e correlação",
+     "Plano dos mínimos quadrados e ajuste polinomial"
+    ]
+   ]
+  }
+ }
+}

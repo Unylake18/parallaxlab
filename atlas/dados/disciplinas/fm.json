@@ -1,0 +1,696 @@
+{
+ "disciplina": {
+  "key": "fm",
+  "num": 0,
+  "name": "Física Matemática",
+  "intro": [],
+  "ordem": "",
+  "livros": "Boas, Mathematical Methods in the Physical Sciences · Arfken & Weber · Butkov · Churchill & Brown, Variáveis Complexas",
+  "tag": "As ferramentas matemáticas que a física usa o tempo todo, com aplicações.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Análise complexa",
+    "ids": [
+     "FM 1.1",
+     "FM 1.2",
+     "FM 1.3",
+     "FM 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Funções especiais",
+    "ids": [
+     "FM 1.5",
+     "FM 1.6",
+     "FM 1.7",
+     "FM 1.8",
+     "FM 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Distribuições, transformadas e tensores",
+    "ids": [
+     "FM 1.10",
+     "FM 1.11",
+     "FM 1.12",
+     "FM 1.13",
+     "FM 1.14"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FM 1.1",
+    "name": "Números complexos e funções analíticas",
+    "novo": false,
+    "topics": [
+     "plano complexo e fórmula de Euler;",
+     "funções elementares e ramos;",
+     "derivada complexa e equações de Cauchy–Riemann;",
+     "funções harmônicas e potencial bidimensional."
+    ],
+    "f": {
+     "Pré-requisitos": "8.7; 8.16.",
+     "Âncora sugerida": "“Por que uma ‘raiz de menos um’ resolve problemas de campo elétrico no plano?”",
+     "Pontes": "EM 3.1."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FM 1.2",
+    "name": "Integração complexa",
+    "novo": false,
+    "topics": [
+     "integral de contorno;",
+     "teorema e fórmula integral de Cauchy;",
+     "derivadas de funções analíticas;",
+     "teorema de Liouville."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.1; 10.6.",
+     "Âncora sugerida": "“Por que o valor de uma função dentro de um círculo é determinado pelo que acontece na borda?”",
+     "Pontes": "10.11."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FM 1.3",
+    "name": "Séries de Laurent e resíduos",
+    "novo": false,
+    "topics": [
+     "séries de Taylor e de Laurent;",
+     "singularidades isoladas;",
+     "teorema dos resíduos;",
+     "pontos de ramificação (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.2; 11.8; 8.16.",
+     "Âncora sugerida": "“Como um ‘buraco’ numa função diz o valor de uma integral inteira?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FM 1.4",
+    "name": "Aplicações dos resíduos",
+    "novo": false,
+    "topics": [
+     "integrais reais impróprias;",
+     "valor principal de Cauchy;",
+     "somas de séries;",
+     "transformadas de Fourier e de Laplace por resíduos."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.3.",
+     "Âncora sugerida": "“Como calcular uma integral sem integrar, só olhando para os polos?”",
+     "Pontes": "FM 1.12."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FM 1.5",
+    "name": "Funções gama e beta",
+    "novo": false,
+    "topics": [
+     "definição de gama e a identidade `Γ(n+1) = n!`;",
+     "função beta;",
+     "fórmula de Stirling;",
+     "integrais gaussianas e aplicações."
+    ],
+    "f": {
+     "Pré-requisitos": "9.3; 8.16.",
+     "Âncora sugerida": "“Como o fatorial vira uma função contínua e por que a física precisa disso?”",
+     "Pontes": "FE 1.5."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FM 1.6",
+    "name": "Sturm–Liouville e funções ortogonais",
+    "novo": false,
+    "topics": [
+     "problema de Sturm–Liouville;",
+     "autofunções e ortogonalidade;",
+     "séries generalizadas de Fourier;",
+     "completeza."
+    ],
+    "f": {
+     "Pré-requisitos": "11.11; 15.5; 13.6.",
+     "Âncora sugerida": "“Por que as soluções de tantas equações diferentes seguem o mesmo molde?”",
+     "Pontes": "15.4."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FM 1.7",
+    "name": "Legendre e harmônicos esféricos",
+    "novo": false,
+    "topics": [
+     "equação e polinômios de Legendre;",
+     "funções associadas;",
+     "harmônicos esféricos;",
+     "expansão multipolar do potencial."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.6; 14.11.",
+     "Âncora sugerida": "“Como a forma de um orbital ou de um campo vem dos mesmos polinômios?”",
+     "Pontes": "EM 3.4; MQ 1.8."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FM 1.8",
+    "name": "Funções de Bessel",
+    "novo": false,
+    "topics": [
+     "equação de Bessel e soluções;",
+     "zeros e ortogonalidade;",
+     "modos de membrana e de cavidade cilíndrica;",
+     "funções de Bessel modificadas."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.6; 14.11.",
+     "Âncora sugerida": "“Por que o som de um tambor tem ‘notas’ tão diferentes das de uma corda?”",
+     "Pontes": "15.1."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FM 1.9",
+    "name": "Hermite, Laguerre e polinômios ortogonais",
+    "novo": false,
+    "topics": [
+     "polinômios de Hermite e o oscilador;",
+     "polinômios de Laguerre e o hidrogênio;",
+     "funções geratrizes;",
+     "quadratura gaussiana (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.6.",
+     "Âncora sugerida": "“Como uma função geratriz guarda uma família inteira de polinômios?”",
+     "Pontes": "MQ 1.4; MQ 1.9."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FM 1.10",
+    "name": "Delta de Dirac e distribuições",
+    "novo": false,
+    "topics": [
+     "delta de Dirac e propriedades;",
+     "distribuições e derivadas generalizadas;",
+     "delta em coordenadas curvilíneas;",
+     "aplicações em fontes pontuais."
+    ],
+    "f": {
+     "Pré-requisitos": "8.11; EM 1.5.",
+     "Âncora sugerida": "“Como uma carga pontual ‘cabe’ dentro de uma densidade?”",
+     "Pontes": "EM 1.5."
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "FM 1.11",
+    "name": "Funções de Green",
+    "novo": false,
+    "topics": [
+     "funções de Green de operadores diferenciais;",
+     "função de Green em 1D e em 3D;",
+     "soluções de Poisson e de ondas;",
+     "causalidade, retardada e avançada."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.10; 15.3.",
+     "Âncora sugerida": "“Como resolver uma equação para qualquer fonte resolvendo só para uma fonte pontual?”",
+     "Pontes": "EM 10.2."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FM 1.12",
+    "name": "Transformadas integrais",
+    "novo": false,
+    "topics": [
+     "transformada de Fourier e de Laplace;",
+     "teorema de convolução;",
+     "resolução de EDPs por transformadas;",
+     "Parseval e relações de incerteza."
+    ],
+    "f": {
+     "Pré-requisitos": "15.5; 15.6; 14.12.",
+     "Âncora sugerida": "“Por que ver uma função pelas frequências deixa derivar e integrar mais fácil?”",
+     "Pontes": "MQ 1.1."
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FM 1.13",
+    "name": "Tensores",
+    "novo": false,
+    "topics": [
+     "transformações de coordenadas e tensores cartesianos;",
+     "tensor métrico e índices covariantes e contravariantes;",
+     "tensores de tensão e de inércia;",
+     "tensor de Maxwell e de energia–momento (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; 9.13.",
+     "Âncora sugerida": "“O que faz de um conjunto de números um tensor?”",
+     "Pontes": "MA 1.7; EM 12.3."
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "FM 1.14",
+    "name": "Teoria de grupos: introdução",
+    "novo": false,
+    "topics": [
+     "grupos, representações e geradores;",
+     "rotações `SO(3)` e `SU(2)`;",
+     "simetrias e multipletos;",
+     "ponte com o momento angular e o spin."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; 13.5.",
+     "Âncora sugerida": "“Por que o momento angular é, no fundo, um fato sobre rotações?”",
+     "Pontes": "MQ 1.8; MQ 1.10."
+    },
+    "disp": "1.14"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Plano complexo, Euler e funções elementares",
+     "d": [
+      "Plano complexo e fórmula de Euler",
+      "Funções elementares e ramos"
+     ]
+    },
+    {
+     "t": "Derivada complexa e Cauchy–Riemann",
+     "d": [
+      "Derivada complexa e equações de Cauchy–Riemann"
+     ]
+    },
+    {
+     "t": "Funções harmônicas e potenciais em 2D",
+     "d": [
+      "Funções harmônicas e potencial bidimensional"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Plano complexo e fórmula de Euler",
+     "Funções elementares e ramos",
+     "Derivada complexa e equações de Cauchy–Riemann",
+     "Funções harmônicas e potencial bidimensional"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Integral de contorno",
+     "d": [
+      "Integral de contorno"
+     ]
+    },
+    {
+     "t": "Teorema e fórmula integral de Cauchy; Liouville",
+     "d": [
+      "Teorema e fórmula integral de Cauchy",
+      "Derivadas de funções analíticas",
+      "Teorema de Liouville"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Integral de contorno",
+     "Teorema e fórmula integral de Cauchy",
+     "Derivadas de funções analíticas",
+     "Teorema de Liouville"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Séries de Laurent e singularidades",
+     "d": [
+      "Séries de Taylor e de Laurent",
+      "Singularidades isoladas"
+     ]
+    },
+    {
+     "t": "Teorema dos resíduos",
+     "d": [
+      "Teorema dos resíduos",
+      "Pontos de ramificação (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Séries de Taylor e de Laurent",
+     "Singularidades isoladas",
+     "Teorema dos resíduos",
+     "Pontos de ramificação (extensão)"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Integrais reais por resíduos e valor principal",
+     "d": [
+      "Integrais reais impróprias",
+      "Valor principal de Cauchy"
+     ]
+    },
+    {
+     "t": "Somas de séries e transformadas por resíduos",
+     "d": [
+      "Somas de séries",
+      "Transformadas de Fourier e de Laplace por resíduos"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Integrais reais impróprias",
+     "Valor principal de Cauchy",
+     "Somas de séries",
+     "Transformadas de Fourier e de Laplace por resíduos"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Função gama e beta",
+     "d": [
+      "Definição de gama e a identidade `Γ(n+1) = n!`",
+      "Função beta"
+     ]
+    },
+    {
+     "t": "Stirling e integrais gaussianas",
+     "d": [
+      "Fórmula de Stirling",
+      "Integrais gaussianas e aplicações"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de gama e a identidade `Γ(n+1) = n!`",
+     "Função beta",
+     "Fórmula de Stirling",
+     "Integrais gaussianas e aplicações"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Sturm–Liouville: autofunções ortogonais",
+     "d": [
+      "Problema de Sturm–Liouville",
+      "Autofunções e ortogonalidade"
+     ]
+    },
+    {
+     "t": "Séries generalizadas de Fourier e completeza",
+     "d": [
+      "Séries generalizadas de Fourier",
+      "Completeza"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Problema de Sturm–Liouville",
+     "Autofunções e ortogonalidade",
+     "Séries generalizadas de Fourier",
+     "Completeza"
+    ]
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Legendre e funções associadas",
+     "d": [
+      "Equação e polinômios de Legendre",
+      "Funções associadas"
+     ]
+    },
+    {
+     "t": "Harmônicos esféricos e expansão multipolar",
+     "d": [
+      "Harmônicos esféricos",
+      "Expansão multipolar do potencial"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação e polinômios de Legendre",
+     "Funções associadas",
+     "Harmônicos esféricos",
+     "Expansão multipolar do potencial"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Equação e funções de Bessel",
+     "d": [
+      "Equação de Bessel e soluções",
+      "Zeros e ortogonalidade"
+     ]
+    },
+    {
+     "t": "Modos de membrana e de cavidade",
+     "d": [
+      "Modos de membrana e de cavidade cilíndrica",
+      "Funções de Bessel modificadas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de Bessel e soluções",
+     "Zeros e ortogonalidade",
+     "Modos de membrana e de cavidade cilíndrica",
+     "Funções de Bessel modificadas"
+    ]
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Hermite e o oscilador; Laguerre e o hidrogênio",
+     "d": [
+      "Polinômios de Hermite e o oscilador",
+      "Polinômios de Laguerre e o hidrogênio"
+     ]
+    },
+    {
+     "t": "Funções geratrizes e quadratura gaussiana",
+     "d": [
+      "Funções geratrizes",
+      "Quadratura gaussiana (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Polinômios de Hermite e o oscilador",
+     "Polinômios de Laguerre e o hidrogênio",
+     "Funções geratrizes",
+     "Quadratura gaussiana (extensão)"
+    ]
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Delta de Dirac em 1D e 3D",
+     "r": "1.5-T2",
+     "u": "EM 1.5",
+     "d": [
+      "Mesmo vídeo de Eletromagnetismo 1.5 (A função delta de Dirac)"
+     ]
+    },
+    {
+     "t": "Distribuições e derivadas generalizadas",
+     "d": [
+      "Delta de Dirac e propriedades",
+      "Distribuições e derivadas generalizadas",
+      "Delta em coordenadas curvilíneas",
+      "Aplicações em fontes pontuais"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Delta de Dirac e propriedades",
+     "Distribuições e derivadas generalizadas",
+     "Delta em coordenadas curvilíneas",
+     "Aplicações em fontes pontuais"
+    ]
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Funções de Green: a resposta a um impulso",
+     "d": [
+      "Funções de Green de operadores diferenciais"
+     ]
+    },
+    {
+     "t": "Green em 1D e 3D: Poisson e ondas",
+     "d": [
+      "Função de Green em 1D e em 3D",
+      "Soluções de Poisson e de ondas"
+     ]
+    },
+    {
+     "t": "Causalidade: retardada e avançada",
+     "d": [
+      "Causalidade, retardada e avançada"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções de Green de operadores diferenciais",
+     "Função de Green em 1D e em 3D",
+     "Soluções de Poisson e de ondas",
+     "Causalidade, retardada e avançada"
+    ]
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Fourier, Laplace e convolução",
+     "d": [
+      "Transformada de Fourier e de Laplace",
+      "Teorema de convolução"
+     ]
+    },
+    {
+     "t": "EDPs por transformadas e Parseval",
+     "d": [
+      "Resolução de EDPs por transformadas",
+      "Parseval e relações de incerteza"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformada de Fourier e de Laplace",
+     "Teorema de convolução",
+     "Resolução de EDPs por transformadas",
+     "Parseval e relações de incerteza"
+    ]
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Tensores cartesianos e transformações",
+     "d": [
+      "Transformações de coordenadas e tensores cartesianos"
+     ]
+    },
+    {
+     "t": "Métrica, índices covariantes e contravariantes",
+     "d": [
+      "Tensor métrico e índices covariantes e contravariantes"
+     ]
+    },
+    {
+     "t": "Tensores físicos: tensão, inércia e Maxwell",
+     "d": [
+      "Tensores de tensão e de inércia",
+      "Tensor de Maxwell e de energia–momento (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformações de coordenadas e tensores cartesianos",
+     "Tensor métrico e índices covariantes e contravariantes",
+     "Tensores de tensão e de inércia",
+     "Tensor de Maxwell e de energia–momento (extensão)"
+    ]
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Grupos, representações e geradores",
+     "d": [
+      "Grupos, representações e geradores"
+     ]
+    },
+    {
+     "t": "SO(3), SU(2) e a ponte com o spin",
+     "d": [
+      "Rotações `SO(3)` e `SU(2)`",
+      "Simetrias e multipletos",
+      "Ponte com o momento angular e o spin"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Grupos, representações e geradores",
+     "Rotações `SO(3)` e `SU(2)`",
+     "Simetrias e multipletos",
+     "Ponte com o momento angular e o spin"
+    ]
+   ]
+  }
+ }
+}

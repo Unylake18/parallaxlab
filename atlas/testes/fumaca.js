@@ -1,0 +1,78 @@
+// Teste de fumaça do atlas no navegador (computador 1280 px e celular 390 px).
+// Uso: node atlas/testes/fumaca.js [docs/mapa_interativo/mapa_parallax_lab.html]
+// Precisa do pacote "playwright" com o Chromium (npm i playwright && npx playwright install chromium).
+// Simula o banco da página (window.claude) como dono: liga o modo "Marcar vídeos", marca um vídeo
+// como em produção e outro como entregue e confere que os contadores mudam e que nada quebra.
+const path = require('path');
+const { chromium } = require('playwright');
+
+const arquivo = path.resolve(process.argv[2] || 'docs/mapa_interativo/mapa_parallax_lab.html');
+
+const mock = `(() => {
+  const store = new Map(); const subs = [];
+  const snap = () => ({docs: [...store.entries()].map(([id, b]) => ({id, exists: true, data: () => b,
+    metadata: {fromCache: false, hasPendingWrites: false}})), size: store.size, empty: !store.size,
+    docChanges: () => [], metadata: {fromCache: false, hasPendingWrites: false}});
+  const fire = () => setTimeout(() => subs.forEach(f => f(snap())), 30);
+  const col = {doc: id => ({id, set: async b => { store.set(id, b); fire(); },
+    ['delete']: async () => { store['delete'](id); fire(); }}),
+    onSnapshot: f => { subs.push(f); fire(); return () => {}; }};
+  window.__store = store;
+  window.claude = {use: async n => n === 'db' ? {collection: () => col}
+    : n === 'user' ? {isOwner: async () => true, canEdit: async () => true} : null};
+})();`;
+
+const falhas = [];
+const confere = (cond, msg) => { if (!cond) falhas.push(msg); };
+const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
+
+(async () => {
+  const navegador = await chromium.launch();
+  for (const [w, h, nome] of [[1280, 850, 'computador'], [390, 844, 'celular']]) {
+    const p = await navegador.newPage({ viewport: { width: w, height: h } });
+    const erros = [];
+    p.on('pageerror', e => erros.push(e.message));
+    await p.addInitScript(mock);
+    await p.goto('file://' + arquivo);
+    await p.waitForTimeout(1000);
+
+    const st0 = await p.$eval('#stats', e => e.innerText);
+    confere(/\d/.test(st0), `${nome}: contadores vazios`);
+    await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
+
+    await p.click('#editfab');
+    await p.click('#cmdk');
+    await p.fill('#palq', 'teorema de stokes no espaco');
+    await p.keyboard.press('Enter');
+    await p.waitForTimeout(1200);
+    const pilula = await p.$('.m.open .pv > li .stb');
+    confere(pilula, `${nome}: módulo aberto sem pílula de situação`);
+    if (pilula) {
+      await pilula.click();
+      await p.click('#stpop [data-st="producao"]');
+      await p.fill('#spid', 'yt_teste');
+      await p.click('#spsave');
+      await p.waitForTimeout(600);
+      const st1 = await p.$eval('#stats', e => e.innerText);
+      confere(numeros(st1) !== numeros(st0), `${nome}: contadores não mudaram após marcar em produção`);
+      const ex = await p.$('.m.open .pv > li.ex .stb');
+      if (ex) {
+        await ex.click();
+        await p.click('#stpop [data-st="entregue"]');
+        await p.click('#spsave');
+        await p.waitForTimeout(600);
+      }
+      const docs = await p.evaluate(() => window.__store.size);
+      confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
+    }
+    await p.click('.crumb [data-tab="geral"]');
+    await p.waitForTimeout(400);
+    confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
+    confere(erros.length === 0, `${nome}: erros na página: ${erros.join(' | ')}`);
+    console.log(`${nome}: ok (${numeros(st0)})`);
+    await p.close();
+  }
+  await navegador.close();
+  if (falhas.length) { console.error('FALHOU:\n- ' + falhas.join('\n- ')); process.exit(1); }
+  console.log('teste de fumaça: passou');
+})();

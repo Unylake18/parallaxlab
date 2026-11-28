@@ -1,0 +1,368 @@
+{
+ "disciplina": {
+  "key": "ga",
+  "num": 0,
+  "name": "Geometria Analítica",
+  "intro": [],
+  "ordem": "a dos números, de 1.1 a 1.8.",
+  "livros": "Boulos & Camargo, Geometria Analítica: um tratamento vetorial · Steinbruch & Winterle, Geometria Analítica",
+  "tag": "Vetores, retas, planos, cônicas e quádricas: a geometria que o cálculo e a física usam.",
+  "mods": [
+   {
+    "id": "GA 1.1",
+    "disp": "1.1",
+    "name": "Vetores no plano e no espaço",
+    "novo": true,
+    "topics": [
+     "vetores como segmentos orientados; soma e produto por escalar;",
+     "combinação linear, dependência linear e base;",
+     "coordenadas em relação a uma base;"
+    ],
+    "f": {
+     "Pré-requisitos": "ensino médio.",
+     "Âncora sugerida": "“Por que três setas bastam para chegar a qualquer ponto do espaço?”",
+     "Pontes": "4.2."
+    }
+   },
+   {
+    "id": "GA 1.2",
+    "disp": "1.2",
+    "name": "Produto escalar",
+    "novo": true,
+    "topics": [
+     "norma e ângulo entre vetores;",
+     "ortogonalidade;",
+     "projeção ortogonal;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.1.",
+     "Âncora sugerida": "“Como medir o quanto uma força ajuda um deslocamento?”",
+     "Pontes": "4.7 (trabalho)."
+    }
+   },
+   {
+    "id": "GA 1.3",
+    "disp": "1.3",
+    "name": "Produto vetorial e produto misto",
+    "novo": true,
+    "topics": [
+     "produto vetorial: área e regra da mão direita;",
+     "produto misto: volume e orientação;",
+     "coplanaridade;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.2.",
+     "Âncora sugerida": "“Por que o torque aponta para fora da porta?”",
+     "Pontes": "4.11, 6.7."
+    }
+   },
+   {
+    "id": "GA 1.4",
+    "disp": "1.4",
+    "name": "Retas e planos",
+    "novo": true,
+    "topics": [
+     "equações vetorial, paramétrica e simétrica da reta;",
+     "equações vetorial, paramétrica e geral do plano;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.3.",
+     "Âncora sugerida": "“Quantos números descrevem um plano?”"
+    }
+   },
+   {
+    "id": "GA 1.5",
+    "disp": "1.5",
+    "name": "Posições relativas, ângulos e distâncias",
+    "novo": true,
+    "topics": [
+     "posições relativas de retas e planos;",
+     "ângulos entre retas e planos;",
+     "distâncias de ponto a reta, ponto a plano e entre retas reversas;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.4.",
+     "Âncora sugerida": "“Qual a menor distância entre dois fios que não se cruzam?”"
+    }
+   },
+   {
+    "id": "GA 1.6",
+    "disp": "1.6",
+    "name": "Mudança de coordenadas",
+    "novo": true,
+    "topics": [
+     "translação e rotação de eixos;",
+     "eliminação do termo misto;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.4.",
+     "Âncora sugerida": "“Por que girar os eixos endireita uma elipse inclinada?”",
+     "Pontes": "13.7."
+    }
+   },
+   {
+    "id": "GA 1.7",
+    "disp": "1.7",
+    "name": "Cônicas",
+    "novo": true,
+    "topics": [
+     "elipse, hipérbole e parábola;",
+     "focos, excentricidade e diretriz;",
+     "propriedades refletoras;",
+     "cônicas na forma geral;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.6.",
+     "Âncora sugerida": "“Por que o farol do carro é uma parábola?”",
+     "Pontes": "4.13 (órbitas), MA 1.5."
+    }
+   },
+   {
+    "id": "GA 1.8",
+    "disp": "1.8",
+    "name": "Superfícies e quádricas",
+    "novo": true,
+    "topics": [
+     "cilindros e superfícies de revolução;",
+     "elipsoide, hiperboloides, paraboloides e cones;",
+     "seções planas das quádricas;"
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.7.",
+     "Âncora sugerida": "“Por que a água girando num balde forma um paraboloide?”",
+     "Pontes": "10.1, 5.6."
+    }
+   }
+  ],
+  "blocks": [
+   {
+    "area": "",
+    "name": "Vetores",
+    "ids": [
+     "GA 1.1",
+     "GA 1.2",
+     "GA 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Retas e planos",
+    "ids": [
+     "GA 1.4",
+     "GA 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Cônicas e quádricas",
+    "ids": [
+     "GA 1.6",
+     "GA 1.7",
+     "GA 1.8"
+    ]
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Vetores: soma, escalar e combinação linear",
+     "d": [
+      "Vetores como segmentos orientados; soma e produto por escalar"
+     ]
+    },
+    {
+     "t": "Dependência linear, base e coordenadas",
+     "d": [
+      "Combinação linear, dependência linear e base",
+      "Coordenadas em relação a uma base"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vetores como segmentos orientados; soma e produto por escalar",
+     "Combinação linear, dependência linear e base",
+     "Coordenadas em relação a uma base"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Produto escalar: norma, ângulo e ortogonalidade",
+     "d": [
+      "Norma e ângulo entre vetores",
+      "Ortogonalidade"
+     ]
+    },
+    {
+     "t": "Projeção ortogonal",
+     "d": [
+      "Projeção ortogonal"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Norma e ângulo entre vetores",
+     "Ortogonalidade",
+     "Projeção ortogonal"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Produto vetorial: área e orientação",
+     "d": [
+      "Produto vetorial: área e regra da mão direita"
+     ]
+    },
+    {
+     "t": "Produto misto: volume e coplanaridade",
+     "d": [
+      "Produto misto: volume e orientação",
+      "Coplanaridade"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produto vetorial: área e regra da mão direita",
+     "Produto misto: volume e orientação",
+     "Coplanaridade"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Equações da reta",
+     "d": [
+      "Equações vetorial, paramétrica e simétrica da reta"
+     ]
+    },
+    {
+     "t": "Equações do plano",
+     "d": [
+      "Equações vetorial, paramétrica e geral do plano"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equações vetorial, paramétrica e simétrica da reta",
+     "Equações vetorial, paramétrica e geral do plano"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Posições relativas e ângulos",
+     "d": [
+      "Posições relativas de retas e planos",
+      "Ângulos entre retas e planos"
+     ]
+    },
+    {
+     "t": "Distâncias: ponto, reta e plano",
+     "d": [
+      "Distâncias de ponto a reta, ponto a plano e entre retas reversas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Posições relativas de retas e planos",
+     "Ângulos entre retas e planos",
+     "Distâncias de ponto a reta, ponto a plano e entre retas reversas"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Mudança de coordenadas: translação e rotação",
+     "d": [
+      "Translação e rotação de eixos",
+      "Eliminação do termo misto"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.7"
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Elipse, hipérbole e parábola",
+     "d": [
+      "Elipse, hipérbole e parábola"
+     ]
+    },
+    {
+     "t": "Excentricidade, diretriz e propriedade refletora",
+     "d": [
+      "Focos, excentricidade e diretriz",
+      "Propriedades refletoras"
+     ]
+    },
+    {
+     "t": "Cônicas na forma geral: eliminar o termo xy",
+     "d": [
+      "Cônicas na forma geral"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "cobre 1.6–1.7",
+   "ed": [
+    [
+     "Elipse, hipérbole e parábola",
+     "Focos, excentricidade e diretriz",
+     "Propriedades refletoras",
+     "Cônicas na forma geral"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Cilindros e superfícies de revolução",
+     "d": [
+      "Cilindros e superfícies de revolução",
+      "Elipsoide, hiperboloides, paraboloides e cones"
+     ]
+    },
+    {
+     "t": "Quádricas e suas seções",
+     "d": [
+      "Seções planas das quádricas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Cilindros e superfícies de revolução",
+     "Elipsoide, hiperboloides, paraboloides e cones",
+     "Seções planas das quádricas"
+    ]
+   ]
+  }
+ }
+}

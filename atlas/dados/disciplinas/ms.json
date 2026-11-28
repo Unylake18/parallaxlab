@@ -1,0 +1,713 @@
+{
+ "disciplina": {
+  "key": "ms",
+  "num": 0,
+  "name": "Mecânica dos Sólidos",
+  "intro": [],
+  "ordem": "",
+  "livros": "Hibbeler, Resistência dos Materiais · Beer & Johnston, Mecânica dos Materiais · Gere & Goodno · Timoshenko",
+  "tag": "Estruturas e materiais: como as coisas aguentam, flexionam e quebram.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Estática de estruturas",
+    "ids": [
+     "MS 1.1",
+     "MS 1.2",
+     "MS 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Tensão e deformação",
+    "ids": [
+     "MS 1.4",
+     "MS 1.5",
+     "MS 1.6"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Torção, flexão e cisalhamento",
+    "ids": [
+     "MS 1.7",
+     "MS 1.8",
+     "MS 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Estados de tensão e estabilidade",
+    "ids": [
+     "MS 1.10",
+     "MS 1.11",
+     "MS 1.12",
+     "MS 1.13",
+     "MS 1.14"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "MS 1.1",
+    "name": "Equilíbrio e reações de apoio",
+    "novo": false,
+    "topics": [
+     "equilíbrio de corpos rígidos 2D e 3D;",
+     "diagramas de corpo livre de estruturas;",
+     "apoios, engastes e reações;",
+     "estruturas hiperestáticas (visão geral)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4; 4.15.",
+     "Âncora sugerida": "“Como saber, só com equilíbrio, o que cada apoio de uma ponte suporta?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "MS 1.2",
+    "name": "Treliças e estruturas",
+    "novo": false,
+    "topics": [
+     "treliças: método dos nós e das seções;",
+     "barras de força zero;",
+     "estruturas e máquinas;",
+     "atrito em estruturas."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.1.",
+     "Âncora sugerida": "“Por que as pontes de ferro têm triângulos?”"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "MS 1.3",
+    "name": "Esforços internos",
+    "novo": false,
+    "topics": [
+     "esforço normal, cortante e momento fletor;",
+     "diagramas de esforços em vigas;",
+     "relações entre carga, cortante e momento;",
+     "cabos e arcos (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.1.",
+     "Âncora sugerida": "“Onde uma viga é mais exigida, e por quê?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "MS 1.4",
+    "name": "Tensão e deformação",
+    "novo": false,
+    "topics": [
+     "tensão normal e de cisalhamento;",
+     "deformação normal e de cisalhamento;",
+     "curva tensão–deformação: elasticidade, escoamento, ruptura;",
+     "lei de Hooke e módulos `E`, `G`, `ν`."
+    ],
+    "f": {
+     "Pré-requisitos": "4.15; 5.6.",
+     "Âncora sugerida": "“Por que um fio de aço estica proporcionalmente à carga, até que deixa de esticar?”",
+     "Pontes": "4.15."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "MS 1.5",
+    "name": "Carga axial",
+    "novo": false,
+    "topics": [
+     "deformação axial e rigidez `EA/L`;",
+     "estruturas estaticamente indeterminadas;",
+     "tensões térmicas;",
+     "concentração de tensões."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.4.",
+     "Âncora sugerida": "“Por que trilhos de trem precisam de folga?”"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "MS 1.6",
+    "name": "Energia de deformação",
+    "novo": false,
+    "topics": [
+     "energia armazenada no material;",
+     "carga de impacto;",
+     "resiliência e tenacidade;",
+     "teorema de Castigliano (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.4; 4.8.",
+     "Âncora sugerida": "“Quanto de energia uma estrutura absorve antes de ceder?”"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "MS 1.7",
+    "name": "Torção",
+    "novo": false,
+    "topics": [
+     "torção de eixos circulares;",
+     "tensão de cisalhamento `τ = Tρ/J`;",
+     "ângulo de torção;",
+     "eixos de transmissão de potência."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.4; 4.11.",
+     "Âncora sugerida": "“Por que um eixo vazado transmite quase o mesmo torque que um maciço, com menos material?”"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "MS 1.8",
+    "name": "Flexão",
+    "novo": false,
+    "topics": [
+     "flexão pura e tensão `σ = My/I`;",
+     "momento de inércia da seção (eixos paralelos);",
+     "perfis e eficiência de seção;",
+     "vigas de materiais compostos."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.3; 4.11.",
+     "Âncora sugerida": "“Por que uma régua é fácil de dobrar de um jeito e dura do outro?”",
+     "Pontes": "4.11."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "MS 1.9",
+    "name": "Cisalhamento em vigas",
+    "novo": false,
+    "topics": [
+     "tensão de cisalhamento transversal `VQ/(It)`;",
+     "fluxo de cisalhamento;",
+     "pregos, soldas e vigas compostas;",
+     "centro de cisalhamento (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.8.",
+     "Âncora sugerida": "“Como um perfil I distribui o esforço que uma viga maciça distribui sozinha?”"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "MS 1.10",
+    "name": "Estado plano de tensões e círculo de Mohr",
+    "novo": false,
+    "topics": [
+     "transformação de tensões;",
+     "tensões principais e cisalhamento máximo;",
+     "círculo de Mohr;",
+     "deformações principais e roseta de extensômetros."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.4; 13.5.",
+     "Âncora sugerida": "“Como achar o plano em que um material vai quebrar?”",
+     "Pontes": "13.5."
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "MS 1.11",
+    "name": "Deflexão de vigas",
+    "novo": false,
+    "topics": [
+     "equação da linha elástica `EI y″ = M`;",
+     "integração e funções de singularidade;",
+     "superposição;",
+     "vigas hiperestáticas."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.8; 11.11.",
+     "Âncora sugerida": "“Quanto uma prateleira cede, e como projetar para ela não ceder?”",
+     "Pontes": "11.11."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "MS 1.12",
+    "name": "Flambagem de colunas",
+    "novo": false,
+    "topics": [
+     "estabilidade do equilíbrio;",
+     "carga crítica de Euler `π²EI/(KL)²`;",
+     "índice de esbeltez e condições de apoio;",
+     "colunas reais e excentricidade."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.11; 4.15.",
+     "Âncora sugerida": "“Por que uma régua comprimida não amassa e sim arqueia de repente?”",
+     "Pontes": "4.15."
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "MS 1.13",
+    "name": "Critérios de falha",
+    "novo": false,
+    "topics": [
+     "escoamento: Tresca e von Mises;",
+     "ruptura frágil: Mohr–Coulomb;",
+     "coeficiente de segurança;",
+     "fadiga e concentração de tensões (introdução)."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.10.",
+     "Âncora sugerida": "“Como saber se uma peça sob carga combinada vai ceder?”"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "MS 1.14",
+    "name": "Cascas, vasos de pressão e extensões",
+    "novo": false,
+    "topics": [
+     "vasos de pressão de parede fina;",
+     "tensão circunferencial e longitudinal;",
+     "cargas combinadas;",
+     "introdução ao método dos elementos finitos (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MS 1.10; FC 1.9.",
+     "Âncora sugerida": "“Por que uma salsicha estoura no sentido do comprimento?”"
+    },
+    "disp": "1.14"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Equilíbrio de corpos rígidos em 2D e 3D",
+     "d": [
+      "Equilíbrio de corpos rígidos 2D e 3D",
+      "Diagramas de corpo livre de estruturas"
+     ]
+    },
+    {
+     "t": "Apoios, engastes e reações; hiperestáticas",
+     "d": [
+      "Apoios, engastes e reações",
+      "Estruturas hiperestáticas (visão geral)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equilíbrio de corpos rígidos 2D e 3D",
+     "Diagramas de corpo livre de estruturas",
+     "Apoios, engastes e reações",
+     "Estruturas hiperestáticas (visão geral)"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Treliças: método dos nós e das seções",
+     "d": [
+      "Treliças: método dos nós e das seções",
+      "Barras de força zero"
+     ]
+    },
+    {
+     "t": "Estruturas, máquinas e atrito",
+     "d": [
+      "Estruturas e máquinas",
+      "Atrito em estruturas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Treliças: método dos nós e das seções",
+     "Barras de força zero",
+     "Estruturas e máquinas",
+     "Atrito em estruturas"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Esforço normal, cortante e momento fletor",
+     "d": [
+      "Esforço normal, cortante e momento fletor"
+     ]
+    },
+    {
+     "t": "Diagramas de esforços em vigas",
+     "d": [
+      "Diagramas de esforços em vigas"
+     ]
+    },
+    {
+     "t": "Relações carga–cortante–momento",
+     "d": [
+      "Relações entre carga, cortante e momento",
+      "Cabos e arcos (extensão)"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: reações e diagramas · E2: vigas com carregamentos variados",
+   "ed": [
+    [
+     "Esforço normal, cortante e momento fletor",
+     "Diagramas de esforços em vigas"
+    ],
+    [
+     "Relações entre carga, cortante e momento",
+     "Cabos e arcos (extensão)"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Tensão e deformação: normal e de cisalhamento",
+     "d": [
+      "Tensão normal e de cisalhamento",
+      "Deformação normal e de cisalhamento"
+     ]
+    },
+    {
+     "t": "Curva tensão–deformação",
+     "d": [
+      "Curva tensão–deformação: elasticidade, escoamento, ruptura",
+      "Lei de Hooke e módulos `E`, `G`, `ν`"
+     ]
+    },
+    {
+     "t": "Lei de Hooke, coeficiente de Poisson e módulos E, G",
+     "r": "1.13-T3",
+     "u": "4.15",
+     "d": [
+      "Mesmo vídeo de Física I 1.13 (Equilíbrio estático e elasticidade)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tensão normal e de cisalhamento",
+     "Deformação normal e de cisalhamento",
+     "Curva tensão–deformação: elasticidade, escoamento, ruptura",
+     "Lei de Hooke e módulos `E`, `G`, `ν`"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Carga axial: deformação e rigidez EA/L",
+     "d": [
+      "Deformação axial e rigidez `EA/L`"
+     ]
+    },
+    {
+     "t": "Indeterminados e tensões térmicas",
+     "d": [
+      "Estruturas estaticamente indeterminadas",
+      "Tensões térmicas"
+     ]
+    },
+    {
+     "t": "Concentração de tensões",
+     "d": [
+      "Concentração de tensões"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Deformação axial e rigidez `EA/L`",
+     "Estruturas estaticamente indeterminadas",
+     "Tensões térmicas",
+     "Concentração de tensões"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Energia de deformação e impacto",
+     "d": [
+      "Energia armazenada no material",
+      "Carga de impacto"
+     ]
+    },
+    {
+     "t": "Resiliência, tenacidade e Castigliano",
+     "d": [
+      "Resiliência e tenacidade",
+      "Teorema de Castigliano (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia armazenada no material",
+     "Carga de impacto",
+     "Resiliência e tenacidade",
+     "Teorema de Castigliano (extensão)"
+    ]
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Torção de eixos circulares: τ = Tρ/J",
+     "d": [
+      "Torção de eixos circulares",
+      "Tensão de cisalhamento `τ = Tρ/J`"
+     ]
+    },
+    {
+     "t": "Ângulo de torção e eixos de transmissão",
+     "d": [
+      "Ângulo de torção",
+      "Eixos de transmissão de potência"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Torção de eixos circulares",
+     "Tensão de cisalhamento `τ = Tρ/J`",
+     "Ângulo de torção",
+     "Eixos de transmissão de potência"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Fórmula da flexão: σ = My/I",
+     "d": [
+      "Flexão pura e tensão `σ = My/I`"
+     ]
+    },
+    {
+     "t": "Momento de inércia da seção e perfis",
+     "d": [
+      "Momento de inércia da seção (eixos paralelos)",
+      "Perfis e eficiência de seção"
+     ]
+    },
+    {
+     "t": "Vigas compostas",
+     "d": [
+      "Vigas de materiais compostos"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: flexão e seção · E2: perfis e vigas compostas",
+   "ed": [
+    [
+     "Flexão pura e tensão `σ = My/I`",
+     "Momento de inércia da seção (eixos paralelos)"
+    ],
+    [
+     "Perfis e eficiência de seção",
+     "Vigas de materiais compostos"
+    ]
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Cisalhamento transversal VQ/(It)",
+     "d": [
+      "Tensão de cisalhamento transversal `VQ/(It)`"
+     ]
+    },
+    {
+     "t": "Fluxo de cisalhamento e vigas montadas",
+     "d": [
+      "Fluxo de cisalhamento",
+      "Pregos, soldas e vigas compostas",
+      "Centro de cisalhamento (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tensão de cisalhamento transversal `VQ/(It)`",
+     "Fluxo de cisalhamento",
+     "Pregos, soldas e vigas compostas",
+     "Centro de cisalhamento (extensão)"
+    ]
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Transformação de tensões e tensões principais",
+     "d": [
+      "Transformação de tensões",
+      "Tensões principais e cisalhamento máximo"
+     ]
+    },
+    {
+     "t": "Círculo de Mohr",
+     "d": [
+      "Círculo de Mohr"
+     ]
+    },
+    {
+     "t": "Deformações principais e rosetas",
+     "d": [
+      "Deformações principais e roseta de extensômetros"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformação de tensões",
+     "Tensões principais e cisalhamento máximo",
+     "Círculo de Mohr",
+     "Deformações principais e roseta de extensômetros"
+    ]
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Linha elástica: EI y″ = M",
+     "d": [
+      "Equação da linha elástica `EI y″ = M`"
+     ]
+    },
+    {
+     "t": "Integração, singularidades e superposição",
+     "d": [
+      "Integração e funções de singularidade",
+      "Superposição"
+     ]
+    },
+    {
+     "t": "Vigas hiperestáticas",
+     "d": [
+      "Vigas hiperestáticas"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação da linha elástica `EI y″ = M`",
+     "Integração e funções de singularidade",
+     "Superposição",
+     "Vigas hiperestáticas"
+    ]
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Flambagem: carga crítica de Euler",
+     "d": [
+      "Estabilidade do equilíbrio",
+      "Carga crítica de Euler `π²EI/(KL)²`"
+     ]
+    },
+    {
+     "t": "Esbeltez, apoios e colunas reais",
+     "d": [
+      "Índice de esbeltez e condições de apoio",
+      "Colunas reais e excentricidade"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estabilidade do equilíbrio",
+     "Carga crítica de Euler `π²EI/(KL)²`",
+     "Índice de esbeltez e condições de apoio",
+     "Colunas reais e excentricidade"
+    ]
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Tresca e von Mises",
+     "d": [
+      "Escoamento: Tresca e von Mises"
+     ]
+    },
+    {
+     "t": "Mohr–Coulomb, segurança e fadiga",
+     "d": [
+      "Ruptura frágil: Mohr–Coulomb",
+      "Coeficiente de segurança",
+      "Fadiga e concentração de tensões (introdução)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Escoamento: Tresca e von Mises",
+     "Ruptura frágil: Mohr–Coulomb",
+     "Coeficiente de segurança",
+     "Fadiga e concentração de tensões (introdução)"
+    ]
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Vasos de pressão de parede fina",
+     "d": [
+      "Vasos de pressão de parede fina",
+      "Tensão circunferencial e longitudinal"
+     ]
+    },
+    {
+     "t": "Cargas combinadas e introdução aos elementos finitos",
+     "d": [
+      "Cargas combinadas",
+      "Introdução ao método dos elementos finitos (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vasos de pressão de parede fina",
+     "Tensão circunferencial e longitudinal",
+     "Cargas combinadas",
+     "Introdução ao método dos elementos finitos (extensão)"
+    ]
+   ]
+  }
+ }
+}

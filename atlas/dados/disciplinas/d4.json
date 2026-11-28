@@ -1,0 +1,1152 @@
+{
+ "disciplina": {
+  "key": "d4",
+  "num": 4,
+  "name": "Física I — Mecânica",
+  "intro": [],
+  "blocks": [
+   {
+    "area": "Mecânica",
+    "name": "Cinemática",
+    "ids": [
+     "4.1",
+     "4.2",
+     "4.3"
+    ]
+   },
+   {
+    "area": "Mecânica",
+    "name": "Dinâmica",
+    "ids": [
+     "4.4",
+     "4.5",
+     "4.6",
+     "4.14"
+    ]
+   },
+   {
+    "area": "Mecânica",
+    "name": "Energia",
+    "ids": [
+     "4.7",
+     "4.8"
+    ]
+   },
+   {
+    "area": "Mecânica",
+    "name": "Momento e colisões",
+    "ids": [
+     "4.9",
+     "4.10"
+    ]
+   },
+   {
+    "area": "Mecânica",
+    "name": "Rotação",
+    "ids": [
+     "4.11",
+     "4.15",
+     "4.12"
+    ]
+   },
+   {
+    "area": "Mecânica",
+    "name": "Gravitação",
+    "ids": [
+     "4.13"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "4.1",
+    "name": "Cinemática em uma dimensão",
+    "novo": false,
+    "topics": [
+     "posição, deslocamento e distância;",
+     "velocidade média e instantânea;",
+     "aceleração média e instantânea;",
+     "gráficos `x(t)`, `v(t)` e `a(t)`;",
+     "integração e diferenciação entre as grandezas;",
+     "movimento com aceleração constante;",
+     "queda livre;",
+     "área e inclinação em gráficos;",
+     "problemas por trechos;",
+     "aceleração que depende do tempo, da velocidade ou da posição (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "8.7 (pode andar junto).",
+     "Pontes": "8.7, 8.11, 14.5."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "4.2",
+    "name": "Vetores e movimento em duas dimensões",
+    "novo": false,
+    "topics": [
+     "vetores posição, velocidade e aceleração;",
+     "decomposição em componentes;",
+     "independência dos movimentos em eixos ortogonais;",
+     "trajetória paramétrica;",
+     "eliminação do tempo;",
+     "aceleração tangencial e normal;",
+     "movimento relativo;",
+     "referenciais em movimento simples;",
+     "transformação de Galileu;",
+     "componentes radial e transversal em coordenadas polares (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.1; vetores (9.6) ajudam; GA 1.1–GA 1.2 ajudam.",
+     "Âncora sugerida": "“Por que dá para tratar o movimento em x e em y separadamente?”",
+     "Pontes": "9.7 (curvas)."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "4.3",
+    "name": "Lançamentos",
+    "novo": false,
+    "topics": [
+     "lançamento horizontal;",
+     "lançamento oblíquo;",
+     "tempo de voo;",
+     "altura máxima;",
+     "alcance;",
+     "lançamento a partir de alturas diferentes;",
+     "otimização do alcance;",
+     "família de trajetórias para velocidade inicial fixa;",
+     "região alcançável;",
+     "envoltória / parábola de segurança;",
+     "limites e casos particulares;",
+     "lançamento com resistência do ar, qualitativo ou numérico (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.2; 8.9 para a otimização.",
+     "Âncora sugerida": "“Por que o lançamento ótimo de uma altura não é a 45°?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "4.4",
+    "name": "Leis de Newton e diagramas de corpo livre",
+    "novo": false,
+    "topics": [
+     "massa, força e aceleração;",
+     "primeira, segunda e terceira leis;",
+     "diagrama de corpo livre;",
+     "normal, tração e peso;",
+     "força elástica e lei de Hooke;",
+     "sistemas conectados;",
+     "polias ideais;",
+     "máquina de Atwood;",
+     "referenciais inerciais;",
+     "problemas com vínculos."
+    ],
+    "f": {
+     "Pré-requisitos": "4.2.",
+     "Âncora sugerida": "“Se ação e reação são iguais e opostas, por que alguma coisa se move?”"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "4.5",
+    "name": "Atrito e arrasto",
+    "novo": false,
+    "topics": [
+     "atrito estático;",
+     "atrito cinético;",
+     "limite de escorregamento;",
+     "plano inclinado;",
+     "curvas e contato;",
+     "dissipação;",
+     "diferença entre o regime estático real e usar automaticamente `f=μN`;",
+     "força aplicada em ângulo e o ângulo que minimiza o esforço (`tg θ = μ`);",
+     "arrasto linear e quadrático; velocidade terminal."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4.",
+     "Âncora sugerida": "“Por que a força de atrito estático quase nunca vale μN?”",
+     "Pontes": "14.5 (velocidade terminal como EDO de primeira ordem)."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "4.6",
+    "name": "Movimento circular",
+    "novo": false,
+    "topics": [
+     "velocidade angular;",
+     "aceleração centrípeta;",
+     "origem geométrica de `a_c=v²/R`;",
+     "dinâmica radial;",
+     "curvas horizontais e inclinadas;",
+     "loopings;",
+     "condições de contato;",
+     "movimento circular não uniforme;",
+     "componentes tangencial e centrípeta da aceleração."
+    ],
+    "f": {
+     "Pré-requisitos": "4.2, 4.4.",
+     "Âncora sugerida": "“Por que uma curva inclinada dispensa o atrito numa única velocidade?”"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "4.7",
+    "name": "Trabalho e teorema trabalho–energia",
+    "novo": false,
+    "topics": [
+     "trabalho de força constante;",
+     "trabalho como integral;",
+     "área no gráfico `F×x`;",
+     "trabalho do peso e da força elástica;",
+     "potência;",
+     "potência média e instantânea;",
+     "energia cinética;",
+     "teorema trabalho–energia;",
+     "forças variáveis."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4; 8.11.",
+     "Âncora sugerida": "“De onde vem o ½mv² da energia cinética?”"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "4.8",
+    "name": "Energia potencial e conservação de energia",
+    "novo": false,
+    "topics": [
+     "forças conservativas;",
+     "`F=-dU/dx`;",
+     "obtenção de `U(x)` a partir de `F(x)`;",
+     "escolha do zero de energia;",
+     "energia mecânica;",
+     "`K=E-U`;",
+     "regiões permitidas;",
+     "pontos de retorno;",
+     "equilíbrio;",
+     "estabilidade;",
+     "leitura qualitativa do movimento por `U(x)`;",
+     "barreiras de potencial;",
+     "poços simples e duplos;",
+     "forças não conservativas e energia dissipada.",
+     "ideias centrais: `F=-dU/dx`, `E=K+U`, `K=E-U≥0`, `U(x)≤E`;",
+     "construir visualmente: força e inclinação do potencial; mínimos, máximos e estabilidade; linha de energia; regiões permitidas e proibidas; pontos de retorno; previsão qualitativa do movimento sem resolver `x(t)`;",
+     "diferentes potenciais como exemplos, sem transformar o vídeo no `vid_0013` esticado."
+    ],
+    "f": {
+     "Pré-requisitos": "4.7; 8.7.",
+     "Pontes": "10.7, 5.1, 7.10."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "4.9",
+    "name": "Momento linear e impulso",
+    "novo": false,
+    "topics": [
+     "momento linear;",
+     "impulso;",
+     "força média;",
+     "impulso como integral;",
+     "conservação do momento;",
+     "sistemas isolados;",
+     "centro de massa;",
+     "movimento do centro de massa;",
+     "sistemas de massa variável: o foguete e a equação de Tsiolkovsky (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4; 8.11.",
+     "Âncora sugerida": "“Por que o centro de massa de uma granada que explode continua na mesma parábola?”",
+     "Pontes": "EM 1.5 (a força impulsiva idealizada como delta)."
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "4.10",
+    "name": "Colisões",
+    "novo": false,
+    "topics": [
+     "colisões elásticas e inelásticas;",
+     "coeficiente de restituição, quando útil;",
+     "colisões em uma dimensão;",
+     "colisões em duas dimensões;",
+     "explosões;",
+     "centro de massa;",
+     "energia cinética antes/depois;",
+     "referencial do centro de massa: numa colisão elástica, as velocidades só mudam de direção;",
+     "colisão elástica com alvo parado e massas iguais: fora o choque frontal, os corpos saem a 90°;",
+     "círculo de estados permitidos e ângulo máximo de deflexão, `sen θmax = m₂/m₁` para `m₁ > m₂` com alvo parado;",
+     "pêndulo balístico."
+    ],
+    "f": {
+     "Observação editorial": "colisões pertencem melhor a este módulo do que a “movimento em duas dimensões”. O fato de uma colisão ocorrer em 2D não define o conceito central do problema.",
+     "Pré-requisitos": "4.9, 4.8.",
+     "Âncora sugerida": "“Como saber o que acontece depois de uma colisão?” (a pergunta do `yt_0013`).",
+     "Pontes": "EM 12.2 (colisões relativísticas)."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "4.11",
+    "name": "Rotação de corpos rígidos",
+    "novo": false,
+    "topics": [
+     "cinemática angular;",
+     "torque;",
+     "torque como produto vetorial;",
+     "momento de inércia;",
+     "cálculo de momentos de inércia;",
+     "teorema dos eixos paralelos;",
+     "teorema dos eixos perpendiculares, para lâminas;",
+     "energia cinética de rotação;",
+     "dinâmica rotacional;",
+     "momento angular;",
+     "momento angular de uma partícula e de um corpo rígido;",
+     "conservação do momento angular;",
+     "precessão do giroscópio (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4, 4.7; 8.13 ou 10.3–10.5 para momentos de inércia por integral.",
+     "Âncora sugerida": "“Por que um giroscópio girando não cai?”",
+     "Pontes": "10.4, 13.8 (eixos principais)."
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "4.12",
+    "name": "Rolamento",
+    "novo": false,
+    "topics": [
+     "condição de rolamento sem deslizamento;",
+     "translação + rotação;",
+     "energia no rolamento;",
+     "esfera, cilindro e aro;",
+     "rampas;",
+     "loopings com rotação;",
+     "atrito estático no rolamento;",
+     "rolamento com deslizamento: a bola que derrapa até começar a rolar;",
+     "ioiô."
+    ],
+    "f": {
+     "Pré-requisitos": "4.11, 4.5.",
+     "Âncora sugerida": "“Uma bola de boliche sai derrapando: com que velocidade ela termina rolando?” (esfera maciça lançada sem girar: `v = 5v₀/7`)."
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "4.13",
+    "name": "Gravitação",
+    "novo": false,
+    "topics": [
+     "lei da gravitação;",
+     "campo gravitacional;",
+     "potencial gravitacional;",
+     "teorema das cascas;",
+     "gravidade dentro de uma esfera maciça;",
+     "energia orbital;",
+     "velocidade de escape;",
+     "órbitas circulares;",
+     "leis de Kepler;",
+     "satélites;",
+     "interpretação energética das órbitas;",
+     "problema de dois corpos e massa reduzida (extensão);",
+     "marés;",
+     "manobras orbitais, como a transferência de Hohmann (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.6, 4.8, 4.11.",
+     "Âncora sugerida": "“Por que ligar o motor para a frente deixa o satélite mais lento no fim?” (a órbita sobe e, na órbita mais alta, a velocidade é menor)."
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "4.14",
+    "name": "Referenciais não inerciais",
+    "novo": true,
+    "topics": [
+     "referencial acelerado em linha reta e a força fictícia `−m·a_ref`;",
+     "peso aparente no elevador e o pêndulo no carro que acelera;",
+     "referencial em rotação: forças centrífuga e de Coriolis;",
+     "superfície de um líquido em rotação;",
+     "`g` efetivo e a rotação da Terra;",
+     "pêndulo de Foucault e desvio para leste na queda (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4, 4.6.",
+     "Âncora sugerida": "“Quando uma força é só efeito de quem está olhando?”"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "4.15",
+    "name": "Equilíbrio estático e elasticidade",
+    "novo": true,
+    "topics": [
+     "condições de equilíbrio: força resultante e torque resultante nulos;",
+     "centro de gravidade;",
+     "estabilidade e tombamento;",
+     "estruturas estaticamente indeterminadas (menção);",
+     "tensão e deformação; módulo de Young;",
+     "cisalhamento e compressão volumétrica."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4, 4.11.",
+     "Âncora sugerida": "“Até onde dá para empilhar blocos para fora da mesa?” (o balanço máximo cresce como a série harmônica e não tem limite).",
+     "Pontes": "11.2."
+    },
+    "disp": "1.13"
+   }
+  ],
+  "ordem": "4.1 → 4.2 → 4.3 → 4.4 → 4.5 → 4.6 → 4.14 → 4.7 → 4.8 → 4.9 → 4.10 → 4.11 → 4.15 → 4.12 → 4.13."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Posição, deslocamento, distância e velocidade média",
+     "d": [
+      "Posição, deslocamento e distância",
+      "Velocidade média e instantânea"
+     ]
+    },
+    {
+     "t": "Velocidade e aceleração instantâneas: a derivada como taxa",
+     "d": [
+      "Aceleração média e instantânea"
+     ]
+    },
+    {
+     "t": "Gráficos x(t), v(t) e a(t): inclinação e área",
+     "d": [
+      "Gráficos `x(t)`, `v(t)` e `a(t)`",
+      "Integração e diferenciação entre as grandezas"
+     ]
+    },
+    {
+     "t": "Aceleração constante e queda livre",
+     "d": [
+      "Movimento com aceleração constante",
+      "Queda livre",
+      "Área e inclinação em gráficos",
+      "Problemas por trechos",
+      "Aceleração que depende do tempo, da velocidade ou da posição (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "problemas por trechos e aceleração que depende de t, v ou x",
+   "ed": [
+    [
+     "Posição, deslocamento e distância",
+     "Velocidade média e instantânea",
+     "Aceleração média e instantânea",
+     "Gráficos `x(t)`, `v(t)` e `a(t)`",
+     "Integração e diferenciação entre as grandezas",
+     "Movimento com aceleração constante",
+     "Queda livre",
+     "Área e inclinação em gráficos"
+    ]
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Vetores posição, velocidade e aceleração; componentes",
+     "d": [
+      "Vetores posição, velocidade e aceleração",
+      "Decomposição em componentes"
+     ]
+    },
+    {
+     "t": "Eixos independentes, trajetória paramétrica e eliminação do tempo",
+     "d": [
+      "Independência dos movimentos em eixos ortogonais",
+      "Trajetória paramétrica",
+      "Eliminação do tempo"
+     ]
+    },
+    {
+     "t": "Aceleração tangencial e normal",
+     "d": [
+      "Aceleração tangencial e normal"
+     ]
+    },
+    {
+     "t": "Movimento relativo e transformação de Galileu",
+     "d": [
+      "Movimento relativo",
+      "Referenciais em movimento simples",
+      "Transformação de Galileu",
+      "Componentes radial e transversal em coordenadas polares (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vetores posição, velocidade e aceleração",
+     "Decomposição em componentes",
+     "Independência dos movimentos em eixos ortogonais",
+     "Trajetória paramétrica",
+     "Eliminação do tempo",
+     "Aceleração tangencial e normal",
+     "Movimento relativo",
+     "Referenciais em movimento simples"
+    ]
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Lançamento horizontal e oblíquo: tempo, altura e alcance",
+     "d": [
+      "Lançamento horizontal",
+      "Lançamento oblíquo",
+      "Tempo de voo"
+     ]
+    },
+    {
+     "t": "Alcance máximo e lançamentos de alturas diferentes",
+     "d": [
+      "Altura máxima",
+      "Alcance",
+      "Lançamento a partir de alturas diferentes",
+      "Otimização do alcance"
+     ]
+    },
+    {
+     "t": "Família de trajetórias e parábola de segurança",
+     "d": [
+      "Família de trajetórias para velocidade inicial fixa",
+      "Região alcançável",
+      "Envoltória / parábola de segurança",
+      "Limites e casos particulares"
+     ]
+    },
+    {
+     "t": "Complemento: lançamento com resistência do ar (numérico)",
+     "d": [
+      "Lançamento com resistência do ar, qualitativo ou numérico (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Lançamento horizontal",
+     "Lançamento oblíquo",
+     "Tempo de voo",
+     "Altura máxima",
+     "Alcance",
+     "Lançamento a partir de alturas diferentes",
+     "Otimização do alcance",
+     "Família de trajetórias para velocidade inicial fixa"
+    ]
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Massa, força e as três leis de Newton",
+     "d": [
+      "Massa, força e aceleração",
+      "Primeira, segunda e terceira leis"
+     ]
+    },
+    {
+     "t": "Diagrama de corpo livre: normal, tração e peso",
+     "d": [
+      "Diagrama de corpo livre",
+      "Normal, tração e peso"
+     ]
+    },
+    {
+     "t": "Força elástica e lei de Hooke",
+     "d": [
+      "Força elástica e lei de Hooke",
+      "Sistemas conectados"
+     ]
+    },
+    {
+     "t": "Polias, máquina de Atwood e vínculos",
+     "d": [
+      "Polias ideais",
+      "Máquina de Atwood",
+      "Referenciais inerciais",
+      "Problemas com vínculos"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: DCL, planos e Hooke · E2: sistemas conectados, polias e vínculos",
+   "ed": [
+    [
+     "Massa, força e aceleração",
+     "Primeira, segunda e terceira leis",
+     "Diagrama de corpo livre",
+     "Normal, tração e peso",
+     "Força elástica e lei de Hooke"
+    ],
+    [
+     "Sistemas conectados",
+     "Polias ideais",
+     "Máquina de Atwood",
+     "Referenciais inerciais",
+     "Problemas com vínculos"
+    ]
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Atrito estático e cinético: o limite de escorregamento",
+     "d": [
+      "Atrito estático",
+      "Atrito cinético",
+      "Limite de escorregamento"
+     ]
+    },
+    {
+     "t": "Plano inclinado e força em ângulo (tg θ = μ)",
+     "d": [
+      "Plano inclinado",
+      "Curvas e contato",
+      "Dissipação",
+      "Diferença entre o regime estático real e usar automaticamente `f=μN`",
+      "Força aplicada em ângulo e o ângulo que minimiza o esforço (`tg θ = μ`)"
+     ]
+    },
+    {
+     "t": "Arrasto linear e quadrático; velocidade terminal",
+     "d": [
+      "Arrasto linear e quadrático; velocidade terminal"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Atrito estático",
+     "Atrito cinético",
+     "Limite de escorregamento",
+     "Plano inclinado",
+     "Curvas e contato",
+     "Dissipação",
+     "Diferença entre o regime estático real e usar automaticamente `f=μN`",
+     "Força aplicada em ângulo e o ângulo que minimiza o esforço (`tg θ = μ`)"
+    ]
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Velocidade angular e aceleração centrípeta",
+     "d": [
+      "Velocidade angular",
+      "Aceleração centrípeta",
+      "Origem geométrica de `a_c=v²/R`"
+     ]
+    },
+    {
+     "t": "Dinâmica radial: curvas planas e inclinadas",
+     "d": [
+      "Dinâmica radial",
+      "Curvas horizontais e inclinadas"
+     ]
+    },
+    {
+     "t": "Loopings e movimento circular não uniforme",
+     "d": [
+      "Loopings",
+      "Condições de contato",
+      "Movimento circular não uniforme",
+      "Componentes tangencial e centrípeta da aceleração"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Velocidade angular",
+     "Aceleração centrípeta",
+     "Origem geométrica de `a_c=v²/R`",
+     "Dinâmica radial",
+     "Curvas horizontais e inclinadas",
+     "Loopings",
+     "Condições de contato",
+     "Movimento circular não uniforme"
+    ]
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Força fictícia em referencial acelerado: elevador e carro",
+     "d": [
+      "Referencial acelerado em linha reta e a força fictícia `−m·a_ref`",
+      "Peso aparente no elevador e o pêndulo no carro que acelera"
+     ]
+    },
+    {
+     "t": "Referencial em rotação: centrífuga e Coriolis",
+     "d": [
+      "Referencial em rotação: forças centrífuga e de Coriolis",
+      "Superfície de um líquido em rotação"
+     ]
+    },
+    {
+     "t": "Rotação da Terra: g efetivo, Foucault e desvio na queda (extensão)",
+     "d": [
+      "`g` efetivo e a rotação da Terra",
+      "Pêndulo de Foucault e desvio para leste na queda (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Referencial acelerado em linha reta e a força fictícia `−m·a_ref`",
+     "Peso aparente no elevador e o pêndulo no carro que acelera",
+     "Referencial em rotação: forças centrífuga e de Coriolis",
+     "Superfície de um líquido em rotação",
+     "`g` efetivo e a rotação da Terra",
+     "Pêndulo de Foucault e desvio para leste na queda (extensão)"
+    ]
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Trabalho de força constante e produto escalar",
+     "d": [
+      "Trabalho de força constante"
+     ]
+    },
+    {
+     "t": "Trabalho como integral; área em F×x; peso e mola",
+     "d": [
+      "Trabalho como integral",
+      "Área no gráfico `F×x`",
+      "Trabalho do peso e da força elástica",
+      "Potência"
+     ]
+    },
+    {
+     "t": "Energia cinética e teorema trabalho–energia",
+     "d": [
+      "Energia cinética",
+      "Teorema trabalho–energia",
+      "Forças variáveis"
+     ]
+    },
+    {
+     "t": "Potência média e instantânea",
+     "d": [
+      "Potência média e instantânea"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Trabalho de força constante",
+     "Trabalho como integral",
+     "Área no gráfico `F×x`",
+     "Trabalho do peso e da força elástica",
+     "Potência",
+     "Potência média e instantânea",
+     "Energia cinética",
+     "Teorema trabalho–energia"
+    ]
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Forças conservativas e F = −dU/dx",
+     "d": [
+      "Forças conservativas",
+      "`F=-dU/dx`",
+      "Obtenção de `U(x)` a partir de `F(x)`"
+     ]
+    },
+    {
+     "t": "Energia mecânica e conservação",
+     "d": [
+      "Escolha do zero de energia",
+      "Energia mecânica",
+      "`K=E-U`"
+     ]
+    },
+    {
+     "t": "Ler U(x): regiões permitidas, retornos e equilíbrio — parte 1",
+     "d": [
+      "Regiões permitidas",
+      "Pontos de retorno",
+      "Equilíbrio",
+      "Estabilidade"
+     ]
+    },
+    {
+     "t": "Ler U(x): regiões permitidas, retornos e equilíbrio — parte 2",
+     "d": [
+      "Leitura qualitativa do movimento por `U(x)`",
+      "Barreiras de potencial",
+      "Poços simples e duplos"
+     ]
+    },
+    {
+     "t": "Forças dissipativas e energia perdida",
+     "d": [
+      "Forças não conservativas e energia dissipada",
+      "Ideias centrais: `F=-dU/dx`, `E=K+U`, `K=E-U≥0`, `U(x)≤E`",
+      "Construir visualmente: força e inclinação do potencial; mínimos, máximos e estabilidade; linha de energia; regiões permitidas e proibidas; pontos de retorno; previsão qualitativa do movimento sem resolver `x(t)`",
+      "Diferentes potenciais como exemplos, sem transformar o vídeo no `vid_0013` esticado"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Forças conservativas",
+     "`F=-dU/dx`",
+     "Obtenção de `U(x)` a partir de `F(x)`",
+     "Escolha do zero de energia",
+     "Energia mecânica",
+     "`K=E-U`",
+     "Regiões permitidas",
+     "Pontos de retorno"
+    ]
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Momento linear e impulso",
+     "ok": "yt_0015",
+     "d": [
+      "Momento linear",
+      "Impulso",
+      "Força média",
+      "Impulso como integral"
+     ]
+    },
+    {
+     "t": "Momento em sistemas: o que muda o momento de vários corpos",
+     "ok": "yt_0016",
+     "d": [
+      "Conservação do momento",
+      "Sistemas isolados"
+     ]
+    },
+    {
+     "t": "Centro de massa: o ponto que uma explosão não consegue desviar",
+     "ok": "yt_0017",
+     "d": [
+      "Centro de massa",
+      "Movimento do centro de massa"
+     ]
+    },
+    {
+     "t": "Foguete e massa variável (Tsiolkovsky)",
+     "ok": "yt_0019",
+     "d": [
+      "Sistemas de massa variável: o foguete e a equação de Tsiolkovsky (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "módulo já produzido em longos",
+   "x": [
+    {
+     "t": "Exercícios de centro de massa",
+     "ok": "yt_0018"
+    }
+   ],
+   "ed": [
+    [
+     "Momento linear",
+     "Impulso",
+     "Força média",
+     "Impulso como integral",
+     "Conservação do momento",
+     "Sistemas isolados",
+     "Centro de massa",
+     "Movimento do centro de massa"
+    ]
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Colisões em 1D",
+     "ok": "yt_0013",
+     "d": [
+      "Colisões elásticas e inelásticas",
+      "Colisões em uma dimensão",
+      "Energia cinética antes/depois",
+      "Pêndulo balístico"
+     ]
+    },
+    {
+     "t": "Colisões em 2D",
+     "ok": "yt_0014",
+     "d": [
+      "Colisões em duas dimensões",
+      "Referencial do centro de massa: numa colisão elástica, as velocidades só mudam de direção",
+      "Colisão elástica com alvo parado e massas iguais: fora o choque frontal, os corpos saem a 90°",
+      "Círculo de estados permitidos e ângulo máximo de deflexão, `sen θmax = m₂/m₁` para `m₁ > m₂` com alvo parado"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "módulo já produzido em longos; conferir se cobrem explosões, restituição e pêndulo balístico"
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Cinemática angular",
+     "ok": "yt_0020",
+     "d": [
+      "Cinemática angular"
+     ]
+    },
+    {
+     "t": "Momento de inércia: definição, cálculo e eixos paralelos/perpendiculares",
+     "ok": "yt_0021",
+     "d": [
+      "Momento de inércia",
+      "Cálculo de momentos de inércia",
+      "Teorema dos eixos paralelos",
+      "Teorema dos eixos perpendiculares, para lâminas",
+      "Energia cinética de rotação"
+     ]
+    },
+    {
+     "t": "Torque como produto vetorial",
+     "ok": "yt_0022",
+     "d": [
+      "Torque",
+      "Torque como produto vetorial",
+      "Dinâmica rotacional"
+     ]
+    },
+    {
+     "ok": "yt_0024",
+     "t": "Momento angular de uma partícula: L = r × p",
+     "d": [
+      "Definição L = r × p e leitura geométrica",
+      "Torque como taxa de variação de L (τ = dL/dt)",
+      "Movimento circular e força central"
+     ]
+    },
+    {
+     "ok": "yt_0025",
+     "t": "Momento angular do corpo rígido: L = Iω",
+     "d": [
+      "L = Iω para eixo fixo",
+      "Quando L não é paralelo a ω (eixos sem simetria)",
+      "Dinâmica rotacional escrita com L"
+     ]
+    },
+    {
+     "t": "Conservação do momento angular",
+     "d": [
+      "Quando τ externo é zero",
+      "Patinadora, mergulhador e banco giratório",
+      "Colisões com rotação e energia perdida"
+     ]
+    },
+    {
+     "t": "Precessão do giroscópio (extensão)",
+     "d": [
+      "Precessão Ω = τ/L",
+      "Por que o giroscópio girando não cai",
+      "Limites do modelo: nutação"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "",
+   "x": [
+    {
+     "t": "Exercícios de dinâmica de rotação",
+     "ok": "yt_0023"
+    },
+    "Exercícios de momento angular"
+   ],
+   "ed": [
+    [
+     "Cinemática angular",
+     "Torque",
+     "Torque como produto vetorial",
+     "Momento de inércia",
+     "Cálculo de momentos de inércia",
+     "Teorema dos eixos paralelos",
+     "Teorema dos eixos perpendiculares, para lâminas"
+    ],
+    [
+     "Energia cinética de rotação",
+     "Dinâmica rotacional",
+     "Momento angular",
+     "Momento angular de uma partícula e de um corpo rígido",
+     "Conservação do momento angular",
+     "Precessão do giroscópio (extensão)"
+    ]
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Condições de equilíbrio e centro de gravidade",
+     "d": [
+      "Condições de equilíbrio: força resultante e torque resultante nulos",
+      "Centro de gravidade"
+     ]
+    },
+    {
+     "t": "Estabilidade e tombamento",
+     "d": [
+      "Estabilidade e tombamento",
+      "Estruturas estaticamente indeterminadas (menção)"
+     ]
+    },
+    {
+     "t": "Tensão, deformação e módulos elásticos",
+     "d": [
+      "Tensão e deformação; módulo de Young",
+      "Cisalhamento e compressão volumétrica"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condições de equilíbrio: força resultante e torque resultante nulos",
+     "Centro de gravidade",
+     "Estabilidade e tombamento",
+     "Estruturas estaticamente indeterminadas (menção)",
+     "Tensão e deformação; módulo de Young",
+     "Cisalhamento e compressão volumétrica"
+    ]
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Rolar sem deslizar: translação + rotação",
+     "d": [
+      "Condição de rolamento sem deslizamento",
+      "Translação + rotação"
+     ]
+    },
+    {
+     "t": "Energia no rolamento: rampas e loopings (esfera, cilindro, aro)",
+     "d": [
+      "Energia no rolamento",
+      "Esfera, cilindro e aro",
+      "Rampas",
+      "Loopings com rotação"
+     ]
+    },
+    {
+     "t": "Atrito no rolamento e rolamento com deslizamento",
+     "d": [
+      "Atrito estático no rolamento",
+      "Rolamento com deslizamento: a bola que derrapa até começar a rolar"
+     ]
+    },
+    {
+     "t": "Ioiô",
+     "d": [
+      "Ioiô"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condição de rolamento sem deslizamento",
+     "Translação + rotação",
+     "Energia no rolamento",
+     "Esfera, cilindro e aro",
+     "Rampas",
+     "Loopings com rotação",
+     "Atrito estático no rolamento",
+     "Rolamento com deslizamento: a bola que derrapa até começar a rolar"
+    ]
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Lei da gravitação, campo e potencial gravitacional",
+     "d": [
+      "Lei da gravitação",
+      "Campo gravitacional",
+      "Potencial gravitacional"
+     ]
+    },
+    {
+     "t": "Teorema das cascas e gravidade dentro da esfera",
+     "d": [
+      "Teorema das cascas",
+      "Gravidade dentro de uma esfera maciça",
+      "Energia orbital",
+      "Velocidade de escape",
+      "Órbitas circulares"
+     ]
+    },
+    {
+     "t": "Energia orbital, velocidade de escape e órbitas circulares",
+     "ok": "yt_0007",
+     "d": [
+      "Longo já publicado"
+     ]
+    },
+    {
+     "t": "Leis de Kepler",
+     "d": [
+      "Leis de Kepler",
+      "Satélites",
+      "Interpretação energética das órbitas"
+     ]
+    },
+    {
+     "t": "Dois corpos, massa reduzida e transferência de Hohmann (extensão)",
+     "d": [
+      "Problema de dois corpos e massa reduzida (extensão)",
+      "Marés",
+      "Manobras orbitais, como a transferência de Hohmann (extensão)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Lei da gravitação",
+     "Campo gravitacional",
+     "Potencial gravitacional",
+     "Teorema das cascas",
+     "Gravidade dentro de uma esfera maciça",
+     "Energia orbital",
+     "Velocidade de escape",
+     "Órbitas circulares"
+    ]
+   ]
+  }
+ }
+}
