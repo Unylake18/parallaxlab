@@ -1,0 +1,563 @@
+
+const DATA = __DATA__;
+const PLANS = __PLANS__;
+const planOf = (k, disp) => (PLANS[k] || {})[disp] || null;
+const isRe = x => typeof x !== 'string' && x.r;
+const planCnt = p => { const nt = p.t.filter(x => !isRe(x)).length, rt = p.t.length - nt + (p.er || []).length; const okT = p.t.filter(x => x.ok).length, okX = (p.x || []).filter(x => x.ok).length; return {t: nt, e: p.e, r: rt, ok: okT + okX, min: (nt - okT)*18 + (p.e - okX)*30}; };
+const hrs = m => m >= 60 ? '≈ ' + Math.round(m/60) + ' h' : '≈ ' + m + ' min';
+const planSum = k => { const p = PLANS[k]; if (!p) return null; let t = 0, e = 0, r = 0; let ok = 0, min = 0; Object.values(p).forEach(x => { const c = planCnt(x); t += c.t; e += c.e; r += c.r; ok += c.ok; min += c.min; }); return {t, e, r, ok, min}; };
+const planAll = () => { let t = 0, e = 0, ok = 0, min = 0; Object.keys(PLANS).forEach(k => { const s = planSum(k); t += s.t; e += s.e; ok += s.ok; min += s.min; }); return {t, e, ok, min}; };
+const strip = pl => { const seg = c => `<i class="sg ${c}"></i>`; return `<span class="strip" aria-hidden="true">${pl.t.map(x => seg(isRe(x) ? 're' : x.ok ? (VID1(x.ok) && VID1(x.ok).s === 'producao' ? 'pd' : 'dn') : (typeof x === 'string' ? x : x.t).startsWith('Complemento') ? 'cp' : 'th')).join('')}${Array.from({length: pl.e}, (_, i) => seg((pl.x && pl.x[i] && pl.x[i].ok) ? (VID1(pl.x[i].ok) && VID1(pl.x[i].ok).s === 'producao' ? 'pd ex' : 'dn ex') : 'ex')).join('')}</span>`; };
+const VID1 = id => (DATA.vids || []).find(v => v.id === id);
+let OV = {};
+const SLAB = {sem:'Sem vídeo', producao:'Em produção', entregue:'Entregue'};
+const slotState = (slot, ok) => OV[slot] ? OV[slot].s : ok ? ((VID1(ok) || {}).s || 'entregue') : 'sem';
+const stb = (slot, ok) => { const st = slotState(slot, ok); return `<button type="button" class="stb s-${st}" data-slot="${esc(slot)}" aria-label="Situação: ${SLAB[st]}. Mudar">${SLAB[st]}</button>`; };
+const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace('_', ' ') : x; const pub = v && v.s === 'entregue' && v.pub;
+  const url = pub && /^https:\/\//.test(pub.url || '') ? pub.url : '';
+  const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
+  return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção'}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
+const TRILHAS = [
+  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','mq','fe']],
+  ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','pe','d14','d15','fm','fc']],
+  ['Engenharia', 'Aplicações que usam a base das duas trilhas.', ['ms']]];
+{ const seq = TRILHAS.flatMap(t => t[2]); DATA.discs.sort((a,b) => seq.indexOf(a.key) - seq.indexOf(b.key)); }
+const ST = {entregue:['ok','Entregue'], producao:['prod','Em produção']};
+const ORDER = ['entregue','producao'];
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cap = s => { s = String(s).trim().replace(/[;.\s]+$/,''); return s.charAt(0).toUpperCase() + s.slice(1); };
+const fmtT = s => fmt(cap(s));
+const fmt = s => esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*/g,'');
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const MODS = {}, VBY = {};
+DATA.discs.forEach(d => d.mods.forEach(m => { MODS[m.id] = {d, m}; }));
+DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
+const NMOD = Object.keys(MODS).length;
+const KINDS = [['tudo','Tudo'],['longo','Longos'],['curto','Curtos']];
+const FILTERS = [['todos','Todas'],['entregue','Entregue'],['producao','Em produção'],['sem','Sem vídeo']];
+const SHORT = {d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromag.',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP',ga:'Geom. Analítica',pe:'Prob. e Estat.'};
+const TAG = {
+  d4:'Movimento, forças, energia e colisões: a física que dá para ver acontecendo.',
+  d5:'Tudo que oscila, flui ou esquenta: ondas, som, fluidos e termodinâmica.',
+  d6:'Cargas, campos e circuitos: a primeira viagem pelo eletromagnetismo.',
+  d7:'Luz, relatividade e o salto para o mundo quântico.',
+  em:'O Griffiths seção por seção: campos, potenciais, Maxwell e radiação.',
+  d8:'Do número real à integral e ao Taylor: o curso inteiro do Guidorizzi, volume 1.',
+  d9:'Integral avançada, curvas e todas as ferramentas de várias variáveis (Guidorizzi, volume 2).',
+  d10:'Integrais duplas e triplas e o cálculo vetorial até Gauss e Stokes (Guidorizzi, volume 3).',
+  d11:'Sequências, séries, séries de potências, Fourier e uma introdução às EDO (Guidorizzi, volume 4).',
+  d13:'Vetores, matrizes e autovalores: a estrutura por trás do linear.',
+  d14:'Modelagem, Laplace completo e sistemas dinâmicos: o que vem depois do básico de EDO.',
+  d15:'Ondas, calor e potenciais: equações no espaço e no tempo, com Fourier.'
+};
+const NFAM_ = {ma:'Mecânica Analítica',mq:'Mecânica Quântica',fe:'Física Estatística',fm:'Física Matemática',fc:'Física Experimental e Computacional',ms:'Mecânica dos Sólidos',ga:'Geometria Analítica',pe:'Probabilidade e Estatística'};
+const FAM = {...NFAM_, d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromagnetismo',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álgebra Linear',d14:'EDO',d15:'EDP'};
+const SH0 = {d4:'Fís. I',d5:'Fís. II',d6:'Fís. III',d7:'Fís. IV',em:'Eletromag.',d8:'Cálc. I',d9:'Cálc. II',d10:'Cálc. III',d11:'Cálc. IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP'};
+const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.'});
+const dsp = id => MODS[id].m.disp;
+const lbl = (id, from) => MODS[id].d.key === from ? dsp(id) : SH[MODS[id].d.key] + ' ' + dsp(id);
+const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
+const ADV = [
+  ['Física do Estado Sólido','Redes cristalinas, bandas, semicondutores e supercondutividade. Ref.: Kittel, Ashcroft & Mermin.'],
+  ['Física Nuclear e de Partículas','Núcleo, decaimentos, modelo padrão. Ref.: Krane, Griffiths (Particles).'],
+  ['Relatividade Geral e Cosmologia','Geometria do espaço-tempo, buracos negros, universo em expansão. Ref.: Schutz, Carroll.'],
+  ['Relatividade em maior profundidade','Além do módulo de Física IV e do capítulo 12 do Eletromagnetismo.'],
+  ['Óptica avançada e Laser','Óptica de Fourier, coerência, lasers. Ref.: Hecht, Saleh & Teich.'],
+  ['Astrofísica','Estrelas, galáxias e radiação. Ref.: Carroll & Ostlie.']
+];
+
+let state = {tab:'geral', q:'', f:'todos', k:'tudo'};
+try { const k = localStorage.getItem('pl-kind'); if (KINDS.some(x => x[0] === k)) state.k = k; } catch(e){}
+try { const t = location.hash.slice(1); if (TABS.some(x => x.k === t)) state.tab = t; else { const s = localStorage.getItem('pl-tab'); if (TABS.some(x => x.k === s)) state.tab = s; } } catch(e){}
+
+const inK = v => state.k === 'tudo' || v.k === state.k;
+const VS = id => (VBY[id] || []).filter(inK);
+const best = id => { const v = VS(id); return ORDER.find(s => v.some(x => x.s === s)) || null; };
+const passF = id => { const v = VS(id), f = state.f;
+  return f === 'todos' ? true : f === 'sem' ? !v.length : v.some(x => x.s === f); };
+const cover = mods => { const c = {entregue:0,producao:0}; mods.forEach(m => { const b = best(m.id); if (b) c[b]++; }); return c; };
+
+function ring(c, n, label){
+  const r = 44, C = 2*Math.PI*r; let off = 0, segs = '';
+  ORDER.forEach((k, i) => { const len = C*c[k]/n; if (!len) return;
+    segs += `<circle cx="50" cy="50" r="${r}" fill="none" stroke="var(--${ST[k][0]})" stroke-width="8" stroke-linecap="butt" stroke-dasharray="${len} ${C}" stroke-dashoffset="${-off}" style="filter:drop-shadow(0 0 4px var(--${ST[k][0]}))"/>`; off += len; });
+  const pct = Math.round(100*(c.entregue)/n);
+  return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(140,160,255,.12)" stroke-width="8"/>${segs}</svg><div class="v"><b data-count="${pct}">${pct}%</b><small>${label}</small></div>`;
+}
+function linkify(t, from){
+  return esc(t).replace(/((?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|EM [A-C]\b|EM \d+\.\d+|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `<a href="#" data-go="${x}">${lbl(x, from)}</a>` : x)
+    .replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*/g,'');
+}
+function vcard(v, withMod){
+  const [cls, lab] = ST[v.s];
+  const extra = [v.serie, v.n].filter(Boolean).map(esc).join(' · ');
+  const mod = withMod ? `<a href="#" class="go" data-go="${v.m}">${lbl(v.m, '')}</a>` : '';
+  return `<div class="vc"><span class="kind ${v.k}">${v.k === 'longo' ? 'LONGO' : 'CURTO'}<em>${v.id.split('_')[1]}</em></span><span class="vt">${esc(v.t)}<small><span class="st ${cls}"><span class="lamp ${cls}"></span>${lab}</span>${extra ? `<span>${extra}</span>` : ''}${mod}</small></span></div>`;
+}
+const CHECK = '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>';
+const CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>';
+function dots(id){
+  const v = VS(id); if (!v.length) return '';
+  return ORDER.map(k => { const n = v.filter(x => x.s === k).length; return n ? `<span class="dot"><span class="lamp ${ST[k][0]}"></span>${n}</span>` : ''; }).join('');
+}
+function modHtml(m){
+  const f = m.f, v = VS(m.id), DK = MODS[m.id].d.key, pl = planOf(DK, m.disp);
+  let b = '';
+  if (f['Âncora sugerida']) b += `<div class="anchor"><b>Pergunta-âncora</b>${fmt(f['Âncora sugerida'])}</div>`;
+  if (m.topics.length) {
+    const tv = VS(m.id).filter(x => x.c && x.k === 'longo');
+    if (tv.length) {
+      const rows = m.topics.map((t, i) => { const code = (t.match(/\((\d+\.\d+\.\d+)\)/) || [])[1];
+        const hit = tv.filter(x => x.c.includes('all') || x.c.includes('#' + i) || (code && x.c.includes(code)));
+        const st = hit.some(x => x.s === 'entregue') ? 'ok' : hit.length ? 'prod' : '';
+        return {t, hit, st}; });
+      const done = rows.filter(r => r.st === 'ok').length;
+      b += `<p class="tcount">${done} de ${rows.length} tópicos cobertos por longo entregue</p><ul class="tp2">` + rows.map(r =>
+        `<li><span class="ck ${r.st}">${r.st ? CHECK : ''}</span><span>${fmtT(r.t)}${r.hit.length ? `<span class="tv">${r.hit.map(x => x.id).join(' · ')}${r.st === 'prod' ? ' · em produção' : ''}</span>` : ''}</span></li>`).join('') + '</ul>';
+    } else b += '<ul class="tp">' + m.topics.map(t => `<li>${fmtT(t)}</li>`).join('') + '</ul>';
+  }
+  if (f['Observação editorial']) b += `<p class="f"><b>Observação</b>${fmt(f['Observação editorial'])}</p>`;
+  if (f['Pré-requisitos']) b += `<p class="f"><b>Pré-requisitos</b>${linkify(f['Pré-requisitos'], DK)}</p>`;
+  if (f['Pontes']) b += `<p class="f"><b>Pontes</b>${linkify(f['Pontes'], DK)}</p>`;
+  if (pl) { const c = planCnt(pl); let nT = 0;
+    const det = (arr, head) => arr && arr.length ? `<div class="det"><b>${head}</b><ul>${arr.map(z => `<li>${fmt(cap(z))}</li>`).join('')}</ul></div>` : '';
+    const src = u => MODS[u] ? SH[MODS[u].d.key] : '';
+    const li = t => { nT++; const SL = `${DK}|${m.disp}|T${nT}`; if (isRe(t)) return `<li class="re${(t.d || []).length ? ' hd' : ''}" ${(t.d || []).length ? 'tabindex="0" data-det' : ''}><i>↺</i><div><small>${m.disp}-T${nT} · reaproveita ${esc(src(t.u))} ${esc(t.r)}</small><a href="#" data-go="${t.u}">${esc(t.t)}</a>${det(t.d, 'Vídeo de outra disciplina, entra na playlist desta')}</div></li>`; const o = typeof t !== 'string' ? t : {t}; const ok = o.ok, cp = o.t.startsWith('Complemento'), dd = o.d || [];
+      return `<li class="${cp ? 'cp ' : ''}${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'pd ' : 'dn ') : ''}${dd.length ? 'hd' : ''}" ${dd.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? '●' : '✓') : nT}</i><div><small>${m.disp}-T${nT} · ${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'em produção' : 'longo entregue') : cp ? 'complemento · 15–20 min' : 'teoria · 15–20 min'}</small>${esc(o.t)}${ok ? okTag(ok) : ''}${dd.length ? `<span class="nd">${dd.length} ${dd.length > 1 ? 'pontos' : 'ponto'} · toque ou passe o mouse</span>` : ''}${det(dd, ok ? 'Já coberto neste vídeo' : 'O que será tratado')}</div>${stb(SL, ok)}</li>`; };
+    const exs = (pl.er || []).map(x => `<li class="re ex"><i>↺</i><div><small>reaproveita ${esc(src(x.u))} ${esc(x.r)} · exercícios</small><a href="#" data-go="${x.u}">Integrador de ${esc(src(x.u))} ${esc(MODS[x.u] ? MODS[x.u].m.disp : '')}</a></div></li>`).join('');
+    b += `<div class="plan"><div class="planh"><b>Plano de vídeos</b><span>proposta · ${c.t} teoria${c.e ? ' + ' + c.e + ' exercício' + (c.e > 1 ? 's' : '') : ''}${c.r ? ' · ' + c.r + ' reaproveitado' + (c.r > 1 ? 's' : '') : ''}</span></div><ol class="pv">` + pl.t.map(li).join('') + (pl.x ? pl.x.map((q, i) => { const ok = typeof q !== 'string' ? q.ok : null, tt = ok ? q.t : q, ed = (pl.ed || [])[i] || []; const pd = ok && VID1(ok) && VID1(ok).s === 'producao'; return `<li class="ex ${ok ? (pd ? 'pd ' : 'dn ') : ''}${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (pd ? '●' : '✓') : '★'}</i><div><small>${m.disp}-E${i + 1} · exercícios${ok ? (pd ? ' · em produção' : ' · longo entregue') : ' · ≈ 30 min'}</small>${esc(tt)}${ok ? okTag(ok) : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, ok)}</li>`; }).join('') : pl.e ? Array.from({length: pl.e}, (_, i) => { const ed = (pl.ed || [])[i] || []; return `<li class="ex ${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>★</i><div><small>${m.disp}-E${i + 1} · exercícios · ≈ 30 min</small>Integrador do módulo${pl.e == 1 && pl.n ? ` · ${esc(pl.n)}` : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, null)}</li>`; }).join('') : '') + exs + (!pl.e && !exs ? `<li class="ex off"><i>★</i><div><small>exercícios</small>${esc(pl.n)}</div></li>` : '') + `</ol></div>`; }
+  const kl = state.k === 'longo' ? 'longo' : state.k === 'curto' ? 'curto' : 'vídeo';
+  b += `<p class="f"><b>Vídeos</b></p>` + (v.length ? `<div class="vl">${v.map(x => vcard(x, false)).join('')}</div>` : `<p class="none">Nenhum ${kl} ainda.</p>`);
+  const key = m.id.replace(/\W/g,'_');
+  return `<div class="m" id="m-${key}" data-uid="${m.id}"><button class="mh" aria-expanded="false" aria-controls="b-${key}" data-toggle><span class="id">${m.disp}</span><span class="nm">${esc(m.name)}${m.novo ? '<small>novo</small>' : ''}</span><span class="dots">${dots(m.id)}</span>${pl ? (() => { const c = planCnt(pl); return `<span class="plb" title="Plano: ${c.t} de teoria + ${c.e} de exercícios${c.r ? ' + ' + c.r + ' reaproveitados' : ''}">${strip(pl)}<em>${c.t}T${c.e ? '·' + c.e + 'E' : ''}</em></span>`; })() : ''}${CHEV}</button><div class="bodyw" id="b-${key}"><div><div class="body">${b}</div></div></div></div>`;
+}
+function matches(m, q){
+  if (!q) return true;
+  const hay = norm([m.id, m.disp, FAM[MODS[m.id].d.key], m.name, m.topics.join(' '), Object.values(m.f).join(' '), VS(m.id).map(v => v.t + ' ' + v.id + ' ' + v.serie).join(' ')].join(' '));
+  return q.split(/\s+/).every(w => hay.includes(w));
+}
+function blocksHtml(d, q){
+  let out = '', n = 0;
+  d.blocks.forEach(b => {
+    const ms = b.ids.map(id => MODS[id] && MODS[id].m).filter(m => m && matches(m, q) && passF(m.id));
+    if (!ms.length) return; n += ms.length;
+    out += `<div class="blk" id="blk-${d.key}-${d.blocks.indexOf(b)}">${esc(b.name)}<span>${ms.length}</span></div>` + ms.map(modHtml).join('');
+  });
+  return [out, n];
+}
+function discView(d){
+  const c = cover(d.mods);
+  const ord = d.ordem.includes('→') ? d.ordem.replace(/\.$/,'').split('→').map(s => s.trim()) : null;
+  const path = ord ? `<div class="plab">Ordem de estudo</div><div class="path">${ord.map(id => `<button data-go="${id}" class="${best(id) ? ST[best(id)][0] : ''}">${dsp(id)}</button>`).join('<span>→</span>')}</div>`
+    : (d.ordem ? `<p class="ref" style="grid-column:1/-1;margin:0"><b>Ordem de estudo:</b> ${esc(d.ordem.replace(/^a /,'A '))}</p>` : '');
+  const [blocks, n] = blocksHtml(d, '');
+  const chips = `<div class="bchips" role="navigation" aria-label="Blocos"><button class="bx" data-expand="1">Expandir tudo</button><button class="bx" data-expand="0">Recolher</button>${d.blocks.map((b, i) => `<button data-blk="blk-${d.key}-${i}">${esc(b.name.replace(/^Cap\. (\d+) · /, '$1 · '))}</button>`).join('')}</div>`;
+  const kl = {tudo:'com vídeo', longo:'com longo', curto:'com curto'}[state.k];
+  const di = DATA.discs.findIndex(x => x.key === d.key), pv = DATA.discs[di-1], nx = DATA.discs[di+1];
+  const crumb = `<nav class="crumb"><button data-tab="geral">← Todas as disciplinas</button></nav>`;
+  const pn = `<nav class="pn">${pv ? `<button data-tab="${pv.key}"><small>← Anterior</small>${esc(FAM[pv.key])}</button>` : '<span></span>'}${nx ? `<button data-tab="${nx.key}"><small>Próxima →</small>${esc(FAM[nx.key])}</button>` : '<span></span>'}</nav>`;
+  return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
+}
+function overview(){
+  const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
+  const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
+  const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}</small></button>`).join('')}</div>` : '';
+  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}${legend}` + DATA.discs.map(d => {
+    const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
+    const tile = m => { const b = best(m.id), n = VS(m.id).length;
+      const off = !passF(m.id) ? ' off' : '';
+      const lab = m.disp;
+      return `<button class="tile ${b ? ST[b][0] : ''}${off}" data-go="${m.id}" title="${esc(m.disp + ' ' + m.name)}" aria-label="${esc(m.disp + ' ' + m.name + (b ? ', ' + ST[b][1] : ', sem vídeo'))}">${lab}${n > 1 ? `<sup>${n}</sup>` : ''}</button>`; };
+    const tiles = d.blocks.map(b => `<div class="chap">${esc(b.name)}</div><div class="tiles">${b.ids.map(id => tile(MODS[id].m)).join('')}</div>`).join('');
+    return `<div class="ov"><div class="ovh"><button data-tab="${d.key}"><h3>${esc(d.name.split(' — ')[0])}</h3><p>${esc(d.name.split(' — ')[1] || '')}</p></button><span class="pct">${pct}%</span></div>${tiles}</div>`;
+  }).join('') + '</section>';
+}
+function videosList(q){
+  const f = state.f;
+  const list = DATA.vids.filter(v => inK(v) && f !== 'sem' && (f === 'todos' || v.s === f) &&
+    (!q || norm([v.t, v.id, v.m, v.serie, v.n, MODS[v.m].m.name].join(' ')).includes(q)));
+  return ['producao','entregue'].map(k => { const g = list.filter(v => v.s === k); if (!g.length) return '';
+    return `<div class="blk">${ST[k][1]}<span>${g.length}</span></div><div class="vl">${g.map(v => vcard(v, true)).join('')}</div>`; }).join('');
+}
+function pbtn(k, name, sub, d){
+  const cur = !state.q.trim() && state.tab === k;
+  let bar = '';
+  if (d) { const c = cover(d.mods); bar = `<i><s style="width:${100*c.entregue/d.mods.length}%"></s></i>`; }
+  return `<button class="pb" data-tab="${k}" aria-current="${cur}">${esc(name)}${sub ? `<small>${esc(sub)}</small>` : ''}${bar}</button>`;
+}
+const IC = {
+  home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>',
+  grid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>',
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'};
+function discCards(){
+  const D = k => DATA.discs.find(x => x.key === k);
+  const G = TRILHAS;
+  let num = 0; const card = k => { const d = D(k); num++; if (!d) return ''; const c = cover(d.mods), n = d.mods.length, pct = Math.round(100*c.entregue/n);
+    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dt">${esc(TAG[k] || d.tag || '')}</span><span class="dm">${planSum(k) ? `<span class="dpl">${planSum(k).t + planSum(k).e} vídeos no plano · ${hrs(planSum(k).min)}${planSum(k).r ? ' · ' + planSum(k).r + ' reaproveitados' : ''}</span>` : ''}<b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
+  return `<section class="dcs"><h2 class="sech">Disciplinas</h2>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
+}
+function renderNav(searching){
+  const D = k => DATA.discs.find(x => x.key === k);
+  const g = (title, keys, w) => `<div class="pg"><b>${title}</b><div class="pgrid w${w}">${keys.map(k => pbtn(k, FAM[k].replace(/^(Física|Cálculo) /, '$1 '), `${D(k).mods.length} módulos`, D(k))).join('')}</div></div>`;
+  const cur = state.tab === 'geral' ? 'Visão geral' : state.tab === 'videos' ? 'Todos os vídeos' : state.tab === 'avancadas' ? 'Outras possíveis' : FAM[state.tab];
+  $('#pick').innerHTML = `<span><small>Disciplina</small>${searching ? 'Resultados da busca' : esc(cur)}</span>${CHEV}`;
+  const _p = `<div class="pgrid w2">${pbtn('geral','Visão geral','mosaico dos módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
+    TRILHAS.map(([t,sub,ks]) => g(t, ks, ks.length === 1 ? 1 : 2)).join('') + `<div class="pgrid w1">${pbtn('avancadas','Outras possíveis','ainda sem módulos')}</div>`;
+  $('#panel').innerHTML = _p; $('#sheetBody').innerHTML = _p;
+  const t = state.tab, on = k => t === k ? ' aria-current="page"' : '';
+  $('#bnav').innerHTML = `<button data-tab="geral"${on('geral')}>${IC.home}<span>Início</span></button><button id="bdisc" aria-expanded="false">${IC.grid}<span>Disciplinas</span></button><button data-tab="videos"${on('videos')}>${IC.play}<span>Vídeos</span></button><button id="bsearch">${IC.search}<span>Buscar</span></button>`;
+}
+function render(){
+  const q = norm(state.q.trim());
+  const cnt = k => DATA.vids.filter(v => k === 'tudo' || v.k === k).length;
+  const ki = KINDS.findIndex(x => x[0] === state.k);
+  $('#kinds').innerHTML = `<span class="pill" style="transform:translateX(${ki*100}%)"></span>` + KINDS.map(([k,l]) => `<button data-k="${k}" aria-pressed="${state.k===k}">${l}<small>${cnt(k)}</small></button>`).join('');
+  const semLab = {tudo:'Sem vídeo', longo:'Sem longo', curto:'Sem curto'}[state.k];
+  $('#filters').innerHTML = FILTERS.map(([k,l]) => `<button class="chip" data-f="${k}" aria-pressed="${state.f===k}">${k in ST ? `<span class="lamp ${ST[k][0]}"></span>` : ''}${k === 'sem' ? semLab : l}</button>`).join('');
+  renderNav(!!q);
+  hero();
+  let html;
+  if (q) {
+    html = DATA.discs.map(d => { const [b, n] = blocksHtml(d, q); return n ? `<h2 class="dhs">${esc(d.name.split(' — ')[0])}</h2>${b}` : ''; }).join('');
+    const vl = videosList(q); if (vl) html += `<h2 class="dhs">Vídeos</h2>${vl}`;
+    html = html ? `<section class="view">${html}</section>` : '';
+  } else if (state.tab === 'avancadas') html = `<section class="view"><div class="dh"><div><div><h2>Outras disciplinas possíveis</h2><p class="ref">Sem compromisso de produção e ainda sem módulos.</p></div></div></div><div class="adv">${ADV.map(a => `<div class="advc"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('')}</div></section>`;
+  else if (state.tab === 'geral') html = overview();
+  else if (state.tab === 'videos') { const vl = videosList(''); html = vl ? `<section class="view">${vl}</section>` : ''; }
+  else html = discView(DATA.discs.find(x => x.key === state.tab));
+  $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
+
+}
+let heroKey = '';
+function hero(){
+  if (heroKey === state.k) return; heroKey = state.k;
+  const c = {entregue:0,producao:0}; DATA.vids.forEach(v => { if (inK(v)) c[v.s]++; });
+  const all = []; DATA.discs.forEach(d => all.push(...d.mods));
+  const cv = cover(all);
+  $('#heroRing').innerHTML = ring(cv, NMOD, `${cv.entregue}/${NMOD} módulos`);
+  $('#stats').innerHTML = ORDER.map(k => `<div class="stat ${ST[k][0]}"><b data-count="${c[k]}">${c[k]}</b><small><span class="lamp"></span>${ST[k][1]}</small></div>`).join('')
+    + `<div class="stat"><b data-count="${NMOD - cv.entregue - cv.producao}">${NMOD - cv.entregue - cv.producao}</b><small><span class="lamp" style="border:1px solid var(--dim)"></span>Módulos ${{tudo:'sem vídeo', longo:'sem longo', curto:'sem curto'}[state.k]}</small></div>`;
+  { const A = planAll(); $('#planbn').innerHTML = `<span class="pbk">Plano de produção</span><span class="pbv"><b data-count="${A.t + A.e}">${A.t + A.e}</b> vídeos</span><span class="pbv"><b data-count="${A.t}">${A.t}</b> de teoria</span><span class="pbv"><b data-count="${A.e}">${A.e}</b> de exercícios</span><span class="pbv"><b data-count="${A.ok}">${A.ok}</b> já existem</span><span class="pbv hot"><b>${hrs(A.min)}</b> a produzir</span>`; }
+  { const e = cv.entregue/NMOD*100, p = cv.producao/NMOD*100;
+    $('#seq').innerHTML = `<i style="width:${e}%;background:var(--ok)"></i><i style="width:${p}%;background:var(--prod)"></i>`; }
+  if (!RM && !hero.done) document.querySelectorAll('header [data-count]').forEach(el => {
+    const end = +el.dataset.count, pct = el.textContent.endsWith('%'), t0 = performance.now();
+    const step = t => { const p = Math.min(1, (t - t0)/700), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(end*e) + (pct ? '%' : ''); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+function setTab(t){
+  state.tab = t; state.q = ''; $('#q').value = '';
+  try { history.replaceState(null, '', '#' + t); localStorage.setItem('pl-tab', t); } catch(e){}
+}
+const slug = id => 'mod-' + id.replace(/[^A-Za-z0-9]+/g, '-');
+const SLUGS = {}; Object.keys(MODS).forEach(id => { SLUGS[slug(id)] = id; });
+function toggle(m, open){
+  m.classList.toggle('open', open);
+  if (open) { try { history.replaceState(null, '', '#' + slug(m.dataset.uid)); } catch(e){} }
+  m.querySelector('.mh').setAttribute('aria-expanded', open);
+}
+function go(id){
+  const {d} = MODS[id];
+  state.f = 'todos'; setTab(d.key); render();
+  const el = document.getElementById('m-' + id.replace(/\W/g,'_'));
+  if (!el) return;
+  toggle(el, true);
+  const y = el.getBoundingClientRect().top + scrollY - $('.bar').offsetHeight - 16;
+  scrollTo({top: y, behavior: RM ? 'auto' : 'smooth'});
+  el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+}
+function sheet(open){ $('#sheet').hidden = !open; $('#scrim').hidden = !open; const b = $('#bdisc'); if (b) b.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; }
+function closeNav(){ sheet(false); $('#panel').hidden = true; $('#pick').setAttribute('aria-expanded', 'false'); }
+$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:999px)').matches) { sheet($('#sheet').hidden); return; } const open = $('#panel').hidden; $('#panel').hidden = !open; $('#pick').setAttribute('aria-expanded', open); });
+$('#scrim').addEventListener('click', () => sheet(false));
+addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
+document.addEventListener('click', e => {
+  const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
+  const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
+  if (e.target.closest('#cmdk')) { pal(true); return; }
+  const bd = e.target.closest('#bdisc'); if (bd) { sheet($('#sheet').hidden); return; }
+  if (e.target.closest('#bsearch')) { scrollTo({top:0,behavior:RM?'auto':'smooth'}); setTimeout(() => $('#q').focus(), 250); return; }
+  const t = e.target.closest('[data-tab],[data-f],[data-go],[data-k],[data-toggle]'); if (!t) return;
+  if (t.dataset.go) { e.preventDefault(); go(t.dataset.go); return; }
+  if ('toggle' in t.dataset) { const m = t.closest('.m'); toggle(m, !m.classList.contains('open')); return; }
+  if (t.dataset.k) { state.k = t.dataset.k; try { localStorage.setItem('pl-kind', state.k); } catch(e){} render(); return; }
+  if (t.dataset.f) { state.f = t.dataset.f; render(); return; }
+  if (t.dataset.tab) { setTab(t.dataset.tab); closeNav(); render(); scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); }
+});
+$('#q').addEventListener('input', e => { state.q = e.target.value; render(); });
+addEventListener('hashchange', () => { const t = location.hash.slice(1); if (SLUGS[t]) { go(SLUGS[t]); return; } if (t !== state.tab && TABS.some(x => x.k === t)) { setTab(t); render(); } });
+render();
+{ const h = location.hash.slice(1); if (SLUGS[h]) go(SLUGS[h]); }
+// barra some ao rolar para baixo e volta ao subir
+(() => { let last = scrollY; const bar = $('.bar');
+  addEventListener('scroll', () => { const y = scrollY, dy = y - last; last = y;
+    const busy = !$('#panel').hidden || document.activeElement === $('#q');
+    if (y < 160 || busy || dy < -6) bar.classList.remove('hide'); else if (dy > 8) bar.classList.add('hide'); }, {passive: true});
+})();
+addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); $('#q').focus(); } });
+
+/* Paleta "Ir para" */
+const PIDX = []; const nrm = x => norm(String(x || ''));
+DATA.discs.forEach(d => { PIDX.push({k:'d', id:d.key, t:FAM[d.key] || d.name, s:TAG[d.key] || d.tag || '', h:nrm((FAM[d.key]||'') + ' ' + d.name)});
+  d.mods.forEach(m => PIDX.push({k:'m', id:m.id, t:m.name, s:(SH[d.key] || d.name) + ' ' + m.disp, h:nrm(m.name + ' ' + m.disp + ' ' + (SH[d.key]||'') + ' ' + (FAM[d.key]||'') + ' ' + m.topics.join(' '))})); });
+DATA.vids.forEach(v => MODS[v.m] && PIDX.push({k:'v', id:v.m, t:v.t, s:v.id.replace('_',' ') + ' · ' + lbl(v.m, ''), h:nrm(v.t + ' ' + v.id + ' ' + v.id.replace('_',' '))}));
+let palSel = 0, palRes = [];
+function palFind(q){ const w = nrm(q).split(/\s+/).filter(Boolean); if (!w.length) return PIDX.filter(x => x.k === 'd');
+  const r = PIDX.filter(x => w.every(z => x.h.includes(z))); const ph = w.join(' '), sc = x => { const t = nrm(x.t); return (t === ph ? 0 : t.startsWith(ph) ? 1 : t.includes(ph) ? 2 : t.includes(w[0]) ? 3 : 5) + (x.k === 'd' ? 0 : x.k === 'm' ? .1 : .2); };
+  return r.sort((a,b) => sc(a) - sc(b)).slice(0, 40); }
+const PK = {d:['Disciplina','◆'], m:['Módulo','▸'], v:['Vídeo','▶']};
+function palDraw(){ const r = $('#palr'); r.innerHTML = palRes.length ? palRes.map((x,i) => `<button role="option" class="po${i === palSel ? ' on' : ''}" data-pi="${i}"><i class="pk ${x.k}">${PK[x.k][1]}</i><span><b>${esc(x.t)}</b><small>${PK[x.k][0]} · ${esc(x.s)}</small></span></button>`).join('') : '<p class="pe0">Nada encontrado.</p>';
+  const on = r.querySelector('.on'); if (on) on.scrollIntoView({block:'nearest'}); }
+function pal(open){ $('#pal').hidden = !open; document.body.style.overflow = open ? 'hidden' : ''; if (open) { $('#palq').value = ''; palRes = palFind(''); palSel = 0; palDraw(); setTimeout(() => $('#palq').focus(), 20); } }
+function palGo(x){ pal(false); if (!x) return; if (x.k === 'd') { setTab(x.id); closeNav(); render(); scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); } else go(x.id); }
+$('#palq').addEventListener('input', e => { palRes = palFind(e.target.value); palSel = 0; palDraw(); });
+$('#palq').addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); palSel = Math.min(palRes.length - 1, palSel + 1); palDraw(); } else if (e.key === 'ArrowUp') { e.preventDefault(); palSel = Math.max(0, palSel - 1); palDraw(); } else if (e.key === 'Enter') { e.preventDefault(); palGo(palRes[palSel]); } });
+$('#palr').addEventListener('click', e => { const b = e.target.closest('[data-pi]'); if (b) palGo(palRes[+b.dataset.pi]); });
+$('#pal').addEventListener('click', e => { if (e.target.id === 'pal') pal(false); });
+addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal($('#pal').hidden); } else if (e.key === 'Escape' && !$('#pal').hidden) pal(false); });
+
+/* Céu interativo: parallax, constelação perto do cursor, ondas no clique */
+(() => {
+  const cv = $('#sky'), cx = cv.getContext('2d'); let W, H, stars = [], nodes = [], waves = [], dpr = Math.min(2, devicePixelRatio || 1);
+  let mx = 0, my = 0, tx = 0, ty = 0, px = -9999, py = -9999, pa = 0, lastMove = 0;
+  const COL = ['63,224,255','143,123,255','255,79,216'];
+  addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; lastMove = performance.now(); if (e.pointerType === 'mouse') { tx = (e.clientX / innerWidth - .5); ty = (e.clientY / innerHeight - .5); } }, {passive: true});
+  document.addEventListener('pointerleave', () => { px = py = -9999; });
+  addEventListener('pointerdown', e => { if (e.target.closest('input,textarea,.stpop,#pal')) return; px = e.clientX; py = e.clientY; lastMove = performance.now();
+    waves.push({x: e.clientX, y: e.clientY, t: performance.now(), c: COL[waves.length % 3]}); if (waves.length > 6) waves.shift();
+    for (const n of nodes) { const dx = n.x - e.clientX, dy = n.y - e.clientY, d = Math.hypot(dx, dy) || 1; if (d < 260) { const f = (260 - d)/260*3.2; n.vx += dx/d*f; n.vy += dy/d*f; } }
+    if (RM) draw(performance.now()); }, {passive: true});
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+    stars = Array.from({length: Math.round(W*H/5200)}, () => ({x: Math.random()*W, y: Math.random()*H, r: Math.random()*1.2 + .2, p: Math.random()*6.28, s: .4 + Math.random()*1.2, h: Math.random() < .15 ? (Math.random() < .5 ? '63,224,255' : '255,79,216') : '230,235,255'}));
+    nodes = Array.from({length: Math.min(90, Math.round(W*H/16000))}, (_, i) => ({x: Math.random()*W, y: Math.random()*H, vx: (Math.random()-.5)*.25, vy: (Math.random()-.5)*.25, c: COL[i % 3], r: 1.2 + Math.random()*1.3})); }
+  function draw(t){ cx.clearRect(0,0,W,H);
+    const near = px > -999 && t - lastMove < 2600; pa += ((near ? 1 : 0) - pa)*.06;
+    if (pa > .02) { const g = cx.createRadialGradient(px, py, 0, px, py, 240); g.addColorStop(0, `rgba(63,224,255,${.10*pa})`); g.addColorStop(.5, `rgba(143,123,255,${.05*pa})`); g.addColorStop(1, 'rgba(0,0,0,0)'); cx.fillStyle = g; cx.fillRect(px-240, py-240, 480, 480); }
+    for (const s of stars){ let a = .35 + .45*Math.sin(s.p + t*.0006*s.s);
+      const sx = ((s.x - mx*28*s.r) % W + W) % W, sy = ((s.y - scrollY*.04*s.r - my*20*s.r) % H + H) % H;
+      for (const w of waves) { const R = (t - w.t)*.55, d = Math.hypot(sx - w.x, sy - w.y); if (Math.abs(d - R) < 26) a += .9*(1 - Math.abs(d - R)/26)*Math.max(0, 1 - R/900); }
+      cx.fillStyle = `rgba(${s.h},${Math.min(1, Math.max(.08,a))})`; cx.beginPath(); cx.arc(sx, sy, s.r, 0, 6.29); cx.fill(); }
+    for (const n of nodes) {
+      if (pa > .02) { const dx = px - n.x, dy = py - n.y, d = Math.hypot(dx, dy); if (d < 220 && d > 30) { n.vx += dx/d*.018*pa; n.vy += dy/d*.018*pa; } else if (d <= 30) { n.vx -= dx/(d||1)*.05; n.vy -= dy/(d||1)*.05; } }
+      n.vx *= .975; n.vy *= .975; n.vx += (Math.random()-.5)*.012; n.vy += (Math.random()-.5)*.012;
+      n.x += n.vx; n.y += n.vy; if (n.x < -20) n.x = W + 20; if (n.x > W + 20) n.x = -20; if (n.y < -20) n.y = H + 20; if (n.y > H + 20) n.y = -20; }
+    cx.lineWidth = 1;
+    for (let i = 0; i < nodes.length; i++) { const a = nodes[i]; const da = Math.hypot(a.x - px, a.y - py); const la = pa > .02 && da < 230 ? (1 - da/230)*pa : 0;
+      if (la > 0) { cx.strokeStyle = `rgba(${a.c},${.35*la})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(px, py); cx.stroke(); }
+      for (let j = i + 1; j < nodes.length; j++) { const b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y); if (d > 130) continue;
+        const db = Math.hypot(b.x - px, b.y - py), boost = pa > .02 ? Math.max(0, 1 - Math.min(da, db)/260)*pa : 0, al = (1 - d/130)*(.07 + .38*boost);
+        if (al > .01) { cx.strokeStyle = `rgba(${a.c},${al})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); } }
+      cx.fillStyle = `rgba(${a.c},${.45 + .5*la})`; cx.beginPath(); cx.arc(a.x, a.y, a.r + 1.4*la, 0, 6.29); cx.fill(); }
+    waves = waves.filter(w => t - w.t < 1700);
+    for (const w of waves) { const k = (t - w.t)/1700, R = 20 + (t - w.t)*.55; cx.strokeStyle = `rgba(${w.c},${.55*(1 - k)})`; cx.lineWidth = 2*(1 - k) + .5; cx.beginPath(); cx.arc(w.x, w.y, R, 0, 6.29); cx.stroke();
+      cx.strokeStyle = `rgba(${w.c},${.25*(1 - k)})`; cx.beginPath(); cx.arc(w.x, w.y, R*.62, 0, 6.29); cx.stroke(); }
+    mx += (tx - mx)*.05; my += (ty - my)*.05;
+    if (!RM && !document.hidden) requestAnimationFrame(draw); }
+  size(); addEventListener('resize', size); requestAnimationFrame(draw);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !RM) requestAnimationFrame(draw); });
+  if (RM) addEventListener('scroll', () => requestAnimationFrame(draw), {passive: true});
+})();
+
+/* Cartões: inclinação e luz seguindo o mouse */
+if (!RM && matchMedia('(hover:hover)').matches) {
+  document.addEventListener('pointermove', e => { const c = e.target.closest && e.target.closest('.dc'); document.querySelectorAll('.dc.tilt').forEach(x => { if (x !== c) { x.classList.remove('tilt'); x.style.transform = ''; } }); if (!c) return;
+    const r = c.getBoundingClientRect(), x = (e.clientX - r.left)/r.width, y = (e.clientY - r.top)/r.height;
+    c.classList.add('tilt'); c.style.setProperty('--mx', x*100 + '%'); c.style.setProperty('--my', y*100 + '%');
+    c.style.transform = `perspective(700px) rotateX(${(.5 - y)*7}deg) rotateY(${(x - .5)*9}deg) translateY(-2px)`; }, {passive: true});
+}
+
+(function(){try{var b=document.createElement('button');b.className='totop';b.setAttribute('aria-label','Voltar ao topo');b.textContent='↑';
+b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(b);
+addEventListener('scroll',function(){b.classList.toggle('on',scrollY>700)},{passive:true});}catch(e){}})();
+
+(function(){
+  const tip = document.createElement('div'); tip.className = 'tipx'; tip.setAttribute('role','tooltip'); document.body.appendChild(tip);
+  let cur = null;
+  const show = li => { const dt = li.querySelector('.det'); if (!dt || li.classList.contains('x')) return; cur = li; tip.innerHTML = dt.innerHTML; tip.classList.add('on');
+    const r = li.getBoundingClientRect(), w = Math.min(340, innerWidth - 24); tip.style.width = w + 'px';
+    let x = r.right + 12; if (x + w > innerWidth - 12) x = Math.max(12, r.left + 40); const h = tip.offsetHeight; let y = r.top; if (y + h > innerHeight - 12) y = Math.max(12, innerHeight - h - 12);
+    if (x < r.right && r.left + 40 === x) { y = r.bottom + 8; if (y + h > innerHeight - 12) y = Math.max(12, r.top - h - 8); }
+    tip.style.left = x + 'px'; tip.style.top = y + 'px'; };
+  const hide = () => { cur = null; tip.classList.remove('on'); };
+  if (matchMedia('(hover:hover)').matches) {
+    document.addEventListener('mouseover', e => { const li = e.target.closest && e.target.closest('.pv li[data-det]'); if (li) { if (li !== cur) show(li); } else if (cur) hide(); });
+    document.addEventListener('scroll', hide, true);
+  }
+  document.addEventListener('click', e => { if (e.target.closest('a,.stb,.stpop')) return; const li = e.target.closest && e.target.closest('.pv li[data-det]'); if (li) { li.classList.toggle('x'); hide(); } });
+  document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.pv li[data-det]')) { e.preventDefault(); e.target.classList.toggle('x'); hide(); } });
+})();
+
+/* ===== Marcação de vídeos (salva no atlas, vale para todos) ===== */
+const BASE = {vids: JSON.parse(JSON.stringify(DATA.vids)), plans: JSON.parse(JSON.stringify(PLANS))};
+const nk = x => norm(String(x).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim());
+function topicIdx(mod, dl){ const T = mod.topics.map(nk); const out = [];
+  dl.forEach(d => { const z = nk(d); const i = T.findIndex(t => t === z || t.startsWith(z) || z.startsWith(t)); if (i >= 0 && !out.includes('#' + i)) out.push('#' + i); }); return out; }
+function applyOV(){
+  DATA.vids = JSON.parse(JSON.stringify(BASE.vids));
+  const P = JSON.parse(JSON.stringify(BASE.plans)); Object.keys(PLANS).forEach(k => delete PLANS[k]); Object.assign(PLANS, P);
+  const drop = new Set();
+  Object.entries(OV).forEach(([slot, o]) => {
+    const [dk, disp, sl] = slot.split('|'); const pl = (PLANS[dk] || {})[disp]; if (!pl || !sl) return;
+    const d = DATA.discs.find(x => x.key === dk), mod = d && d.mods.find(x => x.disp === disp); if (!mod) return;
+    const isT = sl[0] === 'T', n = +sl.slice(1) - 1; let item;
+    if (isT) { item = pl.t[n]; if (item == null || isRe(item)) return; if (typeof item === 'string') item = pl.t[n] = {t: item}; }
+    else { if (n >= (pl.e || 0)) return; if (!pl.x) pl.x = Array.from({length: pl.e}, () => 'Integrador do módulo');
+      while (pl.x.length <= n) pl.x.push('Integrador do módulo');
+      item = pl.x[n]; if (typeof item === 'string') item = pl.x[n] = {t: item === 'Integrador do módulo' ? 'Exercícios integradores do módulo ' + disp : item}; }
+    const prev = item.ok;
+    if (o.s === 'sem') { if (prev) drop.add(prev); delete item.ok; return; }
+    const id = (o.id && String(o.id).trim()) || prev || ('novo_' + disp + '-' + sl);
+    item.ok = id;
+    let v = DATA.vids.find(x => x.id === id);
+    if (!v && prev) { v = DATA.vids.find(x => x.id === prev); if (v) v.id = id; }
+    if (v) v.s = o.s;
+    else { v = {id, t: item.t, m: mod.id, s: o.s, n: '', serie: FAM[dk] || '', k: 'longo', c: isT ? topicIdx(mod, item.d || []) : []}; DATA.vids.push(v); }
+    if (o.url && o.s === 'entregue') v.pub = {d: (v.pub && v.pub.d) || String(o.at || '').slice(0, 10), url: o.url};
+  });
+  DATA.vids = DATA.vids.filter(v => !drop.has(v.id));
+  Object.keys(VBY).forEach(k => delete VBY[k]); DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
+  for (let i = PIDX.length - 1; i >= 0; i--) if (PIDX[i].k === 'v') PIDX.splice(i, 1);
+  DATA.vids.forEach(v => MODS[v.m] && PIDX.push({k:'v', id:v.m, t:v.t, s:v.id.replace('_',' ') + ' · ' + lbl(v.m, ''), h:nrm(v.t + ' ' + v.id + ' ' + v.id.replace('_',' '))}));
+  heroKey = '';
+}
+function rerender(){ hero.done = true; const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
+  render(); open.forEach(u => { const el = document.getElementById('m-' + u.replace(/\W/g,'_')); if (el) { el.classList.add('open'); el.querySelector('.mh').setAttribute('aria-expanded', 'true'); } });
+  scrollTo(0, y); }
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2600); }
+
+/* Próximos da fila: primeiro vídeo sem marcação depois do último feito, em cada disciplina em andamento */
+function slotsOf(d){ const out = []; d.blocks.forEach(b => b.ids.forEach(id => { const mm = MODS[id] && MODS[id].m; if (!mm) return; const pl = planOf(d.key, mm.disp); if (!pl) return;
+  pl.t.forEach((t, i) => { if (isRe(t)) return; const o = typeof t === 'string' ? {t} : t; out.push({slot: `${d.key}|${mm.disp}|T${i + 1}`, lab: `${mm.disp}-T${i + 1}`, t: o.t, ok: o.ok, mid: mm.id}); });
+  for (let i = 0; i < (pl.e || 0); i++) { const q = pl.x && pl.x[i], o = typeof q === 'string' ? {t: q} : (q || {t: 'Integrador do módulo'}); out.push({slot: `${d.key}|${mm.disp}|E${i + 1}`, lab: `${mm.disp}-E${i + 1}`, t: o.t, ok: o.ok, mid: mm.id}); } })); return out; }
+function nextH(){
+  const cards = [];
+  DATA.discs.forEach(d => { const S = slotsOf(d); let last = -1; S.forEach((x, i) => { if (x.ok) last = i; }); if (last < 0) return;
+    const nx = S.slice(last + 1).find(x => !x.ok); if (!nx) return;
+    cards.push(`<button class="nextc" data-go="${nx.mid}" data-next="${esc(nx.slot)}"><small>${esc(SH[d.key] || FAM[d.key])} · ${nx.lab}</small>${esc(nx.t)}</button>`); });
+  return cards.length ? `<div class="nexts"><div class="nexth">Próximo da fila</div><div class="nextg">${cards.join('')}</div></div>` : '';
+}
+
+(async () => {
+  if (!window.claude || !claude.use) return;
+  const db = await claude.use('db'); if (!db) return;
+  const user = await claude.use('user');
+  let can = false; try { can = !!((await user?.isOwner()) || (await user?.canEdit())); } catch(e){}
+  const col = db.collection('status');
+  let timer = setTimeout(() => toast('As marcações ainda não carregaram; mostrando o plano base.'), 10000);
+  col.onSnapshot(snap => { if (!snap.metadata.fromCache) clearTimeout(timer);
+    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
+    OV = nv; applyOV(); rerender(); },
+    () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
+  if (!can) return;
+  const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false;
+  const setEdit = on => { document.body.classList.toggle('editing', on); fab.setAttribute('aria-pressed', on); bar.hidden = !on; fab.querySelector('span').textContent = on ? 'Concluir' : 'Marcar vídeos'; if (!on) pop.hidden = true;
+    try { localStorage.setItem('pl-edit', on ? '1' : ''); } catch(e){} };
+  fab.addEventListener('click', () => setEdit(!document.body.classList.contains('editing')));
+  $('#editoff').addEventListener('click', () => setEdit(false));
+  try { if (localStorage.getItem('pl-edit')) setEdit(true); } catch(e){}
+  let cur = null, pick = null, popY = 0;
+  const docId = slot => slot.replace(/[^A-Za-z0-9_-]/g, '_');
+  const baseState = slot => { const [dk, disp, sl] = slot.split('|'), pl = (BASE.plans[dk] || {})[disp]; if (!pl) return {s: 'sem', id: ''};
+    const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : (pl.x || [])[n], ok = it && typeof it !== 'string' ? it.ok : null;
+    return ok ? {s: (BASE.vids.find(v => v.id === ok) || {}).s || 'entregue', id: ok} : {s: 'sem', id: ''}; };
+  function openPop(btn, slot){ cur = slot; pop.dataset.slot = slot; popY = scrollY; const li = btn.closest('li'), r = btn.getBoundingClientRect();
+    const [dk, disp, sl] = slot.split('|'); const title = li ? (li.querySelector('div') || li).childNodes : null;
+    const tt = li ? [...li.querySelector('div').childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim() : '';
+    $('#sph').innerHTML = `<small>${esc(SH[dk] || FAM[dk] || dk)} · ${esc(disp)}-${esc(sl)}</small>${esc(tt || 'Vídeo do plano')}`;
+    const st = OV[slot] || baseState(slot); pick = st.s;
+    pop.querySelectorAll('[data-st]').forEach(b => b.setAttribute('aria-pressed', b.dataset.st === pick));
+    const okId = (li && li.querySelector('.okv')) ? (OV[slot] && OV[slot].id) || baseState(slot).id : (OV[slot] && OV[slot].id) || '';
+    $('#spid').value = okId && !okId.startsWith('novo_') ? okId : '';
+    const bv = BASE.vids.find(v => v.id === (st.id || okId)); $('#spurl').value = (OV[slot] && OV[slot].url) || (bv && bv.pub && bv.pub.url) || '';
+    pop.hidden = false; const w = pop.offsetWidth, h = pop.offsetHeight;
+    const nav = $('#bnav'), navH = nav && getComputedStyle(nav).display !== 'none' ? nav.offsetHeight : 0, baixo = innerHeight - navH - 12;
+    let x = Math.min(innerWidth - w - 12, Math.max(12, r.right - w)), y = r.bottom + 8; if (y + h > baixo) y = r.top - h - 8; if (y < 12) y = Math.max(12, Math.min(baixo - h, r.bottom + 8));
+    pop.style.left = x + 'px'; pop.style.top = y + 'px'; }
+  pop.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; pick = b.dataset.st; pop.querySelectorAll('[data-st]').forEach(z => z.setAttribute('aria-pressed', z === b)); });
+  let busy = false;
+  async function save(st, id, url){ if (!cur || busy) return; const slot = cur, ref = col.doc(docId(slot)), base = baseState(slot);
+    const clean = String(id || '').trim().replace(/\s+/g, '_').slice(0, 24);
+    const link = st === 'entregue' ? String(url || '').trim().slice(0, 200) : '';
+    if (link && !/^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(link)) { toast('O link precisa ser do YouTube (https://youtu.be/…).'); return; }
+    const bv = BASE.vids.find(v => v.id === (clean || base.id)), blink = (bv && bv.pub && bv.pub.url) || '';
+    busy = true;
+    try { if (st === base.s && (!clean || clean === base.id) && link === blink) await ref.delete();
+      else { const it = (() => { const [dk, disp, sl] = slot.split('|'), pl = (BASE.plans[dk] || {})[disp], n = +sl.slice(1) - 1, q = sl[0] === 'T' ? pl.t[n] : (pl.x || [])[n]; return typeof q === 'string' ? q : (q && q.t) || 'Integrador do módulo'; })();
+        await ref.set({slot, s: st, id: clean, t: it, at: new Date().toISOString(), ...(link ? {url: link} : {})}); }
+      toast(link ? 'Marcado como no ar ▶' : st === 'entregue' ? 'Marcado como entregue ✓' : st === 'producao' ? 'Marcado em produção' : 'Voltou para sem vídeo');
+      pop.hidden = true;
+    } catch(e) { toast(e && e.code === 'invalid_argument' ? 'Sem permissão para marcar aqui.' : 'Não salvou; tente de novo.'); }
+    busy = false; }
+  const doSave = () => save(pick, $('#spid').value, $('#spurl').value);
+  $('#spsave').addEventListener('click', doSave);
+  ['#spid', '#spurl'].forEach(q => $(q).addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); doSave(); } }));
+  $('#sprev').addEventListener('click', async () => { if (!cur || busy) return; busy = true; try { await col.doc(docId(cur)).delete(); toast('Voltou ao plano original'); pop.hidden = true; } catch(e){ toast('Não salvou; tente de novo.'); } busy = false; });
+  document.addEventListener('click', e => { const b = e.target.closest('.stb'); if (b) { e.preventDefault(); e.stopPropagation(); openPop(b, b.dataset.slot); return; }
+    if (!pop.hidden && !e.target.closest('#stpop')) pop.hidden = true; }, true);
+  addEventListener('keydown', e => { if (e.key === 'Escape') pop.hidden = true; });
+  addEventListener('scroll', () => { if (!pop.hidden && Math.abs(scrollY - popY) > 80 && document.activeElement !== $('#spid') && document.activeElement !== $('#spurl')) pop.hidden = true; }, {passive: true});
+})();
+
+/* ===== Fase 3: ritmo de entregas e texto para o YouTube ===== */
+function isoDia(t){ return new Date(t).toISOString().slice(0, 10); }
+function segunda(t){ const d = new Date(t); const w = (d.getUTCDay() + 6) % 7; return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - w * 864e5; }
+function fmtDia(iso){ const [y, m, d] = iso.split('-'); return `${+d}/${+m}`; }
+function ritmoH(){
+  const DIA = 864e5, hoje = Date.now(), ent = DATA.vids.filter(v => v.s === 'entregue' && v.d && inK(v));
+  if (!ent.length) return '';
+  const s0 = segunda(hoje), sem = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
+  const cont = sem.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const max = Math.max(1, ...cont.map(c => c.length));
+  const ult4 = ent.filter(v => Date.parse(v.d) >= hoje - 28 * DIA), media = ult4.length / 4;
+  const barras = cont.map((c, i) => { const l = c.filter(v => v.k === 'longo').length, k = c.length - l;
+    return `<div class="rb" title="semana de ${fmtDia(isoDia(sem[i]))}: ${l} longo(s), ${k} curto(s)"><div class="rbc"><i class="l" style="height:${l / max * 100}%"></i><i class="k" style="height:${k / max * 100}%"></i></div><b>${c.length || ''}</b><small>${fmtDia(isoDia(sem[i]))}</small></div>`; }).join('');
+  const prev = DATA.discs.map(d => { const n = ult4.filter(v => v.k === 'longo' && MODS[v.m] && MODS[v.m].d.key === d.key).length; if (!n) return '';
+    const falta = slotsOf(d).filter(x => !x.ok || !VID1(x.ok) || VID1(x.ok).s !== 'entregue').length, semanas = falta / (n / 4);
+    return `<li><span>${esc(SH[d.key] || FAM[d.key])}</span><span>${(n / 4).toFixed(1).replace('.', ',')} longos por semana · faltam ${falta}</span><b>${falta ? '≈ ' + fmtMes(hoje + semanas * 7 * DIA) : 'completa'}</b></li>`; }).filter(Boolean).join('');
+  const aprox = ent.some(v => v.da);
+  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas 8 semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
+}
+function fmtMes(t){ const d = new Date(t); return ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+
+function textoYT(slot){
+  const [dk, disp, sl] = slot.split('|'), d = DATA.discs.find(x => x.key === dk); if (!d) return null;
+  const mod = d.mods.find(x => x.disp === disp), pl = planOf(dk, disp); if (!mod || !pl) return null;
+  const S = slotsOf(d), i = S.findIndex(x => x.slot === slot), me = S[i]; if (!me) return null;
+  const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : null, pontos = it && it.d ? it.d : ((pl.ed || [])[n] || []);
+  const vidOf = x => x.ok ? VID1(x.ok) : null, noAr = v => v && v.s === 'entregue' && v.pub && /^https:\/\//.test(v.pub.url || '');
+  const antes = S.slice(0, i).filter(x => x.mid === me.mid);
+  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/((?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
+  const dosPre = pre.flatMap(id => (VBY[id] || []).filter(v => v.k === 'longo'));
+  const cands = [...antes.map(vidOf).filter(Boolean), ...dosPre].filter((v, j, a) => a.findIndex(z => z.id === v.id) === j);
+  const citar = cands.filter(noAr), naoCitar = cands.filter(v => v.s === 'entregue' && !noAr(v));
+  const ant = S.slice(0, i).reverse().map(vidOf).find(noAr), prox = S.slice(i + 1).map(vidOf).find(noAr);
+  const serie = FAM[dk] || d.name;
+  const L = [me.t, '', `${serie} · ${me.lab}${pontos.length ? '. Neste vídeo: ' + pontos.map(z => cap(String(z).replace(/[`*]/g, '').replace(/[;.\s]+$/, ''))).join('; ') + '.' : ''}`];
+  if (citar.length) L.push('', 'Assista antes:', ...citar.map(v => `- ${v.t}: ${v.pub.url}`));
+  if (ant || prox) L.push('');
+  if (ant) L.push(`Anterior na trilha: ${ant.t}: ${ant.pub.url}`);
+  if (prox) L.push(`Próximo na trilha: ${prox.t}: ${prox.pub.url}`);
+  return {titulo: me.t, rot: `${SH[dk] || serie} · ${me.lab}`, texto: L.join('\n'), citar, naoCitar, pre};
+}
+(() => {
+  const dlg = $('#dsdlg'); if (!dlg) return;
+  const fechar = () => { dlg.hidden = true; };
+  const abrir = slot => { const r = textoYT(slot); if (!r) { toast('Sem plano para este vídeo.'); return; }
+    const li = v => `<li>${esc(v.t)} <small>${v.id.replace('_', ' ')}${v.pub && v.pub.d ? ' · ' + esc(v.pub.d) : ''}</small></li>`;
+    $('#dsh').innerHTML = `<small>${esc(r.rot)}</small>${esc(r.titulo)}`;
+    $('#dscit').innerHTML = (r.citar.length ? `<b>Pode citar (já no ar)</b><ul>${r.citar.map(li).join('')}</ul>` : '<b>Pode citar</b><p>Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar.</p>')
+      + (r.naoCitar.length ? `<b class="nc">Entregues sem link: não citar até publicar</b><ul>${r.naoCitar.map(li).join('')}</ul>` : '');
+    $('#dstx').value = r.texto; dlg.hidden = false; $('#dscopy').focus(); };
+  $('#spdesc').addEventListener('click', () => { const pop = $('#stpop'); pop.hidden = true; abrir(pop.dataset.slot); });
+  $('#dsx').addEventListener('click', fechar);
+  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
+  $('#dscopy').addEventListener('click', async () => { const t = $('#dstx'); try { await navigator.clipboard.writeText(t.value); toast('Texto copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
+})();
+

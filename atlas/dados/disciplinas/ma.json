@@ -1,0 +1,749 @@
+{
+ "disciplina": {
+  "key": "ma",
+  "num": 0,
+  "name": "Mecânica Analítica",
+  "intro": [],
+  "ordem": "",
+  "livros": "Taylor, Classical Mechanics · Landau & Lifshitz, vol. 1 · Goldstein, Classical Mechanics · Nussenzveig, vol. 1 (ponte)",
+  "tag": "Lagrange e Hamilton: a mecânica reescrita a partir de princípios.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Formulação lagrangiana",
+    "ids": [
+     "MA 1.1",
+     "MA 1.2",
+     "MA 1.3",
+     "MA 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Aplicações",
+    "ids": [
+     "MA 1.5",
+     "MA 1.6",
+     "MA 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Formulação hamiltoniana",
+    "ids": [
+     "MA 1.8",
+     "MA 1.9",
+     "MA 1.10",
+     "MA 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Caos",
+    "ids": [
+     "MA 1.12"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "MA 1.1",
+    "name": "Vínculos e coordenadas generalizadas",
+    "novo": false,
+    "topics": [
+     "vínculos holônomos e não holônomos;",
+     "graus de liberdade e coordenadas generalizadas;",
+     "deslocamentos virtuais e princípio de d’Alembert;",
+     "por que escolher boas coordenadas simplifica o problema."
+    ],
+    "f": {
+     "Pré-requisitos": "4.4; 4.7; 4.8; 9.13.",
+     "Âncora sugerida": "“Como uma conta numa argola girando mostra que as forças de vínculo não precisam aparecer?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "MA 1.2",
+    "name": "Cálculo variacional e princípio de Hamilton",
+    "novo": false,
+    "topics": [
+     "funcionais e a equação de Euler;",
+     "braquistócrona e geodésicas;",
+     "ação `S = ∫ L dt` e princípio de mínima ação;",
+     "o que “mínima” realmente significa: extremo estacionário."
+    ],
+    "f": {
+     "Pré-requisitos": "8.7; 8.9; 9.13; MA 1.1.",
+     "Âncora sugerida": "“Por que a luz e uma bola lançada obedecem à mesma ideia de ‘caminho extremo’?”",
+     "Pontes": "EM 9.1."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "MA 1.3",
+    "name": "Equações de Lagrange",
+    "novo": false,
+    "topics": [
+     "lagrangiana `L = T − V` e equações de Euler–Lagrange;",
+     "coordenadas cíclicas e momentos generalizados;",
+     "multiplicadores de Lagrange para vínculos;",
+     "forças dissipativas e potenciais generalizados (`q v⃗ · A⃗`);",
+     "exemplos: pêndulo, pêndulo duplo, bola num cone, máquina de Atwood."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.2; 4.8.",
+     "Âncora sugerida": "“Como obter as equações do pêndulo duplo sem desenhar nenhum diagrama de forças?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "MA 1.4",
+    "name": "Simetrias e leis de conservação",
+    "novo": false,
+    "topics": [
+     "homogeneidade do espaço e momento, do tempo e energia, isotropia e momento angular;",
+     "teorema de Noether (versão para a mecânica);",
+     "conservação da energia e a hamiltoniana `H`;",
+     "simetrias que não são óbvias."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.3; 4.9; 4.11.",
+     "Âncora sugerida": "“Por que cada lei de conservação é a assinatura de uma simetria?”",
+     "Pontes": "EM 8.1; EM 12.2."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "MA 1.5",
+    "name": "Forças centrais e órbitas",
+    "novo": false,
+    "topics": [
+     "redução de dois corpos a um corpo (massa reduzida);",
+     "potencial efetivo e classificação das órbitas;",
+     "equação da órbita e seções cônicas;",
+     "leis de Kepler a partir da lagrangiana;",
+     "vetor de Runge–Lenz e o fechamento das órbitas (extensão);",
+     "espalhamento de Rutherford (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.4; 4.13.",
+     "Âncora sugerida": "“Por que só o `1/r²` e o oscilador harmônico fecham as órbitas?”"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "MA 1.6",
+    "name": "Pequenas oscilações e modos normais",
+    "novo": false,
+    "topics": [
+     "expansão em torno do equilíbrio estável;",
+     "matrizes de massa e de rigidez;",
+     "autovalores e modos normais;",
+     "cadeia de osciladores acoplados e o limite contínuo."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.3; 5.13; 13.5.",
+     "Âncora sugerida": "“Por que um sistema complicado oscilando é sempre uma soma de movimentos simples?”",
+     "Pontes": "15.1."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "MA 1.7",
+    "name": "Corpo rígido",
+    "novo": false,
+    "topics": [
+     "ângulos de Euler;",
+     "tensor de inércia e eixos principais;",
+     "energia cinética de rotação e momento angular `L⃗ = I ω⃗`;",
+     "equações de Euler do corpo rígido;",
+     "pião simétrico, precessão e nutação;",
+     "o efeito da raquete de tênis (instabilidade do eixo intermediário)."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.3; 4.11; 13.5.",
+     "Âncora sugerida": "“Por que uma raquete lançada ao ar gira de um jeito estável em dois eixos e vira em um?”",
+     "Pontes": "4.11; 4.12."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "MA 1.8",
+    "name": "Equações de Hamilton e transformada de Legendre",
+    "novo": false,
+    "topics": [
+     "transformada de Legendre `L → H`;",
+     "equações de Hamilton `q̇ = ∂H/∂p`, `ṗ = −∂H/∂q`;",
+     "quando `H = T + V` e quando não;",
+     "equações de Hamilton em campos eletromagnéticos."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.3.",
+     "Âncora sugerida": "“Por que trocar velocidade por momento muda tudo?”",
+     "Pontes": "MQ 1.5."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "MA 1.9",
+    "name": "Espaço de fase e teorema de Liouville",
+    "novo": false,
+    "topics": [
+     "trajetórias no espaço de fase;",
+     "retratos de fase do pêndulo e do oscilador;",
+     "teorema de Liouville: volume no espaço de fase se conserva;",
+     "conexão com a mecânica estatística."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.8.",
+     "Âncora sugerida": "“Por que o ‘volume’ de estados não se espalha nem se espreme?”",
+     "Pontes": "FE 1.2."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "MA 1.10",
+    "name": "Colchetes de Poisson e transformações canônicas",
+    "novo": false,
+    "topics": [
+     "colchete de Poisson e constantes do movimento;",
+     "transformações canônicas e funções geratrizes;",
+     "variáveis ação–ângulo (extensão);",
+     "a passagem para os comutadores da quântica."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.8.",
+     "Âncora sugerida": "“Que parentesco tem o colchete de Poisson com o comutador da mecânica quântica?”",
+     "Pontes": "MQ 1.5."
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "MA 1.11",
+    "name": "Equação de Hamilton–Jacobi",
+    "novo": false,
+    "topics": [
+     "ação como função das extremidades;",
+     "equação de Hamilton–Jacobi;",
+     "limite semiclássico e a ponte com a ótica (eikonal);",
+     "Hamilton–Jacobi como “mecânica ondulatória” clássica."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.10; EM 9.1.",
+     "Âncora sugerida": "“Como a mecânica clássica já continha uma onda escondida?”",
+     "Pontes": "MQ 1.15."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "MA 1.12",
+    "name": "Sistemas não lineares e caos",
+    "novo": false,
+    "topics": [
+     "pêndulo forçado e amortecido;",
+     "seções de Poincaré e bifurcações;",
+     "expoente de Lyapunov;",
+     "mapa logístico (extensão);",
+     "caos determinístico e previsibilidade."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.8; 14.15.",
+     "Âncora sugerida": "“Por que um pêndulo simples é previsível e um pêndulo duplo não?”",
+     "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
+    },
+    "disp": "1.12"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Vínculos e graus de liberdade",
+     "d": [
+      "Vínculos holônomos e não holônomos"
+     ],
+     "a": "MA-1.1-T1"
+    },
+    {
+     "t": "Coordenadas generalizadas: escolher bem simplifica",
+     "d": [
+      "Graus de liberdade e coordenadas generalizadas"
+     ],
+     "a": "MA-1.1-T2"
+    },
+    {
+     "t": "Deslocamentos virtuais e princípio de d’Alembert",
+     "d": [
+      "Deslocamentos virtuais e princípio de d’Alembert",
+      "Por que escolher boas coordenadas simplifica o problema"
+     ],
+     "a": "MA-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vínculos holônomos e não holônomos",
+     "Graus de liberdade e coordenadas generalizadas",
+     "Deslocamentos virtuais e princípio de d’Alembert",
+     "Por que escolher boas coordenadas simplifica o problema"
+    ]
+   ],
+   "ea": [
+    "MA-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Funcionais e a equação de Euler",
+     "d": [
+      "Funcionais e a equação de Euler"
+     ],
+     "a": "MA-1.2-T1"
+    },
+    {
+     "t": "Braquistócrona e geodésicas",
+     "d": [
+      "Braquistócrona e geodésicas"
+     ],
+     "a": "MA-1.2-T2"
+    },
+    {
+     "t": "Ação e princípio de mínima ação (que é estacionária)",
+     "d": [
+      "Ação `S = ∫ L dt` e princípio de mínima ação",
+      "O que “mínima” realmente significa: extremo estacionário"
+     ],
+     "a": "MA-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funcionais e a equação de Euler",
+     "Braquistócrona e geodésicas",
+     "Ação `S = ∫ L dt` e princípio de mínima ação",
+     "O que “mínima” realmente significa: extremo estacionário"
+    ]
+   ],
+   "ea": [
+    "MA-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Lagrangiana L = T − V e equações de Euler–Lagrange",
+     "d": [
+      "Lagrangiana `L = T − V` e equações de Euler–Lagrange"
+     ],
+     "a": "MA-1.3-T1"
+    },
+    {
+     "t": "Coordenadas cíclicas e momentos generalizados",
+     "d": [
+      "Coordenadas cíclicas e momentos generalizados"
+     ],
+     "a": "MA-1.3-T2"
+    },
+    {
+     "t": "Multiplicadores de Lagrange para vínculos",
+     "d": [
+      "Multiplicadores de Lagrange para vínculos"
+     ],
+     "a": "MA-1.3-T3"
+    },
+    {
+     "t": "Forças dissipativas e potenciais generalizados",
+     "d": [
+      "Forças dissipativas e potenciais generalizados (`q v⃗ · A⃗`)",
+      "Exemplos: pêndulo, pêndulo duplo, bola num cone, máquina de Atwood"
+     ],
+     "a": "MA-1.3-T4"
+    }
+   ],
+   "e": 2,
+   "n": "E1: montar e resolver lagrangianas (pêndulo duplo, bola no cone, Atwood) · E2: vínculos e potenciais generalizados",
+   "ed": [
+    [
+     "Lagrangiana `L = T − V` e equações de Euler–Lagrange",
+     "Coordenadas cíclicas e momentos generalizados",
+     "Multiplicadores de Lagrange para vínculos"
+    ],
+    [
+     "Forças dissipativas e potenciais generalizados (`q v⃗ · A⃗`)",
+     "Exemplos: pêndulo, pêndulo duplo, bola num cone, máquina de Atwood"
+    ]
+   ],
+   "ea": [
+    "MA-1.3-E1",
+    "MA-1.3-E2"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Simetrias do espaço e do tempo e o que se conserva",
+     "d": [
+      "Homogeneidade do espaço e momento, do tempo e energia, isotropia e momento angular"
+     ],
+     "a": "MA-1.4-T1"
+    },
+    {
+     "t": "Teorema de Noether",
+     "d": [
+      "Teorema de Noether (versão para a mecânica)"
+     ],
+     "a": "MA-1.4-T2"
+    },
+    {
+     "t": "A hamiltoniana H e a conservação da energia",
+     "d": [
+      "Conservação da energia e a hamiltoniana `H`",
+      "Simetrias que não são óbvias"
+     ],
+     "a": "MA-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Homogeneidade do espaço e momento, do tempo e energia, isotropia e momento angular",
+     "Teorema de Noether (versão para a mecânica)",
+     "Conservação da energia e a hamiltoniana `H`",
+     "Simetrias que não são óbvias"
+    ]
+   ],
+   "ea": [
+    "MA-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Dois corpos viram um: massa reduzida",
+     "d": [
+      "Redução de dois corpos a um corpo (massa reduzida)"
+     ],
+     "a": "MA-1.5-T1"
+    },
+    {
+     "t": "Potencial efetivo e classificação das órbitas",
+     "d": [
+      "Potencial efetivo e classificação das órbitas"
+     ],
+     "a": "MA-1.5-T2"
+    },
+    {
+     "t": "Equação da órbita, cônicas e Kepler pela lagrangiana",
+     "d": [
+      "Equação da órbita e seções cônicas",
+      "Leis de Kepler a partir da lagrangiana"
+     ],
+     "a": "MA-1.5-T3"
+    },
+    {
+     "t": "Complemento: Runge–Lenz e espalhamento de Rutherford",
+     "d": [
+      "Vetor de Runge–Lenz e o fechamento das órbitas (extensão)",
+      "Espalhamento de Rutherford (extensão)"
+     ],
+     "a": "MA-1.5-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Redução de dois corpos a um corpo (massa reduzida)",
+     "Potencial efetivo e classificação das órbitas",
+     "Equação da órbita e seções cônicas",
+     "Leis de Kepler a partir da lagrangiana",
+     "Vetor de Runge–Lenz e o fechamento das órbitas (extensão)",
+     "Espalhamento de Rutherford (extensão)"
+    ]
+   ],
+   "ea": [
+    "MA-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Expansão em torno do equilíbrio: matrizes de massa e rigidez",
+     "d": [
+      "Expansão em torno do equilíbrio estável",
+      "Matrizes de massa e de rigidez"
+     ],
+     "a": "MA-1.6-T1"
+    },
+    {
+     "t": "Modos normais como problema de autovalores",
+     "d": [
+      "Autovalores e modos normais",
+      "Cadeia de osciladores acoplados e o limite contínuo"
+     ],
+     "a": "MA-1.6-T2"
+    },
+    {
+     "t": "Cadeia de osciladores acoplados e o limite contínuo",
+     "r": "2.3-T3",
+     "u": "5.13",
+     "d": [
+      "Mesmo vídeo de Física II 2.3 (Oscilações acopladas e modos normais)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Expansão em torno do equilíbrio estável",
+     "Matrizes de massa e de rigidez",
+     "Autovalores e modos normais",
+     "Cadeia de osciladores acoplados e o limite contínuo"
+    ]
+   ],
+   "ea": [
+    "MA-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Ângulos de Euler e tensor de inércia",
+     "d": [
+      "Ângulos de Euler",
+      "Tensor de inércia e eixos principais"
+     ],
+     "a": "MA-1.7-T1"
+    },
+    {
+     "t": "Eixos principais, energia e momento angular",
+     "d": [
+      "Energia cinética de rotação e momento angular `L⃗ = I ω⃗`"
+     ],
+     "a": "MA-1.7-T2"
+    },
+    {
+     "t": "Equações de Euler do corpo rígido",
+     "d": [
+      "Equações de Euler do corpo rígido"
+     ],
+     "a": "MA-1.7-T3"
+    },
+    {
+     "t": "Pião simétrico: precessão e nutação",
+     "d": [
+      "Pião simétrico, precessão e nutação"
+     ],
+     "a": "MA-1.7-T4"
+    },
+    {
+     "t": "O efeito da raquete de tênis",
+     "d": [
+      "O efeito da raquete de tênis (instabilidade do eixo intermediário)"
+     ],
+     "a": "MA-1.7-T5"
+    }
+   ],
+   "e": 2,
+   "n": "E1: tensor de inércia e equações de Euler · E2: pião e estabilidade",
+   "ed": [
+    [
+     "Ângulos de Euler",
+     "Tensor de inércia e eixos principais",
+     "Energia cinética de rotação e momento angular `L⃗ = I ω⃗`"
+    ],
+    [
+     "Equações de Euler do corpo rígido",
+     "Pião simétrico, precessão e nutação",
+     "O efeito da raquete de tênis (instabilidade do eixo intermediário)"
+    ]
+   ],
+   "ea": [
+    "MA-1.7-E1",
+    "MA-1.7-E2"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Transformada de Legendre: de L para H",
+     "d": [
+      "Transformada de Legendre `L → H`"
+     ],
+     "a": "MA-1.8-T1"
+    },
+    {
+     "t": "Equações de Hamilton",
+     "d": [
+      "Equações de Hamilton `q̇ = ∂H/∂p`, `ṗ = −∂H/∂q`"
+     ],
+     "a": "MA-1.8-T2"
+    },
+    {
+     "t": "Quando H = T + V e quando não; partícula em campo EM",
+     "d": [
+      "Quando `H = T + V` e quando não",
+      "Equações de Hamilton em campos eletromagnéticos"
+     ],
+     "a": "MA-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformada de Legendre `L → H`",
+     "Equações de Hamilton `q̇ = ∂H/∂p`, `ṗ = −∂H/∂q`",
+     "Quando `H = T + V` e quando não",
+     "Equações de Hamilton em campos eletromagnéticos"
+    ]
+   ],
+   "ea": [
+    "MA-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Espaço de fase e retratos do pêndulo e do oscilador",
+     "d": [
+      "Trajetórias no espaço de fase",
+      "Retratos de fase do pêndulo e do oscilador",
+      "Teorema de Liouville: volume no espaço de fase se conserva"
+     ],
+     "a": "MA-1.9-T1"
+    },
+    {
+     "t": "Teorema de Liouville e a ponte com a mecânica estatística",
+     "d": [
+      "Conexão com a mecânica estatística"
+     ],
+     "a": "MA-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Trajetórias no espaço de fase",
+     "Retratos de fase do pêndulo e do oscilador",
+     "Teorema de Liouville: volume no espaço de fase se conserva",
+     "Conexão com a mecânica estatística"
+    ]
+   ],
+   "ea": [
+    "MA-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Colchetes de Poisson e constantes do movimento",
+     "d": [
+      "Colchete de Poisson e constantes do movimento"
+     ],
+     "a": "MA-1.10-T1"
+    },
+    {
+     "t": "Transformações canônicas e funções geratrizes",
+     "d": [
+      "Transformações canônicas e funções geratrizes"
+     ],
+     "a": "MA-1.10-T2"
+    },
+    {
+     "t": "Complemento: variáveis ação–ângulo e a passagem para os comutadores",
+     "d": [
+      "Variáveis ação–ângulo (extensão)",
+      "A passagem para os comutadores da quântica"
+     ],
+     "a": "MA-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Colchete de Poisson e constantes do movimento",
+     "Transformações canônicas e funções geratrizes",
+     "Variáveis ação–ângulo (extensão)",
+     "A passagem para os comutadores da quântica"
+    ]
+   ],
+   "ea": [
+    "MA-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "A ação como função das extremidades: Hamilton–Jacobi",
+     "d": [
+      "Ação como função das extremidades",
+      "Equação de Hamilton–Jacobi"
+     ],
+     "a": "MA-1.11-T1"
+    },
+    {
+     "t": "Limite semiclássico: da ótica eikonal à mecânica ondulatória",
+     "d": [
+      "Limite semiclássico e a ponte com a ótica (eikonal)",
+      "Hamilton–Jacobi como “mecânica ondulatória” clássica"
+     ],
+     "a": "MA-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ação como função das extremidades",
+     "Equação de Hamilton–Jacobi",
+     "Limite semiclássico e a ponte com a ótica (eikonal)",
+     "Hamilton–Jacobi como “mecânica ondulatória” clássica"
+    ]
+   ],
+   "ea": [
+    "MA-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Pêndulo forçado e amortecido: o caminho para o caos",
+     "d": [
+      "Pêndulo forçado e amortecido"
+     ],
+     "a": "MA-1.12-T1"
+    },
+    {
+     "t": "Seções de Poincaré, bifurcações e mapa logístico",
+     "d": [
+      "Seções de Poincaré e bifurcações",
+      "Expoente de Lyapunov",
+      "Mapa logístico (extensão)"
+     ],
+     "a": "MA-1.12-T2"
+    },
+    {
+     "t": "Expoente de Lyapunov e o limite da previsibilidade",
+     "d": [
+      "Caos determinístico e previsibilidade"
+     ],
+     "a": "MA-1.12-T3"
+    }
+   ],
+   "e": 0,
+   "n": "tema de fronteira: pode sair como vídeo avulso antes da base",
+   "ea": []
+  }
+ }
+}

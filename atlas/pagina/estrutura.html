@@ -1,0 +1,44 @@
+<title>Atlas Parallax Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>__CSS__</style>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="glow a" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div>
+<div class="wrap">
+<header>
+  <div>
+    <p class="eyebrow"><svg class="emb" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="20" r="9"/><circle cx="23" cy="20" r="9"/><circle class="o" cx="20" cy="20" r="17"/><circle class="p" cx="37" cy="20" r="2.2"/></svg>Parallax Lab · atlas curricular</p>
+    <h1>Atlas <span>Parallax</span></h1>
+    <p class="lede">Física e matemática da primeira aula à pós, módulo a módulo. Cada vídeo no lugar certo, do que já saiu ao que ainda vai nascer.</p>
+  </div>
+  <div class="ring" id="heroRing"></div>
+  <div class="stats" id="stats"></div>
+  <div class="seq" id="seq" aria-hidden="true"></div>
+  <div class="planbn" id="planbn"></div>
+</header>
+<div class="bar">
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span class="kbd" aria-hidden="true">/</span><input type="search" id="q" placeholder="Buscar módulo, tópico, vídeo ou ID" autocomplete="off" aria-label="Buscar">
+  </div>
+  <button class="cmdk" id="cmdk" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Ir para…<kbd>Ctrl K</kbd></button>
+  <div class="seg" id="kinds" role="group" aria-label="Formato"></div>
+  <div class="row" id="filters" role="group" aria-label="Situação"></div>
+  <div class="nav"><button class="pick" id="pick" aria-expanded="false" aria-controls="panel"></button><div class="panel" id="panel" hidden></div></div>
+</div>
+<div class="editbar" id="editbar" hidden><span class="edot"></span><span><b>Modo edição</b> · toque na situação de cada vídeo do plano para marcar. Fica salvo para todos que abrem o atlas.</span><button type="button" id="editoff">Concluir</button></div>
+<main id="main"></main>
+<button type="button" class="editfab" id="editfab" hidden aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span>Marcar vídeos</span></button>
+<div class="dsdlg" id="dsdlg" hidden><div class="dsbox" role="dialog" aria-modal="true" aria-labelledby="dsh"><button type="button" class="dsx" id="dsx" aria-label="Fechar">×</button><p class="sph" id="dsh"></p><div class="dscit" id="dscit"></div><label class="dsl" for="dstx">Descrição sugerida</label><textarea id="dstx" readonly rows="10"></textarea><div class="spf"><button type="button" id="dscopy" class="pri">Copiar texto</button></div></div></div><div class="stpop" id="stpop" hidden role="dialog" aria-label="Situação do vídeo"><p class="sph" id="sph"></p><div class="spo"><button type="button" data-st="sem"><span class="lamp none"></span>Sem vídeo</button><button type="button" data-st="producao"><span class="lamp prod"></span>Em produção</button><button type="button" data-st="entregue"><span class="lamp ok"></span>Entregue</button></div><label class="spid">ID do vídeo <input id="spid" placeholder="ex.: yt_0065" autocomplete="off" spellcheck="false" maxlength="24"></label><label class="spid">No ar <input id="spurl" placeholder="link do YouTube, se já publicado" autocomplete="off" spellcheck="false" maxlength="200" inputmode="url"></label><button type="button" id="spdesc" class="spdesc">Texto para o YouTube e o que pode citar</button><div class="spf"><button type="button" id="sprev">Voltar ao plano original</button><button type="button" id="spsave" class="pri">Salvar</button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-label="Disciplinas"><div class="grab"></div><div id="sheetBody"></div></div>
+<nav class="bnav" id="bnav" aria-label="Navegação"></nav>
+<div class="pal" id="pal" hidden role="dialog" aria-modal="true" aria-label="Ir para"><div class="palb"><div class="pali"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="palq" placeholder="Disciplina, módulo, assunto ou vídeo…" autocomplete="off" aria-label="Ir para"><kbd>Esc</kbd></div><div class="palr" id="palr" role="listbox"></div><div class="palf"><span><kbd>↑</kbd><kbd>↓</kbd> navegar</span><span><kbd>Enter</kbd> abrir</span><span><kbd>Esc</kbd> fechar</span></div></div></div>
+<footer>
+  Estrutura: <code>docs/mapa_curricular.md</code> (v2, 27/10/2026), com as disciplinas renumeradas na sequência da grade (o número antigo aparece pequeno em cada módulo). Situação dos vídeos: Anexo A do mapa e pautas do projeto, atualizados em 02/11/2026. Publicação no YouTube não é registrada aqui. Itens com "conferir" dependem da ficha ou da pasta <code>entregas/</code>.
+</footer>
+
+<script>__JS__</script>

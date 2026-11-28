@@ -4,6 +4,7 @@ _Pergunta narrativa interna: "Como movimento vira corrente?" (não é o título 
 
 - **ID:** yt_0010
 - **formato:** longo_horizontal
+- **atlas_id:** EM-7.1-T2
 - **natureza:** derivacao_aplicada
 - **macroassunto:** eletromagnetismo
 - **modulo:** inducao_eletromagnetica

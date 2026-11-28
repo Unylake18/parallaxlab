@@ -2,6 +2,7 @@
 
 - id: `yt_0003`
 - formato: `longo_horizontal`
+- atlas_id: EM-2.2-T3
 - natureza: `derivacao_aplicada`
 - macroassunto: `eletromagnetismo`
 - módulo: Lei de Gauss / eletrostática

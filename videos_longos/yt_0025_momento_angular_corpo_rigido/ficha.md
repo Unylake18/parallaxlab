@@ -1,6 +1,7 @@
 # Momento angular do corpo rígido
 
 formato: longo_horizontal
+atlas_id: F1-1.12-T5
 natureza: teoria_visual
 disciplina: Física I
 bloco: Rotação

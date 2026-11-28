@@ -26,6 +26,7 @@ Não pedir nova rodada de Produção por essas divergências já resolvidas. A i
 - id: `yt_0002`
 - slug: `yt_0002_lei_gauss_casos_classicos`
 - formato: `longo_horizontal`
+- atlas_id: EM-2.2-T2
 - natureza: `derivacao_aplicada`
 - curso: `Física III`
 - eixo: `Eletricidade e Magnetismo`

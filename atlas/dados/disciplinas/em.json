@@ -1,0 +1,2311 @@
+{
+ "disciplina": {
+  "key": "em",
+  "num": 0,
+  "name": "Eletromagnetismo — Griffiths",
+  "intro": [],
+  "blocks": [
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 1 · Análise vetorial",
+    "ids": [
+     "EM 1.1",
+     "EM 1.2",
+     "EM 1.3",
+     "EM 1.4",
+     "EM 1.5",
+     "EM 1.6"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 2 · Eletrostática",
+    "ids": [
+     "EM 2.1",
+     "EM 2.2",
+     "EM 2.3",
+     "EM 2.4",
+     "EM 2.5"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 3 · Técnicas especiais",
+    "ids": [
+     "EM 3.1",
+     "EM 3.2",
+     "EM 3.3",
+     "EM 3.4"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 4 · Campos elétricos na matéria",
+    "ids": [
+     "EM 4.1",
+     "EM 4.2",
+     "EM 4.3",
+     "EM 4.4"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 5 · Magnetostática",
+    "ids": [
+     "EM 5.1",
+     "EM 5.2",
+     "EM 5.3",
+     "EM 5.4"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 6 · Campos magnéticos na matéria",
+    "ids": [
+     "EM 6.1",
+     "EM 6.2",
+     "EM 6.3",
+     "EM 6.4"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 7 · Eletrodinâmica",
+    "ids": [
+     "EM 7.1",
+     "EM 7.2",
+     "EM 7.3"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 8 · Leis de conservação",
+    "ids": [
+     "EM 8.1",
+     "EM 8.2",
+     "EM 8.3"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 9 · Ondas eletromagnéticas",
+    "ids": [
+     "EM 9.1",
+     "EM 9.2",
+     "EM 9.3",
+     "EM 9.4",
+     "EM 9.5"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 10 · Potenciais e campos",
+    "ids": [
+     "EM 10.1",
+     "EM 10.2",
+     "EM 10.3"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 11 · Radiação",
+    "ids": [
+     "EM 11.1",
+     "EM 11.2"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Cap. 12 · Eletrodinâmica e relatividade",
+    "ids": [
+     "EM 12.1",
+     "EM 12.2",
+     "EM 12.3"
+    ]
+   },
+   {
+    "area": "Eletromagnetismo",
+    "name": "Apêndices",
+    "ids": [
+     "EM A",
+     "EM B",
+     "EM C"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "EM 1.1",
+    "name": "Álgebra vetorial",
+    "novo": false,
+    "topics": [
+     "operações com vetores e forma em componentes (1.1.1–1.1.2);",
+     "produtos triplos (1.1.3);",
+     "vetores posição, deslocamento e separação, `𝓻 = r − r′` (1.1.4);",
+     "como os vetores se transformam numa rotação (1.1.5)."
+    ],
+    "f": {
+     "Pré-requisitos": "9.6.",
+     "Âncora sugerida": "“Por que o eletromagnetismo sempre fala de dois pontos: onde está a fonte e onde se mede o campo?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "EM 1.2",
+    "name": "Cálculo diferencial",
+    "novo": false,
+    "topics": [
+     "derivadas ordinárias, gradiente e o operador ∇ (1.2.1–1.2.3);",
+     "divergente (1.2.4);",
+     "rotacional (1.2.5);",
+     "regras de produto (1.2.6);",
+     "derivadas segundas e o laplaciano (1.2.7)."
+    ],
+    "f": {
+     "Pré-requisitos": "9.10, 9.13.",
+     "Âncora sugerida": "“O que o divergente e o rotacional medem num campo?”",
+     "Pontes": "10.1, 10.12."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "EM 1.3",
+    "name": "Cálculo integral",
+    "novo": false,
+    "topics": [
+     "integrais de linha, de superfície e de volume (1.3.1);",
+     "teorema fundamental do cálculo (1.3.2);",
+     "teorema fundamental para gradientes (1.3.3);",
+     "teorema fundamental para divergentes, o de Gauss (1.3.4);",
+     "teorema fundamental para rotacionais, o de Stokes (1.3.5);",
+     "integração por partes em três dimensões (1.3.6)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 1.2; 10.6–10.10.",
+     "Âncora sugerida": "“Por que gradiente, Gauss e Stokes são versões do mesmo teorema?”",
+     "Pontes": "10.11."
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "EM 1.4",
+    "name": "Coordenadas curvilíneas",
+    "novo": false,
+    "topics": [
+     "coordenadas esféricas (1.4.1);",
+     "coordenadas cilíndricas (1.4.2);",
+     "vetores unitários que mudam de direção de ponto a ponto;",
+     "elementos de linha, área e volume;",
+     "gradiente, divergente, rotacional e laplaciano nessas coordenadas (o caso geral fica em EM A)."
+    ],
+    "f": {
+     "Pré-requisitos": "10.5, 10.4.",
+     "Âncora sugerida": "“De onde vem o r² na fórmula do divergente em coordenadas esféricas?”",
+     "Pontes": "10.12."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "EM 1.5",
+    "name": "A função delta de Dirac",
+    "novo": false,
+    "topics": [
+     "o divergente de `r̂/r²`: zero em todo ponto fora da origem, mas com fluxo `4π` (1.5.1);",
+     "delta de Dirac em uma dimensão (1.5.2);",
+     "delta de Dirac em três dimensões; a carga pontual como densidade, `ρ = q δ³(r)` (1.5.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 1.3, EM 1.4.",
+     "Âncora sugerida": "“Como um campo com divergente zero em todo lugar tem fluxo diferente de zero?”",
+     "Pontes": "4.9 (força impulsiva)."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "EM 1.6",
+    "name": "Teoria dos campos vetoriais",
+    "novo": false,
+    "topics": [
+     "teorema de Helmholtz: o divergente e o rotacional determinam o campo, se ele vai a zero no infinito (1.6.1);",
+     "potenciais: rotacional nulo ⇔ o campo é um gradiente; divergente nulo ⇔ o campo é um rotacional (1.6.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 1.2, EM 1.3.",
+     "Âncora sugerida": "“Por que bastam o divergente e o rotacional para conhecer um campo inteiro?”"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "EM 2.1",
+    "name": "O campo elétrico",
+    "novo": false,
+    "topics": [
+     "o problema fundamental da eletrodinâmica: a força de cargas-fonte sobre uma carga de prova (2.1.1);",
+     "lei de Coulomb (2.1.2);",
+     "campo elétrico e superposição (2.1.3);",
+     "distribuições contínuas: densidades λ, σ e ρ e a integral com o vetor separação (2.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 1.1; 10.3–10.5. Física III (6.1–6.2) ajuda.",
+     "Âncora sugerida": "“Como uma integral transforma infinitas cargas num campo só?”"
+    },
+    "disp": "2.1"
+   },
+   {
+    "id": "EM 2.2",
+    "name": "Divergente e rotacional do campo eletrostático",
+    "novo": false,
+    "topics": [
+     "linhas de campo, fluxo e lei de Gauss (2.2.1);",
+     "divergente de E: `∇·E = ρ/ε₀` (2.2.2);",
+     "aplicações da lei de Gauss: simetrias esférica, cilíndrica e plana (2.2.3);",
+     "rotacional de E: `∇×E = 0` (2.2.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 1.3, EM 1.5, EM 2.1.",
+     "Âncora sugerida": "“Quando a lei de Gauss realmente permite calcular o campo, e por que escolher qualquer superfície fechada não basta?” (a pergunta do `yt_0001`).",
+     "Pontes": "10.1, 10.10."
+    },
+    "disp": "2.2"
+   },
+   {
+    "id": "EM 2.3",
+    "name": "Potencial elétrico",
+    "novo": false,
+    "topics": [
+     "introdução ao potencial: rotacional nulo, então `E = −∇V` (2.3.1);",
+     "comentários: ponto de referência, superposição, unidades (2.3.2);",
+     "equações de Poisson e de Laplace (2.3.3);",
+     "potencial de uma distribuição localizada (2.3.4);",
+     "condições de contorno: o salto de E numa superfície carregada e a continuidade de V (2.3.5)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.2, EM 1.6.",
+     "Âncora sugerida": "“Por que um número em cada ponto basta para guardar um campo vetorial inteiro?”"
+    },
+    "disp": "2.3"
+   },
+   {
+    "id": "EM 2.4",
+    "name": "Trabalho e energia na eletrostática",
+    "novo": false,
+    "topics": [
+     "o trabalho para mover uma carga (2.4.1);",
+     "energia de uma distribuição de cargas pontuais (2.4.2);",
+     "energia de uma distribuição contínua, `W = (ε₀/2)∫E² dτ` (2.4.3);",
+     "comentários: a energia não obedece à superposição; a autoenergia da carga pontual é infinita (2.4.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.3.",
+     "Âncora sugerida": "“Onde fica guardada a energia de um conjunto de cargas: nas cargas ou no campo?”"
+    },
+    "disp": "2.4"
+   },
+   {
+    "id": "EM 2.5",
+    "name": "Condutores",
+    "novo": false,
+    "topics": [
+     "propriedades básicas: campo nulo dentro, carga na superfície, condutor equipotencial (2.5.1);",
+     "cargas induzidas e cavidades (2.5.2);",
+     "carga superficial e força num condutor: a pressão eletrostática `σ²/2ε₀` (2.5.3);",
+     "capacitores (2.5.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.3, EM 2.4.",
+     "Âncora sugerida": "“Por que o campo dentro de um condutor é zero, e o que isso obriga as cargas a fazer?”"
+    },
+    "disp": "2.5"
+   },
+   {
+    "id": "EM 3.1",
+    "name": "Equação de Laplace",
+    "novo": false,
+    "topics": [
+     "introdução (3.1.1);",
+     "a equação de Laplace em uma, duas e três dimensões: o valor num ponto é a média em volta, sem máximos nem mínimos locais (3.1.2–3.1.4);",
+     "condições de contorno e teoremas de unicidade (3.1.5);",
+     "condutores e o segundo teorema de unicidade (3.1.6)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.3, EM 2.5; 15.3 ajuda.",
+     "Âncora sugerida": "“Por que é impossível prender uma carga parada só com campos eletrostáticos?” (teorema de Earnshaw).",
+     "Pontes": "10.12, 15.3."
+    },
+    "disp": "3.1"
+   },
+   {
+    "id": "EM 3.2",
+    "name": "Método das imagens",
+    "novo": false,
+    "topics": [
+     "o problema clássico: carga diante de um plano condutor aterrado (3.2.1);",
+     "a carga induzida na superfície (3.2.2);",
+     "força e energia: por que a energia não é a do par carga + imagem (3.2.3);",
+     "outros problemas de imagens, como a esfera aterrada (3.2.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 3.1.",
+     "Âncora sugerida": "“Como uma carga que não existe resolve um problema real?”"
+    },
+    "disp": "3.2"
+   },
+   {
+    "id": "EM 3.3",
+    "name": "Separação de variáveis",
+    "novo": false,
+    "topics": [
+     "coordenadas cartesianas: a fenda infinita e as séries de Fourier (3.3.1);",
+     "coordenadas esféricas: polinômios de Legendre; esfera condutora num campo uniforme (3.3.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 3.1; 15.4–15.5.",
+     "Âncora sugerida": "“Como uma esfera condutora deforma um campo elétrico uniforme?”",
+     "Pontes": "14.11, 15.4, 15.5."
+    },
+    "disp": "3.3"
+   },
+   {
+    "id": "EM 3.4",
+    "name": "Expansão multipolar",
+    "novo": false,
+    "topics": [
+     "potenciais aproximados a grandes distâncias (3.4.1);",
+     "os termos de monopolo e de dipolo (3.4.2);",
+     "a origem das coordenadas na expansão (3.4.3);",
+     "o campo elétrico de um dipolo (3.4.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.3; 8.16.",
+     "Âncora sugerida": "“Por que, de longe, toda distribuição de carga parece uma carga pontual, ou então um dipolo?”",
+     "Pontes": "8.16."
+    },
+    "disp": "3.4"
+   },
+   {
+    "id": "EM 4.1",
+    "name": "Polarização",
+    "novo": false,
+    "topics": [
+     "dielétricos (4.1.1);",
+     "dipolos induzidos e polarizabilidade (4.1.2);",
+     "alinhamento de moléculas polares: o torque `p × E` (4.1.3);",
+     "a polarização P (4.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 3.4.",
+     "Âncora sugerida": "“Por que um isolante neutro é atraído por um objeto carregado?”"
+    },
+    "disp": "4.1"
+   },
+   {
+    "id": "EM 4.2",
+    "name": "O campo de um objeto polarizado",
+    "novo": false,
+    "topics": [
+     "cargas ligadas: `σ_b = P·n̂` e `ρ_b = −∇·P` (4.2.1);",
+     "interpretação física das cargas ligadas (4.2.2);",
+     "o campo dentro de um dielétrico: a média macroscópica (4.2.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 4.1.",
+     "Âncora sugerida": "“De onde vêm as cargas que aparecem na superfície de um isolante polarizado?”"
+    },
+    "disp": "4.2"
+   },
+   {
+    "id": "EM 4.3",
+    "name": "O deslocamento elétrico",
+    "novo": false,
+    "topics": [
+     "a lei de Gauss com dielétricos: `∇·D = ρ_livre` (4.3.1);",
+     "um paralelo enganoso: D não se calcula como E, porque `∇×D` em geral não é zero (4.3.2);",
+     "condições de contorno (4.3.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 4.2.",
+     "Âncora sugerida": "“D parece um E melhorado: onde essa ideia engana?”"
+    },
+    "disp": "4.3"
+   },
+   {
+    "id": "EM 4.4",
+    "name": "Dielétricos lineares",
+    "novo": false,
+    "topics": [
+     "suscetibilidade, permissividade e constante dielétrica (4.4.1);",
+     "problemas de contorno com dielétricos lineares, como a esfera dielétrica num campo uniforme (4.4.2);",
+     "energia em sistemas com dielétricos (4.4.3);",
+     "forças em dielétricos (4.4.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 4.3, EM 3.3.",
+     "Âncora sugerida": "“Por que um bloco dielétrico é puxado para dentro de um capacitor?” (a força vem do campo de borda)."
+    },
+    "disp": "4.4"
+   },
+   {
+    "id": "EM 5.1",
+    "name": "A força de Lorentz",
+    "novo": false,
+    "topics": [
+     "campos magnéticos (5.1.1);",
+     "forças magnéticas: movimento ciclotrônico e cicloidal; a força magnética não realiza trabalho (5.1.2);",
+     "correntes linear, superficial e volumétrica; equação da continuidade (5.1.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2.1; 6.7 ajuda.",
+     "Âncora sugerida": "“Por que uma carga solta em campos elétrico e magnético cruzados anda numa cicloide?”"
+    },
+    "disp": "5.1"
+   },
+   {
+    "id": "EM 5.2",
+    "name": "A lei de Biot–Savart",
+    "novo": false,
+    "topics": [
+     "correntes estacionárias (5.2.1);",
+     "o campo magnético de uma corrente estacionária: fio, espira e outras geometrias (5.2.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 5.1.",
+     "Âncora sugerida": "“Como cada pedacinho de corrente contribui para o campo magnético?”"
+    },
+    "disp": "5.2"
+   },
+   {
+    "id": "EM 5.3",
+    "name": "Divergente e rotacional de B",
+    "novo": false,
+    "topics": [
+     "correntes retilíneas (5.3.1);",
+     "`∇·B = 0` e `∇×B = μ₀J` (5.3.2);",
+     "lei de Ampère e suas aplicações: fio, lâmina de corrente, solenoide e toroide (5.3.3);",
+     "comparação entre magnetostática e eletrostática (5.3.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 5.2, EM 1.2.",
+     "Âncora sugerida": "“Por que as linhas de campo magnético nunca começam nem terminam?”"
+    },
+    "disp": "5.3"
+   },
+   {
+    "id": "EM 5.4",
+    "name": "O potencial vetor magnético",
+    "novo": false,
+    "topics": [
+     "o potencial vetor A, com `B = ∇×A` e a escolha `∇·A = 0` (5.4.1);",
+     "condições de contorno: o salto de B numa lâmina de corrente (5.4.2);",
+     "expansão multipolar do potencial vetor; o dipolo magnético `m = I a` (5.4.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 5.3, EM 1.6.",
+     "Âncora sugerida": "“O que é o potencial vetor, e por que a circulação dele dá o fluxo magnético?”"
+    },
+    "disp": "5.4"
+   },
+   {
+    "id": "EM 6.1",
+    "name": "Magnetização",
+    "novo": false,
+    "topics": [
+     "diamagnéticos, paramagnéticos e ferromagnéticos (6.1.1);",
+     "torques e forças em dipolos magnéticos: `N = m × B` e `F = ∇(m·B)` (6.1.2);",
+     "efeito de um campo magnético nas órbitas atômicas: a origem do diamagnetismo (6.1.3);",
+     "a magnetização M (6.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 5.4.",
+     "Âncora sugerida": "“Como um campo magnético muito forte faz um sapo levitar?” (diamagnetismo)."
+    },
+    "disp": "6.1"
+   },
+   {
+    "id": "EM 6.2",
+    "name": "O campo de um objeto magnetizado",
+    "novo": false,
+    "topics": [
+     "correntes ligadas: `J_b = ∇×M` e `K_b = M × n̂` (6.2.1);",
+     "interpretação física das correntes ligadas (6.2.2);",
+     "o campo magnético dentro da matéria (6.2.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 6.1.",
+     "Âncora sugerida": "“Por que um ímã de barra tem o mesmo campo de um solenoide?”"
+    },
+    "disp": "6.2"
+   },
+   {
+    "id": "EM 6.3",
+    "name": "O campo auxiliar H",
+    "novo": false,
+    "topics": [
+     "a lei de Ampère em materiais magnetizados: `∇×H = J_livre` (6.3.1);",
+     "um paralelo enganoso: `∇·H` em geral não é zero (6.3.2);",
+     "condições de contorno (6.3.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 6.2.",
+     "Âncora sugerida": "“Para que serve o H, se o campo de verdade é o B?”"
+    },
+    "disp": "6.3"
+   },
+   {
+    "id": "EM 6.4",
+    "name": "Meios lineares e não lineares",
+    "novo": false,
+    "topics": [
+     "suscetibilidade e permeabilidade magnéticas (6.4.1);",
+     "ferromagnetismo: domínios, histerese e temperatura de Curie (6.4.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 6.3.",
+     "Âncora sugerida": "“Por que um ímã lembra que foi magnetizado?”"
+    },
+    "disp": "6.4"
+   },
+   {
+    "id": "EM 7.1",
+    "name": "Força eletromotriz",
+    "novo": false,
+    "topics": [
+     "lei de Ohm: `J = σ(E + v×B)` (7.1.1);",
+     "força eletromotriz (7.1.2);",
+     "fem de movimento e a regra do fluxo (7.1.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 5.1, EM 2.3.",
+     "Âncora sugerida": "“Quem empurra as cargas num circuito?” (a pergunta do `yt_0009`)."
+    },
+    "disp": "7.1"
+   },
+   {
+    "id": "EM 7.2",
+    "name": "Indução eletromagnética",
+    "novo": false,
+    "topics": [
+     "lei de Faraday (7.2.1);",
+     "o campo elétrico induzido (7.2.2);",
+     "indutância: mútua, com a fórmula de Neumann, e própria (7.2.3);",
+     "energia em campos magnéticos, `W = (1/2μ₀)∫B² dτ` (7.2.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 7.1, EM 5.4.",
+     "Âncora sugerida": "“Como um campo magnético que muda cria um campo elétrico?” (a pergunta do `yt_0011`)."
+    },
+    "disp": "7.2"
+   },
+   {
+    "id": "EM 7.3",
+    "name": "Equações de Maxwell",
+    "novo": false,
+    "topics": [
+     "a eletrodinâmica antes de Maxwell: a lei de Ampère falha fora da magnetostática (7.3.1);",
+     "como Maxwell consertou a lei de Ampère: a corrente de deslocamento (7.3.2);",
+     "as equações de Maxwell (7.3.3);",
+     "carga magnética: a simetria que faltaria (7.3.4);",
+     "as equações de Maxwell na matéria (7.3.5);",
+     "condições de contorno (7.3.6)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 7.2.",
+     "Âncora sugerida": "“O que estava errado na lei de Ampère?” (o capacitor carregando e duas superfícies com a mesma borda)."
+    },
+    "disp": "7.3"
+   },
+   {
+    "id": "EM 8.1",
+    "name": "Carga e energia",
+    "novo": false,
+    "topics": [
+     "a equação da continuidade (8.1.1);",
+     "teorema de Poynting e o vetor `S = (1/μ₀) E×B` (8.1.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 7.3.",
+     "Âncora sugerida": "“Por onde a energia entra num resistor?” (pelo campo em volta do fio, não por dentro dele)."
+    },
+    "disp": "8.1"
+   },
+   {
+    "id": "EM 8.2",
+    "name": "Momento",
+    "novo": false,
+    "topics": [
+     "a terceira lei de Newton na eletrodinâmica: duas cargas em movimento (8.2.1);",
+     "o tensor das tensões de Maxwell (8.2.2);",
+     "conservação do momento: o campo carrega momento (8.2.3);",
+     "momento angular no campo (8.2.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 8.1; álgebra linear (13.3) ajuda.",
+     "Âncora sugerida": "“Quando ação e reação não se anulam, para onde vai o momento?”"
+    },
+    "disp": "8.2"
+   },
+   {
+    "id": "EM 8.3",
+    "name": "Forças magnéticas não realizam trabalho",
+    "novo": false,
+    "topics": [
+     "quem realiza o trabalho quando um eletroímã levanta um objeto ou quando um campo magnético empurra um fio com corrente."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 8.1, EM 7.1.",
+     "Âncora sugerida": "“Se a força magnética não realiza trabalho, quem levanta o clipe?”"
+    },
+    "disp": "8.3"
+   },
+   {
+    "id": "EM 9.1",
+    "name": "Ondas em uma dimensão",
+    "novo": false,
+    "topics": [
+     "a equação de onda (9.1.1);",
+     "ondas senoidais e notação complexa (9.1.2);",
+     "condições de contorno: reflexão e transmissão (9.1.3);",
+     "polarização (9.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "5.3; 8.16 (fórmula de Euler).",
+     "Âncora sugerida": "“Por que parte de uma onda volta quando a corda muda de espessura?”"
+    },
+    "disp": "9.1"
+   },
+   {
+    "id": "EM 9.2",
+    "name": "Ondas eletromagnéticas no vácuo",
+    "novo": false,
+    "topics": [
+     "a equação de onda para E e B, com velocidade `1/√(ε₀μ₀)` (9.2.1);",
+     "ondas planas monocromáticas (9.2.2);",
+     "energia e momento: intensidade e pressão de radiação (9.2.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 7.3, EM 9.1.",
+     "Âncora sugerida": "“Como as equações de Maxwell preveem a velocidade da luz?”"
+    },
+    "disp": "9.2"
+   },
+   {
+    "id": "EM 9.3",
+    "name": "Ondas eletromagnéticas na matéria",
+    "novo": false,
+    "topics": [
+     "propagação em meios lineares e índice de refração (9.3.1);",
+     "reflexão e transmissão em incidência normal (9.3.2);",
+     "incidência oblíqua: leis da reflexão e de Snell, equações de Fresnel, ângulo de Brewster (9.3.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 9.2, EM 7.3.",
+     "Âncora sugerida": "“Por que a luz refletida na água sai polarizada num ângulo especial?”"
+    },
+    "disp": "9.3"
+   },
+   {
+    "id": "EM 9.4",
+    "name": "Absorção e dispersão",
+    "novo": false,
+    "topics": [
+     "ondas em condutores: a profundidade de penetração (9.4.1);",
+     "reflexão numa superfície condutora (9.4.2);",
+     "a permissividade depende da frequência: o modelo do oscilador e a dispersão anômala (9.4.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 9.3; 5.2.",
+     "Âncora sugerida": "“Por que os metais brilham?”",
+     "Pontes": "7.2 (dispersão e arco-íris)."
+    },
+    "disp": "9.4"
+   },
+   {
+    "id": "EM 9.5",
+    "name": "Ondas guiadas",
+    "novo": false,
+    "topics": [
+     "guias de onda (9.5.1);",
+     "ondas TE num guia retangular e a frequência de corte (9.5.2);",
+     "a linha de transmissão coaxial (9.5.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 9.2, EM 3.3.",
+     "Âncora sugerida": "“Por que uma onda dentro de um tubo de metal tem uma frequência mínima?”"
+    },
+    "disp": "9.5"
+   },
+   {
+    "id": "EM 10.1",
+    "name": "A formulação por potenciais",
+    "novo": false,
+    "topics": [
+     "potenciais escalar e vetor na eletrodinâmica (10.1.1);",
+     "transformações de calibre (10.1.2);",
+     "calibres de Coulomb e de Lorenz (10.1.3);",
+     "a força de Lorentz em termos dos potenciais (10.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 7.3, EM 5.4.",
+     "Âncora sugerida": "“Se dois potenciais diferentes dão o mesmo campo, qual deles é o verdadeiro?”"
+    },
+    "disp": "10.1"
+   },
+   {
+    "id": "EM 10.2",
+    "name": "Distribuições contínuas",
+    "novo": false,
+    "topics": [
+     "potenciais retardados (10.2.1);",
+     "equações de Jefimenko (10.2.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 10.1.",
+     "Âncora sugerida": "“Se uma carga se mexe aqui, quando o campo muda lá longe?”"
+    },
+    "disp": "10.2"
+   },
+   {
+    "id": "EM 10.3",
+    "name": "Cargas pontuais",
+    "novo": false,
+    "topics": [
+     "potenciais de Liénard–Wiechert (10.3.1);",
+     "os campos de uma carga pontual em movimento: o termo de velocidade e o termo de aceleração (10.3.2)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 10.2; EM 12.1 ajuda.",
+     "Âncora sugerida": "“Como fica o campo de uma carga que acelera de repente?” (as linhas de campo dobram)."
+    },
+    "disp": "10.3"
+   },
+   {
+    "id": "EM 11.1",
+    "name": "Radiação de dipolo",
+    "novo": false,
+    "topics": [
+     "o que é radiação: energia que chega ao infinito, com campos que caem como `1/r` (11.1.1);",
+     "radiação de dipolo elétrico: padrão `sen²θ` e potência proporcional a `ω⁴` (11.1.2);",
+     "radiação de dipolo magnético (11.1.3);",
+     "radiação de uma fonte qualquer (11.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 10.2, EM 3.4.",
+     "Âncora sugerida": "“Por que o céu é azul, e não violeta?” (espalhamento com potência ∝ `ω⁴`, mais o espectro do Sol e a sensibilidade do olho)."
+    },
+    "disp": "11.1"
+   },
+   {
+    "id": "EM 11.2",
+    "name": "Cargas pontuais",
+    "novo": false,
+    "topics": [
+     "potência irradiada por uma carga pontual: a fórmula de Larmor (11.2.1);",
+     "reação de radiação (11.2.2);",
+     "o mecanismo da reação de radiação (11.2.3)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 10.3.",
+     "Âncora sugerida": "“Pela física clássica, por que o átomo de hidrogênio deveria colapsar em menos de um nanossegundo?”"
+    },
+    "disp": "11.2"
+   },
+   {
+    "id": "EM 12.1",
+    "name": "A teoria da relatividade especial",
+    "novo": false,
+    "topics": [
+     "os postulados de Einstein (12.1.1);",
+     "a geometria da relatividade: simultaneidade, dilatação do tempo e contração do comprimento (12.1.2);",
+     "as transformações de Lorentz (12.1.3);",
+     "a estrutura do espaço-tempo: quadrivetores, intervalo invariante e diagramas (12.1.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "7.6 ajuda; 13.3.",
+     "Âncora sugerida": "“O que todos os observadores concordam em medir, se o tempo e o espaço mudam de um para outro?” (o intervalo)."
+    },
+    "disp": "12.1"
+   },
+   {
+    "id": "EM 12.2",
+    "name": "Mecânica relativística",
+    "novo": false,
+    "topics": [
+     "tempo próprio e velocidade própria (12.2.1);",
+     "energia e momento relativísticos (12.2.2);",
+     "cinemática relativística: colisões e decaimentos (12.2.3);",
+     "dinâmica relativística (12.2.4)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 12.1.",
+     "Âncora sugerida": "“De onde sai o `E = mc²`?”"
+    },
+    "disp": "12.2"
+   },
+   {
+    "id": "EM 12.3",
+    "name": "Eletrodinâmica relativística",
+    "novo": false,
+    "topics": [
+     "o magnetismo como fenômeno relativístico (12.3.1);",
+     "como os campos se transformam (12.3.2);",
+     "o tensor do campo (12.3.3);",
+     "a eletrodinâmica em notação tensorial (12.3.4);",
+     "potenciais relativísticos (12.3.5)."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 12.2, EM 7.3.",
+     "Âncora sugerida": "“O magnetismo é a eletricidade vista de outro referencial?”"
+    },
+    "disp": "12.3"
+   },
+   {
+    "id": "EM A",
+    "name": "Cálculo vetorial em coordenadas curvilíneas",
+    "novo": false,
+    "topics": [
+     "cálculo vetorial em coordenadas curvilíneas gerais, com fatores de escala."
+    ],
+    "f": {},
+    "disp": "A"
+   },
+   {
+    "id": "EM B",
+    "name": "O teorema de Helmholtz",
+    "novo": false,
+    "topics": [
+     "a demonstração do teorema de Helmholtz."
+    ],
+    "f": {},
+    "disp": "B"
+   },
+   {
+    "id": "EM C",
+    "name": "Unidades",
+    "novo": false,
+    "topics": [
+     "unidades: SI e gaussiano, e por que existem `ε₀` e `μ₀`."
+    ],
+    "f": {
+     "Âncora sugerida": "“Por que a lei de Coulomb tem `1/4πε₀` em alguns livros e não tem em outros?”"
+    },
+    "disp": "C"
+   }
+  ],
+  "ordem": "a do livro."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Vetores, componentes e produtos (escalar, vetorial e triplos)",
+     "d": [
+      "Operações com vetores e forma em componentes (1.1.1–1.1.2)",
+      "Produtos triplos (1.1.3)"
+     ],
+     "a": "EM-1.1-T1"
+    },
+    {
+     "t": "Vetor separação 𝓻 = r − r′ e como vetores se transformam numa rotação",
+     "d": [
+      "Vetores posição, deslocamento e separação, `𝓻 = r − r′` (1.1.4)",
+      "Como os vetores se transformam numa rotação (1.1.5)"
+     ],
+     "a": "EM-1.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios do cap. 1 junto com 1.3",
+   "ea": []
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Gradiente e o operador ∇",
+     "d": [
+      "Derivadas ordinárias, gradiente e o operador ∇ (1.2.1–1.2.3)"
+     ],
+     "a": "EM-1.2-T1"
+    },
+    {
+     "t": "Divergente: fontes e sumidouros",
+     "d": [
+      "Divergente (1.2.4)"
+     ],
+     "a": "EM-1.2-T2"
+    },
+    {
+     "t": "Rotacional: circulação local",
+     "d": [
+      "Rotacional (1.2.5)"
+     ],
+     "a": "EM-1.2-T3"
+    },
+    {
+     "t": "Regras de produto, derivadas segundas e laplaciano",
+     "d": [
+      "Regras de produto (1.2.6)",
+      "Derivadas segundas e o laplaciano (1.2.7)"
+     ],
+     "a": "EM-1.2-T4"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.3",
+   "ea": []
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Integrais de linha, de superfície e de volume",
+     "d": [
+      "Integrais de linha, de superfície e de volume (1.3.1)"
+     ],
+     "a": "EM-1.3-T1"
+    },
+    {
+     "t": "Teorema fundamental para gradientes",
+     "d": [
+      "Teorema fundamental do cálculo (1.3.2)",
+      "Teorema fundamental para gradientes (1.3.3)"
+     ],
+     "a": "EM-1.3-T2"
+    },
+    {
+     "t": "Teorema do divergente (Gauss)",
+     "d": [
+      "Teorema fundamental para divergentes, o de Gauss (1.3.4)"
+     ],
+     "a": "EM-1.3-T3"
+    },
+    {
+     "t": "Teorema de Stokes e integração por partes em 3D",
+     "d": [
+      "Teorema fundamental para rotacionais, o de Stokes (1.3.5)",
+      "Integração por partes em três dimensões (1.3.6)"
+     ],
+     "a": "EM-1.3-T4"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 1.1–1.3",
+   "ed": [
+    [
+     "Integrais de linha, de superfície e de volume (1.3.1)",
+     "Teorema fundamental do cálculo (1.3.2)",
+     "Teorema fundamental para gradientes (1.3.3)",
+     "Teorema fundamental para divergentes, o de Gauss (1.3.4)",
+     "Teorema fundamental para rotacionais, o de Stokes (1.3.5)",
+     "Integração por partes em três dimensões (1.3.6)"
+    ]
+   ],
+   "ea": [
+    "EM-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Coordenadas esféricas e cilíndricas: unitários e elementos",
+     "d": [
+      "Coordenadas esféricas (1.4.1)",
+      "Coordenadas cilíndricas (1.4.2)",
+      "Vetores unitários que mudam de direção de ponto a ponto",
+      "Elementos de linha, área e volume",
+      "Gradiente, divergente, rotacional e laplaciano nessas coordenadas (o caso geral fica em EM A)"
+     ],
+     "a": "EM-1.4-T1"
+    },
+    {
+     "t": "Gradiente e divergente em curvilíneas",
+     "r": "3.12-T1",
+     "u": "10.12",
+     "d": [
+      "Mesmo vídeo de Cálculo III 3.12 (Operadores em coordenadas curvilíneas e laplaciano (extensão))"
+     ]
+    },
+    {
+     "t": "Rotacional e laplaciano em curvilíneas",
+     "r": "3.12-T2",
+     "u": "10.12",
+     "d": [
+      "Mesmo vídeo de Cálculo III 3.12 (Operadores em coordenadas curvilíneas e laplaciano (extensão))"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.5",
+   "ea": []
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "O paradoxo de r̂/r²: divergente zero e fluxo 4π",
+     "d": [
+      "O divergente de `r̂/r²`: zero em todo ponto fora da origem, mas com fluxo `4π` (1.5.1)"
+     ],
+     "a": "EM-1.5-T1"
+    },
+    {
+     "t": "Delta de Dirac em 1D e 3D: a carga pontual como densidade",
+     "d": [
+      "Delta de Dirac em uma dimensão (1.5.2)",
+      "Delta de Dirac em três dimensões; a carga pontual como densidade, `ρ = q δ³(r)` (1.5.3)"
+     ],
+     "a": "EM-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 1.4–1.6",
+   "ed": [
+    [
+     "O divergente de `r̂/r²`: zero em todo ponto fora da origem, mas com fluxo `4π` (1.5.1)",
+     "Delta de Dirac em uma dimensão (1.5.2)",
+     "Delta de Dirac em três dimensões; a carga pontual como densidade, `ρ = q δ³(r)` (1.5.3)"
+    ]
+   ],
+   "ea": [
+    "EM-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Teorema de Helmholtz e potenciais",
+     "d": [
+      "Teorema de Helmholtz: o divergente e o rotacional determinam o campo, se ele vai a zero no infinito (1.6.1)",
+      "Potenciais: rotacional nulo ⇔ o campo é um gradiente; divergente nulo ⇔ o campo é um rotacional (1.6.2)"
+     ],
+     "a": "EM-1.6-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.5",
+   "ea": []
+  },
+  "2.1": {
+   "t": [
+    {
+     "t": "Coulomb e superposição: o problema fundamental",
+     "d": [
+      "O problema fundamental da eletrodinâmica: a força de cargas-fonte sobre uma carga de prova (2.1.1)",
+      "Lei de Coulomb (2.1.2)",
+      "Campo elétrico e superposição (2.1.3)"
+     ],
+     "a": "EM-2.1-T1"
+    },
+    {
+     "t": "Distribuições contínuas e o vetor separação",
+     "d": [
+      "Distribuições contínuas: densidades λ, σ e ρ e a integral com o vetor separação (2.1.4)"
+     ],
+     "a": "EM-2.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O problema fundamental da eletrodinâmica: a força de cargas-fonte sobre uma carga de prova (2.1.1)",
+     "Lei de Coulomb (2.1.2)",
+     "Campo elétrico e superposição (2.1.3)",
+     "Distribuições contínuas: densidades λ, σ e ρ e a integral com o vetor separação (2.1.4)"
+    ]
+   ],
+   "ea": [
+    "EM-2.1-E1"
+   ]
+  },
+  "2.2": {
+   "t": [
+    {
+     "t": "Lei de Gauss",
+     "ok": "yt_0001",
+     "d": [
+      "Linhas de campo, fluxo e lei de Gauss (2.2.1)"
+     ],
+     "a": "EM-2.2-T1"
+    },
+    {
+     "t": "Lei de Gauss: três simetrias, um método",
+     "ok": "yt_0002",
+     "d": [
+      "Aplicações da lei de Gauss: simetrias esférica, cilíndrica e plana (2.2.3)"
+     ],
+     "a": "EM-2.2-T2"
+    },
+    {
+     "t": "Divergente e rotacional do campo eletrostático",
+     "ok": "yt_0003",
+     "d": [
+      "Divergente de E: `∇·E = ρ/ε₀` (2.2.2)",
+      "Rotacional de E: `∇×E = 0` (2.2.4)"
+     ],
+     "a": "EM-2.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "x": [
+    {
+     "t": "Exercícios de Gauss por superposição",
+     "ok": "yt_0004"
+    }
+   ],
+   "ed": [
+    [
+     "Linhas de campo, fluxo e lei de Gauss (2.2.1)",
+     "Divergente de E: `∇·E = ρ/ε₀` (2.2.2)",
+     "Aplicações da lei de Gauss: simetrias esférica, cilíndrica e plana (2.2.3)",
+     "Rotacional de E: `∇×E = 0` (2.2.4)"
+    ]
+   ],
+   "ea": [
+    "EM-2.2-E1"
+   ]
+  },
+  "2.3": {
+   "t": [
+    {
+     "t": "Potencial: E = −∇V, referência e superposição",
+     "d": [
+      "Introdução ao potencial: rotacional nulo, então `E = −∇V` (2.3.1)",
+      "Comentários: ponto de referência, superposição, unidades (2.3.2)"
+     ],
+     "a": "EM-2.3-T1"
+    },
+    {
+     "t": "Poisson, Laplace e o potencial de uma distribuição",
+     "d": [
+      "Equações de Poisson e de Laplace (2.3.3)",
+      "Potencial de uma distribuição localizada (2.3.4)"
+     ],
+     "a": "EM-2.3-T2"
+    },
+    {
+     "t": "Condições de contorno: o salto de E e a continuidade de V",
+     "d": [
+      "Condições de contorno: o salto de E numa superfície carregada e a continuidade de V (2.3.5)"
+     ],
+     "a": "EM-2.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Introdução ao potencial: rotacional nulo, então `E = −∇V` (2.3.1)",
+     "Comentários: ponto de referência, superposição, unidades (2.3.2)",
+     "Equações de Poisson e de Laplace (2.3.3)",
+     "Potencial de uma distribuição localizada (2.3.4)",
+     "Condições de contorno: o salto de E numa superfície carregada e a continuidade de V (2.3.5)"
+    ]
+   ],
+   "ea": [
+    "EM-2.3-E1"
+   ]
+  },
+  "2.4": {
+   "t": [
+    {
+     "t": "Trabalho e energia de cargas pontuais",
+     "d": [
+      "O trabalho para mover uma carga (2.4.1)",
+      "Energia de uma distribuição contínua, `W = (ε₀/2)∫E² dτ` (2.4.3)",
+      "Comentários: a energia não obedece à superposição; a autoenergia da carga pontual é infinita (2.4.4)"
+     ],
+     "a": "EM-2.4-T1"
+    },
+    {
+     "t": "Energia no campo, W = (ε₀/2)∫E² dτ, e seus paradoxos",
+     "d": [
+      "Energia de uma distribuição de cargas pontuais (2.4.2)"
+     ],
+     "a": "EM-2.4-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 2.5",
+   "ea": []
+  },
+  "2.5": {
+   "t": [
+    {
+     "t": "Propriedades dos condutores e cavidades",
+     "d": [
+      "Propriedades básicas: campo nulo dentro, carga na superfície, condutor equipotencial (2.5.1)",
+      "Cargas induzidas e cavidades (2.5.2)"
+     ],
+     "a": "EM-2.5-T1"
+    },
+    {
+     "t": "Pressão eletrostática e capacitores",
+     "d": [
+      "Carga superficial e força num condutor: a pressão eletrostática `σ²/2ε₀` (2.5.3)",
+      "Capacitores (2.5.4)"
+     ],
+     "a": "EM-2.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 2.4–2.5",
+   "ed": [
+    [
+     "Propriedades básicas: campo nulo dentro, carga na superfície, condutor equipotencial (2.5.1)",
+     "Cargas induzidas e cavidades (2.5.2)",
+     "Carga superficial e força num condutor: a pressão eletrostática `σ²/2ε₀` (2.5.3)",
+     "Capacitores (2.5.4)"
+    ]
+   ],
+   "ea": [
+    "EM-2.5-E1"
+   ]
+  },
+  "3.1": {
+   "t": [
+    {
+     "t": "Laplace em 1D, 2D e 3D: a propriedade da média",
+     "d": [
+      "Introdução (3.1.1)",
+      "A equação de Laplace em uma, duas e três dimensões: o valor num ponto é a média em volta, sem máximos nem mínimos locais (3.1.2–3.1.4)"
+     ],
+     "a": "EM-3.1-T1"
+    },
+    {
+     "t": "Teoremas de unicidade",
+     "d": [
+      "Condições de contorno e teoremas de unicidade (3.1.5)",
+      "Condutores e o segundo teorema de unicidade (3.1.6)"
+     ],
+     "a": "EM-3.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 3.2",
+   "ea": []
+  },
+  "3.2": {
+   "t": [
+    {
+     "t": "Carga diante do plano aterrado: imagem, carga induzida, força e energia",
+     "d": [
+      "O problema clássico: carga diante de um plano condutor aterrado (3.2.1)",
+      "A carga induzida na superfície (3.2.2)",
+      "Força e energia: por que a energia não é a do par carga + imagem (3.2.3)"
+     ],
+     "a": "EM-3.2-T1"
+    },
+    {
+     "t": "Esfera aterrada e outros problemas de imagem",
+     "d": [
+      "Outros problemas de imagens, como a esfera aterrada (3.2.4)"
+     ],
+     "a": "EM-3.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 3.1–3.2",
+   "ed": [
+    [
+     "O problema clássico: carga diante de um plano condutor aterrado (3.2.1)",
+     "A carga induzida na superfície (3.2.2)",
+     "Força e energia: por que a energia não é a do par carga + imagem (3.2.3)",
+     "Outros problemas de imagens, como a esfera aterrada (3.2.4)"
+    ]
+   ],
+   "ea": [
+    "EM-3.2-E1"
+   ]
+  },
+  "3.3": {
+   "t": [
+    {
+     "t": "Separação em cartesianas: a fenda infinita e as séries de Fourier",
+     "d": [
+      "Coordenadas cartesianas: a fenda infinita e as séries de Fourier (3.3.1)"
+     ],
+     "a": "EM-3.3-T1"
+    },
+    {
+     "t": "Separação em esféricas: Legendre e a esfera num campo uniforme",
+     "d": [
+      "Coordenadas esféricas: polinômios de Legendre; esfera condutora num campo uniforme (3.3.2)"
+     ],
+     "a": "EM-3.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Coordenadas cartesianas: a fenda infinita e as séries de Fourier (3.3.1)",
+     "Coordenadas esféricas: polinômios de Legendre; esfera condutora num campo uniforme (3.3.2)"
+    ]
+   ],
+   "ea": [
+    "EM-3.3-E1"
+   ]
+  },
+  "3.4": {
+   "t": [
+    {
+     "t": "Expansão multipolar: monopolo, dipolo e a escolha da origem",
+     "d": [
+      "Potenciais aproximados a grandes distâncias (3.4.1)",
+      "Os termos de monopolo e de dipolo (3.4.2)",
+      "A origem das coordenadas na expansão (3.4.3)"
+     ],
+     "a": "EM-3.4-T1"
+    },
+    {
+     "t": "O campo do dipolo elétrico",
+     "d": [
+      "O campo elétrico de um dipolo (3.4.4)"
+     ],
+     "a": "EM-3.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potenciais aproximados a grandes distâncias (3.4.1)",
+     "Os termos de monopolo e de dipolo (3.4.2)",
+     "A origem das coordenadas na expansão (3.4.3)",
+     "O campo elétrico de um dipolo (3.4.4)"
+    ]
+   ],
+   "ea": [
+    "EM-3.4-E1"
+   ]
+  },
+  "4.1": {
+   "t": [
+    {
+     "t": "Dielétricos, dipolos induzidos e polarizabilidade",
+     "d": [
+      "Dielétricos (4.1.1)",
+      "Dipolos induzidos e polarizabilidade (4.1.2)"
+     ],
+     "a": "EM-4.1-T1"
+    },
+    {
+     "t": "Moléculas polares, torque p × E e a polarização P",
+     "d": [
+      "Alinhamento de moléculas polares: o torque `p × E` (4.1.3)",
+      "A polarização P (4.1.4)"
+     ],
+     "a": "EM-4.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 4.3",
+   "ea": []
+  },
+  "4.2": {
+   "t": [
+    {
+     "t": "Cargas ligadas σ_b e ρ_b e o campo dentro de um dielétrico",
+     "d": [
+      "Cargas ligadas: `σ_b = P·n̂` e `ρ_b = −∇·P` (4.2.1)",
+      "Interpretação física das cargas ligadas (4.2.2)",
+      "O campo dentro de um dielétrico: a média macroscópica (4.2.3)"
+     ],
+     "a": "EM-4.2-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 4.3",
+   "ea": []
+  },
+  "4.3": {
+   "t": [
+    {
+     "t": "O deslocamento D: Gauss com dielétricos e o paralelo enganoso",
+     "d": [
+      "A lei de Gauss com dielétricos: `∇·D = ρ_livre` (4.3.1)",
+      "Um paralelo enganoso: D não se calcula como E, porque `∇×D` em geral não é zero (4.3.2)"
+     ],
+     "a": "EM-4.3-T1"
+    },
+    {
+     "t": "Condições de contorno com dielétricos",
+     "d": [
+      "Condições de contorno (4.3.3)"
+     ],
+     "a": "EM-4.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 4.1–4.3",
+   "ed": [
+    [
+     "A lei de Gauss com dielétricos: `∇·D = ρ_livre` (4.3.1)",
+     "Um paralelo enganoso: D não se calcula como E, porque `∇×D` em geral não é zero (4.3.2)",
+     "Condições de contorno (4.3.3)"
+    ]
+   ],
+   "ea": [
+    "EM-4.3-E1"
+   ]
+  },
+  "4.4": {
+   "t": [
+    {
+     "t": "Dielétricos lineares e a esfera dielétrica num campo uniforme",
+     "d": [
+      "Suscetibilidade, permissividade e constante dielétrica (4.4.1)",
+      "Problemas de contorno com dielétricos lineares, como a esfera dielétrica num campo uniforme (4.4.2)"
+     ],
+     "a": "EM-4.4-T1"
+    },
+    {
+     "t": "Energia e forças em dielétricos",
+     "d": [
+      "Energia em sistemas com dielétricos (4.4.3)",
+      "Forças em dielétricos (4.4.4)"
+     ],
+     "a": "EM-4.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Suscetibilidade, permissividade e constante dielétrica (4.4.1)",
+     "Problemas de contorno com dielétricos lineares, como a esfera dielétrica num campo uniforme (4.4.2)",
+     "Energia em sistemas com dielétricos (4.4.3)",
+     "Forças em dielétricos (4.4.4)"
+    ]
+   ],
+   "ea": [
+    "EM-4.4-E1"
+   ]
+  },
+  "5.1": {
+   "t": [
+    {
+     "t": "Força de Lorentz",
+     "ok": "yt_0005",
+     "d": [
+      "Campos magnéticos (5.1.1)",
+      "Forças magnéticas: movimento ciclotrônico e cicloidal; a força magnética não realiza trabalho (5.1.2)",
+      "Correntes linear, superficial e volumétrica; equação da continuidade (5.1.3)"
+     ],
+     "a": "EM-5.1-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 5.3",
+   "ea": []
+  },
+  "5.2": {
+   "t": [
+    {
+     "t": "Lei de Biot–Savart",
+     "ok": "yt_0006",
+     "d": [
+      "Correntes estacionárias (5.2.1)",
+      "O campo magnético de uma corrente estacionária: fio, espira e outras geometrias (5.2.2)"
+     ],
+     "a": "EM-5.2-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 5.3",
+   "ea": []
+  },
+  "5.3": {
+   "t": [
+    {
+     "t": "Divergente, rotacional e Lei de Ampère",
+     "ok": "yt_0008",
+     "d": [
+      "Correntes retilíneas (5.3.1)",
+      "`∇·B = 0` e `∇×B = μ₀J` (5.3.2)",
+      "Lei de Ampère e suas aplicações: fio, lâmina de corrente, solenoide e toroide (5.3.3)",
+      "Comparação entre magnetostática e eletrostática (5.3.4)"
+     ],
+     "a": "EM-5.3-T1"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "x": [
+    "Exercícios de magnetostática: Lorentz, Biot–Savart e Ampère"
+   ],
+   "ed": [
+    [
+     "Correntes retilíneas (5.3.1)",
+     "`∇·B = 0` e `∇×B = μ₀J` (5.3.2)",
+     "Lei de Ampère e suas aplicações: fio, lâmina de corrente, solenoide e toroide (5.3.3)",
+     "Comparação entre magnetostática e eletrostática (5.3.4)"
+    ]
+   ],
+   "ea": [
+    "EM-5.3-E1"
+   ]
+  },
+  "5.4": {
+   "t": [
+    {
+     "t": "Potencial vetor A e o calibre ∇·A = 0",
+     "d": [
+      "O potencial vetor A, com `B = ∇×A` e a escolha `∇·A = 0` (5.4.1)"
+     ],
+     "a": "EM-5.4-T1"
+    },
+    {
+     "t": "O salto de B numa lâmina de corrente",
+     "d": [
+      "Condições de contorno: o salto de B numa lâmina de corrente (5.4.2)"
+     ],
+     "a": "EM-5.4-T2"
+    },
+    {
+     "t": "Expansão multipolar de A e o dipolo magnético",
+     "d": [
+      "Expansão multipolar do potencial vetor; o dipolo magnético `m = I a` (5.4.3)"
+     ],
+     "a": "EM-5.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O potencial vetor A, com `B = ∇×A` e a escolha `∇·A = 0` (5.4.1)",
+     "Condições de contorno: o salto de B numa lâmina de corrente (5.4.2)",
+     "Expansão multipolar do potencial vetor; o dipolo magnético `m = I a` (5.4.3)"
+    ]
+   ],
+   "ea": [
+    "EM-5.4-E1"
+   ]
+  },
+  "6.1": {
+   "t": [
+    {
+     "t": "Dia-, para- e ferromagnéticos; torques e forças em dipolos",
+     "d": [
+      "Diamagnéticos, paramagnéticos e ferromagnéticos (6.1.1)",
+      "Torques e forças em dipolos magnéticos: `N = m × B` e `F = ∇(m·B)` (6.1.2)"
+     ],
+     "a": "EM-6.1-T1"
+    },
+    {
+     "t": "A origem do diamagnetismo e a magnetização M",
+     "d": [
+      "Efeito de um campo magnético nas órbitas atômicas: a origem do diamagnetismo (6.1.3)",
+      "A magnetização M (6.1.4)"
+     ],
+     "a": "EM-6.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 6.3",
+   "ea": []
+  },
+  "6.2": {
+   "t": [
+    {
+     "t": "Correntes ligadas e o campo dentro da matéria",
+     "d": [
+      "Correntes ligadas: `J_b = ∇×M` e `K_b = M × n̂` (6.2.1)",
+      "Interpretação física das correntes ligadas (6.2.2)",
+      "O campo magnético dentro da matéria (6.2.3)"
+     ],
+     "a": "EM-6.2-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 6.3",
+   "ea": []
+  },
+  "6.3": {
+   "t": [
+    {
+     "t": "O campo H, o paralelo enganoso e as condições de contorno",
+     "d": [
+      "A lei de Ampère em materiais magnetizados: `∇×H = J_livre` (6.3.1)",
+      "Um paralelo enganoso: `∇·H` em geral não é zero (6.3.2)",
+      "Condições de contorno (6.3.3)"
+     ],
+     "a": "EM-6.3-T1"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 6.1–6.4",
+   "ed": [
+    [
+     "A lei de Ampère em materiais magnetizados: `∇×H = J_livre` (6.3.1)",
+     "Um paralelo enganoso: `∇·H` em geral não é zero (6.3.2)",
+     "Condições de contorno (6.3.3)"
+    ]
+   ],
+   "ea": [
+    "EM-6.3-E1"
+   ]
+  },
+  "6.4": {
+   "t": [
+    {
+     "t": "Suscetibilidade, permeabilidade e ferromagnetismo: domínios e histerese",
+     "d": [
+      "Suscetibilidade e permeabilidade magnéticas (6.4.1)",
+      "Ferromagnetismo: domínios, histerese e temperatura de Curie (6.4.2)"
+     ],
+     "a": "EM-6.4-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 6.3",
+   "ea": []
+  },
+  "7.1": {
+   "t": [
+    {
+     "t": "Quem empurra as cargas?",
+     "ok": "yt_0009",
+     "d": [
+      "Lei de Ohm: `J = σ(E + v×B)` (7.1.1)",
+      "Força eletromotriz (7.1.2)"
+     ],
+     "a": "EM-7.1-T1"
+    },
+    {
+     "t": "FEM de movimento e regra do fluxo",
+     "ok": "yt_0010",
+     "d": [
+      "Fem de movimento e a regra do fluxo (7.1.3)"
+     ],
+     "a": "EM-7.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 7.2",
+   "ea": []
+  },
+  "7.2": {
+   "t": [
+    {
+     "t": "Lei de Faraday e campo elétrico induzido",
+     "ok": "yt_0011",
+     "d": [
+      "Lei de Faraday (7.2.1)",
+      "O campo elétrico induzido (7.2.2)"
+     ],
+     "a": "EM-7.2-T1"
+    },
+    {
+     "t": "Por que a corrente resiste a mudar?",
+     "ok": "yt_0012",
+     "d": [
+      "Indutância: mútua, com a fórmula de Neumann, e própria (7.2.3)",
+      "Energia em campos magnéticos, `W = (1/2μ₀)∫B² dτ` (7.2.4)"
+     ],
+     "a": "EM-7.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "x": [
+    "Exercícios de eletrodinâmica: fem, Faraday e indutância"
+   ],
+   "ed": [
+    [
+     "Lei de Faraday (7.2.1)",
+     "O campo elétrico induzido (7.2.2)",
+     "Indutância: mútua, com a fórmula de Neumann, e própria (7.2.3)",
+     "Energia em campos magnéticos, `W = (1/2μ₀)∫B² dτ` (7.2.4)"
+    ]
+   ],
+   "ea": [
+    "EM-7.2-E1"
+   ]
+  },
+  "7.3": {
+   "t": [
+    {
+     "t": "A falha de Ampère e a corrente de deslocamento",
+     "d": [
+      "A eletrodinâmica antes de Maxwell: a lei de Ampère falha fora da magnetostática (7.3.1)",
+      "Como Maxwell consertou a lei de Ampère: a corrente de deslocamento (7.3.2)"
+     ],
+     "a": "EM-7.3-T1"
+    },
+    {
+     "t": "As equações de Maxwell e a carga magnética",
+     "d": [
+      "As equações de Maxwell (7.3.3)",
+      "Carga magnética: a simetria que faltaria (7.3.4)",
+      "As equações de Maxwell na matéria (7.3.5)"
+     ],
+     "a": "EM-7.3-T2"
+    },
+    {
+     "t": "Maxwell na matéria e condições de contorno",
+     "d": [
+      "Condições de contorno (7.3.6)"
+     ],
+     "a": "EM-7.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "A eletrodinâmica antes de Maxwell: a lei de Ampère falha fora da magnetostática (7.3.1)",
+     "Como Maxwell consertou a lei de Ampère: a corrente de deslocamento (7.3.2)",
+     "As equações de Maxwell (7.3.3)",
+     "Carga magnética: a simetria que faltaria (7.3.4)",
+     "As equações de Maxwell na matéria (7.3.5)",
+     "Condições de contorno (7.3.6)"
+    ]
+   ],
+   "ea": [
+    "EM-7.3-E1"
+   ]
+  },
+  "8.1": {
+   "t": [
+    {
+     "t": "Continuidade e teorema de Poynting",
+     "d": [
+      "A equação da continuidade (8.1.1)",
+      "Teorema de Poynting e o vetor `S = (1/μ₀) E×B` (8.1.2)"
+     ],
+     "a": "EM-8.1-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 8.2",
+   "ea": []
+  },
+  "8.2": {
+   "t": [
+    {
+     "t": "A terceira lei falha? Duas cargas em movimento",
+     "d": [
+      "A terceira lei de Newton na eletrodinâmica: duas cargas em movimento (8.2.1)"
+     ],
+     "a": "EM-8.2-T1"
+    },
+    {
+     "t": "O tensor das tensões de Maxwell",
+     "d": [
+      "O tensor das tensões de Maxwell (8.2.2)"
+     ],
+     "a": "EM-8.2-T2"
+    },
+    {
+     "t": "O campo carrega momento e momento angular",
+     "d": [
+      "Conservação do momento: o campo carrega momento (8.2.3)",
+      "Momento angular no campo (8.2.4)"
+     ],
+     "a": "EM-8.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 8.1–8.3",
+   "ed": [
+    [
+     "A terceira lei de Newton na eletrodinâmica: duas cargas em movimento (8.2.1)",
+     "O tensor das tensões de Maxwell (8.2.2)",
+     "Conservação do momento: o campo carrega momento (8.2.3)",
+     "Momento angular no campo (8.2.4)"
+    ]
+   ],
+   "ea": [
+    "EM-8.2-E1"
+   ]
+  },
+  "8.3": {
+   "t": [
+    {
+     "t": "Quem realiza o trabalho quando a força magnética parece trabalhar?",
+     "d": [
+      "Quem realiza o trabalho quando um eletroímã levanta um objeto ou quando um campo magnético empurra um fio com corrente"
+     ],
+     "a": "EM-8.3-T1"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 8.2",
+   "ea": []
+  },
+  "9.1": {
+   "t": [
+    {
+     "t": "Equação de onda, ondas senoidais e notação complexa",
+     "d": [
+      "A equação de onda (9.1.1)",
+      "Ondas senoidais e notação complexa (9.1.2)"
+     ],
+     "a": "EM-9.1-T1"
+    },
+    {
+     "t": "Reflexão, transmissão e polarização",
+     "d": [
+      "Condições de contorno: reflexão e transmissão (9.1.3)",
+      "Polarização (9.1.4)"
+     ],
+     "a": "EM-9.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 9.2",
+   "ea": []
+  },
+  "9.2": {
+   "t": [
+    {
+     "t": "Ondas EM no vácuo: E, B e c = 1/√(ε₀μ₀)",
+     "d": [
+      "A equação de onda para E e B, com velocidade `1/√(ε₀μ₀)` (9.2.1)",
+      "Ondas planas monocromáticas (9.2.2)"
+     ],
+     "a": "EM-9.2-T1"
+    },
+    {
+     "t": "Energia, momento e pressão de radiação",
+     "d": [
+      "Energia e momento: intensidade e pressão de radiação (9.2.3)"
+     ],
+     "a": "EM-9.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 9.1–9.2",
+   "ed": [
+    [
+     "A equação de onda para E e B, com velocidade `1/√(ε₀μ₀)` (9.2.1)",
+     "Ondas planas monocromáticas (9.2.2)",
+     "Energia e momento: intensidade e pressão de radiação (9.2.3)"
+    ]
+   ],
+   "ea": [
+    "EM-9.2-E1"
+   ]
+  },
+  "9.3": {
+   "t": [
+    {
+     "t": "Ondas em meios lineares e incidência normal",
+     "d": [
+      "Propagação em meios lineares e índice de refração (9.3.1)",
+      "Reflexão e transmissão em incidência normal (9.3.2)"
+     ],
+     "a": "EM-9.3-T1"
+    },
+    {
+     "t": "Incidência oblíqua: Snell, Fresnel e Brewster",
+     "d": [
+      "Incidência oblíqua: leis da reflexão e de Snell, equações de Fresnel, ângulo de Brewster (9.3.3)"
+     ],
+     "a": "EM-9.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Propagação em meios lineares e índice de refração (9.3.1)",
+     "Reflexão e transmissão em incidência normal (9.3.2)",
+     "Incidência oblíqua: leis da reflexão e de Snell, equações de Fresnel, ângulo de Brewster (9.3.3)"
+    ]
+   ],
+   "ea": [
+    "EM-9.3-E1"
+   ]
+  },
+  "9.4": {
+   "t": [
+    {
+     "t": "Ondas em condutores: profundidade de penetração e reflexão",
+     "d": [
+      "Ondas em condutores: a profundidade de penetração (9.4.1)",
+      "Reflexão numa superfície condutora (9.4.2)"
+     ],
+     "a": "EM-9.4-T1"
+    },
+    {
+     "t": "Dispersão: o modelo do oscilador",
+     "d": [
+      "A permissividade depende da frequência: o modelo do oscilador e a dispersão anômala (9.4.3)"
+     ],
+     "a": "EM-9.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ondas em condutores: a profundidade de penetração (9.4.1)",
+     "Reflexão numa superfície condutora (9.4.2)",
+     "A permissividade depende da frequência: o modelo do oscilador e a dispersão anômala (9.4.3)"
+    ]
+   ],
+   "ea": [
+    "EM-9.4-E1"
+   ]
+  },
+  "9.5": {
+   "t": [
+    {
+     "t": "Guias de onda: modos TE e frequência de corte",
+     "d": [
+      "Guias de onda (9.5.1)",
+      "Ondas TE num guia retangular e a frequência de corte (9.5.2)"
+     ],
+     "a": "EM-9.5-T1"
+    },
+    {
+     "t": "A linha de transmissão coaxial",
+     "d": [
+      "A linha de transmissão coaxial (9.5.3)"
+     ],
+     "a": "EM-9.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Guias de onda (9.5.1)",
+     "Ondas TE num guia retangular e a frequência de corte (9.5.2)",
+     "A linha de transmissão coaxial (9.5.3)"
+    ]
+   ],
+   "ea": [
+    "EM-9.5-E1"
+   ]
+  },
+  "10.1": {
+   "t": [
+    {
+     "t": "Potenciais na eletrodinâmica e transformações de calibre",
+     "d": [
+      "Potenciais escalar e vetor na eletrodinâmica (10.1.1)",
+      "Transformações de calibre (10.1.2)"
+     ],
+     "a": "EM-10.1-T1"
+    },
+    {
+     "t": "Calibres de Coulomb e de Lorenz; Lorentz pelos potenciais",
+     "d": [
+      "Calibres de Coulomb e de Lorenz (10.1.3)",
+      "A força de Lorentz em termos dos potenciais (10.1.4)"
+     ],
+     "a": "EM-10.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 10.2",
+   "ea": []
+  },
+  "10.2": {
+   "t": [
+    {
+     "t": "Potenciais retardados",
+     "d": [
+      "Potenciais retardados (10.2.1)"
+     ],
+     "a": "EM-10.2-T1"
+    },
+    {
+     "t": "Equações de Jefimenko",
+     "d": [
+      "Equações de Jefimenko (10.2.2)"
+     ],
+     "a": "EM-10.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "cobre 10.1–10.2",
+   "ed": [
+    [
+     "Potenciais retardados (10.2.1)",
+     "Equações de Jefimenko (10.2.2)"
+    ]
+   ],
+   "ea": [
+    "EM-10.2-E1"
+   ]
+  },
+  "10.3": {
+   "t": [
+    {
+     "t": "Potenciais de Liénard–Wiechert",
+     "d": [
+      "Potenciais de Liénard–Wiechert (10.3.1)"
+     ],
+     "a": "EM-10.3-T1"
+    },
+    {
+     "t": "Campos de uma carga em movimento: velocidade e aceleração",
+     "d": [
+      "Os campos de uma carga pontual em movimento: o termo de velocidade e o termo de aceleração (10.3.2)"
+     ],
+     "a": "EM-10.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potenciais de Liénard–Wiechert (10.3.1)",
+     "Os campos de uma carga pontual em movimento: o termo de velocidade e o termo de aceleração (10.3.2)"
+    ]
+   ],
+   "ea": [
+    "EM-10.3-E1"
+   ]
+  },
+  "11.1": {
+   "t": [
+    {
+     "t": "O que é radiação",
+     "d": [
+      "O que é radiação: energia que chega ao infinito, com campos que caem como `1/r` (11.1.1)"
+     ],
+     "a": "EM-11.1-T1"
+    },
+    {
+     "t": "Radiação de dipolo elétrico",
+     "d": [
+      "Radiação de dipolo elétrico: padrão `sen²θ` e potência proporcional a `ω⁴` (11.1.2)",
+      "Radiação de dipolo magnético (11.1.3)"
+     ],
+     "a": "EM-11.1-T2"
+    },
+    {
+     "t": "Dipolo magnético e fonte qualquer",
+     "d": [
+      "Radiação de uma fonte qualquer (11.1.4)"
+     ],
+     "a": "EM-11.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O que é radiação: energia que chega ao infinito, com campos que caem como `1/r` (11.1.1)",
+     "Radiação de dipolo elétrico: padrão `sen²θ` e potência proporcional a `ω⁴` (11.1.2)",
+     "Radiação de dipolo magnético (11.1.3)",
+     "Radiação de uma fonte qualquer (11.1.4)"
+    ]
+   ],
+   "ea": [
+    "EM-11.1-E1"
+   ]
+  },
+  "11.2": {
+   "t": [
+    {
+     "t": "Fórmula de Larmor",
+     "d": [
+      "Potência irradiada por uma carga pontual: a fórmula de Larmor (11.2.1)"
+     ],
+     "a": "EM-11.2-T1"
+    },
+    {
+     "t": "Reação de radiação e seu mecanismo",
+     "d": [
+      "Reação de radiação (11.2.2)",
+      "O mecanismo da reação de radiação (11.2.3)"
+     ],
+     "a": "EM-11.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potência irradiada por uma carga pontual: a fórmula de Larmor (11.2.1)",
+     "Reação de radiação (11.2.2)",
+     "O mecanismo da reação de radiação (11.2.3)"
+    ]
+   ],
+   "ea": [
+    "EM-11.2-E1"
+   ]
+  },
+  "12.1": {
+   "t": [
+    {
+     "t": "Postulados e simultaneidade",
+     "r": "4.6-T1",
+     "u": "7.6",
+     "d": [
+      "Mesmo vídeo de Física IV 4.6 (Relatividade especial)"
+     ]
+    },
+    {
+     "t": "Dilatação do tempo e contração do comprimento",
+     "r": "4.6-T2",
+     "u": "7.6",
+     "d": [
+      "Mesmo vídeo de Física IV 4.6 (Relatividade especial)"
+     ]
+    },
+    {
+     "t": "Transformações de Lorentz",
+     "r": "4.6-T3",
+     "u": "7.6",
+     "d": [
+      "Mesmo vídeo de Física IV 4.6 (Relatividade especial)"
+     ]
+    },
+    {
+     "t": "Complemento: quadrivetores e intervalo invariante",
+     "d": [
+      "Os postulados de Einstein (12.1.1)",
+      "A geometria da relatividade: simultaneidade, dilatação do tempo e contração do comprimento (12.1.2)",
+      "As transformações de Lorentz (12.1.3)",
+      "A estrutura do espaço-tempo: quadrivetores, intervalo invariante e diagramas (12.1.4)"
+     ],
+     "a": "EM-12.1-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Os postulados de Einstein (12.1.1)",
+     "A geometria da relatividade: simultaneidade, dilatação do tempo e contração do comprimento (12.1.2)",
+     "As transformações de Lorentz (12.1.3)",
+     "A estrutura do espaço-tempo: quadrivetores, intervalo invariante e diagramas (12.1.4)"
+    ]
+   ],
+   "ea": [
+    "EM-12.1-E1"
+   ]
+  },
+  "12.2": {
+   "t": [
+    {
+     "t": "Tempo próprio e quadrivelocidade",
+     "d": [
+      "Tempo próprio e velocidade própria (12.2.1)"
+     ],
+     "a": "EM-12.2-T1"
+    },
+    {
+     "t": "Energia e momento relativísticos",
+     "r": "4.6-T5",
+     "u": "7.6",
+     "d": [
+      "Mesmo vídeo de Física IV 4.6 (Relatividade especial)"
+     ]
+    },
+    {
+     "t": "Colisões, decaimentos e dinâmica relativística",
+     "d": [
+      "Energia e momento relativísticos (12.2.2)",
+      "Cinemática relativística: colisões e decaimentos (12.2.3)",
+      "Dinâmica relativística (12.2.4)"
+     ],
+     "a": "EM-12.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tempo próprio e velocidade própria (12.2.1)",
+     "Energia e momento relativísticos (12.2.2)",
+     "Cinemática relativística: colisões e decaimentos (12.2.3)",
+     "Dinâmica relativística (12.2.4)"
+    ]
+   ],
+   "ea": [
+    "EM-12.2-E1"
+   ]
+  },
+  "12.3": {
+   "t": [
+    {
+     "t": "O magnetismo como efeito relativístico",
+     "d": [
+      "O magnetismo como fenômeno relativístico (12.3.1)"
+     ],
+     "a": "EM-12.3-T1"
+    },
+    {
+     "t": "Transformação dos campos e o tensor do campo",
+     "d": [
+      "Como os campos se transformam (12.3.2)",
+      "O tensor do campo (12.3.3)"
+     ],
+     "a": "EM-12.3-T2"
+    },
+    {
+     "t": "Eletrodinâmica em notação tensorial e potenciais",
+     "d": [
+      "A eletrodinâmica em notação tensorial (12.3.4)",
+      "Potenciais relativísticos (12.3.5)"
+     ],
+     "a": "EM-12.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O magnetismo como fenômeno relativístico (12.3.1)",
+     "Como os campos se transformam (12.3.2)",
+     "O tensor do campo (12.3.3)",
+     "A eletrodinâmica em notação tensorial (12.3.4)",
+     "Potenciais relativísticos (12.3.5)"
+    ]
+   ],
+   "ea": [
+    "EM-12.3-E1"
+   ]
+  },
+  "A": {
+   "t": [
+    {
+     "t": "Cálculo vetorial em coordenadas curvilíneas",
+     "r": "3.12-T1",
+     "u": "10.12",
+     "d": [
+      "Mesmo vídeo de Cálculo III 3.12 (Operadores em coordenadas curvilíneas e laplaciano (extensão))"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "apêndice de consulta",
+   "ea": []
+  },
+  "B": {
+   "t": [
+    {
+     "t": "Demonstração do teorema de Helmholtz",
+     "d": [
+      "A demonstração do teorema de Helmholtz"
+     ],
+     "a": "EM-B-T1"
+    }
+   ],
+   "e": 0,
+   "n": "apêndice de consulta",
+   "ea": []
+  },
+  "C": {
+   "t": [
+    {
+     "t": "Unidades: SI × gaussiano",
+     "d": [
+      "Unidades: SI e gaussiano, e por que existem `ε₀` e `μ₀`"
+     ],
+     "a": "EM-C-T1"
+    }
+   ],
+   "e": 0,
+   "n": "apêndice de consulta",
+   "ea": []
+  }
+ }
+}

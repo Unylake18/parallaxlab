@@ -1,6 +1,7 @@
 # Magnetostática — Lei de Biot–Savart
 
 formato: longo_horizontal
+atlas_id: EM-5.2-T1
 natureza: teoria_visual
 solido_3d: nenhum — vetores, espira e projeção espacial em Manim (2.5D por projeção própria); sem integração Blender.
 

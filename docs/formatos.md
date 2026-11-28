@@ -140,13 +140,24 @@ horizontal, não fundo obrigatório da aula; o cosmos continua atmosfera sutil.
 assunto · pergunta central · solução verificada ·
 payoff · duração alvo · storyboard · QA · `solido_3d:` (opcional, ver abaixo).
 
-**Longo:** id · `formato: longo_horizontal` · `natureza:` (`teoria_visual` | `exercicio_resolvido` |
+**Longo:** id · `formato: longo_horizontal` · `atlas_id:` (ID estável do vídeo no atlas, ex.: `C3-3.11-T1`; ver `atlas/IDS.md`) · `natureza:` (`teoria_visual` | `exercicio_resolvido` |
 `derivacao_aplicada`) · `disciplina:` (linha da grade, ex.: Eletromagnetismo) · `bloco:` (ex.: Eletrodinâmica) ·
 `modulo:` (ID e nome do mapa, ex.: `EM 7.2 Indução eletromagnética`) · `referencia:` (livro e seções, ex.: Griffiths
 7.2.1–7.2.2) · título de trabalho ·
 `pergunta_central:` · `pre_requisitos:` · solução/teoria verificada · arquitetura didática ·
 `payoff_principal:` · aplicações/exemplos · `duracao_alvo:` · storyboard · QA · `solido_3d:` (opcional,
 ver abaixo) · possíveis derivados curtos (opcional).
+
+**`atlas_id:` (longo).** Uma linha logo depois de `formato:`. Liga a ficha ao vídeo planejado no atlas
+(`atlas/`): prefixo da disciplina + número exibido do módulo + `T` (teoria) ou `E` (exercícios) + nº, ex.:
+`F1-1.12-E1`, `C3-3.11-T1`, `EM-7.2-T2`. O ID nunca muda; consulte `atlas/IDS.md`. `uv run python atlas/atlas.py --validar`
+acusa ficha com `atlas_id` inexistente ou diferente do atlas.
+
+**Status no atlas (curto e longo).** O atlas calcula a situação pelo repositório: pasta com `ficha.md` = em
+produção; `situacao: entregue` na ficha (gravado por `videos/entregar.py`) ou entrada em
+`videos/entregas_registro.json` = entregue. Campos opcionais, uma linha cada, perto de `formato:`:
+`situacao:` (`producao` | `entregue` | `publicado`) · `publicado: AAAA-MM-DD https://youtu.be/...` (vídeo no ar) ·
+`divulga: yt_NNNN` (só no curto de divulgação: o longo que ele divulga). O repositório só faz a situação avançar.
 
 **`solido_3d:` (curto e longo, opcional).** Ao planejar o vídeo, consulte
 `experimentos/blender/arsenal/catalogo.md` (arsenal de sólidos 3D em Blender, com padrão visual em

@@ -4,6 +4,7 @@ Série pública: **CÁLCULO III · EP. 11**
 
 ```
 formato: longo_horizontal
+atlas_id: C3-3.4-T1
 tipo: teoria_visual
 serie_publica: CÁLCULO III · EP. 11
 titulo: Jacobiano e mudança de variáveis

@@ -4,6 +4,7 @@
 
 - **ID:** yt_0009
 - **formato:** longo_horizontal
+- **atlas_id:** EM-7.1-T1
 - **natureza:** teoria_visual
 - **macroassunto:** eletromagnetismo
 - **modulo:** corrente_resistencia_e_fem

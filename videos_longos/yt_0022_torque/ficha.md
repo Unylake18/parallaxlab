@@ -2,6 +2,7 @@
 
 - **ID:** `yt_0022`
 - **formato:** `longo_horizontal`
+- **atlas_id:** F1-1.12-T3
 - **Série pública:** **MECÂNICA · EP. 3 (ROTAÇÃO DE CORPOS RÍGIDOS)**
 - **disciplina:** `Física I`
 - **bloco:** `Rotação`

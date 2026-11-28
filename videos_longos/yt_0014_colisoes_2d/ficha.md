@@ -2,6 +2,7 @@
 
 - **ID:** yt_0014 (provisório; segundo longo do módulo Colisões; complemento direto de `yt_0013_colisoes_1d`)
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.11-T2
 - **natureza:** teoria_visual
 - **curso/eixo:** Física I · **macroassunto:** Mecânica · **módulo:** Colisões (mapa curricular §4.10)
 - **título na tag do canto:** `MECÂNICA · COLISÕES EM 2D` (linha 1: 17 pt, opacidade 0,5, fixa; linha 2 = título de cada cena em **24 pt** — o `yt_0013` usa 30; reduzido a pedido do usuário em 25/10)

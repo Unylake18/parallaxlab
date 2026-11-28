@@ -1,0 +1,1056 @@
+{
+ "disciplina": {
+  "key": "d14",
+  "num": 14,
+  "name": "Equações Diferenciais Ordinárias — completa, com modelagem, Laplace e dinâmica",
+  "intro": [],
+  "blocks": [
+   {
+    "name": "Fundamentos e 1ª ordem",
+    "ids": [
+     "14.1",
+     "14.2",
+     "14.3",
+     "14.4",
+     "14.5"
+    ]
+   },
+   {
+    "name": "Ordem superior",
+    "ids": [
+     "14.6",
+     "14.7",
+     "14.8",
+     "14.9",
+     "14.10"
+    ]
+   },
+   {
+    "name": "Séries e Laplace",
+    "ids": [
+     "14.11",
+     "14.12",
+     "14.13"
+    ]
+   },
+   {
+    "name": "Sistemas e dinâmica",
+    "ids": [
+     "14.14",
+     "14.15",
+     "14.16"
+    ]
+   },
+   {
+    "name": "Métodos numéricos",
+    "ids": [
+     "14.17"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "14.1",
+    "disp": "1.1",
+    "name": "Introdução às equações diferenciais",
+    "topics": [
+     "o que é uma EDO: ordem, linearidade e classificação;",
+     "solução, família de soluções e problema de valor inicial;",
+     "como as EDO aparecem: de uma lei física à equação."
+    ],
+    "f": {
+     "Pré-requisitos": "Cálculo I (derivadas e integrais).",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.2",
+    "disp": "1.2",
+    "name": "EDO de 1ª ordem: separáveis e lineares",
+    "topics": [
+     "equações de variáveis separáveis e soluções constantes;",
+     "equações lineares de 1ª ordem e fator integrante;",
+     "intervalo de validade e soluções implícitas."
+    ],
+    "f": {
+     "Pré-requisitos": "14.1, 8.12.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.10); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.10"
+   },
+   {
+    "id": "14.3",
+    "disp": "1.3",
+    "name": "EDO de 1ª ordem: exatas, fator integrante, Bernoulli e Riccati",
+    "topics": [
+     "equações exatas e fator integrante;",
+     "equação de Bernoulli;",
+     "equação de Riccati;",
+     "equações do tipo y′ = f(y/x)."
+    ],
+    "f": {
+     "Pré-requisitos": "14.2, 9.10.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.10); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.10"
+   },
+   {
+    "id": "14.4",
+    "disp": "1.4",
+    "name": "Análise qualitativa de EDO de 1ª ordem",
+    "topics": [
+     "campos de direção;",
+     "equações autônomas;",
+     "pontos de equilíbrio e estabilidade;",
+     "linha de fase;",
+     "modelo logístico e colheita;",
+     "bifurcações (extensão)."
+    ],
+    "f": {
+     "Âncora sugerida": "“Por que uma população não cresce exponencialmente para sempre?”",
+     "Pré-requisitos": "14.2.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.5",
+    "disp": "1.5",
+    "name": "Modelagem com EDO de 1ª ordem",
+    "topics": [
+     "crescimento e decaimento;",
+     "resfriamento de Newton;",
+     "misturas;",
+     "velocidade terminal;",
+     "circuitos RC e RL."
+    ],
+    "f": {
+     "Pré-requisitos": "14.2, 14.4.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.6",
+    "disp": "1.6",
+    "name": "EDO linear de 2ª ordem e de ordem n, com coeficientes constantes",
+    "topics": [
+     "equações homogêneas de 2ª ordem;",
+     "equações de ordens 3 e 4;",
+     "equações não homogêneas;",
+     "variação das constantes;",
+     "solução particular pela transformada de Laplace."
+    ],
+    "f": {
+     "Pré-requisitos": "14.2; números complexos (FM 1.1) ajudam na equação característica.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.11); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.11"
+   },
+   {
+    "id": "14.7",
+    "disp": "1.7",
+    "name": "EDO linear de 2ª ordem com coeficientes variáveis",
+    "topics": [
+     "Wronskiano e fórmula de Abel–Liouville;",
+     "independência linear e solução geral;",
+     "redução de ordem e equação de Euler;",
+     "variação das constantes."
+    ],
+    "f": {
+     "Pré-requisitos": "14.6.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.13); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.13"
+   },
+   {
+    "id": "14.8",
+    "disp": "1.8",
+    "name": "Existência e unicidade de soluções",
+    "topics": [
+     "teoremas de existência e unicidade para 1ª e 2ª ordens."
+    ],
+    "f": {
+     "Pré-requisitos": "14.3, 14.6.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.14); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.14"
+   },
+   {
+    "id": "14.9",
+    "disp": "1.9",
+    "name": "Modelagem com EDO de 2ª ordem",
+    "topics": [
+     "massa–mola e movimento livre;",
+     "amortecimento: três regimes;",
+     "pêndulo e linearização;",
+     "circuito RLC em série."
+    ],
+    "f": {
+     "Âncora sugerida": "“Por que um oscilador amortecido tem exatamente três jeitos de voltar ao repouso?”",
+     "Pontes": "5.1, 5.2.",
+     "Pré-requisitos": "14.6; 5.1 (oscilador harmônico) ajuda.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.10",
+    "disp": "1.10",
+    "name": "Forçamento e ressonância",
+    "topics": [
+     "movimento forçado e solução particular;",
+     "ressonância e batimentos;",
+     "circuitos forçados e fator de qualidade."
+    ],
+    "f": {
+     "Âncora sugerida": "“Por que, sem atrito, a resposta cresce sem limite quando a força acompanha o ritmo natural?”",
+     "Pontes": "5.2, 6.13.",
+     "Pré-requisitos": "14.9.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.11",
+    "disp": "1.11",
+    "name": "Soluções em séries de potências",
+    "topics": [
+     "soluções em torno de pontos ordinários;",
+     "pontos singulares e método de Frobenius;",
+     "polinômios de Legendre e funções de Bessel."
+    ],
+    "f": {
+     "Âncora sugerida": "“Como resolver uma equação cuja solução não é nenhuma função conhecida?”",
+     "Pontes": "EM 3.3.",
+     "Pré-requisitos": "14.7, 11.8.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.12",
+    "disp": "1.12",
+    "name": "Transformada de Laplace: definição, propriedades e inversa",
+    "topics": [
+     "definição e existência;",
+     "linearidade, derivada e integral;",
+     "transformada inversa e frações parciais;",
+     "teoremas de translação."
+    ],
+    "f": {
+     "Âncora sugerida": "“Como a transformada de Laplace troca derivadas por álgebra?”",
+     "Pré-requisitos": "14.6, 8.12, 9.3.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.13",
+    "disp": "1.13",
+    "name": "Laplace com forçamentos descontínuos",
+    "topics": [
+     "função degrau e funções definidas por partes;",
+     "impulso: delta de Dirac;",
+     "convolução;",
+     "funções periódicas."
+    ],
+    "f": {
+     "Pré-requisitos": "14.12.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.14",
+    "disp": "1.14",
+    "name": "Sistemas lineares de 1ª ordem",
+    "topics": [
+     "forma matricial e sistema homogêneo;",
+     "método prático com autovalores;",
+     "sistemas com três equações;",
+     "sistemas não homogêneos e variação das constantes;",
+     "matriz exponencial;",
+     "Laplace para sistemas."
+    ],
+    "f": {
+     "Pré-requisitos": "14.6, 13.1.",
+     "Observação editorial": "Vídeos reaproveitados do Cálculo IV (4.12); aqui só se acrescenta o complemento. Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": "11.12"
+   },
+   {
+    "id": "14.15",
+    "disp": "1.15",
+    "name": "Plano de fase de sistemas lineares",
+    "topics": [
+     "nós e selas;",
+     "espirais e centros;",
+     "classificação pelo traço e pelo determinante;",
+     "estabilidade."
+    ],
+    "f": {
+     "Âncora sugerida": "“Como prever o futuro de um sistema sem resolver a equação?”",
+     "Pré-requisitos": "14.14, 13.5.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.16",
+    "disp": "1.16",
+    "name": "Sistemas autônomos não lineares e estabilidade",
+    "topics": [
+     "linearização e pontos de equilíbrio;",
+     "estabilidade (introdução a Lyapunov);",
+     "modelos: predador–presa e pêndulo;",
+     "ciclos limite (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "14.15, 9.11.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   },
+   {
+    "id": "14.17",
+    "disp": "1.17",
+    "name": "Métodos numéricos",
+    "topics": [
+     "método de Euler e erro;",
+     "Runge–Kutta;",
+     "passo, estabilidade e sistemas."
+    ],
+    "f": {
+     "Âncora sugerida": "“Como o computador resolve uma EDO, um passo de cada vez?”",
+     "Pré-requisitos": "14.2, 14.14; 8.16 ajuda.",
+     "Observação editorial": "Base: Zill (modelagem) e Boyce–DiPrima; complementares: Hirsch–Smale, Braun, Cassago–Ladeira (ICMC-USP)."
+    },
+    "reuse": null
+   }
+  ],
+  "ordem": "14.1 → 14.2 → 14.3 → 14.4 → 14.5 → 14.6 → 14.7 → 14.8 → 14.9 → 14.10 → 14.11 → 14.12 → 14.13 → 14.14 → 14.15 → 14.16 → 14.17.",
+  "livros": "Zill, Equações Diferenciais com Aplicações em Modelagem; Boyce e DiPrima; complementares: Hirsch e Smale, Braun, Cassago e Ladeira (ICMC-USP)"
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "O que é uma EDO: classificação, solução e PVI",
+     "d": [
+      "O que é uma EDO: ordem, linearidade e classificação",
+      "Solução, família de soluções e problema de valor inicial"
+     ],
+     "a": "EDO-1.1-T1"
+    },
+    {
+     "t": "Como uma lei física vira uma EDO",
+     "d": [
+      "Como as EDO aparecem: de uma lei física à equação"
+     ],
+     "a": "EDO-1.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ea": []
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Equação de 1ª ordem e variáveis separáveis",
+     "r": "1.14-T1",
+     "u": "8.14",
+     "d": [
+      "Mesmo vídeo de Cálculo I 1.14 (Equações diferenciais de 1ª ordem: separáveis e lineares)"
+     ]
+    },
+    {
+     "t": "Equações lineares de 1ª ordem",
+     "r": "1.14-T2",
+     "u": "8.14",
+     "d": [
+      "Mesmo vídeo de Cálculo I 1.14 (Equações diferenciais de 1ª ordem: separáveis e lineares)"
+     ]
+    },
+    {
+     "t": "Complemento: intervalos de validade e soluções implícitas",
+     "d": [
+      "Equações de variáveis separáveis e soluções constantes",
+      "Equações lineares de 1ª ordem e fator integrante",
+      "Intervalo de validade e soluções implícitas"
+     ],
+     "a": "EDO-1.2-T3"
+    }
+   ],
+   "e": 0,
+   "n": "reaproveita o Cálculo IV 4.10",
+   "er": [
+    {
+     "r": "4.10-E1",
+     "u": "11.10"
+    }
+   ],
+   "ea": []
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Bernoulli e y′ = f(y/x)",
+     "r": "4.10-T3",
+     "u": "11.10",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.10 (Equações diferenciais de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Equações exatas e fator integrante",
+     "r": "4.10-T4",
+     "u": "11.10",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.10 (Equações diferenciais de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Bernoulli generalizada e Riccati",
+     "r": "4.15-T1",
+     "u": "11.15",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.15 (Tipos especiais de equações)"
+     ]
+    },
+    {
+     "t": "Complemento: como escolher o método",
+     "d": [
+      "Equações exatas e fator integrante",
+      "Equação de Bernoulli",
+      "Equação de Riccati",
+      "Equações do tipo y′ = f(y/x)"
+     ],
+     "a": "EDO-1.3-T4"
+    }
+   ],
+   "e": 0,
+   "n": "reaproveita o Cálculo IV 4.10 e 4.15",
+   "er": [
+    {
+     "r": "4.15-E1",
+     "u": "11.15"
+    }
+   ],
+   "ea": []
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Campos de direção",
+     "d": [
+      "Campos de direção"
+     ],
+     "a": "EDO-1.4-T1"
+    },
+    {
+     "t": "Equações autônomas, equilíbrios e linha de fase",
+     "d": [
+      "Equações autônomas",
+      "Pontos de equilíbrio e estabilidade",
+      "Linha de fase"
+     ],
+     "a": "EDO-1.4-T2"
+    },
+    {
+     "t": "Modelo logístico e bifurcações",
+     "d": [
+      "Modelo logístico e colheita",
+      "Bifurcações (extensão)"
+     ],
+     "a": "EDO-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Campos de direção",
+     "Equações autônomas",
+     "Pontos de equilíbrio e estabilidade",
+     "Linha de fase",
+     "Modelo logístico e colheita",
+     "Bifurcações (extensão)"
+    ]
+   ],
+   "ea": [
+    "EDO-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Crescimento, decaimento e resfriamento",
+     "d": [
+      "Crescimento e decaimento",
+      "Resfriamento de Newton"
+     ],
+     "a": "EDO-1.5-T1"
+    },
+    {
+     "t": "Misturas e velocidade terminal",
+     "d": [
+      "Misturas",
+      "Velocidade terminal"
+     ],
+     "a": "EDO-1.5-T2"
+    },
+    {
+     "t": "Circuitos RC e RL",
+     "d": [
+      "Circuitos RC e RL"
+     ],
+     "a": "EDO-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Crescimento e decaimento",
+     "Resfriamento de Newton",
+     "Misturas",
+     "Velocidade terminal",
+     "Circuitos RC e RL"
+    ]
+   ],
+   "ea": [
+    "EDO-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Homogêneas de 1ª e 2ª ordens",
+     "r": "2.5-T2",
+     "u": "9.5",
+     "d": [
+      "Mesmo vídeo de Cálculo II 2.5 (Equações diferenciais lineares de 1ª e 2ª ordens, com coeficientes constantes)"
+     ]
+    },
+    {
+     "t": "Ordens 3 e 4",
+     "r": "4.11-T2",
+     "u": "11.11",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.11 (Equações diferenciais lineares de ordem n, com coeficientes constantes)"
+     ]
+    },
+    {
+     "t": "Não homogêneas",
+     "r": "2.5-T4",
+     "u": "9.5",
+     "d": [
+      "Mesmo vídeo de Cálculo II 2.5 (Equações diferenciais lineares de 1ª e 2ª ordens, com coeficientes constantes)"
+     ]
+    },
+    {
+     "t": "Variação das constantes",
+     "r": "4.11-T4",
+     "u": "11.11",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.11 (Equações diferenciais lineares de ordem n, com coeficientes constantes)"
+     ]
+    },
+    {
+     "t": "Complemento: resumo de métodos e escolha da solução particular",
+     "d": [
+      "Equações homogêneas de 2ª ordem",
+      "Equações de ordens 3 e 4",
+      "Equações não homogêneas",
+      "Variação das constantes",
+      "Solução particular pela transformada de Laplace"
+     ],
+     "a": "EDO-1.6-T5"
+    }
+   ],
+   "e": 0,
+   "n": "reaproveita o Cálculo IV 4.11",
+   "er": [
+    {
+     "r": "4.11-E1",
+     "u": "11.11"
+    }
+   ],
+   "ea": []
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Wronskiano e Abel–Liouville",
+     "r": "4.13-T1",
+     "u": "11.13",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.13 (Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis)"
+     ]
+    },
+    {
+     "t": "Solução geral e independência linear",
+     "r": "4.13-T2",
+     "u": "11.13",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.13 (Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis)"
+     ]
+    },
+    {
+     "t": "Redução de ordem e equação de Euler",
+     "r": "4.13-T3",
+     "u": "11.13",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.13 (Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis)"
+     ]
+    },
+    {
+     "t": "Não homogêneas: variação das constantes",
+     "r": "4.13-T4",
+     "u": "11.13",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.13 (Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis)"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "reaproveita o Cálculo IV 4.13",
+   "er": [
+    {
+     "r": "4.13-E1",
+     "u": "11.13"
+    }
+   ],
+   "ea": []
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Teoremas de existência e unicidade",
+     "r": "4.14-T1",
+     "u": "11.14",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.14 (Teoremas de existência e unicidade de soluções)"
+     ]
+    }
+   ],
+   "e": 0,
+   "n": "reaproveita o Cálculo IV 4.14",
+   "er": [
+    {
+     "r": "4.15-E1",
+     "u": "11.15"
+    }
+   ],
+   "ea": []
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Massa–mola e movimento livre",
+     "d": [
+      "Massa–mola e movimento livre"
+     ],
+     "a": "EDO-1.9-T1"
+    },
+    {
+     "t": "Amortecimento: três regimes",
+     "d": [
+      "Amortecimento: três regimes"
+     ],
+     "a": "EDO-1.9-T2"
+    },
+    {
+     "t": "Pêndulo e linearização",
+     "d": [
+      "Pêndulo e linearização"
+     ],
+     "a": "EDO-1.9-T3"
+    },
+    {
+     "t": "Circuito RLC",
+     "d": [
+      "Circuito RLC em série"
+     ],
+     "a": "EDO-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Massa–mola e movimento livre",
+     "Amortecimento: três regimes",
+     "Pêndulo e linearização",
+     "Circuito RLC em série"
+    ]
+   ],
+   "ea": [
+    "EDO-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Movimento forçado e solução particular",
+     "d": [
+      "Movimento forçado e solução particular"
+     ],
+     "a": "EDO-1.10-T1"
+    },
+    {
+     "t": "Ressonância e batimentos",
+     "d": [
+      "Ressonância e batimentos"
+     ],
+     "a": "EDO-1.10-T2"
+    },
+    {
+     "t": "Circuitos forçados e fator de qualidade",
+     "d": [
+      "Circuitos forçados e fator de qualidade"
+     ],
+     "a": "EDO-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Movimento forçado e solução particular",
+     "Ressonância e batimentos",
+     "Circuitos forçados e fator de qualidade"
+    ]
+   ],
+   "ea": [
+    "EDO-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Soluções em torno de ponto ordinário",
+     "d": [
+      "Soluções em torno de pontos ordinários"
+     ],
+     "a": "EDO-1.11-T1"
+    },
+    {
+     "t": "Método de Frobenius",
+     "d": [
+      "Pontos singulares e método de Frobenius"
+     ],
+     "a": "EDO-1.11-T2"
+    },
+    {
+     "t": "Legendre e Bessel",
+     "d": [
+      "Polinômios de Legendre e funções de Bessel"
+     ],
+     "a": "EDO-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Soluções em torno de pontos ordinários",
+     "Pontos singulares e método de Frobenius",
+     "Polinômios de Legendre e funções de Bessel"
+    ]
+   ],
+   "ea": [
+    "EDO-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Definição e existência",
+     "d": [
+      "Definição e existência"
+     ],
+     "a": "EDO-1.12-T1"
+    },
+    {
+     "t": "Propriedades: linearidade, derivada e integral",
+     "d": [
+      "Linearidade, derivada e integral"
+     ],
+     "a": "EDO-1.12-T2"
+    },
+    {
+     "t": "Transformada inversa e frações parciais",
+     "d": [
+      "Teoremas de translação"
+     ],
+     "a": "EDO-1.12-T3"
+    },
+    {
+     "t": "Translação em s e em t",
+     "d": [
+      "Transformada inversa e frações parciais"
+     ],
+     "a": "EDO-1.12-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição e existência",
+     "Linearidade, derivada e integral",
+     "Transformada inversa e frações parciais",
+     "Teoremas de translação"
+    ]
+   ],
+   "ea": [
+    "EDO-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Função degrau e funções por partes",
+     "d": [
+      "Função degrau e funções definidas por partes"
+     ],
+     "a": "EDO-1.13-T1"
+    },
+    {
+     "t": "Impulso: delta de Dirac",
+     "d": [
+      "Impulso: delta de Dirac"
+     ],
+     "a": "EDO-1.13-T2"
+    },
+    {
+     "t": "Convolução",
+     "d": [
+      "Convolução"
+     ],
+     "a": "EDO-1.13-T3"
+    },
+    {
+     "t": "Funções periódicas",
+     "d": [
+      "Funções periódicas"
+     ],
+     "a": "EDO-1.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função degrau e funções definidas por partes",
+     "Impulso: delta de Dirac",
+     "Convolução",
+     "Funções periódicas"
+    ]
+   ],
+   "ea": [
+    "EDO-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Sistema homogêneo de duas equações",
+     "r": "4.12-T1",
+     "u": "11.12",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.12 (Sistemas de duas e três equações diferenciais lineares de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Método prático",
+     "r": "4.12-T2",
+     "u": "11.12",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.12 (Sistemas de duas e três equações diferenciais lineares de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Sistemas com três equações",
+     "r": "4.12-T3",
+     "u": "11.12",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.12 (Sistemas de duas e três equações diferenciais lineares de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Sistemas não homogêneos",
+     "r": "4.12-T4",
+     "u": "11.12",
+     "d": [
+      "Mesmo vídeo de Cálculo IV 4.12 (Sistemas de duas e três equações diferenciais lineares de 1ª ordem)"
+     ]
+    },
+    {
+     "t": "Complemento: matriz exponencial",
+     "d": [
+      "Forma matricial e sistema homogêneo",
+      "Método prático com autovalores",
+      "Sistemas com três equações",
+      "Sistemas não homogêneos e variação das constantes",
+      "Matriz exponencial"
+     ],
+     "a": "EDO-1.14-T5"
+    },
+    {
+     "t": "Complemento: Laplace para sistemas",
+     "d": [
+      "Laplace para sistemas"
+     ],
+     "a": "EDO-1.14-T6"
+    }
+   ],
+   "e": 1,
+   "n": "reaproveita o Cálculo IV 4.12 e acrescenta matriz exponencial e Laplace",
+   "er": [
+    {
+     "r": "4.12-E1",
+     "u": "11.12"
+    }
+   ],
+   "ed": [
+    [
+     "Forma matricial e sistema homogêneo",
+     "Método prático com autovalores",
+     "Sistemas com três equações",
+     "Sistemas não homogêneos e variação das constantes",
+     "Matriz exponencial",
+     "Laplace para sistemas"
+    ]
+   ],
+   "ea": [
+    "EDO-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Nós e selas",
+     "d": [
+      "Nós e selas"
+     ],
+     "a": "EDO-1.15-T1"
+    },
+    {
+     "t": "Espirais e centros",
+     "d": [
+      "Espirais e centros"
+     ],
+     "a": "EDO-1.15-T2"
+    },
+    {
+     "t": "Classificação pelo traço e determinante",
+     "d": [
+      "Classificação pelo traço e pelo determinante",
+      "Estabilidade"
+     ],
+     "a": "EDO-1.15-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Nós e selas",
+     "Espirais e centros",
+     "Classificação pelo traço e pelo determinante",
+     "Estabilidade"
+    ]
+   ],
+   "ea": [
+    "EDO-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Linearização e equilíbrios",
+     "d": [
+      "Linearização e pontos de equilíbrio"
+     ],
+     "a": "EDO-1.16-T1"
+    },
+    {
+     "t": "Estabilidade (introdução a Lyapunov)",
+     "d": [
+      "Estabilidade (introdução a Lyapunov)"
+     ],
+     "a": "EDO-1.16-T2"
+    },
+    {
+     "t": "Predador–presa e pêndulo",
+     "d": [
+      "Modelos: predador–presa e pêndulo"
+     ],
+     "a": "EDO-1.16-T3"
+    },
+    {
+     "t": "Ciclos limite (extensão)",
+     "d": [
+      "Ciclos limite (extensão)"
+     ],
+     "a": "EDO-1.16-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Linearização e pontos de equilíbrio",
+     "Estabilidade (introdução a Lyapunov)",
+     "Modelos: predador–presa e pêndulo",
+     "Ciclos limite (extensão)"
+    ]
+   ],
+   "ea": [
+    "EDO-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Método de Euler e erro",
+     "d": [
+      "Método de Euler e erro"
+     ],
+     "a": "EDO-1.17-T1"
+    },
+    {
+     "t": "Runge–Kutta",
+     "d": [
+      "Runge–Kutta"
+     ],
+     "a": "EDO-1.17-T2"
+    },
+    {
+     "t": "Estabilidade e passo; sistemas",
+     "d": [
+      "Passo, estabilidade e sistemas"
+     ],
+     "a": "EDO-1.17-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método de Euler e erro",
+     "Runge–Kutta",
+     "Passo, estabilidade e sistemas"
+    ]
+   ],
+   "ea": [
+    "EDO-1.17-E1"
+   ]
+  }
+ }
+}

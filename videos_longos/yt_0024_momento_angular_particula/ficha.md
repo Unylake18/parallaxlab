@@ -2,6 +2,7 @@
 
 - **ID:** `yt_0024`
 - **formato:** `longo_horizontal`
+- **atlas_id:** F1-1.12-T4
 - **natureza:** `teoria_visual`
 - **Série pública:** **MECÂNICA · EP. 5 (ROTAÇÃO DE CORPOS RÍGIDOS)** (provisório)
 - **disciplina:** `Física I`

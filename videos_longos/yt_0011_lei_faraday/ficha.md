@@ -8,6 +8,7 @@ Histórico: cena (18 estados) e preview silencioso V4 960×540 / 15 fps (7:13), 
 
 - id: `yt_0011` (ID escolhido pelo handoff; nenhuma pasta `yt_0011_*` existia em nenhum worktree. `yt_0001`–`yt_0008` existem entre `main` e os worktrees `parallax-long*`; `yt_0009` e `yt_0010` ainda não existem nos checkouts, mas ficam reservados para a sequência.)
 - formato: `longo_horizontal`
+- atlas_id: EM-7.2-T1
 - natureza: `teoria_visual`
 - macroassunto: `eletromagnetismo`
 - modulo: `inducao_eletromagnetica`

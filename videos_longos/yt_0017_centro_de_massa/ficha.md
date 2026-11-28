@@ -3,6 +3,7 @@
 - **ID:** yt_0017 (provisório; 3º vídeo do 4.9). Série do 4.9: yt_0015 uma partícula → yt_0016 sistemas → **yt_0017 centro de massa** → vídeo de
   exercícios de centro de massa → foguete (IDs provisórios). O EN2 do yt_0016 prometeu a granada.
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.10-T3
 - **natureza:** teoria_visual (com dois exercícios ilustrativos; os difíceis vão para o vídeo seguinte)
 - **disciplina:** Física I · **bloco:** Momento e colisões · **modulo:** 4.9 Momento linear e impulso
 - **referencia:** Sears 8.5 · Moysés cap. 8 · Feynman I, cap. 19 (só na ficha e na descrição). Os números dos exemplos são construção do Parallax Lab.

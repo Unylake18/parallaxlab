@@ -2,6 +2,7 @@
 
 - **ID:** yt_0013 (primeiro longo da seção de Mecânica)
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.11-T1
 - **natureza:** teoria_visual
 - **curso/eixo:** Física I · **macroassunto:** Mecânica · **módulo:** Colisões (mapa curricular §4.10)
 - **duração esperada:** ~10–12 min (a voz define o ajuste final)

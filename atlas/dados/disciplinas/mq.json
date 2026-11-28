@@ -1,0 +1,1021 @@
+{
+ "disciplina": {
+  "key": "mq",
+  "num": 0,
+  "name": "Mecânica Quântica",
+  "intro": [],
+  "ordem": "",
+  "livros": "Griffiths, Introduction to Quantum Mechanics · Cohen-Tannoudji, Mecânica Quântica · Sakurai, Modern Quantum Mechanics · Feynman, vol. III · Nussenzveig, vol. 4 (ponte)",
+  "tag": "Da função de onda ao átomo: a física do muito pequeno, com contas de verdade.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fundamentos",
+    "ids": [
+     "MQ 1.1",
+     "MQ 1.2",
+     "MQ 1.3",
+     "MQ 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Formalismo",
+    "ids": [
+     "MQ 1.5",
+     "MQ 1.6",
+     "MQ 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Átomos e simetrias",
+    "ids": [
+     "MQ 1.8",
+     "MQ 1.9",
+     "MQ 1.10",
+     "MQ 1.11",
+     "MQ 1.12"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Métodos aproximados",
+    "ids": [
+     "MQ 1.13",
+     "MQ 1.14",
+     "MQ 1.15",
+     "MQ 1.16",
+     "MQ 1.17"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fronteiras",
+    "ids": [
+     "MQ 1.18"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "MQ 1.1",
+    "name": "Função de onda e interpretação estatística",
+    "novo": false,
+    "topics": [
+     "equação de Schrödinger dependente do tempo;",
+     "interpretação de Born e normalização;",
+     "valor esperado, momento e operadores;",
+     "princípio de incerteza (primeira visão)."
+    ],
+    "f": {
+     "Pré-requisitos": "7.8; 7.9; 7.10; 14.9; PE 1.6.",
+     "Âncora sugerida": "“O que a função de onda realmente mede?”",
+     "Pontes": "7.10."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "MQ 1.2",
+    "name": "Equação de Schrödinger independente do tempo",
+    "novo": false,
+    "topics": [
+     "separação de variáveis e estados estacionários;",
+     "poço quadrado infinito;",
+     "superposição e evolução temporal;",
+     "ortogonalidade e completeza."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.1; 15.4; 15.5.",
+     "Âncora sugerida": "“Por que a energia no poço infinito só pode ter certos valores?”"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "MQ 1.3",
+    "name": "Potenciais unidimensionais",
+    "novo": false,
+    "topics": [
+     "poço finito, partícula livre e pacote de ondas;",
+     "potencial delta de Dirac;",
+     "degrau, barreira e tunelamento;",
+     "espectro discreto e contínuo."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.2; EM 1.5.",
+     "Âncora sugerida": "“Como uma partícula atravessa uma barreira que ela não tem energia para vencer?”"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "MQ 1.4",
+    "name": "Oscilador harmônico quântico",
+    "novo": false,
+    "topics": [
+     "método algébrico: operadores de criação e aniquilação;",
+     "método analítico e polinômios de Hermite;",
+     "energia de ponto zero;",
+     "o oscilador como molde de campos e fônons."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.3; 5.1; FM 1.9.",
+     "Âncora sugerida": "“Por que o ponto mais baixo de um oscilador quântico nunca é energia zero?”",
+     "Pontes": "5.1."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "MQ 1.5",
+    "name": "Formalismo: espaço de Hilbert e operadores",
+    "novo": false,
+    "topics": [
+     "vetores de estado, bras e kets;",
+     "operadores hermitianos e observáveis;",
+     "espectro, autovalores e base contínua;",
+     "notação de Dirac e representação de matriz."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.4; 13.6; 13.5.",
+     "Âncora sugerida": "“Por que medir uma grandeza é achar o autovalor de uma matriz?”",
+     "Pontes": "MA 1.10."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "MQ 1.6",
+    "name": "Incerteza e medição",
+    "novo": false,
+    "topics": [
+     "princípio de incerteza generalizado;",
+     "relação de incerteza energia–tempo;",
+     "colapso e valores esperados de medidas sucessivas;",
+     "observáveis compatíveis e conjunto completo."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.5.",
+     "Âncora sugerida": "“O que a incerteza de Heisenberg limita, e o que ela não limita?”"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "MQ 1.7",
+    "name": "Evolução temporal e quadros",
+    "novo": false,
+    "topics": [
+     "operador de evolução `U(t)`;",
+     "quadros de Schrödinger e de Heisenberg;",
+     "teorema de Ehrenfest e limite clássico;",
+     "simetrias e leis de conservação."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.5.",
+     "Âncora sugerida": "“Em que sentido a física quântica contém a clássica?”",
+     "Pontes": "MA 1.4."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "MQ 1.8",
+    "name": "Momento angular",
+    "novo": false,
+    "topics": [
+     "relações de comutação e operadores de escada;",
+     "autovalores de `L²` e `L_z`;",
+     "harmônicos esféricos;",
+     "quantização do momento angular orbital."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.5; FM 1.7.",
+     "Âncora sugerida": "“Por que o momento angular só vem em pacotes?”",
+     "Pontes": "7.11."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "MQ 1.9",
+    "name": "Átomo de hidrogênio",
+    "novo": false,
+    "topics": [
+     "equação radial e níveis de energia;",
+     "funções de onda e orbitais;",
+     "degenerescência;",
+     "espectro e a tabela periódica (primeira visão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.8; FM 1.9; 7.11.",
+     "Âncora sugerida": "“Por que o átomo de hidrogênio tem exatamente aqueles níveis?”",
+     "Pontes": "7.11."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "MQ 1.10",
+    "name": "Spin",
+    "novo": false,
+    "topics": [
+     "experimento de Stern–Gerlach;",
+     "spin 1/2 e matrizes de Pauli;",
+     "spin em campo magnético: precessão de Larmor;",
+     "ressonância magnética (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.8; 13.5.",
+     "Âncora sugerida": "“Como o spin foi descoberto sem ninguém ‘girando’ nada?”",
+     "Pontes": "EM 5.1."
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "MQ 1.11",
+    "name": "Adição de momento angular",
+    "novo": false,
+    "topics": [
+     "soma de spins;",
+     "coeficientes de Clebsch–Gordan;",
+     "acoplamento spin–órbita;",
+     "estados singleto e tripleto."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.10.",
+     "Âncora sugerida": "“Como dois spins 1/2 formam um tripleto e um singleto?”"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "MQ 1.12",
+    "name": "Partículas idênticas",
+    "novo": false,
+    "topics": [
+     "simetrização e antissimetrização;",
+     "bósons e férmions;",
+     "princípio de exclusão de Pauli;",
+     "átomo de hélio e interação de troca;",
+     "ponte com as estatísticas quânticas."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.11.",
+     "Âncora sugerida": "“Por que dois elétrons nunca ocupam o mesmo estado, e o que isso gera?”",
+     "Pontes": "FE 1.6."
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "MQ 1.13",
+    "name": "Teoria de perturbação independente do tempo",
+    "novo": false,
+    "topics": [
+     "perturbação de primeira e segunda ordem;",
+     "caso degenerado;",
+     "estrutura fina do hidrogênio;",
+     "efeitos Zeeman e Stark."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.9.",
+     "Âncora sugerida": "“Como pequenos termos corrigem o hidrogênio sem refazer tudo?”"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "MQ 1.14",
+    "name": "Método variacional",
+    "novo": false,
+    "topics": [
+     "princípio variacional e energia do estado fundamental;",
+     "átomo de hélio;",
+     "molécula de H₂⁺ e ligação química;",
+     "estimativas rápidas com funções de teste."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.9; MQ 1.12.",
+     "Âncora sugerida": "“Como chutar uma função de onda e ainda assim acertar a energia?”"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "MQ 1.15",
+    "name": "Aproximação WKB",
+    "novo": false,
+    "topics": [
+     "limite semiclássico e fase `∫ p dx / ħ`;",
+     "condições de quantização de Bohr–Sommerfeld;",
+     "tunelamento em barreira suave;",
+     "decaimento alfa (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.3; MA 1.11.",
+     "Âncora sugerida": "“Como estimar o tunelamento de um núcleo com uma integral?”"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "MQ 1.16",
+    "name": "Perturbação dependente do tempo",
+    "novo": false,
+    "topics": [
+     "transições entre estados;",
+     "regra de ouro de Fermi;",
+     "emissão e absorção de radiação;",
+     "coeficientes de Einstein e emissão estimulada."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.13; EM 9.2.",
+     "Âncora sugerida": "“Por que um átomo emite luz e como o laser aproveita isso?”",
+     "Pontes": "EM 11.1."
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "MQ 1.17",
+    "name": "Espalhamento",
+    "novo": false,
+    "topics": [
+     "seção de choque;",
+     "aproximação de Born;",
+     "ondas parciais e deslocamento de fase;",
+     "espalhamento de Rutherford (versão quântica)."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.3; MQ 1.16.",
+     "Âncora sugerida": "“Como sondar uma coisa pequena demais para ver, só olhando para onde as partículas vão?”",
+     "Pontes": "MA 1.5."
+    },
+    "disp": "1.17"
+   },
+   {
+    "id": "MQ 1.18",
+    "name": "Emaranhamento e fundamentos",
+    "novo": false,
+    "topics": [
+     "estados emaranhados e paradoxo EPR;",
+     "desigualdades de Bell;",
+     "matriz densidade e decoerência;",
+     "bits quânticos e portas (introdução)."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.11; 13.6.",
+     "Âncora sugerida": "“O que um experimento de Bell realmente exclui?”",
+     "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
+    },
+    "disp": "1.18"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Equação de Schrödinger e interpretação de Born",
+     "d": [
+      "Equação de Schrödinger dependente do tempo",
+      "Interpretação de Born e normalização"
+     ],
+     "a": "MQ-1.1-T1"
+    },
+    {
+     "t": "Normalização, valores esperados e operadores",
+     "d": [
+      "Valor esperado, momento e operadores"
+     ],
+     "a": "MQ-1.1-T2"
+    },
+    {
+     "t": "Incerteza: primeira visão",
+     "d": [
+      "Princípio de incerteza (primeira visão)"
+     ],
+     "a": "MQ-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de Schrödinger dependente do tempo",
+     "Interpretação de Born e normalização",
+     "Valor esperado, momento e operadores",
+     "Princípio de incerteza (primeira visão)"
+    ]
+   ],
+   "ea": [
+    "MQ-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Poço infinito e estados estacionários",
+     "r": "4.10-T2",
+     "u": "7.10",
+     "d": [
+      "Mesmo vídeo de Física IV 4.10 (Introdução à equação de Schrödinger)"
+     ]
+    },
+    {
+     "t": "Complemento: separação de variáveis, superposição e evolução",
+     "d": [
+      "Separação de variáveis e estados estacionários",
+      "Poço quadrado infinito",
+      "Superposição e evolução temporal"
+     ],
+     "a": "MQ-1.2-T2"
+    },
+    {
+     "t": "Ortogonalidade e completeza",
+     "d": [
+      "Ortogonalidade e completeza"
+     ],
+     "a": "MQ-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Separação de variáveis e estados estacionários",
+     "Poço quadrado infinito",
+     "Superposição e evolução temporal",
+     "Ortogonalidade e completeza"
+    ]
+   ],
+   "ea": [
+    "MQ-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Poço finito",
+     "d": [
+      "Poço finito, partícula livre e pacote de ondas"
+     ],
+     "a": "MQ-1.3-T1"
+    },
+    {
+     "t": "Partícula livre e pacote de ondas",
+     "d": [
+      "Poço finito, partícula livre e pacote de ondas"
+     ],
+     "a": "MQ-1.3-T2"
+    },
+    {
+     "t": "Potencial delta",
+     "d": [
+      "Potencial delta de Dirac",
+      "Degrau, barreira e tunelamento",
+      "Espectro discreto e contínuo"
+     ],
+     "a": "MQ-1.3-T3"
+    },
+    {
+     "t": "Barreiras e tunelamento",
+     "r": "4.10-T3",
+     "u": "7.10",
+     "d": [
+      "Mesmo vídeo de Física IV 4.10 (Introdução à equação de Schrödinger)"
+     ]
+    }
+   ],
+   "e": 2,
+   "n": "E1: estados ligados (poço finito, delta) · E2: espalhamento 1D (degrau, barreira)",
+   "ed": [
+    [
+     "Poço finito, partícula livre e pacote de ondas",
+     "Potencial delta de Dirac"
+    ],
+    [
+     "Degrau, barreira e tunelamento",
+     "Espectro discreto e contínuo"
+    ]
+   ],
+   "ea": [
+    "MQ-1.3-E1",
+    "MQ-1.3-E2"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Oscilador pelo método algébrico: operadores de escada",
+     "d": [
+      "Método algébrico: operadores de criação e aniquilação"
+     ],
+     "a": "MQ-1.4-T1"
+    },
+    {
+     "t": "Oscilador pelo método analítico e Hermite",
+     "d": [
+      "Método analítico e polinômios de Hermite"
+     ],
+     "a": "MQ-1.4-T2"
+    },
+    {
+     "t": "Energia de ponto zero: o oscilador como molde de campos",
+     "d": [
+      "Energia de ponto zero",
+      "O oscilador como molde de campos e fônons"
+     ],
+     "a": "MQ-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método algébrico: operadores de criação e aniquilação",
+     "Método analítico e polinômios de Hermite",
+     "Energia de ponto zero",
+     "O oscilador como molde de campos e fônons"
+    ]
+   ],
+   "ea": [
+    "MQ-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Vetores de estado: bras e kets",
+     "d": [
+      "Vetores de estado, bras e kets"
+     ],
+     "a": "MQ-1.5-T1"
+    },
+    {
+     "t": "Operadores hermitianos e observáveis",
+     "d": [
+      "Operadores hermitianos e observáveis"
+     ],
+     "a": "MQ-1.5-T2"
+    },
+    {
+     "t": "Espectros discreto e contínuo; representação matricial",
+     "d": [
+      "Espectro, autovalores e base contínua",
+      "Notação de Dirac e representação de matriz"
+     ],
+     "a": "MQ-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vetores de estado, bras e kets",
+     "Operadores hermitianos e observáveis",
+     "Espectro, autovalores e base contínua",
+     "Notação de Dirac e representação de matriz"
+    ]
+   ],
+   "ea": [
+    "MQ-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Incerteza generalizada e energia–tempo",
+     "d": [
+      "Princípio de incerteza generalizado",
+      "Relação de incerteza energia–tempo"
+     ],
+     "a": "MQ-1.6-T1"
+    },
+    {
+     "t": "Medição, colapso e observáveis compatíveis",
+     "d": [
+      "Colapso e valores esperados de medidas sucessivas",
+      "Observáveis compatíveis e conjunto completo"
+     ],
+     "a": "MQ-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio de incerteza generalizado",
+     "Relação de incerteza energia–tempo",
+     "Colapso e valores esperados de medidas sucessivas",
+     "Observáveis compatíveis e conjunto completo"
+    ]
+   ],
+   "ea": [
+    "MQ-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Operador de evolução e quadros de Schrödinger e Heisenberg",
+     "d": [
+      "Operador de evolução `U(t)`",
+      "Quadros de Schrödinger e de Heisenberg"
+     ],
+     "a": "MQ-1.7-T1"
+    },
+    {
+     "t": "Ehrenfest, limite clássico e leis de conservação",
+     "d": [
+      "Teorema de Ehrenfest e limite clássico",
+      "Simetrias e leis de conservação"
+     ],
+     "a": "MQ-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operador de evolução `U(t)`",
+     "Quadros de Schrödinger e de Heisenberg",
+     "Teorema de Ehrenfest e limite clássico",
+     "Simetrias e leis de conservação"
+    ]
+   ],
+   "ea": [
+    "MQ-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Relações de comutação e operadores de escada",
+     "d": [
+      "Relações de comutação e operadores de escada"
+     ],
+     "a": "MQ-1.8-T1"
+    },
+    {
+     "t": "Autovalores de L² e L_z",
+     "d": [
+      "Autovalores de `L²` e `L_z`",
+      "Harmônicos esféricos",
+      "Quantização do momento angular orbital"
+     ],
+     "a": "MQ-1.8-T2"
+    },
+    {
+     "t": "Harmônicos esféricos",
+     "r": "1.7-T2",
+     "u": "FM 1.7",
+     "d": [
+      "Mesmo vídeo de Física Matemática 1.7 (Legendre e harmônicos esféricos)"
+     ]
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Relações de comutação e operadores de escada",
+     "Autovalores de `L²` e `L_z`",
+     "Harmônicos esféricos",
+     "Quantização do momento angular orbital"
+    ]
+   ],
+   "ea": [
+    "MQ-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Equação radial e níveis de energia do hidrogênio",
+     "d": [
+      "Equação radial e níveis de energia"
+     ],
+     "a": "MQ-1.9-T1"
+    },
+    {
+     "t": "Orbitais, degenerescência e a tabela periódica",
+     "d": [
+      "Funções de onda e orbitais",
+      "Degenerescência",
+      "Espectro e a tabela periódica (primeira visão)"
+     ],
+     "a": "MQ-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação radial e níveis de energia",
+     "Funções de onda e orbitais",
+     "Degenerescência",
+     "Espectro e a tabela periódica (primeira visão)"
+    ]
+   ],
+   "ea": [
+    "MQ-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Stern–Gerlach e spin 1/2",
+     "d": [
+      "Experimento de Stern–Gerlach"
+     ],
+     "a": "MQ-1.10-T1"
+    },
+    {
+     "t": "Matrizes de Pauli",
+     "d": [
+      "Spin 1/2 e matrizes de Pauli"
+     ],
+     "a": "MQ-1.10-T2"
+    },
+    {
+     "t": "Spin num campo magnético: precessão de Larmor e ressonância",
+     "d": [
+      "Spin em campo magnético: precessão de Larmor",
+      "Ressonância magnética (extensão)"
+     ],
+     "a": "MQ-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Experimento de Stern–Gerlach",
+     "Spin 1/2 e matrizes de Pauli",
+     "Spin em campo magnético: precessão de Larmor",
+     "Ressonância magnética (extensão)"
+    ]
+   ],
+   "ea": [
+    "MQ-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Soma de spins: singleto e tripleto",
+     "d": [
+      "Soma de spins"
+     ],
+     "a": "MQ-1.11-T1"
+    },
+    {
+     "t": "Clebsch–Gordan e acoplamento spin–órbita",
+     "d": [
+      "Coeficientes de Clebsch–Gordan",
+      "Acoplamento spin–órbita",
+      "Estados singleto e tripleto"
+     ],
+     "a": "MQ-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Soma de spins",
+     "Coeficientes de Clebsch–Gordan",
+     "Acoplamento spin–órbita",
+     "Estados singleto e tripleto"
+    ]
+   ],
+   "ea": [
+    "MQ-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Bósons e férmions: simetrização",
+     "d": [
+      "Simetrização e antissimetrização",
+      "Bósons e férmions"
+     ],
+     "a": "MQ-1.12-T1"
+    },
+    {
+     "t": "Exclusão de Pauli e interação de troca no hélio",
+     "d": [
+      "Princípio de exclusão de Pauli",
+      "Átomo de hélio e interação de troca",
+      "Ponte com as estatísticas quânticas"
+     ],
+     "a": "MQ-1.12-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Simetrização e antissimetrização",
+     "Bósons e férmions",
+     "Princípio de exclusão de Pauli",
+     "Átomo de hélio e interação de troca",
+     "Ponte com as estatísticas quânticas"
+    ]
+   ],
+   "ea": [
+    "MQ-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Perturbação de primeira e segunda ordem",
+     "d": [
+      "Perturbação de primeira e segunda ordem"
+     ],
+     "a": "MQ-1.13-T1"
+    },
+    {
+     "t": "Caso degenerado",
+     "d": [
+      "Caso degenerado"
+     ],
+     "a": "MQ-1.13-T2"
+    },
+    {
+     "t": "Estrutura fina, Zeeman e Stark",
+     "d": [
+      "Estrutura fina do hidrogênio",
+      "Efeitos Zeeman e Stark"
+     ],
+     "a": "MQ-1.13-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Perturbação de primeira e segunda ordem",
+     "Caso degenerado",
+     "Estrutura fina do hidrogênio",
+     "Efeitos Zeeman e Stark"
+    ]
+   ],
+   "ea": [
+    "MQ-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Princípio variacional: o hélio",
+     "d": [
+      "Princípio variacional e energia do estado fundamental",
+      "Átomo de hélio"
+     ],
+     "a": "MQ-1.14-T1"
+    },
+    {
+     "t": "Molécula de H₂⁺ e a ligação química",
+     "d": [
+      "Molécula de H₂⁺ e ligação química",
+      "Estimativas rápidas com funções de teste"
+     ],
+     "a": "MQ-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio variacional e energia do estado fundamental",
+     "Átomo de hélio",
+     "Molécula de H₂⁺ e ligação química",
+     "Estimativas rápidas com funções de teste"
+    ]
+   ],
+   "ea": [
+    "MQ-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "WKB: a fase semiclássica e Bohr–Sommerfeld",
+     "d": [
+      "Limite semiclássico e fase `∫ p dx / ħ`",
+      "Condições de quantização de Bohr–Sommerfeld"
+     ],
+     "a": "MQ-1.15-T1"
+    },
+    {
+     "t": "Tunelamento em barreira suave e decaimento alfa",
+     "d": [
+      "Tunelamento em barreira suave",
+      "Decaimento alfa (extensão)"
+     ],
+     "a": "MQ-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Limite semiclássico e fase `∫ p dx / ħ`",
+     "Condições de quantização de Bohr–Sommerfeld",
+     "Tunelamento em barreira suave",
+     "Decaimento alfa (extensão)"
+    ]
+   ],
+   "ea": [
+    "MQ-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Transições e regra de ouro de Fermi",
+     "d": [
+      "Transições entre estados",
+      "Regra de ouro de Fermi"
+     ],
+     "a": "MQ-1.16-T1"
+    },
+    {
+     "t": "Emissão, absorção e coeficientes de Einstein",
+     "d": [
+      "Emissão e absorção de radiação",
+      "Coeficientes de Einstein e emissão estimulada"
+     ],
+     "a": "MQ-1.16-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transições entre estados",
+     "Regra de ouro de Fermi",
+     "Emissão e absorção de radiação",
+     "Coeficientes de Einstein e emissão estimulada"
+    ]
+   ],
+   "ea": [
+    "MQ-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Seção de choque e aproximação de Born",
+     "d": [
+      "Seção de choque",
+      "Aproximação de Born"
+     ],
+     "a": "MQ-1.17-T1"
+    },
+    {
+     "t": "Ondas parciais e deslocamento de fase",
+     "d": [
+      "Ondas parciais e deslocamento de fase",
+      "Espalhamento de Rutherford (versão quântica)"
+     ],
+     "a": "MQ-1.17-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Seção de choque",
+     "Aproximação de Born",
+     "Ondas parciais e deslocamento de fase",
+     "Espalhamento de Rutherford (versão quântica)"
+    ]
+   ],
+   "ea": [
+    "MQ-1.17-E1"
+   ]
+  },
+  "1.18": {
+   "t": [
+    {
+     "t": "Emaranhamento e o paradoxo EPR",
+     "d": [
+      "Estados emaranhados e paradoxo EPR"
+     ],
+     "a": "MQ-1.18-T1"
+    },
+    {
+     "t": "Desigualdades de Bell",
+     "d": [
+      "Desigualdades de Bell"
+     ],
+     "a": "MQ-1.18-T2"
+    },
+    {
+     "t": "Matriz densidade, decoerência e qubits",
+     "d": [
+      "Matriz densidade e decoerência",
+      "Bits quânticos e portas (introdução)"
+     ],
+     "a": "MQ-1.18-T3"
+    }
+   ],
+   "e": 0,
+   "n": "tema de fronteira: pode sair como vídeo avulso antes da base",
+   "ea": []
+  }
+ }
+}

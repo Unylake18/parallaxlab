@@ -2,6 +2,7 @@
 
 - **ID:** yt_0015 (Parte 1 de 2: uma partícula; a Parte 2, sistemas, é o yt_0016)
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.10-T1
 - **natureza:** teoria_visual (teoria aprofundada + exercícios resolvidos)
 - **disciplina:** Física I · **bloco:** Momento e colisões · **modulo:** 4.9
 - **referencia:** Moysés 4.5 e 9.2 · Sears 8.1 · Feynman I, 10-1 a 10-5

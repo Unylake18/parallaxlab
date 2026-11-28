@@ -1,0 +1,606 @@
+{
+ "disciplina": {
+  "key": "pe",
+  "num": 0,
+  "name": "Probabilidade e Estatística",
+  "intro": [],
+  "ordem": "a dos números, de 1.1 a 1.12.",
+  "livros": "Morettin & Bussab, Estatística Básica · Ross, Probabilidade · Meyer, Probabilidade: aplicações à estatística",
+  "tag": "Acaso, distribuições e inferência: a base da física estatística e da análise de dados.",
+  "mods": [
+   {
+    "id": "PE 1.1",
+    "disp": "1.1",
+    "name": "Estatística descritiva",
+    "novo": true,
+    "topics": [
+     "dados, gráficos e histogramas;",
+     "média, mediana e moda;",
+     "variância e desvio padrão;"
+    ],
+    "f": {
+     "Pré-requisitos": "ensino médio.",
+     "Âncora sugerida": "“O que a média esconde?”",
+     "Pontes": "FC 1.1."
+    }
+   },
+   {
+    "id": "PE 1.2",
+    "disp": "1.2",
+    "name": "Probabilidade: fundamentos",
+    "novo": true,
+    "topics": [
+     "espaço amostral e eventos;",
+     "axiomas de Kolmogorov;",
+     "contagem: permutações e combinações;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.1.",
+     "Âncora sugerida": "“Qual a chance de duas pessoas numa sala fazerem aniversário no mesmo dia?”"
+    }
+   },
+   {
+    "id": "PE 1.3",
+    "disp": "1.3",
+    "name": "Condicional, independência e Bayes",
+    "novo": true,
+    "topics": [
+     "probabilidade condicional;",
+     "independência;",
+     "teorema de Bayes;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.2.",
+     "Âncora sugerida": "“Um teste deu positivo: qual a chance de você estar doente?”"
+    }
+   },
+   {
+    "id": "PE 1.4",
+    "disp": "1.4",
+    "name": "Variáveis aleatórias discretas",
+    "novo": true,
+    "topics": [
+     "função de probabilidade;",
+     "Bernoulli e binomial;",
+     "geométrica e Poisson;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.2.",
+     "Âncora sugerida": "“Quantos decaimentos um contador Geiger mede por segundo?”",
+     "Pontes": "7.12."
+    }
+   },
+   {
+    "id": "PE 1.5",
+    "disp": "1.5",
+    "name": "Variáveis aleatórias contínuas",
+    "novo": true,
+    "topics": [
+     "densidade e distribuição acumulada;",
+     "uniforme e exponencial;",
+     "a distribuição normal;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.4; 8.11.",
+     "Âncora sugerida": "“Por que tanta coisa na natureza tem forma de sino?”",
+     "Pontes": "9.4."
+    }
+   },
+   {
+    "id": "PE 1.6",
+    "disp": "1.6",
+    "name": "Esperança e variância",
+    "novo": true,
+    "topics": [
+     "esperança e suas propriedades;",
+     "variância e desvio padrão;",
+     "momentos e função geradora;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.5.",
+     "Âncora sugerida": "“Quanto você espera ganhar num jogo justo?”",
+     "Pontes": "MQ 1.1 (valor esperado)."
+    }
+   },
+   {
+    "id": "PE 1.7",
+    "disp": "1.7",
+    "name": "Distribuições conjuntas",
+    "novo": true,
+    "topics": [
+     "distribuição conjunta e marginais;",
+     "independência de variáveis;",
+     "covariância e correlação;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.6; 10.2.",
+     "Âncora sugerida": "“Duas grandezas andam juntas: isso diz alguma coisa?”"
+    }
+   },
+   {
+    "id": "PE 1.8",
+    "disp": "1.8",
+    "name": "Teoremas limite",
+    "novo": true,
+    "topics": [
+     "lei dos grandes números;",
+     "teorema central do limite;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.6.",
+     "Âncora sugerida": "“Por que somar muitos acasos dá uma curva normal?”",
+     "Pontes": "FE 1.2."
+    }
+   },
+   {
+    "id": "PE 1.9",
+    "disp": "1.9",
+    "name": "Estimação",
+    "novo": true,
+    "topics": [
+     "estimadores pontuais e viés;",
+     "intervalos de confiança;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.8.",
+     "Âncora sugerida": "“Com 30 medidas, quanto você sabe da verdadeira?”",
+     "Pontes": "FC 1.1."
+    }
+   },
+   {
+    "id": "PE 1.10",
+    "disp": "1.10",
+    "name": "Testes de hipóteses",
+    "novo": true,
+    "topics": [
+     "hipótese nula e valor-p;",
+     "erros tipo I e II;",
+     "testes clássicos (z, t, χ²);"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.9.",
+     "Âncora sugerida": "“Quando um resultado é sorte e quando é descoberta?”"
+    }
+   },
+   {
+    "id": "PE 1.11",
+    "disp": "1.11",
+    "name": "Regressão linear",
+    "novo": true,
+    "topics": [
+     "mínimos quadrados;",
+     "coeficiente de correlação e resíduos;",
+     "correlação não é causa;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.7; 13.6.",
+     "Âncora sugerida": "“Qual a melhor reta por pontos que não se alinham?”",
+     "Pontes": "9.17, FC 1.2."
+    }
+   },
+   {
+    "id": "PE 1.12",
+    "disp": "1.12",
+    "name": "Passeio aleatório e difusão",
+    "novo": true,
+    "topics": [
+     "passeio aleatório em 1D;",
+     "do passeio à difusão;",
+     "movimento browniano;"
+    ],
+    "f": {
+     "Pré-requisitos": "PE 1.8.",
+     "Âncora sugerida": "“Quanto um bêbado se afasta do poste depois de N passos?”",
+     "Pontes": "FE 1.13, 15.2."
+    }
+   }
+  ],
+  "blocks": [
+   {
+    "area": "",
+    "name": "Descritiva e probabilidade",
+    "ids": [
+     "PE 1.1",
+     "PE 1.2",
+     "PE 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Variáveis aleatórias",
+    "ids": [
+     "PE 1.4",
+     "PE 1.5",
+     "PE 1.6",
+     "PE 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Teoremas limite e inferência",
+    "ids": [
+     "PE 1.8",
+     "PE 1.9",
+     "PE 1.10",
+     "PE 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Ponte com a física",
+    "ids": [
+     "PE 1.12"
+    ]
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Dados, gráficos e histogramas",
+     "d": [
+      "Dados, gráficos e histogramas"
+     ],
+     "a": "PE-1.1-T1"
+    },
+    {
+     "t": "Média, mediana, variância e desvio padrão",
+     "d": [
+      "Média, mediana e moda",
+      "Variância e desvio padrão"
+     ],
+     "a": "PE-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Dados, gráficos e histogramas",
+     "Média, mediana e moda",
+     "Variância e desvio padrão"
+    ]
+   ],
+   "ea": [
+    "PE-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Espaço amostral, eventos e axiomas",
+     "d": [
+      "Espaço amostral e eventos",
+      "Axiomas de Kolmogorov"
+     ],
+     "a": "PE-1.2-T1"
+    },
+    {
+     "t": "Contagem: permutações e combinações",
+     "d": [
+      "Contagem: permutações e combinações"
+     ],
+     "a": "PE-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Espaço amostral e eventos",
+     "Axiomas de Kolmogorov",
+     "Contagem: permutações e combinações"
+    ]
+   ],
+   "ea": [
+    "PE-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Probabilidade condicional e independência",
+     "d": [
+      "Probabilidade condicional",
+      "Independência"
+     ],
+     "a": "PE-1.3-T1"
+    },
+    {
+     "t": "Teorema de Bayes",
+     "d": [
+      "Teorema de Bayes"
+     ],
+     "a": "PE-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Probabilidade condicional",
+     "Independência",
+     "Teorema de Bayes"
+    ]
+   ],
+   "ea": [
+    "PE-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Variáveis aleatórias discretas",
+     "d": [
+      "Função de probabilidade"
+     ],
+     "a": "PE-1.4-T1"
+    },
+    {
+     "t": "Binomial, geométrica e Poisson",
+     "d": [
+      "Bernoulli e binomial",
+      "Geométrica e Poisson"
+     ],
+     "a": "PE-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função de probabilidade",
+     "Bernoulli e binomial",
+     "Geométrica e Poisson"
+    ]
+   ],
+   "ea": [
+    "PE-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Variáveis contínuas e densidade",
+     "d": [
+      "Densidade e distribuição acumulada"
+     ],
+     "a": "PE-1.5-T1"
+    },
+    {
+     "t": "A distribuição normal",
+     "r": "2.4-T3",
+     "u": "9.4",
+     "d": [
+      "Mesmo vídeo de Cálculo II 2.4 (Aplicações à estatística)"
+     ]
+    },
+    {
+     "t": "Exponencial e uniforme",
+     "d": [
+      "Uniforme e exponencial",
+      "A distribuição normal"
+     ],
+     "a": "PE-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Densidade e distribuição acumulada",
+     "Uniforme e exponencial",
+     "A distribuição normal"
+    ]
+   ],
+   "ea": [
+    "PE-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Esperança e variância",
+     "d": [
+      "Esperança e suas propriedades",
+      "Variância e desvio padrão"
+     ],
+     "a": "PE-1.6-T1"
+    },
+    {
+     "t": "Momentos e função geradora",
+     "d": [
+      "Momentos e função geradora"
+     ],
+     "a": "PE-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Esperança e suas propriedades",
+     "Variância e desvio padrão",
+     "Momentos e função geradora"
+    ]
+   ],
+   "ea": [
+    "PE-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Distribuições conjuntas e independência",
+     "d": [
+      "Distribuição conjunta e marginais",
+      "Independência de variáveis"
+     ],
+     "a": "PE-1.7-T1"
+    },
+    {
+     "t": "Covariância e correlação",
+     "d": [
+      "Covariância e correlação"
+     ],
+     "a": "PE-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Distribuição conjunta e marginais",
+     "Independência de variáveis",
+     "Covariância e correlação"
+    ]
+   ],
+   "ea": [
+    "PE-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Lei dos grandes números",
+     "d": [
+      "Lei dos grandes números"
+     ],
+     "a": "PE-1.8-T1"
+    },
+    {
+     "t": "Teorema Central do Limite",
+     "d": [
+      "Teorema central do limite"
+     ],
+     "a": "PE-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Lei dos grandes números",
+     "Teorema central do limite"
+    ]
+   ],
+   "ea": [
+    "PE-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Estimadores e o que é um bom estimador",
+     "d": [
+      "Estimadores pontuais e viés"
+     ],
+     "a": "PE-1.9-T1"
+    },
+    {
+     "t": "Intervalos de confiança",
+     "d": [
+      "Intervalos de confiança"
+     ],
+     "a": "PE-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estimadores pontuais e viés",
+     "Intervalos de confiança"
+    ]
+   ],
+   "ea": [
+    "PE-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Testes de hipóteses e valor-p",
+     "d": [
+      "Hipótese nula e valor-p"
+     ],
+     "a": "PE-1.10-T1"
+    },
+    {
+     "t": "Erros tipo I e II",
+     "d": [
+      "Erros tipo I e II",
+      "Testes clássicos (z, t, χ²)"
+     ],
+     "a": "PE-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Hipótese nula e valor-p",
+     "Erros tipo I e II",
+     "Testes clássicos (z, t, χ²)"
+    ]
+   ],
+   "ea": [
+    "PE-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Mínimos quadrados e regressão linear",
+     "d": [
+      "Mínimos quadrados"
+     ],
+     "a": "PE-1.11-T1"
+    },
+    {
+     "t": "Correlação não é causa: resíduos e limites",
+     "d": [
+      "Coeficiente de correlação e resíduos",
+      "Correlação não é causa"
+     ],
+     "a": "PE-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Mínimos quadrados",
+     "Coeficiente de correlação e resíduos",
+     "Correlação não é causa"
+    ]
+   ],
+   "ea": [
+    "PE-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Passeio aleatório e difusão",
+     "d": [
+      "Passeio aleatório em 1D",
+      "Do passeio à difusão"
+     ],
+     "a": "PE-1.12-T1"
+    },
+    {
+     "t": "Da moeda ao movimento browniano",
+     "d": [
+      "Movimento browniano"
+     ],
+     "a": "PE-1.12-T2"
+    }
+   ],
+   "e": 0,
+   "n": "ponte com a física; problemas no próprio vídeo",
+   "ea": []
+  }
+ }
+}
