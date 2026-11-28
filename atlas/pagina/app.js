@@ -1,3 +1,4 @@
+var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', final: 'final'};
 
 const DATA = __DATA__;
 const PLANS = __PLANS__;
@@ -16,7 +17,7 @@ const stb = (slot, ok) => { const st = slotState(slot, ok); return `<button type
 const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace('_', ' ') : x; const pub = v && v.s === 'entregue' && v.pub;
   const url = pub && /^https:\/\//.test(pub.url || '') ? pub.url : '';
   const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
-  return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção'}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
+  return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção' + (v && v.fase ? ' · ' + esc(FASE[v.fase] || v.fase) : '')}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
   ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','mq','fe']],
   ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','pe','d14','d15','fm','fc']],
@@ -164,8 +165,8 @@ function discView(d){
 function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
-  const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}${legend}` + DATA.discs.map(d => {
+  const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
+  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="emb" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
@@ -559,5 +560,64 @@ function textoYT(slot){
   dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
   $('#dscopy').addEventListener('click', async () => { const t = $('#dstx'); try { await navigator.clipboard.writeText(t.value); toast('Texto copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
+})();
+
+/* ===== Fase 3: fase de produção e ementa → cobertura ===== */
+(() => {
+  const dlg = $('#emdlg'); if (!dlg || !window.claude) return;
+  let sample = null, ctrl = null;
+  const lista = $('#emdiscs');
+  lista.innerHTML = DATA.discs.map(d => `<label><input type="checkbox" value="${esc(d.key)}">${esc(SH[d.key] || FAM[d.key] || d.name)}</label>`).join('');
+  const fechar = () => { dlg.hidden = true; if (ctrl) ctrl.abort(); };
+  const abrir = () => { dlg.hidden = false; $('#emtx').focus(); };
+  document.addEventListener('click', e => { if (e.target.closest('[data-ementa]')) { e.preventDefault(); abrir(); } });
+  $('#emx').addEventListener('click', fechar);
+  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
+  claude.use('sample').then(s => { sample = s; document.body.classList.toggle('has-sample', !!s); }).catch(() => {});
+  const limpa = t => String(t).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim();
+  function contexto(keys){
+    return keys.map(k => { const d = DATA.discs.find(x => x.key === k);
+      return d.mods.map(m => { const pl = planOf(k, m.disp);
+        const vids = pl ? pl.t.map((t, i) => isRe(t) ? '' : `${m.disp}-T${i + 1} ${limpa(t.t || t)}`).filter(Boolean).join('; ') : '';
+        return `cod=${m.id} | ${SH[k] || FAM[k]} ${m.disp} ${limpa(m.name)} | tópicos: ${m.topics.map(t => limpa(t).slice(0, 160)).join('; ')}${vids ? ' | vídeos: ' + vids : ''}`; }).join('\n'); }).join('\n');
+  }
+  $('#emgo').addEventListener('click', async () => {
+    const txt = $('#emtx').value.trim(), keys = [...lista.querySelectorAll('input:checked')].map(i => i.value), out = $('#emres');
+    if (!sample) { out.innerHTML = '<p class="emerr">Esta conferência precisa estar logado no Claude e permitir que a página consulte o Claude.</p>'; return; }
+    if (txt.length < 30) { out.innerHTML = '<p class="emerr">Cole o programa da disciplina (pelo menos algumas linhas).</p>'; return; }
+    if (!keys.length || keys.length > 4) { out.innerHTML = '<p class="emerr">Escolha de 1 a 4 disciplinas do atlas para comparar.</p>'; return; }
+    if (ctrl) ctrl.abort(); ctrl = new AbortController();
+    out.innerHTML = '<p class="emwait">Comparando a ementa com o atlas…</p>'; $('#emgo').disabled = true;
+    const prompt = `Você compara a ementa de uma disciplina universitária com o currículo de um canal de vídeos de física e matemática.
+Quebre a ementa em itens curtos, na ordem em que aparecem (um assunto por item, sem bibliografia nem critérios de avaliação).
+Para cada item, diga se o currículo abaixo cobre o assunto:
+- "coberto": um módulo ou tópico trata disso diretamente;
+- "parcial": aparece só em parte ou de passagem;
+- "falta": não aparece.
+Em "onde", liste até 3 valores de cod (exatamente como estão no currículo) dos módulos que tratam do item; vazio se falta.
+Em "nota", uma frase curta em português: o que falta, ou em qual vídeo do plano (ex.: 2.6-T2) o assunto entra.
+Responda só com JSON: {"itens":[{"item":"...","status":"coberto|parcial|falta","onde":["5.1"],"nota":"..."}]}
+
+EMENTA:
+${txt.slice(0, 12000)}
+
+CURRÍCULO (uma linha por módulo):
+${contexto(keys)}`;
+    try {
+      const r = await sample.json(prompt, {signal: ctrl.signal, modelTier: 'default'});
+      const itens = Array.isArray(r && r.itens) ? r.itens : [];
+      const ST = {coberto: ['ok', 'coberto'], parcial: ['prod', 'parcial'], falta: ['none', 'falta']};
+      const n = k => itens.filter(x => x.status === k).length;
+      out.innerHTML = `<p class="emsum"><b>${n('coberto')}</b> cobertos · <b>${n('parcial')}</b> parciais · <b>${n('falta')}</b> faltando</p><ol class="emlist">` + itens.map(x => { const st = ST[x.status] || ST.falta;
+        const onde = (Array.isArray(x.onde) ? x.onde : []).filter(id => MODS[id]).map(id => `<a href="#" data-go="${esc(id)}">${esc(lbl(id, ''))}</a>`).join(' ');
+        return `<li><span class="lamp ${st[0]}"></span><div><b>${esc(String(x.item || ''))}</b> <small>${st[1]}</small>${onde ? `<div class="emwhere">${onde}</div>` : ''}${x.nota ? `<p>${esc(String(x.nota))}</p>` : ''}</div></li>`; }).join('') + '</ol>';
+    } catch (e) {
+      const c = e && e.code;
+      out.innerHTML = `<p class="emerr">${c === 'cancelled' ? 'Cancelado.' : c === 'not_granted' ? 'A página não tem permissão para consultar o Claude neste acesso.' : c === 'rate_limited' ? 'Limite de uso atingido; tente mais tarde.' : 'Não deu para comparar agora; tente de novo.'}</p>`;
+    }
+    $('#emgo').disabled = false;
+  });
+  $('#emres').addEventListener('click', e => { if (e.target.closest('[data-go]')) dlg.hidden = true; });
 })();
 

@@ -157,7 +157,8 @@ acusa ficha com `atlas_id` inexistente ou diferente do atlas.
 produção; `situacao: entregue` na ficha (gravado por `videos/entregar.py`) ou entrada em
 `videos/entregas_registro.json` = entregue. Campos opcionais, uma linha cada, perto de `formato:`:
 `situacao:` (`producao` | `entregue` | `publicado`) · `publicado: AAAA-MM-DD https://youtu.be/...` (vídeo no ar) ·
-`divulga: yt_NNNN` (só no curto de divulgação: o longo que ele divulga). O repositório só faz a situação avançar.
+`divulga: yt_NNNN` (só no curto de divulgação: o longo que ele divulga) ·
+`fase:` (`pauta` | `roteiro` | `preview` | `voz` | `final`; etapa atual enquanto em produção). O repositório só faz a situação avançar.
 
 **`solido_3d:` (curto e longo, opcional).** Ao planejar o vídeo, consulte
 `experimentos/blender/arsenal/catalogo.md` (arsenal de sólidos 3D em Blender, com padrão visual em

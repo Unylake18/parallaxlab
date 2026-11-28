@@ -10,7 +10,8 @@ Uso:
 Status calculado do repositório (sempre, salvo --sem-repo): cada pasta videos_longos/yt_* ou videos/vid_* com
 ficha.md conta como "em produção"; está "entregue" se a ficha diz `situacao: entregue [AAAA-MM-DD]` (ou publicado) ou se a
 pasta está em videos/entregas_registro.json. `publicado: AAAA-MM-DD https://youtu.be/...` marca o vídeo no ar.
-Um curto com `divulga: yt_NNNN` fica ligado ao longo. Com `atlas_id:` a ficha liga o vídeo ao plano (e o cria no
+Um curto com `divulga: yt_NNNN` fica ligado ao longo. `fase:` (pauta, roteiro, preview, voz, final) mostra em
+que etapa está um vídeo em produção. Com `atlas_id:` a ficha liga o vídeo ao plano (e o cria no
 atlas se ainda não existir). O repositório só faz a situação avançar; para voltar, edite dados/videos.json.
 
 IDs estáveis (atlas_id): cada vídeo planejado de teoria tem "a" (ex.: "C3-3.11-T1") e cada plano tem "ea"
@@ -51,6 +52,16 @@ FICHAS = [RAIZ.parent / "videos_longos", RAIZ.parent / "videos"]
 RE_FICHA_AID = re.compile(r"atlas_id\**\s*:\**\s*`?([A-Za-z0-9.\-]+)`?")
 REGISTRO = RAIZ.parent / "videos" / "entregas_registro.json"
 GRAU = {"producao": 1, "entregue": 2}
+FASES = ["pauta", "roteiro", "preview", "voz", "final"]
+FASE_SINONIMOS = {"proposta": "pauta", "briefing": "pauta", "narracao": "voz", "narração": "voz", "render": "final",
+                  "entrega": "final", "1080p": "final"}
+
+
+def _fase(txt: str | None) -> str | None:
+    if not txt:
+        return None
+    w = txt.lower().split()[0].strip("`*.,;")
+    return w if w in FASES else FASE_SINONIMOS.get(w)
 
 
 def _campo(txt: str, nome: str) -> str | None:
@@ -227,6 +238,7 @@ def unidades_repo() -> list[dict]:
             pub = _campo(txt, "publicado")
             u = {"id": m.group(1), "pasta": f.parent.name, "ficha": f, "a": _campo(txt, "atlas_id"),
                  "divulga": _campo(txt, "divulga"), "pub": None, "d": data_ent.group(0) if data_ent else None,
+                 "fase": _fase(_campo(txt, "fase")),
                  "s": "entregue" if sit in ("entregue", "publicado") or f.parent.name in reg else "producao",
                  "fonte": f"ficha (situacao: {sit})" if sit else "registro de entregas" if f.parent.name in reg else "pasta no repo"}
             if pub or sit == "publicado":
@@ -288,6 +300,11 @@ def aplicar_repo(data: dict, plans: dict, unidades: list[dict]) -> tuple[list[st
         if GRAU.get(u["s"], 0) > GRAU.get(v["s"], 0):
             log.append(f"{u['id']}: {v['s']} → {u['s']} ({u['fonte']})")
             v["s"] = u["s"]
+        if v["s"] == "producao" and u.get("fase") and v.get("fase") != u["fase"]:
+            v["fase"] = u["fase"]
+            log.append(f"{u['id']}: fase {u['fase']}")
+        elif v["s"] == "entregue":
+            v.pop("fase", None)
         if u.get("d") and v["s"] == "entregue" and (not v.get("d") or v.get("da")):
             v["d"] = u["d"]
             v.pop("da", None)
@@ -322,6 +339,8 @@ def tabela_ids(data: dict, plans: dict) -> str:
     for v in sorted(data["vids"], key=lambda v: v["id"]):
         if v["k"] == "longo":
             sit = f"no ar {v['pub'].get('d', '')}".strip() if v.get("pub") else v["s"]
+            if v.get("fase"):
+                sit += f" ({v['fase']})"
             L.append(f"| {v['id']} | {v.get('a', '')} | {sit} | {v['t']} |")
     L += ["", "## Módulos", "", "| Código | ID interno | Módulo |", "| --- | --- | --- |"]
     for d in data["discs"]:
@@ -465,6 +484,8 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
             erros.append(f"vídeo {v['id']}: link de publicação não começa com https://")
         if pub and v["k"] == "longo" and v["id"] not in curtos_de:
             avisos.append(f"longo {v['id']} está no ar sem curto de divulgação")
+        if v.get("fase") and v["fase"] not in FASES:
+            erros.append(f"vídeo {v['id']}: fase '{v['fase']}' inválida ({', '.join(FASES)})")
         if v.get("d") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v["d"]):
             erros.append(f"vídeo {v['id']}: data de entrega '{v['d']}' fora do formato AAAA-MM-DD")
         if v.get("dv") and v["dv"] not in vids:

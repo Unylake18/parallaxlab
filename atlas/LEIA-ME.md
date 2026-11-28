@@ -48,6 +48,7 @@ O build aplica por cima dos dados-base o que o repositório sabe (desligue com `
 | `situacao: entregue` na ficha (o `videos/entregar.py` grava) ou entrada em `videos/entregas_registro.json` | entregue |
 | `publicado: AAAA-MM-DD https://youtu.be/...` ou `situacao: publicado` | entregue + selo "no ar" |
 | `divulga: yt_NNNN` na ficha de um curto | curto ligado ao longo |
+| `fase: pauta` / `roteiro` / `preview` / `voz` / `final` | etapa mostrada em "Em produção agora" (só enquanto em produção) |
 | `atlas_id:` na ficha | liga ao vídeo do plano (cria o vídeo no atlas se não existir) |
 
 Só avança: se o atlas já diz "entregue" e o repo diz "em produção", vale "entregue" (o repo pode estar
@@ -57,6 +58,11 @@ marca "no ar" colando o link do YouTube no botão "Marcar vídeos". Longo no ar 
 Depois de `videos/entregar.py vid_NNNN` (sem `--dry-run`) a ficha ganha `situacao: entregue` e o atlas é
 regerado. A GitHub Action `.github/workflows/atlas.yml` roda as regras, o build, confere que a página gerada
 está no commit e faz o teste de fumaça.
+
+**Ementa → cobertura.** Na página inicial, "Conferir ementa" recebe o programa de uma disciplina (colado),
+compara com até 4 disciplinas do atlas e devolve cada item como coberto, parcial ou faltando, com link para o
+módulo. A consulta vai para o Claude pela própria página (pede login e permissão na primeira vez); o botão só
+aparece quando a página tem essa capacidade.
 
 ## Ferramentas do canal (Fase 3)
 

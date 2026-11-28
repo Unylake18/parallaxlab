@@ -19,7 +19,11 @@ const mock = `(() => {
     onSnapshot: f => { subs.push(f); fire(); return () => {}; }};
   window.__store = store;
   window.claude = {use: async n => n === 'db' ? {collection: () => col}
-    : n === 'user' ? {isOwner: async () => true, canEdit: async () => true} : null};
+    : n === 'user' ? {isOwner: async () => true, canEdit: async () => true}
+    : n === 'sample' ? Object.assign(async () => ({text: ''}), {json: async p => { window.__prompt = p;
+        return {itens: [{item: 'Oscilador harmônico simples', status: 'coberto', onde: ['5.1'], nota: 'No 2.1-T1.'},
+          {item: 'Assunto ausente', status: 'falta', onde: [], nota: 'Não está no atlas.'}]}; }})
+    : null};
 })();`;
 
 const falhas = [];
@@ -85,6 +89,15 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
     confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
+    // ementa → cobertura (Claude simulado)
+    await p.click('[data-ementa]');
+    await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');
+    await p.check('#emdiscs input[value="d5"]');
+    await p.click('#emgo');
+    await p.waitForTimeout(400);
+    confere((await p.$$('#emres .emlist li')).length === 2, `${nome}: resultado da ementa não apareceu`);
+    confere(await p.evaluate(() => /cod=5\.1/.test(window.__prompt || '')), `${nome}: currículo não foi enviado na consulta`);
+    await p.click('#emx');
     confere(erros.length === 0, `${nome}: erros na página: ${erros.join(' | ')}`);
     console.log(`${nome}: ok (${numeros(st0)})`);
     await p.close();

@@ -483,4 +483,20 @@ body.editing .pv li.re{padding-right:12px}
 .dscit b.nc{color:var(--prod)}.dscit ul{margin:0;padding-left:18px}.dscit small{color:var(--muted)}.dscit p{margin:0;color:var(--muted)}
 .dsl{display:block;margin:14px 0 6px;font:700 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
 #dstx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
+.nowc small b.fz{font-weight:700;color:var(--prod)}
+.emwrap{display:none;margin:0 0 18px}body.has-sample .emwrap{display:block}
+.emb{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,79,216,.45);background:rgba(255,79,216,.06);color:var(--fg);font:600 14px var(--f-display);cursor:pointer}
+.emb small{display:block;margin-top:2px;font:500 12px var(--f-body);color:var(--muted)}
+.embox{width:min(760px,100%)}
+#emtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-body);resize:vertical}
+.emdiscs{display:flex;flex-wrap:wrap;gap:6px}
+.emdiscs label{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;border:1px solid var(--edge2);font:500 12.5px var(--f-body);color:var(--fg);cursor:pointer}
+.emdiscs input{accent-color:#3fe0ff}
+#emres{margin-top:12px}.emsum{font:500 13px var(--f-body);color:var(--muted)}.emsum b{color:var(--fg)}
+.emlist{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.emlist li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px;border-radius:10px;background:rgba(255,255,255,.03);font:500 13px var(--f-body)}
+.emlist li .lamp{margin-top:5px}.emlist small{color:var(--muted);font:600 11px var(--f-mono);text-transform:uppercase}
+.emlist p{margin:4px 0 0;color:var(--muted)}.emwhere{margin-top:4px;display:flex;flex-wrap:wrap;gap:6px}
+.emwhere a{font:600 12px var(--f-mono);color:var(--cyan)}
+.emerr{color:var(--prod);font:500 13px var(--f-body)}.emwait{color:var(--muted);font:500 13px var(--f-body)}
 

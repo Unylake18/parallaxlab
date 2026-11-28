@@ -12,7 +12,7 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | yt_0004 | EM-2.2-E1 | producao | Exercícios de Gauss por superposição |
 | yt_0005 | EM-5.1-T1 | entregue | Força de Lorentz |
 | yt_0006 | EM-5.2-T1 | entregue | Lei de Biot–Savart |
-| yt_0007 | F1-1.15-T3 | producao | Por que uma órbita é uma queda que nunca termina? |
+| yt_0007 | F1-1.15-T3 | producao (preview) | Por que uma órbita é uma queda que nunca termina? |
 | yt_0008 | EM-5.3-T1 | entregue | Divergente, rotacional e Lei de Ampère |
 | yt_0009 | EM-7.1-T1 | entregue | Quem empurra as cargas? |
 | yt_0010 | EM-7.1-T2 | entregue | FEM de movimento e regra do fluxo |
