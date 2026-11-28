@@ -29,7 +29,7 @@ def mundo():
 
 def unidade(id_, a=None, s="producao", pub=None, divulga=None):
     return {"id": id_, "pasta": f"{id_}_teste", "ficha": Path("x"), "a": a, "s": s, "pub": pub,
-            "divulga": divulga, "fonte": "teste", "d": None}
+            "divulga": divulga, "fonte": "teste", "d": None, "fase": None}
 
 
 class Repo(unittest.TestCase):
@@ -61,6 +61,15 @@ class Repo(unittest.TestCase):
         atlas.aplicar_repo(data, plans, [u])
         self.assertEqual(data["vids"][0]["d"], "2026-11-12")
         self.assertNotIn("da", data["vids"][0])
+
+    def test_fase_so_em_producao(self):
+        data, plans = mundo()
+        u = unidade("yt_0027", "C3-3.1-T2")
+        u["fase"] = atlas._fase("Preview v2 em avaliação")
+        atlas.aplicar_repo(data, plans, [u])
+        self.assertEqual(next(v for v in data["vids"] if v["id"] == "yt_0027")["fase"], "preview")
+        self.assertEqual(atlas._fase("narração"), "voz")
+        self.assertIsNone(atlas._fase("qualquer"))
 
     def test_publicado(self):
         data, plans = mundo()
