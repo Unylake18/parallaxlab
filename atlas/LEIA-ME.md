@@ -58,6 +58,17 @@ Depois de `videos/entregar.py vid_NNNN` (sem `--dry-run`) a ficha ganha `situaca
 regerado. A GitHub Action `.github/workflows/atlas.yml` roda as regras, o build, confere que a página gerada
 está no commit e faz o teste de fumaça.
 
+## Ferramentas do canal (Fase 3)
+
+- **Ritmo de entregas** (Visão geral): entregas por semana nas últimas 8 semanas, média das últimas 4 e previsão
+  de término por disciplina no ritmo atual. Usa a data de entrega `d` de cada vídeo: `situacao: entregue AAAA-MM-DD`
+  na ficha (o `entregar.py` grava), a data da marcação na página ou, para o histórico, a data em que o atlas
+  registrou a entrega (`da: true` = aproximada).
+- **Texto para o YouTube e o que pode citar** (botão no popover de "Marcar vídeos"): para cada vídeo do plano,
+  lista os vídeos anteriores do módulo e dos pré-requisitos que já estão no ar (pode citar) e os entregues sem
+  link (não citar até publicar), e monta a descrição: o que o vídeo trata, "Assista antes" com links, anterior e
+  próximo da trilha que já estão no ar. Sem emojis.
+
 ## atlas_id
 
 Prefixo da disciplina (F1–F4, EM, C1–C4, AL, EDO, EDP, MA, MQ, FE, FM, FC, MS, GA, PE) + número exibido do

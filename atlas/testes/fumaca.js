@@ -70,12 +70,21 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.click('#spsave');
       await p.waitForTimeout(600);
       confere(await p.$('.m.open .okv.on a[href="https://youtu.be/teste123"]'), `${nome}: selo "no ar" com link não apareceu`);
+      // texto para o YouTube a partir do popover
+      const pil3 = await p.$('.m.open .pv > li .stb');
+      await pil3.click();
+      await p.click('#spdesc');
+      await p.waitForTimeout(200);
+      const texto = await p.$eval('#dstx', e => e.value);
+      confere(/Neste vídeo/.test(texto), `${nome}: texto para o YouTube vazio`);
+      await p.click('#dsx');
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }
     await p.click('.crumb [data-tab="geral"]');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
+    confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
     confere(erros.length === 0, `${nome}: erros na página: ${erros.join(' | ')}`);
     console.log(`${nome}: ok (${numeros(st0)})`);
     await p.close();

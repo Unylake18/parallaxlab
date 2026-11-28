@@ -17,7 +17,7 @@ extensão: «master - 0016.mp4». Dentro de cada entrega:
     texto/                 ficha, roteiro, publicação, revisão e texto da narração
     manifesto - 0016.json  origem de cada arquivo, tamanho, SHA-256 e dados do vídeo (resolução, fps, duração)
 Nada é movido nem apagado nas pastas de origem: é sempre cópia. Rodar de novo só copia o que mudou.
-Depois de entregar (sem --dry-run), grava `situacao: entregue` na ficha.md da unidade e regera o atlas
+Depois de entregar (sem --dry-run), grava `situacao: entregue AAAA-MM-DD` na ficha.md da unidade e regera o atlas
 (atlas/atlas.py); se o atlas acusar erro, a entrega continua valendo e o erro só é mostrado.
 Série, episódio e assunto vêm de videos/entregas_registro.json ou, se a unidade não estiver lá, da ficha.md
 ('Série pública: NOME · EP. N' e o título '# Assunto').
@@ -206,7 +206,7 @@ def marcar_situacao(un):
         return
     if atual:
         ini, fim = atual.span(1)
-        txt = txt[:ini] + "entregue" + txt[fim:]
+        txt = txt[:ini] + f"entregue {datetime.now():%Y-%m-%d}" + txt[fim:]
     else:
         ref = None
         for campo in ("atlas_id", "formato"):
@@ -217,7 +217,7 @@ def marcar_situacao(un):
             log(f"{un.name}: ficha sem atlas_id:/formato:; situacao não gravada")
             return
         pre, b1, b2, b3 = ref.groups()
-        txt = txt[:ref.end()] + f"\n{pre}{b1}situacao{b2}:{b3} entregue" + txt[ref.end():]
+        txt = txt[:ref.end()] + f"\n{pre}{b1}situacao{b2}:{b3} entregue {datetime.now():%Y-%m-%d}" + txt[ref.end():]
     f.write_text(txt, encoding="utf-8")
     log(f"{un.name}: ficha marcada com situacao: entregue")
 

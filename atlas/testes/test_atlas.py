@@ -29,7 +29,7 @@ def mundo():
 
 def unidade(id_, a=None, s="producao", pub=None, divulga=None):
     return {"id": id_, "pasta": f"{id_}_teste", "ficha": Path("x"), "a": a, "s": s, "pub": pub,
-            "divulga": divulga, "fonte": "teste"}
+            "divulga": divulga, "fonte": "teste", "d": None}
 
 
 class Repo(unittest.TestCase):
@@ -52,6 +52,15 @@ class Repo(unittest.TestCase):
         log, _ = atlas.aplicar_repo(data, plans, [unidade("yt_0026", "C3-3.1-T1", s="entregue")])
         self.assertEqual(data["vids"][0]["s"], "entregue")
         self.assertTrue(any("producao → entregue" in x for x in log))
+
+    def test_data_da_ficha_substitui_aproximada(self):
+        data, plans = mundo()
+        data["vids"][0].update(d="2026-11-14", da=True)
+        u = unidade("yt_0026", "C3-3.1-T1", s="entregue")
+        u["d"] = "2026-11-12"
+        atlas.aplicar_repo(data, plans, [u])
+        self.assertEqual(data["vids"][0]["d"], "2026-11-12")
+        self.assertNotIn("da", data["vids"][0])
 
     def test_publicado(self):
         data, plans = mundo()

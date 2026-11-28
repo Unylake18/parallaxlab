@@ -165,7 +165,7 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${legend}` + DATA.discs.map(d => {
+  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
@@ -466,7 +466,7 @@ function nextH(){
   const baseState = slot => { const [dk, disp, sl] = slot.split('|'), pl = (BASE.plans[dk] || {})[disp]; if (!pl) return {s: 'sem', id: ''};
     const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : (pl.x || [])[n], ok = it && typeof it !== 'string' ? it.ok : null;
     return ok ? {s: (BASE.vids.find(v => v.id === ok) || {}).s || 'entregue', id: ok} : {s: 'sem', id: ''}; };
-  function openPop(btn, slot){ cur = slot; popY = scrollY; const li = btn.closest('li'), r = btn.getBoundingClientRect();
+  function openPop(btn, slot){ cur = slot; pop.dataset.slot = slot; popY = scrollY; const li = btn.closest('li'), r = btn.getBoundingClientRect();
     const [dk, disp, sl] = slot.split('|'); const title = li ? (li.querySelector('div') || li).childNodes : null;
     const tt = li ? [...li.querySelector('div').childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim() : '';
     $('#sph').innerHTML = `<small>${esc(SH[dk] || FAM[dk] || dk)} · ${esc(disp)}-${esc(sl)}</small>${esc(tt || 'Vídeo do plano')}`;
@@ -476,7 +476,8 @@ function nextH(){
     $('#spid').value = okId && !okId.startsWith('novo_') ? okId : '';
     const bv = BASE.vids.find(v => v.id === (st.id || okId)); $('#spurl').value = (OV[slot] && OV[slot].url) || (bv && bv.pub && bv.pub.url) || '';
     pop.hidden = false; const w = pop.offsetWidth, h = pop.offsetHeight;
-    let x = Math.min(innerWidth - w - 12, Math.max(12, r.right - w)), y = r.bottom + 8; if (y + h > innerHeight - 12) y = Math.max(12, r.top - h - 8);
+    const nav = $('#bnav'), navH = nav && getComputedStyle(nav).display !== 'none' ? nav.offsetHeight : 0, baixo = innerHeight - navH - 12;
+    let x = Math.min(innerWidth - w - 12, Math.max(12, r.right - w)), y = r.bottom + 8; if (y + h > baixo) y = r.top - h - 8; if (y < 12) y = Math.max(12, Math.min(baixo - h, r.bottom + 8));
     pop.style.left = x + 'px'; pop.style.top = y + 'px'; }
   pop.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; pick = b.dataset.st; pop.querySelectorAll('[data-st]').forEach(z => z.setAttribute('aria-pressed', z === b)); });
   let busy = false;
@@ -502,3 +503,61 @@ function nextH(){
   addEventListener('keydown', e => { if (e.key === 'Escape') pop.hidden = true; });
   addEventListener('scroll', () => { if (!pop.hidden && Math.abs(scrollY - popY) > 80 && document.activeElement !== $('#spid') && document.activeElement !== $('#spurl')) pop.hidden = true; }, {passive: true});
 })();
+
+/* ===== Fase 3: ritmo de entregas e texto para o YouTube ===== */
+function isoDia(t){ return new Date(t).toISOString().slice(0, 10); }
+function segunda(t){ const d = new Date(t); const w = (d.getUTCDay() + 6) % 7; return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - w * 864e5; }
+function fmtDia(iso){ const [y, m, d] = iso.split('-'); return `${+d}/${+m}`; }
+function ritmoH(){
+  const DIA = 864e5, hoje = Date.now(), ent = DATA.vids.filter(v => v.s === 'entregue' && v.d && inK(v));
+  if (!ent.length) return '';
+  const s0 = segunda(hoje), sem = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
+  const cont = sem.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const max = Math.max(1, ...cont.map(c => c.length));
+  const ult4 = ent.filter(v => Date.parse(v.d) >= hoje - 28 * DIA), media = ult4.length / 4;
+  const barras = cont.map((c, i) => { const l = c.filter(v => v.k === 'longo').length, k = c.length - l;
+    return `<div class="rb" title="semana de ${fmtDia(isoDia(sem[i]))}: ${l} longo(s), ${k} curto(s)"><div class="rbc"><i class="l" style="height:${l / max * 100}%"></i><i class="k" style="height:${k / max * 100}%"></i></div><b>${c.length || ''}</b><small>${fmtDia(isoDia(sem[i]))}</small></div>`; }).join('');
+  const prev = DATA.discs.map(d => { const n = ult4.filter(v => v.k === 'longo' && MODS[v.m] && MODS[v.m].d.key === d.key).length; if (!n) return '';
+    const falta = slotsOf(d).filter(x => !x.ok || !VID1(x.ok) || VID1(x.ok).s !== 'entregue').length, semanas = falta / (n / 4);
+    return `<li><span>${esc(SH[d.key] || FAM[d.key])}</span><span>${(n / 4).toFixed(1).replace('.', ',')} longos por semana · faltam ${falta}</span><b>${falta ? '≈ ' + fmtMes(hoje + semanas * 7 * DIA) : 'completa'}</b></li>`; }).filter(Boolean).join('');
+  const aprox = ent.some(v => v.da);
+  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas 8 semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
+}
+function fmtMes(t){ const d = new Date(t); return ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+
+function textoYT(slot){
+  const [dk, disp, sl] = slot.split('|'), d = DATA.discs.find(x => x.key === dk); if (!d) return null;
+  const mod = d.mods.find(x => x.disp === disp), pl = planOf(dk, disp); if (!mod || !pl) return null;
+  const S = slotsOf(d), i = S.findIndex(x => x.slot === slot), me = S[i]; if (!me) return null;
+  const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : null, pontos = it && it.d ? it.d : ((pl.ed || [])[n] || []);
+  const vidOf = x => x.ok ? VID1(x.ok) : null, noAr = v => v && v.s === 'entregue' && v.pub && /^https:\/\//.test(v.pub.url || '');
+  const antes = S.slice(0, i).filter(x => x.mid === me.mid);
+  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/((?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
+  const dosPre = pre.flatMap(id => (VBY[id] || []).filter(v => v.k === 'longo'));
+  const cands = [...antes.map(vidOf).filter(Boolean), ...dosPre].filter((v, j, a) => a.findIndex(z => z.id === v.id) === j);
+  const citar = cands.filter(noAr), naoCitar = cands.filter(v => v.s === 'entregue' && !noAr(v));
+  const ant = S.slice(0, i).reverse().map(vidOf).find(noAr), prox = S.slice(i + 1).map(vidOf).find(noAr);
+  const serie = FAM[dk] || d.name;
+  const L = [me.t, '', `${serie} · ${me.lab}${pontos.length ? '. Neste vídeo: ' + pontos.map(z => cap(String(z).replace(/[`*]/g, '').replace(/[;.\s]+$/, ''))).join('; ') + '.' : ''}`];
+  if (citar.length) L.push('', 'Assista antes:', ...citar.map(v => `- ${v.t}: ${v.pub.url}`));
+  if (ant || prox) L.push('');
+  if (ant) L.push(`Anterior na trilha: ${ant.t}: ${ant.pub.url}`);
+  if (prox) L.push(`Próximo na trilha: ${prox.t}: ${prox.pub.url}`);
+  return {titulo: me.t, rot: `${SH[dk] || serie} · ${me.lab}`, texto: L.join('\n'), citar, naoCitar, pre};
+}
+(() => {
+  const dlg = $('#dsdlg'); if (!dlg) return;
+  const fechar = () => { dlg.hidden = true; };
+  const abrir = slot => { const r = textoYT(slot); if (!r) { toast('Sem plano para este vídeo.'); return; }
+    const li = v => `<li>${esc(v.t)} <small>${v.id.replace('_', ' ')}${v.pub && v.pub.d ? ' · ' + esc(v.pub.d) : ''}</small></li>`;
+    $('#dsh').innerHTML = `<small>${esc(r.rot)}</small>${esc(r.titulo)}`;
+    $('#dscit').innerHTML = (r.citar.length ? `<b>Pode citar (já no ar)</b><ul>${r.citar.map(li).join('')}</ul>` : '<b>Pode citar</b><p>Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar.</p>')
+      + (r.naoCitar.length ? `<b class="nc">Entregues sem link: não citar até publicar</b><ul>${r.naoCitar.map(li).join('')}</ul>` : '');
+    $('#dstx').value = r.texto; dlg.hidden = false; $('#dscopy').focus(); };
+  $('#spdesc').addEventListener('click', () => { const pop = $('#stpop'); pop.hidden = true; abrir(pop.dataset.slot); });
+  $('#dsx').addEventListener('click', fechar);
+  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
+  $('#dscopy').addEventListener('click', async () => { const t = $('#dstx'); try { await navigator.clipboard.writeText(t.value); toast('Texto copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
+})();
+

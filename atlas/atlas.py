@@ -8,7 +8,7 @@ Uso:
     uv run python atlas/atlas.py --incorporar    # aplica dados/marcacoes_banco.json aos dados-base e esvazia o arquivo
 
 Status calculado do repositório (sempre, salvo --sem-repo): cada pasta videos_longos/yt_* ou videos/vid_* com
-ficha.md conta como "em produção"; está "entregue" se a ficha diz `situacao: entregue` (ou publicado) ou se a
+ficha.md conta como "em produção"; está "entregue" se a ficha diz `situacao: entregue [AAAA-MM-DD]` (ou publicado) ou se a
 pasta está em videos/entregas_registro.json. `publicado: AAAA-MM-DD https://youtu.be/...` marca o vídeo no ar.
 Um curto com `divulga: yt_NNNN` fica ligado ao longo. Com `atlas_id:` a ficha liga o vídeo ao plano (e o cria no
 atlas se ainda não existir). O repositório só faz a situação avançar; para voltar, edite dados/videos.json.
@@ -202,6 +202,8 @@ def incorporar(data: dict, plans: dict, marcas: list[dict]) -> list[str]:
                  "serie": NOME_SERIE.get(dk, ""), "k": "longo",
                  "c": _topic_idx(mod, item.get("d") or []) if is_t else []}
             data["vids"].append(v)
+        if o["s"] == "entregue" and not v.get("d") and o.get("at"):
+            v["d"] = str(o["at"])[:10]
         if o.get("url") and o["s"] == "entregue":
             v["pub"] = {"d": (v.get("pub") or {}).get("d") or str(o.get("at", ""))[:10], "url": o["url"]}
         log.append(f"{o['slot']}: {vid} {o['s']}" + (f" no ar {o['url']}" if o.get("url") else ""))
@@ -219,10 +221,12 @@ def unidades_repo() -> list[dict]:
             if not m:
                 continue
             txt = f.read_text(encoding="utf-8")
-            sit = (_campo(txt, "situacao") or "").lower()
+            sit_txt = (_campo(txt, "situacao") or "").lower()
+            sit = sit_txt.split()[0] if sit_txt else ""
+            data_ent = re.search(r"\d{4}-\d{2}-\d{2}", sit_txt)
             pub = _campo(txt, "publicado")
             u = {"id": m.group(1), "pasta": f.parent.name, "ficha": f, "a": _campo(txt, "atlas_id"),
-                 "divulga": _campo(txt, "divulga"), "pub": None,
+                 "divulga": _campo(txt, "divulga"), "pub": None, "d": data_ent.group(0) if data_ent else None,
                  "s": "entregue" if sit in ("entregue", "publicado") or f.parent.name in reg else "producao",
                  "fonte": f"ficha (situacao: {sit})" if sit else "registro de entregas" if f.parent.name in reg else "pasta no repo"}
             if pub or sit == "publicado":
@@ -284,6 +288,9 @@ def aplicar_repo(data: dict, plans: dict, unidades: list[dict]) -> tuple[list[st
         if GRAU.get(u["s"], 0) > GRAU.get(v["s"], 0):
             log.append(f"{u['id']}: {v['s']} → {u['s']} ({u['fonte']})")
             v["s"] = u["s"]
+        if u.get("d") and v["s"] == "entregue" and (not v.get("d") or v.get("da")):
+            v["d"] = u["d"]
+            v.pop("da", None)
         if u["pub"] and v.get("pub") != u["pub"]:
             v["pub"] = u["pub"]
             log.append(f"{u['id']}: no ar {u['pub']['d']} {u['pub']['url']}".rstrip())
@@ -458,6 +465,8 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
             erros.append(f"vídeo {v['id']}: link de publicação não começa com https://")
         if pub and v["k"] == "longo" and v["id"] not in curtos_de:
             avisos.append(f"longo {v['id']} está no ar sem curto de divulgação")
+        if v.get("d") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v["d"]):
+            erros.append(f"vídeo {v['id']}: data de entrega '{v['d']}' fora do formato AAAA-MM-DD")
         if v.get("dv") and v["dv"] not in vids:
             erros.append(f"curto {v['id']}: divulga {v['dv']}, que não está no atlas")
     for vid, (a, f) in fichas_aid().items():
