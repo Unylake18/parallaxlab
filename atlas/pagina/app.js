@@ -290,8 +290,11 @@ function go(id){
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
 }
 function sheet(open){ $('#sheet').hidden = !open; $('#scrim').hidden = !open; const b = $('#bdisc'); if (b) b.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; }
-function closeNav(){ sheet(false); $('#panel').hidden = true; $('#pick').setAttribute('aria-expanded', 'false'); }
-$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:879px)').matches) { sheet($('#sheet').hidden); return; } const open = $('#panel').hidden; $('#panel').hidden = !open; $('#pick').setAttribute('aria-expanded', open); });
+// o visualizador do Claude envolve a página com "[hidden]{display:none!important}": no computador a lateral
+// não pode depender de um atributo hidden sobrescrito por CSS, então ela simplesmente nunca fica escondida.
+$('#panel').hidden = false;
+function closeNav(){ sheet(false); $('#pick').setAttribute('aria-expanded', 'false'); }
+$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:879px)').matches) { sheet($('#sheet').hidden); return; } $('#pick').setAttribute('aria-expanded', 'true'); });
 $('#scrim').addEventListener('click', () => sheet(false));
 addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
@@ -315,7 +318,7 @@ render();
 // barra some ao rolar para baixo e volta ao subir
 (() => { let last = scrollY; const bar = $('.bar');
   addEventListener('scroll', () => { const y = scrollY, dy = y - last; last = y;
-    const busy = !$('#panel').hidden || document.activeElement === $('#q');
+    const busy = document.activeElement === $('#q');
     if (y < 160 || busy || dy < -6) bar.classList.remove('hide'); else if (dy > 8) bar.classList.add('hide'); }, {passive: true});
 })();
 addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); $('#q').focus(); } });

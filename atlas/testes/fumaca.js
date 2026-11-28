@@ -38,6 +38,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     p.on('pageerror', e => erros.push(e.message));
     await p.addInitScript(mock);
     await p.goto('file://' + arquivo);
+    // o visualizador do Claude envolve a página com este reset; a página tem de funcionar com ele
+    await p.addStyleTag({content: '[hidden]:not([hidden=until-found i]){display:none!important}'});
     await p.waitForTimeout(1000);
 
     const st0 = await p.$eval('#stats', e => e.innerText);
@@ -90,6 +92,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
     confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
+    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height > 200; }), `${nome}: lateral sem a lista de disciplinas`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
     confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
     // ementa → cobertura (Claude simulado)
