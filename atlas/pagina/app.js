@@ -60,7 +60,7 @@ const SH0 = {d4:'Fís. I',d5:'Fís. II',d6:'Fís. III',d7:'Fís. IV',em:'Eletrom
 const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.'});
 const dsp = id => MODS[id].m.disp;
 const lbl = (id, from) => MODS[id].d.key === from ? dsp(id) : SH[MODS[id].d.key] + ' ' + dsp(id);
-const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
+const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'mapa',n:'Mapa'}, {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
 const ADV = [
   ['Física do Estado Sólido','Redes cristalinas, bandas, semicondutores e supercondutividade. Ref.: Kittel, Ashcroft & Mermin.'],
   ['Física Nuclear e de Partículas','Núcleo, decaimentos, modelo padrão. Ref.: Krane, Griffiths (Particles).'],
@@ -107,6 +107,7 @@ function dots(id){
 function modHtml(m){
   const f = m.f, v = VS(m.id), DK = MODS[m.id].d.key, pl = planOf(DK, m.disp);
   let b = '';
+  b += `<button type="button" class="mlink" data-copy="${m.id}">Copiar referência do módulo</button>`;
   if (f['Âncora sugerida']) b += `<div class="anchor"><b>Pergunta-âncora</b>${fmt(f['Âncora sugerida'])}</div>`;
   if (m.topics.length) {
     const tv = VS(m.id).filter(x => x.c && x.k === 'longo');
@@ -158,7 +159,7 @@ function discView(d){
   const chips = `<div class="bchips" role="navigation" aria-label="Blocos"><button class="bx" data-expand="1">Expandir tudo</button><button class="bx" data-expand="0">Recolher</button>${d.blocks.map((b, i) => `<button data-blk="blk-${d.key}-${i}">${esc(b.name.replace(/^Cap\. (\d+) · /, '$1 · '))}</button>`).join('')}</div>`;
   const kl = {tudo:'com vídeo', longo:'com longo', curto:'com curto'}[state.k];
   const di = DATA.discs.findIndex(x => x.key === d.key), pv = DATA.discs[di-1], nx = DATA.discs[di+1];
-  const crumb = `<nav class="crumb"><button data-tab="geral">← Todas as disciplinas</button></nav>`;
+  const crumb = trail(FAM[d.key]);
   const pn = `<nav class="pn">${pv ? `<button data-tab="${pv.key}"><small>← Anterior</small>${esc(FAM[pv.key])}</button>` : '<span></span>'}${nx ? `<button data-tab="${nx.key}"><small>Próxima →</small>${esc(FAM[nx.key])}</button>` : '<span></span>'}</nav>`;
   return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
@@ -166,13 +167,18 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${discCards()}${nowH}${nextH()}${ritmoH()}<div class="emwrap"><button type="button" class="emb" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div>${legend}` + DATA.discs.map(d => {
+  return `<section class="view">${nowH}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+}
+function mapa(){
+  let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
+  legend = legend.replace('Entregue</span>', '✓ Entregue</span>').replace('Em produção</span>', '◐ Em produção</span>');
+  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
-      const lab = m.disp;
+      const lab = `<b>${m.disp}</b><span>${esc(m.name)}</span>`;
       return `<button class="tile ${b ? ST[b][0] : ''}${off}" data-go="${m.id}" title="${esc(m.disp + ' ' + m.name)}" aria-label="${esc(m.disp + ' ' + m.name + (b ? ', ' + ST[b][1] : ', sem vídeo'))}">${lab}${n > 1 ? `<sup>${n}</sup>` : ''}</button>`; };
-    const tiles = d.blocks.map(b => `<div class="chap">${esc(b.name)}</div><div class="tiles">${b.ids.map(id => tile(MODS[id].m)).join('')}</div>`).join('');
+    const tiles = '<div class="cgs">' + d.blocks.map(b => `<div class="cg"><div class="chap">${esc(b.name)}</div><div class="tiles">${b.ids.map(id => tile(MODS[id].m)).join('')}</div></div>`).join('') + '</div>';
     return `<div class="ov"><div class="ovh"><button data-tab="${d.key}"><h3>${esc(d.name.split(' — ')[0])}</h3><p>${esc(d.name.split(' — ')[1] || '')}</p></button><span class="pct">${pct}%</span></div>${tiles}</div>`;
   }).join('') + '</section>';
 }
@@ -198,19 +204,25 @@ function discCards(){
   const D = k => DATA.discs.find(x => x.key === k);
   const G = TRILHAS;
   let num = 0; const card = k => { const d = D(k); num++; if (!d) return ''; const c = cover(d.mods), n = d.mods.length, pct = Math.round(100*c.entregue/n);
-    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dt">${esc(TAG[k] || d.tag || '')}</span><span class="dm">${planSum(k) ? `<span class="dpl">${planSum(k).t + planSum(k).e} vídeos no plano · ${hrs(planSum(k).min)}${planSum(k).r ? ' · ' + planSum(k).r + ' reaproveitados' : ''}</span>` : ''}<b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
-  return `<section class="dcs"><h2 class="sech">Disciplinas</h2>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
+    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}" title="${esc((TAG[k] || d.tag || '') + (planSum(k) ? ' · ' + (planSum(k).t + planSum(k).e) + ' vídeos no plano · ' + hrs(planSum(k).min) : ''))}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dm"><b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
+  return `<section class="dcs"><div class="sechr"><h2 class="sech">Disciplinas</h2><button type="button" class="maplk" data-tab="mapa">Mapa de todos os módulos →</button></div>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
 }
 function renderNav(searching){
   const D = k => DATA.discs.find(x => x.key === k);
   const g = (title, keys, w) => `<div class="pg"><b>${title}</b><div class="pgrid w${w}">${keys.map(k => pbtn(k, FAM[k].replace(/^(Física|Cálculo) /, '$1 '), `${D(k).mods.length} módulos`, D(k))).join('')}</div></div>`;
-  const cur = state.tab === 'geral' ? 'Visão geral' : state.tab === 'videos' ? 'Todos os vídeos' : state.tab === 'avancadas' ? 'Outras possíveis' : FAM[state.tab];
+  const cur = state.tab === 'geral' ? 'Início' : state.tab === 'mapa' ? 'Mapa dos módulos' : state.tab === 'videos' ? 'Todos os vídeos' : state.tab === 'avancadas' ? 'Outras possíveis' : FAM[state.tab];
   $('#pick').innerHTML = `<span><small>Disciplina</small>${searching ? 'Resultados da busca' : esc(cur)}</span>${CHEV}`;
-  const _p = `<div class="pgrid w2">${pbtn('geral','Visão geral','mosaico dos módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
+  const _p = `<div class="pgrid w3">${pbtn('geral','Início','painel do canal')}${pbtn('mapa','Mapa','todos os módulos')}${pbtn('videos','Vídeos','lista por situação')}</div>` +
     TRILHAS.map(([t,sub,ks]) => g(t, ks, ks.length === 1 ? 1 : 2)).join('') + `<div class="pgrid w1">${pbtn('avancadas','Outras possíveis','ainda sem módulos')}</div>`;
-  $('#panel').innerHTML = _p; $('#sheetBody').innerHTML = _p;
+  const dsel = !searching && DATA.discs.find(x => x.key === state.tab);
+  const idx = dsel ? `<div class="idx"><b class="idxh">Nesta disciplina</b>${dsel.blocks.map(b => `<div class="idxb">${esc(b.name)}</div>` + b.ids.filter(id => MODS[id]).map(id => { const bb = best(id), mm = MODS[id].m;
+    return `<button type="button" class="idxm" data-go="${id}"><span class="lamp ${bb ? ST[bb][0] : 'none'}"></span><i>${mm.disp}</i><span>${esc(mm.name)}</span></button>`; }).join('')).join('')}</div><details class="alld"><summary>Todas as disciplinas</summary>${_p}</details>` : '';
+  $('#panel').innerHTML = idx || _p; $('#sheetBody').innerHTML = idx || _p;
   const t = state.tab, on = k => t === k ? ' aria-current="page"' : '';
   $('#bnav').innerHTML = `<button data-tab="geral"${on('geral')}>${IC.home}<span>Início</span></button><button id="bdisc" aria-expanded="false">${IC.grid}<span>Disciplinas</span></button><button data-tab="videos"${on('videos')}>${IC.play}<span>Vídeos</span></button><button id="bsearch">${IC.search}<span>Buscar</span></button>`;
+}
+function trail(label){
+  return `<nav class="trail" aria-label="Você está em"><button data-tab="geral">Início</button><span aria-hidden="true">›</span><b>${esc(label)}</b><span class="trm" id="trailm"></span></nav>`;
 }
 function render(){
   const q = norm(state.q.trim());
@@ -228,9 +240,12 @@ function render(){
     html = html ? `<section class="view">${html}</section>` : '';
   } else if (state.tab === 'avancadas') html = `<section class="view"><div class="dh"><div><div><h2>Outras disciplinas possíveis</h2><p class="ref">Sem compromisso de produção e ainda sem módulos.</p></div></div></div><div class="adv">${ADV.map(a => `<div class="advc"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('')}</div></section>`;
   else if (state.tab === 'geral') html = overview();
+  else if (state.tab === 'mapa') html = mapa();
   else if (state.tab === 'videos') { const vl = videosList(''); html = vl ? `<section class="view">${vl}</section>` : ''; }
   else html = discView(DATA.discs.find(x => x.key === state.tab));
+  if (html && !q && ['mapa', 'videos', 'avancadas'].includes(state.tab)) html = html.replace('<section class="view', trail({mapa:'Mapa dos módulos', videos:'Vídeos', avancadas:'Outras possíveis'}[state.tab]) + '<section class="view');
   $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
+  document.body.classList.toggle('compact', state.tab !== 'geral' || !!q);
 
 }
 let heroKey = '';
@@ -262,6 +277,9 @@ function toggle(m, open){
   m.classList.toggle('open', open);
   if (open) { try { history.replaceState(null, '', '#' + slug(m.dataset.uid)); } catch(e){} }
   m.querySelector('.mh').setAttribute('aria-expanded', open);
+  document.querySelectorAll('.idxm').forEach(b => { if (b.dataset.go === m.dataset.uid) b.classList.toggle('on', open); });
+  const tm = $('#trailm'), mm = MODS[m.dataset.uid];
+  if (tm && mm) { if (open) { tm.textContent = '› ' + mm.m.disp + ' ' + mm.m.name; tm.dataset.uid = m.dataset.uid; } else if (tm.dataset.uid === m.dataset.uid) { tm.textContent = ''; tm.dataset.uid = ''; } }
 }
 function go(id){
   const {d} = MODS[id];
@@ -274,31 +292,36 @@ function go(id){
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
 }
 function sheet(open){ $('#sheet').hidden = !open; $('#scrim').hidden = !open; const b = $('#bdisc'); if (b) b.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; }
-function closeNav(){ sheet(false); $('#panel').hidden = true; $('#pick').setAttribute('aria-expanded', 'false'); }
-$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:999px)').matches) { sheet($('#sheet').hidden); return; } const open = $('#panel').hidden; $('#panel').hidden = !open; $('#pick').setAttribute('aria-expanded', open); });
+// o visualizador do Claude envolve a página com "[hidden]{display:none!important}": no computador a lateral
+// não pode depender de um atributo hidden sobrescrito por CSS, então ela simplesmente nunca fica escondida.
+$('#panel').hidden = false;
+function closeNav(){ sheet(false); $('#pick').setAttribute('aria-expanded', 'false'); }
+$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:879px)').matches) { sheet($('#sheet').hidden); return; } $('#pick').setAttribute('aria-expanded', 'true'); });
 $('#scrim').addEventListener('click', () => sheet(false));
 addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
+  const cp = e.target.closest('[data-copy]'); if (cp) { copiaRef(cp.dataset.copy); return; }
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
   if (e.target.closest('#cmdk')) { pal(true); return; }
   const bd = e.target.closest('#bdisc'); if (bd) { sheet($('#sheet').hidden); return; }
-  if (e.target.closest('#bsearch')) { scrollTo({top:0,behavior:RM?'auto':'smooth'}); setTimeout(() => $('#q').focus(), 250); return; }
+  if (e.target.closest('#bsearch')) { pal(true); return; }
   const t = e.target.closest('[data-tab],[data-f],[data-go],[data-k],[data-toggle]'); if (!t) return;
-  if (t.dataset.go) { e.preventDefault(); go(t.dataset.go); return; }
+  if (t.dataset.go) { e.preventDefault(); closeNav(); go(t.dataset.go); return; }
   if ('toggle' in t.dataset) { const m = t.closest('.m'); toggle(m, !m.classList.contains('open')); return; }
   if (t.dataset.k) { state.k = t.dataset.k; try { localStorage.setItem('pl-kind', state.k); } catch(e){} render(); return; }
   if (t.dataset.f) { state.f = t.dataset.f; render(); return; }
   if (t.dataset.tab) { setTab(t.dataset.tab); closeNav(); render(); scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); }
 });
 $('#q').addEventListener('input', e => { state.q = e.target.value; render(); });
+$('header h1').addEventListener('click', () => { if (document.body.classList.contains('compact')) { state.q = ''; $('#q').value = ''; setTab('geral'); render(); scrollTo({top: 0}); } });
 addEventListener('hashchange', () => { const t = location.hash.slice(1); if (SLUGS[t]) { go(SLUGS[t]); return; } if (t !== state.tab && TABS.some(x => x.k === t)) { setTab(t); render(); } });
 render();
 { const h = location.hash.slice(1); if (SLUGS[h]) go(SLUGS[h]); }
 // barra some ao rolar para baixo e volta ao subir
 (() => { let last = scrollY; const bar = $('.bar');
   addEventListener('scroll', () => { const y = scrollY, dy = y - last; last = y;
-    const busy = !$('#panel').hidden || document.activeElement === $('#q');
+    const busy = document.activeElement === $('#q');
     if (y < 160 || busy || dy < -6) bar.classList.remove('hide'); else if (dy > 8) bar.classList.add('hide'); }, {passive: true});
 })();
 addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); $('#q').focus(); } });
@@ -430,6 +453,15 @@ function applyOV(){
 function rerender(){ hero.done = true; const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
   render(); open.forEach(u => { const el = document.getElementById('m-' + u.replace(/\W/g,'_')); if (el) { el.classList.add('open'); el.querySelector('.mh').setAttribute('aria-expanded', 'true'); } });
   scrollTo(0, y); }
+const ATLAS_URL = 'https://claude.ai/artifact/TFdJzpBzZSEbuvUeHUng2j';
+function copiaRef(id){
+  const mm = MODS[id]; if (!mm) return;
+  const txt = `${SH[mm.d.key] || FAM[mm.d.key]} ${mm.m.disp} · ${mm.m.name} (Atlas Parallax: ${ATLAS_URL}#${slug(id)})`;
+  const ok = () => toast('Referência copiada: ' + (SH[mm.d.key] || FAM[mm.d.key]) + ' ' + mm.m.disp);
+  const reserva = () => { const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+    let feito = false; try { feito = document.execCommand('copy'); } catch(e){} ta.remove(); feito ? ok() : toast(txt); };
+  try { navigator.clipboard.writeText(txt).then(ok, reserva); } catch(e){ reserva(); }
+}
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2600); }
 
 /* Próximos da fila: primeiro vídeo sem marcação depois do último feito, em cada disciplina em andamento */
@@ -456,7 +488,7 @@ function nextH(){
     OV = nv; applyOV(); rerender(); },
     () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
   if (!can) return;
-  const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false;
+  const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false; $('.bar').insertBefore(fab, $('.bar .nav'));
   const setEdit = on => { document.body.classList.toggle('editing', on); fab.setAttribute('aria-pressed', on); bar.hidden = !on; fab.querySelector('span').textContent = on ? 'Concluir' : 'Marcar vídeos'; if (!on) pop.hidden = true;
     try { localStorage.setItem('pl-edit', on ? '1' : ''); } catch(e){} };
   fab.addEventListener('click', () => setEdit(!document.body.classList.contains('editing')));
@@ -512,8 +544,9 @@ function fmtDia(iso){ const [y, m, d] = iso.split('-'); return `${+d}/${+m}`; }
 function ritmoH(){
   const DIA = 864e5, hoje = Date.now(), ent = DATA.vids.filter(v => v.s === 'entregue' && v.d && inK(v));
   if (!ent.length) return '';
-  const s0 = segunda(hoje), sem = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
-  const cont = sem.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const s0 = segunda(hoje), sem8 = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
+  const cont8 = sem8.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
+  const ini = Math.min(4, Math.max(0, cont8.findIndex(c => c.length))), sem = sem8.slice(ini), cont = cont8.slice(ini);
   const max = Math.max(1, ...cont.map(c => c.length));
   const ult4 = ent.filter(v => Date.parse(v.d) >= hoje - 28 * DIA), media = ult4.length / 4;
   const barras = cont.map((c, i) => { const l = c.filter(v => v.k === 'longo').length, k = c.length - l;
@@ -522,7 +555,7 @@ function ritmoH(){
     const falta = slotsOf(d).filter(x => !x.ok || !VID1(x.ok) || VID1(x.ok).s !== 'entregue').length, semanas = falta / (n / 4);
     return `<li><span>${esc(SH[d.key] || FAM[d.key])}</span><span>${(n / 4).toFixed(1).replace('.', ',')} longos por semana · faltam ${falta}</span><b>${falta ? '≈ ' + fmtMes(hoje + semanas * 7 * DIA) : 'completa'}</b></li>`; }).filter(Boolean).join('');
   const aprox = ent.some(v => v.da);
-  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas 8 semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
+  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas ${sem.length} semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
 }
 function fmtMes(t){ const d = new Date(t); return ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
 
@@ -582,6 +615,8 @@ function textoYT(slot){
         const vids = pl ? pl.t.map((t, i) => isRe(t) ? '' : `${m.disp}-T${i + 1} ${limpa(t.t || t)}`).filter(Boolean).join('; ') : '';
         return `cod=${m.id} | ${SH[k] || FAM[k]} ${m.disp} ${limpa(m.name)} | tópicos: ${m.topics.map(t => limpa(t).slice(0, 160)).join('; ')}${vids ? ' | vídeos: ' + vids : ''}`; }).join('\n'); }).join('\n');
   }
+  // os diálogos saem de .wrap (contexto de empilhamento z-index 1), senão o rodapé e a barra inferior passam por cima
+  ['#emdlg', '#dsdlg'].forEach(sel => { const el = $(sel); if (el) document.body.appendChild(el); });
   $('#emgo').addEventListener('click', async () => {
     const txt = $('#emtx').value.trim(), keys = [...lista.querySelectorAll('input:checked')].map(i => i.value), out = $('#emres');
     if (!sample) { out.innerHTML = '<p class="emerr">Esta conferência precisa estar logado no Claude e permitir que a página consulte o Claude.</p>'; return; }

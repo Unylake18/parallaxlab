@@ -2,7 +2,7 @@
 /* Layout: céu cósmico fixo atrás; coluna única de vidro; barra fixa (busca, formato, status, vistas); visão geral em mosaico. Tema único escuro, no estilo das capas do canal. */
 :root{
   --void:#05060f; --ink:#0a0d1f; --glass:rgba(20,24,52,.62); --glass2:rgba(34,40,82,.55); --edge:rgba(140,160,255,.16); --edge2:rgba(140,160,255,.3);
-  --fg:#eef0ff; --muted:#98a0cc; --dim:#5d6494;
+  --fg:#eef0ff; --muted:#98a0cc; --dim:#7c84b8;
   --cyan:#3fe0ff; --mag:#ff4fd8; --grad:linear-gradient(100deg,#3fe0ff 0%,#8f7bff 50%,#ff4fd8 100%);
   --ok:#43f0a6; --prod:#ffc046; --plan:#8ea6ff;
   --f-display:"Space Grotesk",system-ui,sans-serif; --f-body:"Source Sans 3",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
@@ -209,7 +209,7 @@ footer code{color:var(--muted)}
 .seq i+i{margin-left:2px}
 .stat{transition:transform .2s,border-color .2s}
 .stat:hover{transform:translateY(-2px);border-color:var(--edge2)}
-@media (min-width:1000px){
+@media (min-width:880px){
   .wrap{max-width:1200px;display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:32px;align-items:start}
   header{grid-column:1/-1;padding-block:44px 24px;gap:22px 32px}
   h1{font-size:64px}
@@ -238,7 +238,7 @@ footer code{color:var(--muted)}
 .dc i{display:block;height:4px;border-radius:3px;background:rgba(140,160,255,.15);overflow:hidden}
 .dc i s{display:block;height:100%;background:var(--ok);text-decoration:none}
 .bnav,.sheet,.scrim{display:none}
-@media (max-width:999px){
+@media (max-width:879px){
   body{padding-bottom:96px}
   .pick{display:none}.nav{display:none}
   .bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:35;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(8,10,26,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--edge2)}
@@ -352,7 +352,7 @@ footer code{color:var(--muted)}
 .path button:hover{transform:translateY(-1px);box-shadow:0 0 12px -2px var(--cyan)}
 .path button.ok{background:rgba(67,240,166,.12);box-shadow:0 0 10px -3px var(--ok)}
 .path button.prod{background:rgba(255,192,70,.12);box-shadow:0 0 10px -3px var(--prod)}
-@media (min-width:1000px){.path{row-gap:10px}}
+@media (min-width:880px){.path{row-gap:10px}}
 .dh>div{position:relative;overflow:hidden}
 .dh>div::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(63,224,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(63,224,255,.06) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(120deg,#000,transparent 70%);mask-image:linear-gradient(120deg,#000,transparent 70%)}
 .dh>div>*{position:relative}
@@ -427,7 +427,7 @@ body.editing .pv li.re{padding-right:12px}
 .editfab svg{width:17px;height:17px;color:var(--cyan)}
 .editfab[aria-pressed="true"]{border-color:var(--prod);box-shadow:0 0 26px -6px var(--prod)}
 .editfab[aria-pressed="true"] svg{color:var(--prod)}
-@media (min-width:1000px){.editfab{bottom:28px;left:auto;right:84px;transform:none}}
+@media (min-width:880px){.editfab{bottom:28px;left:auto;right:84px;transform:none}}
 .editbar{position:sticky;top:8px;z-index:30;display:flex;align-items:center;gap:12px;margin:10px 0;padding:10px 14px;border-radius:14px;border:1px solid rgba(255,192,70,.45);background:rgba(40,30,8,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13.5px;color:#ffe2a6}
 .editbar b{color:var(--prod)}
 .editbar button{margin-left:auto;flex:none;font:600 13px var(--f-display);padding:6px 12px;border-radius:10px;border:1px solid rgba(255,192,70,.5);background:none;color:var(--prod);cursor:pointer}
@@ -485,8 +485,8 @@ body.editing .pv li.re{padding-right:12px}
 #dstx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
 .nowc small b.fz{font-weight:700;color:var(--prod)}
 .emwrap{display:none;margin:0 0 18px}body.has-sample .emwrap{display:block}
-.emb{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,79,216,.45);background:rgba(255,79,216,.06);color:var(--fg);font:600 14px var(--f-display);cursor:pointer}
-.emb small{display:block;margin-top:2px;font:500 12px var(--f-body);color:var(--muted)}
+.embtn{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,79,216,.45);background:rgba(255,79,216,.06);color:var(--fg);font:600 14px var(--f-display);cursor:pointer}
+.embtn small{display:block;margin-top:2px;font:500 12px var(--f-body);color:var(--muted)}
 .embox{width:min(760px,100%)}
 #emtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-body);resize:vertical}
 .emdiscs{display:flex;flex-wrap:wrap;gap:6px}
@@ -500,3 +500,99 @@ body.editing .pv li.re{padding-right:12px}
 .emwhere a{font:600 12px var(--f-mono);color:var(--cyan)}
 .emerr{color:var(--prod);font:500 13px var(--f-body)}.emwait{color:var(--muted);font:500 13px var(--f-body)}
 
+
+/* Fase 1 do visual (2026-11-28): legibilidade. Rótulos de seção em Space Grotesk 12 px; textos de apoio em
+   Source Sans 13 px; monoespaçada só em códigos (números de módulo, IDs, atalhos), nunca abaixo de 11 px. */
+.eyebrow,.nowh,.liv b,.pick small,.pg>b,.plab,.anchor b,.f b,.dcl,.planh b,.pbk,.det b,.tipx b,.tcount,.nexth,.dscit b,.dsl,.emlist small,.ring small,.nm small{
+  font-family:var(--f-display);font-size:12px;font-weight:600;letter-spacing:.08em}
+.nowc small,.pb small,.chap,.tv,.dm,.pn small,.planh span,.pv small,.po small,.sph small,.nextc small,.legend,.rb small,.nd,.okv,.seg button small,.tab i,.rnota,.palf,.path span{
+  font-family:var(--f-body);font-size:13px;letter-spacing:0}
+.chap{font-weight:600;color:var(--muted)}
+.tile{font-size:12px}.tile sup{font-size:10px}
+.path button,.plb,.plb em,.kbd,.cmdk kbd,.pal kbd,.rb b{font-size:12px}
+.kind{font-size:11px}.kind em{font-size:10px}
+.pv small{letter-spacing:.02em}
+/* Filtros de situação: grade 2 × 2 na coluna lateral do computador, sem um item sozinho na segunda linha. */
+@media (min-width:880px){#filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#filters .chip{justify-content:center}}
+/* Alvos de toque no celular: mínimo de 36 a 44 px nos botões pequenos. */
+@media (max-width:879px){
+  .path button{min-height:36px;min-width:44px;padding:6px 10px}
+  .bx{min-height:40px}
+  .f a,.go{display:inline-block;padding:6px 8px;margin:2px 0}
+  .chip{min-height:36px}
+}
+
+/* Fase 2 do visual (2026-11-28): Início como painel. Em produção, fila e ritmo primeiro; disciplinas em grade
+   compacta (nome, módulos com vídeo, barra); o mosaico mora na aba "Mapa", com o nome em cada módulo. */
+.sechr{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.maplk{background:none;border:0;padding:6px 0;color:var(--cyan);font:600 14px var(--f-display);cursor:pointer}
+.maplk:hover{text-decoration:underline}
+.dcs{margin-top:22px}
+.dcgrid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.dc{gap:5px;padding:11px 13px 11px;border-radius:14px}
+.dn{font-size:15px}
+.dn u{width:20px;height:20px;margin-right:7px;font-size:11px}
+.dm{font-size:13px}
+@media (max-width:879px){.dcgrid{grid-template-columns:1fr 1fr}.dn{font-size:14px;line-height:1.25}.dn u{display:none}.dm em{display:block}}
+.mapa .tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.mapa .tile{height:auto;min-height:52px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;padding:7px 9px;text-align:left}
+.mapa .tile b{font:600 12px var(--f-mono)}
+.mapa .tile span{font:500 12.5px/1.25 var(--f-body);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mapa .tile:not(.ok):not(.prod) span{color:var(--muted)}
+.mapa .tile.ok span,.mapa .tile.prod span{color:#081016}
+.mapa .tile sup{top:6px;right:7px}
+@media (max-width:879px){.mapa .tiles{grid-template-columns:1fr 1fr}}
+.dc{display:flex;flex-direction:column}.dc i{margin-top:auto}.dcs+.emwrap{margin-top:18px}
+/* Mapa: seções lado a lado em fluxo contínuo, em vez de uma linha inteira por seção. */
+.mapa .cgs{display:flex;flex-wrap:wrap;gap:4px 18px}
+.mapa .cg{flex:0 1 auto;min-width:0}
+.mapa .cg .tiles{display:flex;flex-wrap:wrap;gap:6px}
+.mapa .cg .tile{width:150px}
+@media (max-width:879px){.mapa .cgs{display:block}.mapa .cg .tiles{display:grid;grid-template-columns:1fr 1fr}.mapa .cg .tile{width:auto}}
+
+/* Fase 3 do visual (2026-11-28): navegação. Topo grande só no Início; nas outras telas fica o título pequeno
+   (que volta ao Início) e uma trilha presa no alto. Lateral do computador com o índice da disciplina aberta. */
+body.compact header .lede,body.compact header .stats,body.compact header .seq,body.compact header .planbn,body.compact header .ring{display:none}
+body.compact header{padding-block:18px 10px;grid-template-columns:1fr}
+body.compact h1{font-size:26px;cursor:pointer;padding-right:0}
+body.compact .eyebrow{padding-right:0;margin-bottom:6px}
+@media (min-width:880px){body.compact header{padding-block:26px 16px}body.compact h1{font-size:30px}}
+.trail{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0;margin:0 0 14px;padding:10px 14px;border:1px solid var(--edge);border-radius:14px;background:rgba(10,13,31,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font:600 14px var(--f-display)}
+.trail button{flex:none;background:none;border:0;padding:4px 0;color:var(--cyan);font:inherit;cursor:pointer}
+.trail button:hover{text-decoration:underline}
+.trail>span[aria-hidden]{color:var(--dim)}
+.trail b{flex:none;font-weight:700}
+.trm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-weight:500}
+@media (min-width:880px){.trail{top:16px}}
+.idx{display:grid;gap:2px}
+.idxh{display:block;font:600 12px var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:2px 0 4px}
+.idxb{font:600 12px var(--f-display);color:var(--muted);margin:10px 0 2px}
+.idxm{display:grid;grid-template-columns:8px 38px 1fr;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:1px solid transparent;border-radius:9px;padding:6px 8px;color:var(--fg);font:500 13px/1.3 var(--f-body);cursor:pointer}
+.idxm:hover{background:rgba(63,224,255,.07);border-color:var(--edge)}
+.idxm i{font:600 12px var(--f-mono);font-style:normal;color:var(--muted)}
+.idxm .lamp.none{border:1px solid var(--dim);background:none}
+.alld{margin-top:16px;border-top:1px solid var(--edge);padding-top:10px}
+.alld summary{cursor:pointer;font:600 13px var(--f-display);color:var(--muted);padding:6px 0}
+.alld[open] summary{margin-bottom:8px}
+@media (min-width:880px){.bchips button[data-blk]{display:none}}
+#cmdk{display:none}
+.bar .editfab{position:static;transform:none;width:100%;justify-content:center;margin-top:10px;box-shadow:none}
+@media (max-width:879px){.bar .editfab{padding:9px 14px}}
+.trail{background:rgba(10,13,31,.97)}
+.idxm.on{background:rgba(63,224,255,.1);border-color:rgba(63,224,255,.35)}
+@media (max-width:879px){.dh h2{font-size:24px;line-height:1.15}}
+.ring small{font-size:10.5px;letter-spacing:.04em}
+/* Lateral a partir de 880 px (cabe no painel de artefato do Claude no computador); entre 880 e 1100 px ela é mais estreita. */
+@media (min-width:880px) and (max-width:1099px){.wrap{grid-template-columns:280px minmax(0,1fr);column-gap:22px}.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:52px}}
+.sheet .idx{margin-bottom:6px}
+
+/* Fase 4 do visual (2026-11-28): acabamento. Situação também por ícone (não só pela cor), gradiente reservado
+   ao título e à ação principal, referência copiável por módulo. */
+.mapa .tile.ok b::after{content:" ✓"}
+.mapa .tile.prod b::after{content:" ◐"}
+.seg .pill{background:rgba(63,224,255,.16);box-shadow:inset 0 0 0 1px rgba(63,224,255,.55)}
+.seg button[aria-pressed="true"]{color:var(--fg)}
+.dc::before{opacity:.35}
+.mlink{float:right;margin:0 0 8px 12px;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
+.mlink:hover{border-color:var(--cyan);background:rgba(63,224,255,.08)}
+@media (max-width:879px){.mlink{float:none;display:block;margin:0 0 10px auto}}

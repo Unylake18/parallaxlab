@@ -38,6 +38,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     p.on('pageerror', e => erros.push(e.message));
     await p.addInitScript(mock);
     await p.goto('file://' + arquivo);
+    // o visualizador do Claude envolve a página com este reset; a página tem de funcionar com ele
+    await p.addStyleTag({content: '[hidden]:not([hidden=until-found i]){display:none!important}'});
     await p.waitForTimeout(1000);
 
     const st0 = await p.$eval('#stats', e => e.innerText);
@@ -45,7 +47,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
     await p.click('#editfab');
-    await p.click('#cmdk');
+    // "Ir para…": Ctrl K no computador, botão Buscar da barra inferior no celular
+    if (nome === 'celular') await p.click('#bsearch'); else await p.keyboard.press('Control+k');
     await p.fill('#palq', 'teorema de stokes no espaco');
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1200);
@@ -85,10 +88,13 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }
-    await p.click('.crumb [data-tab="geral"]');
+    await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
     confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
+    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height > 200; }), `${nome}: lateral sem a lista de disciplinas`);
+    // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
+    confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
     // ementa → cobertura (Claude simulado)
     await p.click('[data-ementa]');
     await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');
