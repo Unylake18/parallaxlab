@@ -208,14 +208,16 @@
      "d": [
       "Erro, precisão e exatidão",
       "Incertezas de tipo A e B"
-     ]
+     ],
+     "a": "FC-1.1-T1"
     },
     {
      "t": "Algarismos significativos e histogramas",
      "d": [
       "Algarismos significativos",
       "Histogramas e a distribuição normal"
-     ]
+     ],
+     "a": "FC-1.1-T2"
     }
    ],
    "e": 1,
@@ -227,6 +229,9 @@
      "Algarismos significativos",
      "Histogramas e a distribuição normal"
     ]
+   ],
+   "ea": [
+    "FC-1.1-E1"
    ]
   },
   "1.2": {
@@ -235,7 +240,8 @@
      "t": "Propagação de incertezas",
      "d": [
       "Propagação de incertezas"
-     ]
+     ],
+     "a": "FC-1.2-T1"
     },
     {
      "t": "Mínimos quadrados e regressão linear",
@@ -251,7 +257,8 @@
       "Mínimos quadrados e ajuste linear",
       "`χ²` e qualidade do ajuste",
       "Ajustes não lineares"
-     ]
+     ],
+     "a": "FC-1.2-T3"
     }
    ],
    "e": 1,
@@ -263,6 +270,9 @@
      "`χ²` e qualidade do ajuste",
      "Ajustes não lineares"
     ]
+   ],
+   "ea": [
+    "FC-1.2-E1"
    ]
   },
   "1.3": {
@@ -271,20 +281,23 @@
      "t": "Sensores, osciloscópio e aquisição",
      "d": [
       "Sensores, osciloscópio e circuitos de aquisição"
-     ]
+     ],
+     "a": "FC-1.3-T1"
     },
     {
      "t": "Ruído, amostragem e Nyquist",
      "d": [
       "Ruído e relação sinal–ruído",
       "Amostragem e teorema de Nyquist"
-     ]
+     ],
+     "a": "FC-1.3-T2"
     },
     {
      "t": "Filtros",
      "d": [
       "Filtros"
-     ]
+     ],
+     "a": "FC-1.3-T3"
     }
    ],
    "e": 1,
@@ -296,6 +309,9 @@
      "Amostragem e teorema de Nyquist",
      "Filtros"
     ]
+   ],
+   "ea": [
+    "FC-1.3-E1"
    ]
   },
   "1.4": {
@@ -305,14 +321,16 @@
      "d": [
       "Transformada discreta e FFT",
       "Espectros e janelamento"
-     ]
+     ],
+     "a": "FC-1.4-T1"
     },
     {
      "t": "Filtragem e ressonâncias experimentais",
      "d": [
       "Filtragem e ruído",
       "Ressonâncias experimentais"
-     ]
+     ],
+     "a": "FC-1.4-T2"
     }
    ],
    "e": 1,
@@ -324,6 +342,9 @@
      "Filtragem e ruído",
      "Ressonâncias experimentais"
     ]
+   ],
+   "ea": [
+    "FC-1.4-E1"
    ]
   },
   "1.5": {
@@ -342,13 +363,15 @@
       "Métodos de Euler e de Runge–Kutta",
       "Estabilidade e erro",
       "Integradores simpléticos (Verlet)"
-     ]
+     ],
+     "a": "FC-1.5-T2"
     },
     {
      "t": "Oscilador, pêndulo e órbitas simulados",
      "d": [
       "Oscilador, pêndulo e órbitas planetárias"
-     ]
+     ],
+     "a": "FC-1.5-T3"
     }
    ],
    "e": 1,
@@ -360,6 +383,9 @@
      "Integradores simpléticos (Verlet)",
      "Oscilador, pêndulo e órbitas planetárias"
     ]
+   ],
+   "ea": [
+    "FC-1.5-E1"
    ]
   },
   "1.6": {
@@ -369,14 +395,16 @@
      "d": [
       "Zeros de funções",
       "Interpolação e splines"
-     ]
+     ],
+     "a": "FC-1.6-T1"
     },
     {
      "t": "Quadraturas e diferenciação numérica",
      "d": [
       "Quadraturas (trapézio, Simpson, gaussiana)",
       "Diferenciação numérica"
-     ]
+     ],
+     "a": "FC-1.6-T2"
     }
    ],
    "e": 1,
@@ -388,6 +416,9 @@
      "Quadraturas (trapézio, Simpson, gaussiana)",
      "Diferenciação numérica"
     ]
+   ],
+   "ea": [
+    "FC-1.6-E1"
    ]
   },
   "1.7": {
@@ -397,14 +428,16 @@
      "d": [
       "Números pseudoaleatórios",
       "Integração Monte Carlo"
-     ]
+     ],
+     "a": "FC-1.7-T1"
     },
     {
      "t": "Metropolis e Ising simulado",
      "d": [
       "Algoritmo de Metropolis",
       "Modelo de Ising simulado"
-     ]
+     ],
+     "a": "FC-1.7-T2"
     }
    ],
    "e": 1,
@@ -416,6 +449,9 @@
      "Algoritmo de Metropolis",
      "Modelo de Ising simulado"
     ]
+   ],
+   "ea": [
+    "FC-1.7-E1"
    ]
   },
   "1.8": {
@@ -425,14 +461,16 @@
      "d": [
       "Diagonalização de matrizes",
       "Método do tiro e diferenças finitas"
-     ]
+     ],
+     "a": "FC-1.8-T1"
     },
     {
      "t": "Schrödinger numérico: poço, oscilador e pacotes",
      "d": [
       "Poço, oscilador e hidrogênio numéricos",
       "Evolução temporal de pacotes"
-     ]
+     ],
+     "a": "FC-1.8-T2"
     }
    ],
    "e": 1,
@@ -444,6 +482,9 @@
      "Poço, oscilador e hidrogênio numéricos",
      "Evolução temporal de pacotes"
     ]
+   ],
+   "ea": [
+    "FC-1.8-E1"
    ]
   },
   "1.9": {
@@ -453,14 +494,16 @@
      "d": [
       "Diferenças finitas",
       "Equação do calor, da onda e de Laplace"
-     ]
+     ],
+     "a": "FC-1.9-T1"
     },
     {
      "t": "Estabilidade, CFL e relaxação",
      "d": [
       "Estabilidade e condição CFL",
       "Relaxação para o potencial"
-     ]
+     ],
+     "a": "FC-1.9-T2"
     }
    ],
    "e": 1,
@@ -472,6 +515,9 @@
      "Estabilidade e condição CFL",
      "Relaxação para o potencial"
     ]
+   ],
+   "ea": [
+    "FC-1.9-E1"
    ]
   },
   "1.10": {
@@ -481,14 +527,16 @@
      "d": [
       "Potenciais interatômicos e forças",
       "Integrador de Verlet e condições periódicas"
-     ]
+     ],
+     "a": "FC-1.10-T1"
     },
     {
      "t": "Temperatura e pressão simuladas",
      "d": [
       "Temperatura e pressão simuladas",
       "Ponte com a mecânica estatística"
-     ]
+     ],
+     "a": "FC-1.10-T2"
     }
    ],
    "e": 1,
@@ -500,6 +548,9 @@
      "Temperatura e pressão simuladas",
      "Ponte com a mecânica estatística"
     ]
+   ],
+   "ea": [
+    "FC-1.10-E1"
    ]
   }
  }

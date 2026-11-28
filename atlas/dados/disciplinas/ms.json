@@ -287,14 +287,16 @@
      "d": [
       "Equilíbrio de corpos rígidos 2D e 3D",
       "Diagramas de corpo livre de estruturas"
-     ]
+     ],
+     "a": "MS-1.1-T1"
     },
     {
      "t": "Apoios, engastes e reações; hiperestáticas",
      "d": [
       "Apoios, engastes e reações",
       "Estruturas hiperestáticas (visão geral)"
-     ]
+     ],
+     "a": "MS-1.1-T2"
     }
    ],
    "e": 1,
@@ -306,6 +308,9 @@
      "Apoios, engastes e reações",
      "Estruturas hiperestáticas (visão geral)"
     ]
+   ],
+   "ea": [
+    "MS-1.1-E1"
    ]
   },
   "1.2": {
@@ -315,14 +320,16 @@
      "d": [
       "Treliças: método dos nós e das seções",
       "Barras de força zero"
-     ]
+     ],
+     "a": "MS-1.2-T1"
     },
     {
      "t": "Estruturas, máquinas e atrito",
      "d": [
       "Estruturas e máquinas",
       "Atrito em estruturas"
-     ]
+     ],
+     "a": "MS-1.2-T2"
     }
    ],
    "e": 1,
@@ -334,6 +341,9 @@
      "Estruturas e máquinas",
      "Atrito em estruturas"
     ]
+   ],
+   "ea": [
+    "MS-1.2-E1"
    ]
   },
   "1.3": {
@@ -342,20 +352,23 @@
      "t": "Esforço normal, cortante e momento fletor",
      "d": [
       "Esforço normal, cortante e momento fletor"
-     ]
+     ],
+     "a": "MS-1.3-T1"
     },
     {
      "t": "Diagramas de esforços em vigas",
      "d": [
       "Diagramas de esforços em vigas"
-     ]
+     ],
+     "a": "MS-1.3-T2"
     },
     {
      "t": "Relações carga–cortante–momento",
      "d": [
       "Relações entre carga, cortante e momento",
       "Cabos e arcos (extensão)"
-     ]
+     ],
+     "a": "MS-1.3-T3"
     }
    ],
    "e": 2,
@@ -369,6 +382,10 @@
      "Relações entre carga, cortante e momento",
      "Cabos e arcos (extensão)"
     ]
+   ],
+   "ea": [
+    "MS-1.3-E1",
+    "MS-1.3-E2"
    ]
   },
   "1.4": {
@@ -378,14 +395,16 @@
      "d": [
       "Tensão normal e de cisalhamento",
       "Deformação normal e de cisalhamento"
-     ]
+     ],
+     "a": "MS-1.4-T1"
     },
     {
      "t": "Curva tensão–deformação",
      "d": [
       "Curva tensão–deformação: elasticidade, escoamento, ruptura",
       "Lei de Hooke e módulos `E`, `G`, `ν`"
-     ]
+     ],
+     "a": "MS-1.4-T2"
     },
     {
      "t": "Lei de Hooke, coeficiente de Poisson e módulos E, G",
@@ -405,6 +424,9 @@
      "Curva tensão–deformação: elasticidade, escoamento, ruptura",
      "Lei de Hooke e módulos `E`, `G`, `ν`"
     ]
+   ],
+   "ea": [
+    "MS-1.4-E1"
    ]
   },
   "1.5": {
@@ -413,20 +435,23 @@
      "t": "Carga axial: deformação e rigidez EA/L",
      "d": [
       "Deformação axial e rigidez `EA/L`"
-     ]
+     ],
+     "a": "MS-1.5-T1"
     },
     {
      "t": "Indeterminados e tensões térmicas",
      "d": [
       "Estruturas estaticamente indeterminadas",
       "Tensões térmicas"
-     ]
+     ],
+     "a": "MS-1.5-T2"
     },
     {
      "t": "Concentração de tensões",
      "d": [
       "Concentração de tensões"
-     ]
+     ],
+     "a": "MS-1.5-T3"
     }
    ],
    "e": 1,
@@ -438,6 +463,9 @@
      "Tensões térmicas",
      "Concentração de tensões"
     ]
+   ],
+   "ea": [
+    "MS-1.5-E1"
    ]
   },
   "1.6": {
@@ -447,14 +475,16 @@
      "d": [
       "Energia armazenada no material",
       "Carga de impacto"
-     ]
+     ],
+     "a": "MS-1.6-T1"
     },
     {
      "t": "Resiliência, tenacidade e Castigliano",
      "d": [
       "Resiliência e tenacidade",
       "Teorema de Castigliano (extensão)"
-     ]
+     ],
+     "a": "MS-1.6-T2"
     }
    ],
    "e": 1,
@@ -466,6 +496,9 @@
      "Resiliência e tenacidade",
      "Teorema de Castigliano (extensão)"
     ]
+   ],
+   "ea": [
+    "MS-1.6-E1"
    ]
   },
   "1.7": {
@@ -475,14 +508,16 @@
      "d": [
       "Torção de eixos circulares",
       "Tensão de cisalhamento `τ = Tρ/J`"
-     ]
+     ],
+     "a": "MS-1.7-T1"
     },
     {
      "t": "Ângulo de torção e eixos de transmissão",
      "d": [
       "Ângulo de torção",
       "Eixos de transmissão de potência"
-     ]
+     ],
+     "a": "MS-1.7-T2"
     }
    ],
    "e": 1,
@@ -494,6 +529,9 @@
      "Ângulo de torção",
      "Eixos de transmissão de potência"
     ]
+   ],
+   "ea": [
+    "MS-1.7-E1"
    ]
   },
   "1.8": {
@@ -502,20 +540,23 @@
      "t": "Fórmula da flexão: σ = My/I",
      "d": [
       "Flexão pura e tensão `σ = My/I`"
-     ]
+     ],
+     "a": "MS-1.8-T1"
     },
     {
      "t": "Momento de inércia da seção e perfis",
      "d": [
       "Momento de inércia da seção (eixos paralelos)",
       "Perfis e eficiência de seção"
-     ]
+     ],
+     "a": "MS-1.8-T2"
     },
     {
      "t": "Vigas compostas",
      "d": [
       "Vigas de materiais compostos"
-     ]
+     ],
+     "a": "MS-1.8-T3"
     }
    ],
    "e": 2,
@@ -529,6 +570,10 @@
      "Perfis e eficiência de seção",
      "Vigas de materiais compostos"
     ]
+   ],
+   "ea": [
+    "MS-1.8-E1",
+    "MS-1.8-E2"
    ]
   },
   "1.9": {
@@ -537,7 +582,8 @@
      "t": "Cisalhamento transversal VQ/(It)",
      "d": [
       "Tensão de cisalhamento transversal `VQ/(It)`"
-     ]
+     ],
+     "a": "MS-1.9-T1"
     },
     {
      "t": "Fluxo de cisalhamento e vigas montadas",
@@ -545,7 +591,8 @@
       "Fluxo de cisalhamento",
       "Pregos, soldas e vigas compostas",
       "Centro de cisalhamento (extensão)"
-     ]
+     ],
+     "a": "MS-1.9-T2"
     }
    ],
    "e": 1,
@@ -557,6 +604,9 @@
      "Pregos, soldas e vigas compostas",
      "Centro de cisalhamento (extensão)"
     ]
+   ],
+   "ea": [
+    "MS-1.9-E1"
    ]
   },
   "1.10": {
@@ -566,19 +616,22 @@
      "d": [
       "Transformação de tensões",
       "Tensões principais e cisalhamento máximo"
-     ]
+     ],
+     "a": "MS-1.10-T1"
     },
     {
      "t": "Círculo de Mohr",
      "d": [
       "Círculo de Mohr"
-     ]
+     ],
+     "a": "MS-1.10-T2"
     },
     {
      "t": "Deformações principais e rosetas",
      "d": [
       "Deformações principais e roseta de extensômetros"
-     ]
+     ],
+     "a": "MS-1.10-T3"
     }
    ],
    "e": 1,
@@ -590,6 +643,9 @@
      "Círculo de Mohr",
      "Deformações principais e roseta de extensômetros"
     ]
+   ],
+   "ea": [
+    "MS-1.10-E1"
    ]
   },
   "1.11": {
@@ -598,20 +654,23 @@
      "t": "Linha elástica: EI y″ = M",
      "d": [
       "Equação da linha elástica `EI y″ = M`"
-     ]
+     ],
+     "a": "MS-1.11-T1"
     },
     {
      "t": "Integração, singularidades e superposição",
      "d": [
       "Integração e funções de singularidade",
       "Superposição"
-     ]
+     ],
+     "a": "MS-1.11-T2"
     },
     {
      "t": "Vigas hiperestáticas",
      "d": [
       "Vigas hiperestáticas"
-     ]
+     ],
+     "a": "MS-1.11-T3"
     }
    ],
    "e": 1,
@@ -623,6 +682,9 @@
      "Superposição",
      "Vigas hiperestáticas"
     ]
+   ],
+   "ea": [
+    "MS-1.11-E1"
    ]
   },
   "1.12": {
@@ -632,14 +694,16 @@
      "d": [
       "Estabilidade do equilíbrio",
       "Carga crítica de Euler `π²EI/(KL)²`"
-     ]
+     ],
+     "a": "MS-1.12-T1"
     },
     {
      "t": "Esbeltez, apoios e colunas reais",
      "d": [
       "Índice de esbeltez e condições de apoio",
       "Colunas reais e excentricidade"
-     ]
+     ],
+     "a": "MS-1.12-T2"
     }
    ],
    "e": 1,
@@ -651,6 +715,9 @@
      "Índice de esbeltez e condições de apoio",
      "Colunas reais e excentricidade"
     ]
+   ],
+   "ea": [
+    "MS-1.12-E1"
    ]
   },
   "1.13": {
@@ -659,7 +726,8 @@
      "t": "Tresca e von Mises",
      "d": [
       "Escoamento: Tresca e von Mises"
-     ]
+     ],
+     "a": "MS-1.13-T1"
     },
     {
      "t": "Mohr–Coulomb, segurança e fadiga",
@@ -667,7 +735,8 @@
       "Ruptura frágil: Mohr–Coulomb",
       "Coeficiente de segurança",
       "Fadiga e concentração de tensões (introdução)"
-     ]
+     ],
+     "a": "MS-1.13-T2"
     }
    ],
    "e": 1,
@@ -679,6 +748,9 @@
      "Coeficiente de segurança",
      "Fadiga e concentração de tensões (introdução)"
     ]
+   ],
+   "ea": [
+    "MS-1.13-E1"
    ]
   },
   "1.14": {
@@ -688,14 +760,16 @@
      "d": [
       "Vasos de pressão de parede fina",
       "Tensão circunferencial e longitudinal"
-     ]
+     ],
+     "a": "MS-1.14-T1"
     },
     {
      "t": "Cargas combinadas e introdução aos elementos finitos",
      "d": [
       "Cargas combinadas",
       "Introdução ao método dos elementos finitos (extensão)"
-     ]
+     ],
+     "a": "MS-1.14-T2"
     }
    ],
    "e": 1,
@@ -707,6 +781,9 @@
      "Cargas combinadas",
      "Introdução ao método dos elementos finitos (extensão)"
     ]
+   ],
+   "ea": [
+    "MS-1.14-E1"
    ]
   }
  }

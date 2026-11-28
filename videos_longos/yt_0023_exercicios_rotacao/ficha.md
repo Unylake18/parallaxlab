@@ -3,6 +3,7 @@
 Série pública: **MECÂNICA · EP. 4 (ROTAÇÃO DE CORPOS RÍGIDOS)** (provisório)
 
 formato: longo_horizontal
+atlas_id: F1-1.12-E1
 natureza: exercicio_resolvido
 disciplina: Física I
 bloco: Rotação

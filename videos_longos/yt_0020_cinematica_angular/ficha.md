@@ -3,6 +3,7 @@
 - **ID:** yt_0020 · vídeo 1 de 7 da Rotação (IDs provisórios yt_0020–yt_0026). Na página do mapa renumerada o módulo aparece como 1.12; o
   repositório ainda usa 4.11.
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.12-T1
 - **natureza:** teoria_visual + exercicio_resolvido
 - **disciplina:** Física I · **bloco:** Rotação · **modulo:** 4.11 Rotação de corpos rígidos (cinemática angular)
 - **referencia:** Sears 14ª ed. §9.1–9.3; Moysés vol. 1, cap. 11; Feynman I, cap. 18 e 20 (só na ficha e na descrição, nunca na tela nem na fala)

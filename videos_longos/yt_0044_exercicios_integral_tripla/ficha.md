@@ -4,6 +4,7 @@ Série pública: **CÁLCULO III · EP. 19** (número `yt_0044` e EP. 19 provisó
 
 ```
 formato: longo_horizontal
+atlas_id: C3-3.5-E1
 tipo: exercicios
 serie_publica: CÁLCULO III · EP. 19
 titulo: Exercícios do módulo: integral tripla

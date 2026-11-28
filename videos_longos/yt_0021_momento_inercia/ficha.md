@@ -2,6 +2,7 @@
 
 - **ID:** yt_0021 · vídeo 2 de 7 do módulo Rotação de corpos rígidos (IDs provisórios yt_0020–yt_0026)
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.12-T2
 - **natureza:** teoria_visual + exercicio_resolvido
 - **disciplina:** Física I · **bloco:** Rotação · **modulo:** 4.11 Rotação de corpos rígidos (energia de rotação e momento de inércia)
 - **referencia:** Sears 14ª ed. §9.4–9.6; Moysés vol. 1, cap. 12; Feynman I, cap. 19 (só na ficha e na descrição, nunca na tela nem na fala)

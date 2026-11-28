@@ -4,6 +4,7 @@ Série pública: **CÁLCULO III · EP. 14**
 
 ```
 formato: longo_horizontal
+atlas_id: C3-3.4-E1
 tipo: exercicios
 serie_publica: CÁLCULO III · EP. 14
 titulo: Exercícios do módulo: jacobiano, polares e centro de massa

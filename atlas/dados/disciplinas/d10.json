@@ -251,7 +251,8 @@
      "t": "Funções a valores vetoriais e campos vetoriais",
      "d": [
       "Função a valores vetoriais e campo vetorial"
-     ]
+     ],
+     "a": "C3-3.1-T1"
     },
     {
      "ok": "yt_0027",
@@ -260,7 +261,8 @@
       "Rotacional",
       "Divergente",
       "Laplaciano como curiosidade"
-     ]
+     ],
+     "a": "C3-3.1-T2"
     },
     {
      "ok": "yt_0028",
@@ -269,7 +271,8 @@
       "Limite e continuidade",
       "Derivadas parciais",
       "Matriz jacobiana"
-     ]
+     ],
+     "a": "C3-3.1-T3"
     }
    ],
    "e": 1,
@@ -288,6 +291,9 @@
      "Limite e continuidade",
      "Derivadas parciais"
     ]
+   ],
+   "ea": [
+    "C3-3.1-E1"
    ]
   },
   "3.2": {
@@ -298,7 +304,8 @@
      "d": [
       "Soma de Riemann",
       "Definição de integral dupla"
-     ]
+     ],
+     "a": "C3-3.2-T1"
     },
     {
      "ok": "yt_0031",
@@ -306,18 +313,21 @@
      "d": [
       "Conjunto de conteúdo nulo",
       "Condição suficiente para integrabilidade"
-     ]
+     ],
+     "a": "C3-3.2-T2"
     },
     {
      "ok": "yt_0032",
      "t": "Propriedades da integral dupla",
      "d": [
       "Propriedades da integral"
-     ]
+     ],
+     "a": "C3-3.2-T3"
     }
    ],
    "e": 0,
-   "n": "exercícios junto com 3.3"
+   "n": "exercícios junto com 3.3",
+   "ea": []
   },
   "3.3": {
    "t": [
@@ -326,14 +336,16 @@
      "t": "Teorema de Fubini",
      "d": [
       "Teorema de Fubini"
-     ]
+     ],
+     "a": "C3-3.3-T1"
     },
     {
      "ok": "yt_0034",
      "t": "Regiões gerais e troca de ordem",
      "d": [
       "Regiões gerais e troca da ordem de integração"
-     ]
+     ],
+     "a": "C3-3.3-T2"
     }
    ],
    "e": 1,
@@ -349,6 +361,9 @@
      "Teorema de Fubini",
      "Regiões gerais e troca da ordem de integração"
     ]
+   ],
+   "ea": [
+    "C3-3.3-E1"
    ]
   },
   "3.4": {
@@ -358,21 +373,24 @@
      "t": "Jacobiano e mudança de variáveis",
      "d": [
       "Preliminares: Jacobiano"
-     ]
+     ],
+     "a": "C3-3.4-T1"
     },
     {
      "ok": "yt_0037",
      "t": "Coordenadas polares",
      "d": [
       "Mudança de variáveis na integral dupla e coordenadas polares"
-     ]
+     ],
+     "a": "C3-3.4-T2"
     },
     {
      "ok": "yt_0038",
      "t": "Massa e centro de massa",
      "d": [
       "Massa e centro de massa"
-     ]
+     ],
+     "a": "C3-3.4-T3"
     }
    ],
    "e": 1,
@@ -389,6 +407,9 @@
      "Mudança de variáveis na integral dupla e coordenadas polares",
      "Massa e centro de massa"
     ]
+   ],
+   "ea": [
+    "C3-3.4-E1"
    ]
   },
   "3.5": {
@@ -399,28 +420,32 @@
      "d": [
       "Definição de integral tripla",
       "Redução do cálculo a uma integral dupla"
-     ]
+     ],
+     "a": "C3-3.5-T1"
     },
     {
      "ok": "yt_0041",
      "t": "Coordenadas esféricas",
      "d": [
       "Mudança de variáveis e coordenadas esféricas"
-     ]
+     ],
+     "a": "C3-3.5-T2"
     },
     {
      "ok": "yt_0042",
      "t": "Coordenadas cilíndricas",
      "d": [
       "Coordenadas cilíndricas"
-     ]
+     ],
+     "a": "C3-3.5-T3"
     },
     {
      "ok": "yt_0043",
      "t": "Centro de massa e momento de inércia",
      "d": [
       "Centro de massa e momento de inércia"
-     ]
+     ],
+     "a": "C3-3.5-T4"
     }
    ],
    "e": 1,
@@ -439,6 +464,9 @@
      "Coordenadas cilíndricas",
      "Centro de massa e momento de inércia"
     ]
+   ],
+   "ea": [
+    "C3-3.5-E1"
    ]
   },
   "3.6": {
@@ -449,7 +477,8 @@
      "d": [
       "Integral de um campo vetorial sobre uma curva",
       "Outra notação para a integral de linha"
-     ]
+     ],
+     "a": "C3-3.6-T1"
     },
     {
      "ok": "yt_0046",
@@ -457,14 +486,16 @@
      "d": [
       "Mudança de parâmetro",
       "Curvas de classe C¹ por partes"
-     ]
+     ],
+     "a": "C3-3.6-T2"
     },
     {
      "ok": "yt_0047",
      "t": "Integral de linha relativa ao comprimento de arco",
      "d": [
       "Integral de linha relativa ao comprimento de arco"
-     ]
+     ],
+     "a": "C3-3.6-T3"
     }
    ],
    "e": 1,
@@ -483,6 +514,9 @@
      "Curvas de classe C¹ por partes",
      "Integral de linha relativa ao comprimento de arco"
     ]
+   ],
+   "ea": [
+    "C3-3.6-E1"
    ]
   },
   "3.7": {
@@ -493,14 +527,16 @@
      "d": [
       "Campo conservativo e forma diferencial exata",
       "Integral de linha de um campo conservativo"
-     ]
+     ],
+     "a": "C3-3.7-T1"
     },
     {
      "ok": "yt_0050",
      "t": "Independência do caminho e função potencial",
      "d": [
       "Independência do caminho e função potencial"
-     ]
+     ],
+     "a": "C3-3.7-T2"
     },
     {
      "ok": "yt_0051",
@@ -508,14 +544,16 @@
      "d": [
       "Condições necessárias e suficientes",
       "Campo irrotacional e derivação sob o sinal de integral"
-     ]
+     ],
+     "a": "C3-3.7-T3"
     },
     {
      "ok": "yt_0052",
      "t": "Conjunto simplesmente conexo",
      "d": [
       "Conjunto simplesmente conexo"
-     ]
+     ],
+     "a": "C3-3.7-T4"
     }
    ],
    "e": 1,
@@ -535,6 +573,9 @@
      "Campo irrotacional e derivação sob o sinal de integral",
      "Conjunto simplesmente conexo"
     ]
+   ],
+   "ea": [
+    "C3-3.7-E1"
    ]
   },
   "3.8": {
@@ -544,14 +585,16 @@
      "t": "Teorema de Green para retângulos",
      "d": [
       "Teorema de Green para retângulos"
-     ]
+     ],
+     "a": "C3-3.8-T1"
     },
     {
      "ok": "yt_0055",
      "t": "Green em regiões gerais",
      "d": [
       "Green para conjuntos com fronteira C¹ por partes"
-     ]
+     ],
+     "a": "C3-3.8-T2"
     },
     {
      "ok": "yt_0056",
@@ -559,7 +602,8 @@
      "d": [
       "Teorema de Stokes no plano",
       "Teorema da divergência no plano"
-     ]
+     ],
+     "a": "C3-3.8-T3"
     }
    ],
    "e": 1,
@@ -577,6 +621,9 @@
      "Teorema de Stokes no plano",
      "Teorema da divergência no plano"
     ]
+   ],
+   "ea": [
+    "C3-3.8-E1"
    ]
   },
   "3.9": {
@@ -587,21 +634,24 @@
      "d": [
       "Superfícies",
       "Plano tangente"
-     ]
+     ],
+     "a": "C3-3.9-T1"
     },
     {
      "ok": "yt_0059",
      "t": "Área de superfície",
      "d": [
       "Área de superfície"
-     ]
+     ],
+     "a": "C3-3.9-T2"
     },
     {
      "ok": "yt_0060",
      "t": "Integral de superfície",
      "d": [
       "Integral de superfície"
-     ]
+     ],
+     "a": "C3-3.9-T3"
     }
    ],
    "e": 1,
@@ -619,6 +669,9 @@
      "Área de superfície",
      "Integral de superfície"
     ]
+   ],
+   "ea": [
+    "C3-3.9-E1"
    ]
   },
   "3.10": {
@@ -628,7 +681,8 @@
      "t": "Fluxo de um campo vetorial",
      "d": [
       "Fluxo de um campo vetorial"
-     ]
+     ],
+     "a": "C3-3.10-T1"
     },
     {
      "ok": "yt_0063",
@@ -636,14 +690,16 @@
      "d": [
       "Teorema da divergência",
       "Teorema da divergência: continuação"
-     ]
+     ],
+     "a": "C3-3.10-T2"
     },
     {
      "ok": "yt_0064",
      "t": "Aplicações e equação da continuidade",
      "d": [
       "Equação da continuidade (apêndice)"
-     ]
+     ],
+     "a": "C3-3.10-T3"
     }
    ],
    "e": 1,
@@ -655,6 +711,15 @@
      "Teorema da divergência: continuação",
      "Equação da continuidade (apêndice)"
     ]
+   ],
+   "x": [
+    {
+     "t": "Exercícios integradores do módulo 3.10",
+     "ok": "yt_0065"
+    }
+   ],
+   "ea": [
+    "C3-3.10-E1"
    ]
   },
   "3.11": {
@@ -664,14 +729,18 @@
      "d": [
       "Teorema de Stokes no espaço",
       "Síntese: Green, Stokes e Gauss"
-     ]
+     ],
+     "ok": "yt_0066",
+     "a": "C3-3.11-T1"
     },
     {
      "t": "Ideia da demonstração e aplicações",
      "d": [
       "Ideia da demonstração",
       "Aplicações"
-     ]
+     ],
+     "ok": "yt_0067",
+     "a": "C3-3.11-T2"
     }
    ],
    "e": 1,
@@ -681,6 +750,15 @@
      "Teorema de Stokes no espaço",
      "Síntese: Green, Stokes e Gauss"
     ]
+   ],
+   "x": [
+    {
+     "t": "Exercícios integradores do módulo 3.11",
+     "ok": "yt_0068"
+    }
+   ],
+   "ea": [
+    "C3-3.11-E1"
    ]
   },
   "3.12": {
@@ -689,20 +767,26 @@
      "t": "Fatores de escala, gradiente e divergente em cilíndricas e esféricas",
      "d": [
       "Fatores de escala"
-     ]
+     ],
+     "ok": "yt_0069",
+     "a": "C3-3.12-T1"
     },
     {
      "t": "Rotacional e laplaciano em curvilíneas",
      "d": [
       "Gradiente, divergente, rotacional e laplaciano em coordenadas cilíndricas e esféricas"
-     ]
+     ],
+     "ok": "yt_0070",
+     "a": "C3-3.12-T2"
     },
     {
      "t": "Funções harmônicas e identidades",
      "d": [
       "Funções harmônicas",
       "Identidades ∇×(∇f) = 0 e ∇·(∇×F) = 0"
-     ]
+     ],
+     "ok": "yt_0071",
+     "a": "C3-3.12-T3"
     }
    ],
    "e": 1,
@@ -714,6 +798,9 @@
      "Funções harmônicas",
      "Identidades ∇×(∇f) = 0 e ∇·(∇×F) = 0"
     ]
+   ],
+   "ea": [
+    "C3-3.12-E1"
    ]
   }
  }

@@ -9,7 +9,9 @@ atlas/
   dados/ordem.json      ordem das disciplinas (trilhas) e dos planos
   dados/disciplinas/    um JSON por disciplina: blocos, módulos, tópicos, pré-requisitos e plano de vídeos
   dados/videos.json     vídeos registrados (id, módulo interno, situação, formato, tópicos)
-  dados/marcacoes_banco.json  fotografia das marcações feitas pelo botão "Marcar vídeos" (ainda não incorporadas)
+  dados/marcacoes_banco.json  marcações do botão "Marcar vídeos" ainda não incorporadas (--incorporar)
+  dados/ids_retirados.json    atlas_id que não podem voltar a ser usados
+  IDS.md                gerado: vídeos longos × atlas_id e módulos × ID interno
   pagina/               estrutura.html, estilo.css e app.js (com __DATA__ e __PLANS__ preenchidos no build)
   testes/fumaca.js      teste no navegador (1280 e 390 px) com o banco simulado
 ```
@@ -19,6 +21,8 @@ atlas/
 ```
 uv run python atlas/atlas.py             # valida e gera docs/mapa_interativo/mapa_parallax_lab.html
 uv run python atlas/atlas.py --validar   # só valida
+uv run python atlas/atlas.py --emitir-ids   # dá atlas_id a vídeos novos do plano
+uv run python atlas/atlas.py --incorporar   # aplica marcacoes_banco.json aos dados-base
 node atlas/testes/fumaca.js              # precisa de playwright + chromium
 ```
 
@@ -30,11 +34,19 @@ que não marca nada) só são listados.
 ## Campos
 
 - Módulo: `id` interno (ex.: `10.12`, `EM 2.2`), `disp` = número exibido (ex.: `3.12`), `topics`, `f` (pré-requisitos, pontes, âncora, observação).
-- Plano (`plano.<disp>`): `t` = vídeos de teoria (texto, `{t, d}`, `{t, d, ok: yt_NNNN}` ou reaproveitamento `{t, r: '3.12-T1', u: '10.12', d}`), `e` = nº de exercícios, `ed` = conteúdo de cada exercício.
-- Vídeo: `id`, `t` título, `m` módulo interno, `s` entregue|producao, `k` longo|curto, `c` tópicos cobertos (`#i`, código da seção ou `all`).
+- Plano (`plano.<disp>`): `t` = vídeos de teoria (`{t, d, a}`, `{t, d, a, ok: yt_NNNN}` ou reaproveitamento `{t, r: '3.12-T1', u: '10.12', d}`), `e` = nº de exercícios, `ea` = atlas_id dos exercícios, `ed` = conteúdo de cada exercício, `x` = exercícios com vídeo (`{t, ok}`).
+- Vídeo: `id`, `a` atlas_id (longos), `t` título, `m` módulo interno, `s` entregue|producao, `k` longo|curto, `c` tópicos cobertos (`#i`, código da seção ou `all`).
+
+## atlas_id
+
+Prefixo da disciplina (F1–F4, EM, C1–C4, AL, EDO, EDP, MA, MQ, FE, FM, FC, MS, GA, PE) + número exibido do
+módulo + `T`/`E` + nº. Na primeira emissão o nº é a posição no plano (igual à chave das marcações da página).
+Depois disso nunca muda: vídeo novo recebe o próximo nº livre, vídeo removido vai para `ids_retirados.json`.
+As fichas dos longos levam `atlas_id:` logo depois de `formato:`; o build confere.
 
 ## Origem
 
 Extraído byte a byte da versão 53 publicada (2026-11-27): o build reproduz o HTML idêntico.
-Próximas etapas (roteiro do atlas): IDs estáveis por vídeo (`atlas_id`) nas fichas, status calculado das
-fichas e de `videos/entregas_registro.json`, estado "publicado" e GitHub Action com validação e testes.
+Em 2026-11-28: atlas_id emitidos (1.045 vídeos planejados) e as 10 marcações do banco incorporadas aos dados-base.
+Próximas etapas: status calculado das fichas e de `videos/entregas_registro.json`, estado "publicado" e
+GitHub Action com validação e testes.

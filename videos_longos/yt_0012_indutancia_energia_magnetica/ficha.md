@@ -2,6 +2,7 @@
 
 - **ID:** yt_0012 (yt_0011 está ocupado no outro PC)
 - **formato:** longo_horizontal
+- **atlas_id:** EM-7.2-T2
 - **natureza:** derivacao_aplicada
 - **macroassunto:** eletromagnetismo
 - **modulo:** indutancia_e_circuitos_com_indutores (mapa curricular 6.11; depois de 6.10 Indução, antes de 6.12 Maxwell)

@@ -2,6 +2,7 @@
 
 - **ID:** `yt_0028`
 - **formato:** `longo_horizontal`
+- **atlas_id:** C3-3.1-T3
 - **tipo:** `teoria_visual`
 - **Série pública:** **CÁLCULO III · EP. 03**
 - **disciplina:** `Cálculo III`

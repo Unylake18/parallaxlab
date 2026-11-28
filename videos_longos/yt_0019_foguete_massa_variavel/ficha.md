@@ -2,6 +2,7 @@
 
 - **ID:** yt_0019 · último vídeo do módulo 4.9 (momento): massa variável, empuxo, Tsiolkovsky, perda por gravidade e estágios.
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.10-T4
 - **natureza:** teoria_visual + exercicio_resolvido
 - **disciplina:** Física I · **bloco:** Momento e colisões · **modulo:** 4.9 Momento linear e impulso (sistemas de massa variável)
 - **referencia:** Sears 14ª ed. §8.6; Moysés vol. 1, sistemas de massa variável (só na ficha e na descrição, nunca na tela nem na fala)

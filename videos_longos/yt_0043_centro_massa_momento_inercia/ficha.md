@@ -4,6 +4,7 @@ Série pública: **CÁLCULO III · EP. 18**
 
 ```
 formato: longo_horizontal
+atlas_id: C3-3.5-T4
 tipo: teoria_visual
 serie_publica: CÁLCULO III · EP. 18
 titulo: Centro de massa e momento de inércia na integral tripla

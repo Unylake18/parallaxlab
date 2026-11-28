@@ -341,17 +341,20 @@
      "d": [
       "O que é uma EDO: ordem, linearidade e classificação",
       "Solução, família de soluções e problema de valor inicial"
-     ]
+     ],
+     "a": "EDO-1.1-T1"
     },
     {
      "t": "Como uma lei física vira uma EDO",
      "d": [
       "Como as EDO aparecem: de uma lei física à equação"
-     ]
+     ],
+     "a": "EDO-1.1-T2"
     }
    ],
    "e": 0,
-   "n": ""
+   "n": "",
+   "ea": []
   },
   "1.2": {
    "t": [
@@ -377,7 +380,8 @@
       "Equações de variáveis separáveis e soluções constantes",
       "Equações lineares de 1ª ordem e fator integrante",
       "Intervalo de validade e soluções implícitas"
-     ]
+     ],
+     "a": "EDO-1.2-T3"
     }
    ],
    "e": 0,
@@ -387,7 +391,8 @@
      "r": "4.10-E1",
      "u": "11.10"
     }
-   ]
+   ],
+   "ea": []
   },
   "1.3": {
    "t": [
@@ -422,7 +427,8 @@
       "Equação de Bernoulli",
       "Equação de Riccati",
       "Equações do tipo y′ = f(y/x)"
-     ]
+     ],
+     "a": "EDO-1.3-T4"
     }
    ],
    "e": 0,
@@ -432,7 +438,8 @@
      "r": "4.15-E1",
      "u": "11.15"
     }
-   ]
+   ],
+   "ea": []
   },
   "1.4": {
    "t": [
@@ -440,7 +447,8 @@
      "t": "Campos de direção",
      "d": [
       "Campos de direção"
-     ]
+     ],
+     "a": "EDO-1.4-T1"
     },
     {
      "t": "Equações autônomas, equilíbrios e linha de fase",
@@ -448,14 +456,16 @@
       "Equações autônomas",
       "Pontos de equilíbrio e estabilidade",
       "Linha de fase"
-     ]
+     ],
+     "a": "EDO-1.4-T2"
     },
     {
      "t": "Modelo logístico e bifurcações",
      "d": [
       "Modelo logístico e colheita",
       "Bifurcações (extensão)"
-     ]
+     ],
+     "a": "EDO-1.4-T3"
     }
    ],
    "e": 1,
@@ -469,6 +479,9 @@
      "Modelo logístico e colheita",
      "Bifurcações (extensão)"
     ]
+   ],
+   "ea": [
+    "EDO-1.4-E1"
    ]
   },
   "1.5": {
@@ -478,20 +491,23 @@
      "d": [
       "Crescimento e decaimento",
       "Resfriamento de Newton"
-     ]
+     ],
+     "a": "EDO-1.5-T1"
     },
     {
      "t": "Misturas e velocidade terminal",
      "d": [
       "Misturas",
       "Velocidade terminal"
-     ]
+     ],
+     "a": "EDO-1.5-T2"
     },
     {
      "t": "Circuitos RC e RL",
      "d": [
       "Circuitos RC e RL"
-     ]
+     ],
+     "a": "EDO-1.5-T3"
     }
    ],
    "e": 1,
@@ -504,6 +520,9 @@
      "Velocidade terminal",
      "Circuitos RC e RL"
     ]
+   ],
+   "ea": [
+    "EDO-1.5-E1"
    ]
   },
   "1.6": {
@@ -548,7 +567,8 @@
       "Equações não homogêneas",
       "Variação das constantes",
       "Solução particular pela transformada de Laplace"
-     ]
+     ],
+     "a": "EDO-1.6-T5"
     }
    ],
    "e": 0,
@@ -558,7 +578,8 @@
      "r": "4.11-E1",
      "u": "11.11"
     }
-   ]
+   ],
+   "ea": []
   },
   "1.7": {
    "t": [
@@ -602,7 +623,8 @@
      "r": "4.13-E1",
      "u": "11.13"
     }
-   ]
+   ],
+   "ea": []
   },
   "1.8": {
    "t": [
@@ -622,7 +644,8 @@
      "r": "4.15-E1",
      "u": "11.15"
     }
-   ]
+   ],
+   "ea": []
   },
   "1.9": {
    "t": [
@@ -630,25 +653,29 @@
      "t": "Massa–mola e movimento livre",
      "d": [
       "Massa–mola e movimento livre"
-     ]
+     ],
+     "a": "EDO-1.9-T1"
     },
     {
      "t": "Amortecimento: três regimes",
      "d": [
       "Amortecimento: três regimes"
-     ]
+     ],
+     "a": "EDO-1.9-T2"
     },
     {
      "t": "Pêndulo e linearização",
      "d": [
       "Pêndulo e linearização"
-     ]
+     ],
+     "a": "EDO-1.9-T3"
     },
     {
      "t": "Circuito RLC",
      "d": [
       "Circuito RLC em série"
-     ]
+     ],
+     "a": "EDO-1.9-T4"
     }
    ],
    "e": 1,
@@ -660,6 +687,9 @@
      "Pêndulo e linearização",
      "Circuito RLC em série"
     ]
+   ],
+   "ea": [
+    "EDO-1.9-E1"
    ]
   },
   "1.10": {
@@ -668,19 +698,22 @@
      "t": "Movimento forçado e solução particular",
      "d": [
       "Movimento forçado e solução particular"
-     ]
+     ],
+     "a": "EDO-1.10-T1"
     },
     {
      "t": "Ressonância e batimentos",
      "d": [
       "Ressonância e batimentos"
-     ]
+     ],
+     "a": "EDO-1.10-T2"
     },
     {
      "t": "Circuitos forçados e fator de qualidade",
      "d": [
       "Circuitos forçados e fator de qualidade"
-     ]
+     ],
+     "a": "EDO-1.10-T3"
     }
    ],
    "e": 1,
@@ -691,6 +724,9 @@
      "Ressonância e batimentos",
      "Circuitos forçados e fator de qualidade"
     ]
+   ],
+   "ea": [
+    "EDO-1.10-E1"
    ]
   },
   "1.11": {
@@ -699,19 +735,22 @@
      "t": "Soluções em torno de ponto ordinário",
      "d": [
       "Soluções em torno de pontos ordinários"
-     ]
+     ],
+     "a": "EDO-1.11-T1"
     },
     {
      "t": "Método de Frobenius",
      "d": [
       "Pontos singulares e método de Frobenius"
-     ]
+     ],
+     "a": "EDO-1.11-T2"
     },
     {
      "t": "Legendre e Bessel",
      "d": [
       "Polinômios de Legendre e funções de Bessel"
-     ]
+     ],
+     "a": "EDO-1.11-T3"
     }
    ],
    "e": 1,
@@ -722,6 +761,9 @@
      "Pontos singulares e método de Frobenius",
      "Polinômios de Legendre e funções de Bessel"
     ]
+   ],
+   "ea": [
+    "EDO-1.11-E1"
    ]
   },
   "1.12": {
@@ -730,25 +772,29 @@
      "t": "Definição e existência",
      "d": [
       "Definição e existência"
-     ]
+     ],
+     "a": "EDO-1.12-T1"
     },
     {
      "t": "Propriedades: linearidade, derivada e integral",
      "d": [
       "Linearidade, derivada e integral"
-     ]
+     ],
+     "a": "EDO-1.12-T2"
     },
     {
      "t": "Transformada inversa e frações parciais",
      "d": [
       "Teoremas de translação"
-     ]
+     ],
+     "a": "EDO-1.12-T3"
     },
     {
      "t": "Translação em s e em t",
      "d": [
       "Transformada inversa e frações parciais"
-     ]
+     ],
+     "a": "EDO-1.12-T4"
     }
    ],
    "e": 1,
@@ -760,6 +806,9 @@
      "Transformada inversa e frações parciais",
      "Teoremas de translação"
     ]
+   ],
+   "ea": [
+    "EDO-1.12-E1"
    ]
   },
   "1.13": {
@@ -768,25 +817,29 @@
      "t": "Função degrau e funções por partes",
      "d": [
       "Função degrau e funções definidas por partes"
-     ]
+     ],
+     "a": "EDO-1.13-T1"
     },
     {
      "t": "Impulso: delta de Dirac",
      "d": [
       "Impulso: delta de Dirac"
-     ]
+     ],
+     "a": "EDO-1.13-T2"
     },
     {
      "t": "Convolução",
      "d": [
       "Convolução"
-     ]
+     ],
+     "a": "EDO-1.13-T3"
     },
     {
      "t": "Funções periódicas",
      "d": [
       "Funções periódicas"
-     ]
+     ],
+     "a": "EDO-1.13-T4"
     }
    ],
    "e": 1,
@@ -798,6 +851,9 @@
      "Convolução",
      "Funções periódicas"
     ]
+   ],
+   "ea": [
+    "EDO-1.13-E1"
    ]
   },
   "1.14": {
@@ -842,13 +898,15 @@
       "Sistemas com três equações",
       "Sistemas não homogêneos e variação das constantes",
       "Matriz exponencial"
-     ]
+     ],
+     "a": "EDO-1.14-T5"
     },
     {
      "t": "Complemento: Laplace para sistemas",
      "d": [
       "Laplace para sistemas"
-     ]
+     ],
+     "a": "EDO-1.14-T6"
     }
    ],
    "e": 1,
@@ -868,6 +926,9 @@
      "Matriz exponencial",
      "Laplace para sistemas"
     ]
+   ],
+   "ea": [
+    "EDO-1.14-E1"
    ]
   },
   "1.15": {
@@ -876,20 +937,23 @@
      "t": "Nós e selas",
      "d": [
       "Nós e selas"
-     ]
+     ],
+     "a": "EDO-1.15-T1"
     },
     {
      "t": "Espirais e centros",
      "d": [
       "Espirais e centros"
-     ]
+     ],
+     "a": "EDO-1.15-T2"
     },
     {
      "t": "Classificação pelo traço e determinante",
      "d": [
       "Classificação pelo traço e pelo determinante",
       "Estabilidade"
-     ]
+     ],
+     "a": "EDO-1.15-T3"
     }
    ],
    "e": 1,
@@ -901,6 +965,9 @@
      "Classificação pelo traço e pelo determinante",
      "Estabilidade"
     ]
+   ],
+   "ea": [
+    "EDO-1.15-E1"
    ]
   },
   "1.16": {
@@ -909,25 +976,29 @@
      "t": "Linearização e equilíbrios",
      "d": [
       "Linearização e pontos de equilíbrio"
-     ]
+     ],
+     "a": "EDO-1.16-T1"
     },
     {
      "t": "Estabilidade (introdução a Lyapunov)",
      "d": [
       "Estabilidade (introdução a Lyapunov)"
-     ]
+     ],
+     "a": "EDO-1.16-T2"
     },
     {
      "t": "Predador–presa e pêndulo",
      "d": [
       "Modelos: predador–presa e pêndulo"
-     ]
+     ],
+     "a": "EDO-1.16-T3"
     },
     {
      "t": "Ciclos limite (extensão)",
      "d": [
       "Ciclos limite (extensão)"
-     ]
+     ],
+     "a": "EDO-1.16-T4"
     }
    ],
    "e": 1,
@@ -939,6 +1010,9 @@
      "Modelos: predador–presa e pêndulo",
      "Ciclos limite (extensão)"
     ]
+   ],
+   "ea": [
+    "EDO-1.16-E1"
    ]
   },
   "1.17": {
@@ -947,19 +1021,22 @@
      "t": "Método de Euler e erro",
      "d": [
       "Método de Euler e erro"
-     ]
+     ],
+     "a": "EDO-1.17-T1"
     },
     {
      "t": "Runge–Kutta",
      "d": [
       "Runge–Kutta"
-     ]
+     ],
+     "a": "EDO-1.17-T2"
     },
     {
      "t": "Estabilidade e passo; sistemas",
      "d": [
       "Passo, estabilidade e sistemas"
-     ]
+     ],
+     "a": "EDO-1.17-T3"
     }
    ],
    "e": 1,
@@ -970,6 +1047,9 @@
      "Runge–Kutta",
      "Passo, estabilidade e sistemas"
     ]
+   ],
+   "ea": [
+    "EDO-1.17-E1"
    ]
   }
  }

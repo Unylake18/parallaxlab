@@ -4,6 +4,7 @@ Série pública: **CÁLCULO III · EP. 07**
 
 ```
 formato: longo_horizontal
+atlas_id: C3-3.2-T3
 tipo: teoria_visual
 serie_publica: CÁLCULO III · EP. 07
 titulo: Propriedades da integral dupla

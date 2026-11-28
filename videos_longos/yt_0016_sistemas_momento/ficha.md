@@ -3,6 +3,7 @@
 - **ID:** yt_0016 (provisório; Parte 2 de 2 do 4.9 — o yt_0015 é uma partícula). Série do 4.9: yt_0015 momento e impulso → **yt_0016 sistemas** →
   yt_0017 centro de massa → yt_0018 foguete (IDs provisórios).
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.10-T2
 - **natureza:** teoria_visual (com exercícios resolvidos)
 - **disciplina:** Física I · **bloco:** Momento e colisões · **modulo:** 4.9 Momento linear e impulso
 - **referencia:** Moysés 8.1–8.3 e 9.2 · Sears 8.2 (exercícios 8.17, 8.20, 8.25) · Feynman I, 10-5

@@ -16,6 +16,7 @@ Escopo ampliado em 2026-10-13 a pedido do usuário: V3 silenciosa mais didática
 
 - id: `yt_0004`
 - formato: `longo_horizontal`
+- atlas_id: EM-2.2-E1
 - natureza: `exercicio_resolvido`
 - curso: `Física III — Eletricidade e Magnetismo`
 - macroassunto: `eletromagnetismo`

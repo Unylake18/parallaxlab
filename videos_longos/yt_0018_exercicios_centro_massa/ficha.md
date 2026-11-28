@@ -3,6 +3,7 @@
 - **ID:** yt_0018 (continuação direta do yt_0017 · Centro de massa; o EN3 de lá promete a placa com furo, o fio no cubo, o gafanhoto e a
   resposta do disco). Série do 4.9: yt_0015 → yt_0016 → yt_0017 → **yt_0018 exercícios de centro de massa** → foguete.
 - **formato:** longo_horizontal
+- **atlas_id:** F1-1.10-E1
 - **natureza:** exercicio_resolvido
 - **disciplina:** Física I · **bloco:** Momento e colisões · **modulo:** 4.9 Momento linear e impulso
 - **referencia:** Sears 14ª ed. §8.5; Moysés vol. 1 cap. 8 (só na ficha e na descrição, nunca na tela). Epílogo: Einstein (1906). Números dos
