@@ -215,7 +215,7 @@ function renderNav(searching){
   const dsel = !searching && DATA.discs.find(x => x.key === state.tab);
   const idx = dsel ? `<div class="idx"><b class="idxh">Nesta disciplina</b>${dsel.blocks.map(b => `<div class="idxb">${esc(b.name)}</div>` + b.ids.filter(id => MODS[id]).map(id => { const bb = best(id), mm = MODS[id].m;
     return `<button type="button" class="idxm" data-go="${id}"><span class="lamp ${bb ? ST[bb][0] : 'none'}"></span><i>${mm.disp}</i><span>${esc(mm.name)}</span></button>`; }).join('')).join('')}</div><details class="alld"><summary>Todas as disciplinas</summary>${_p}</details>` : '';
-  $('#panel').innerHTML = idx || _p; $('#sheetBody').innerHTML = _p;
+  $('#panel').innerHTML = idx || _p; $('#sheetBody').innerHTML = idx || _p;
   const t = state.tab, on = k => t === k ? ' aria-current="page"' : '';
   $('#bnav').innerHTML = `<button data-tab="geral"${on('geral')}>${IC.home}<span>Início</span></button><button id="bdisc" aria-expanded="false">${IC.grid}<span>Disciplinas</span></button><button data-tab="videos"${on('videos')}>${IC.play}<span>Vídeos</span></button><button id="bsearch">${IC.search}<span>Buscar</span></button>`;
 }
@@ -291,7 +291,7 @@ function go(id){
 }
 function sheet(open){ $('#sheet').hidden = !open; $('#scrim').hidden = !open; const b = $('#bdisc'); if (b) b.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; }
 function closeNav(){ sheet(false); $('#panel').hidden = true; $('#pick').setAttribute('aria-expanded', 'false'); }
-$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:999px)').matches) { sheet($('#sheet').hidden); return; } const open = $('#panel').hidden; $('#panel').hidden = !open; $('#pick').setAttribute('aria-expanded', open); });
+$('#pick').addEventListener('click', () => { if (matchMedia('(max-width:879px)').matches) { sheet($('#sheet').hidden); return; } const open = $('#panel').hidden; $('#panel').hidden = !open; $('#pick').setAttribute('aria-expanded', open); });
 $('#scrim').addEventListener('click', () => sheet(false));
 addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
@@ -301,7 +301,7 @@ document.addEventListener('click', e => {
   const bd = e.target.closest('#bdisc'); if (bd) { sheet($('#sheet').hidden); return; }
   if (e.target.closest('#bsearch')) { pal(true); return; }
   const t = e.target.closest('[data-tab],[data-f],[data-go],[data-k],[data-toggle]'); if (!t) return;
-  if (t.dataset.go) { e.preventDefault(); go(t.dataset.go); return; }
+  if (t.dataset.go) { e.preventDefault(); closeNav(); go(t.dataset.go); return; }
   if ('toggle' in t.dataset) { const m = t.closest('.m'); toggle(m, !m.classList.contains('open')); return; }
   if (t.dataset.k) { state.k = t.dataset.k; try { localStorage.setItem('pl-kind', state.k); } catch(e){} render(); return; }
   if (t.dataset.f) { state.f = t.dataset.f; render(); return; }

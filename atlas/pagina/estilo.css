@@ -209,7 +209,7 @@ footer code{color:var(--muted)}
 .seq i+i{margin-left:2px}
 .stat{transition:transform .2s,border-color .2s}
 .stat:hover{transform:translateY(-2px);border-color:var(--edge2)}
-@media (min-width:1000px){
+@media (min-width:880px){
   .wrap{max-width:1200px;display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:32px;align-items:start}
   header{grid-column:1/-1;padding-block:44px 24px;gap:22px 32px}
   h1{font-size:64px}
@@ -238,7 +238,7 @@ footer code{color:var(--muted)}
 .dc i{display:block;height:4px;border-radius:3px;background:rgba(140,160,255,.15);overflow:hidden}
 .dc i s{display:block;height:100%;background:var(--ok);text-decoration:none}
 .bnav,.sheet,.scrim{display:none}
-@media (max-width:999px){
+@media (max-width:879px){
   body{padding-bottom:96px}
   .pick{display:none}.nav{display:none}
   .bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:35;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:rgba(8,10,26,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--edge2)}
@@ -352,7 +352,7 @@ footer code{color:var(--muted)}
 .path button:hover{transform:translateY(-1px);box-shadow:0 0 12px -2px var(--cyan)}
 .path button.ok{background:rgba(67,240,166,.12);box-shadow:0 0 10px -3px var(--ok)}
 .path button.prod{background:rgba(255,192,70,.12);box-shadow:0 0 10px -3px var(--prod)}
-@media (min-width:1000px){.path{row-gap:10px}}
+@media (min-width:880px){.path{row-gap:10px}}
 .dh>div{position:relative;overflow:hidden}
 .dh>div::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(63,224,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(63,224,255,.06) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(120deg,#000,transparent 70%);mask-image:linear-gradient(120deg,#000,transparent 70%)}
 .dh>div>*{position:relative}
@@ -427,7 +427,7 @@ body.editing .pv li.re{padding-right:12px}
 .editfab svg{width:17px;height:17px;color:var(--cyan)}
 .editfab[aria-pressed="true"]{border-color:var(--prod);box-shadow:0 0 26px -6px var(--prod)}
 .editfab[aria-pressed="true"] svg{color:var(--prod)}
-@media (min-width:1000px){.editfab{bottom:28px;left:auto;right:84px;transform:none}}
+@media (min-width:880px){.editfab{bottom:28px;left:auto;right:84px;transform:none}}
 .editbar{position:sticky;top:8px;z-index:30;display:flex;align-items:center;gap:12px;margin:10px 0;padding:10px 14px;border-radius:14px;border:1px solid rgba(255,192,70,.45);background:rgba(40,30,8,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13.5px;color:#ffe2a6}
 .editbar b{color:var(--prod)}
 .editbar button{margin-left:auto;flex:none;font:600 13px var(--f-display);padding:6px 12px;border-radius:10px;border:1px solid rgba(255,192,70,.5);background:none;color:var(--prod);cursor:pointer}
@@ -513,9 +513,9 @@ body.editing .pv li.re{padding-right:12px}
 .kind{font-size:11px}.kind em{font-size:10px}
 .pv small{letter-spacing:.02em}
 /* Filtros de situação: grade 2 × 2 na coluna lateral do computador, sem um item sozinho na segunda linha. */
-@media (min-width:1000px){#filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#filters .chip{justify-content:center}}
+@media (min-width:880px){#filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#filters .chip{justify-content:center}}
 /* Alvos de toque no celular: mínimo de 36 a 44 px nos botões pequenos. */
-@media (max-width:999px){
+@media (max-width:879px){
   .path button{min-height:36px;min-width:44px;padding:6px 10px}
   .bx{min-height:40px}
   .f a,.go{display:inline-block;padding:6px 8px;margin:2px 0}
@@ -533,7 +533,7 @@ body.editing .pv li.re{padding-right:12px}
 .dn{font-size:15px}
 .dn u{width:20px;height:20px;margin-right:7px;font-size:11px}
 .dm{font-size:13px}
-@media (max-width:999px){.dcgrid{grid-template-columns:1fr 1fr}.dn{font-size:14px;line-height:1.25}.dn u{display:none}.dm em{display:block}}
+@media (max-width:879px){.dcgrid{grid-template-columns:1fr 1fr}.dn{font-size:14px;line-height:1.25}.dn u{display:none}.dm em{display:block}}
 .mapa .tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
 .mapa .tile{height:auto;min-height:52px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;padding:7px 9px;text-align:left}
 .mapa .tile b{font:600 12px var(--f-mono)}
@@ -541,14 +541,14 @@ body.editing .pv li.re{padding-right:12px}
 .mapa .tile:not(.ok):not(.prod) span{color:var(--muted)}
 .mapa .tile.ok span,.mapa .tile.prod span{color:#081016}
 .mapa .tile sup{top:6px;right:7px}
-@media (max-width:999px){.mapa .tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:879px){.mapa .tiles{grid-template-columns:1fr 1fr}}
 .dc{display:flex;flex-direction:column}.dc i{margin-top:auto}.dcs+.emwrap{margin-top:18px}
 /* Mapa: seções lado a lado em fluxo contínuo, em vez de uma linha inteira por seção. */
 .mapa .cgs{display:flex;flex-wrap:wrap;gap:4px 18px}
 .mapa .cg{flex:0 1 auto;min-width:0}
 .mapa .cg .tiles{display:flex;flex-wrap:wrap;gap:6px}
 .mapa .cg .tile{width:150px}
-@media (max-width:999px){.mapa .cgs{display:block}.mapa .cg .tiles{display:grid;grid-template-columns:1fr 1fr}.mapa .cg .tile{width:auto}}
+@media (max-width:879px){.mapa .cgs{display:block}.mapa .cg .tiles{display:grid;grid-template-columns:1fr 1fr}.mapa .cg .tile{width:auto}}
 
 /* Fase 3 do visual (2026-11-28): navegação. Topo grande só no Início; nas outras telas fica o título pequeno
    (que volta ao Início) e uma trilha presa no alto. Lateral do computador com o índice da disciplina aberta. */
@@ -556,14 +556,14 @@ body.compact header .lede,body.compact header .stats,body.compact header .seq,bo
 body.compact header{padding-block:18px 10px;grid-template-columns:1fr}
 body.compact h1{font-size:26px;cursor:pointer;padding-right:0}
 body.compact .eyebrow{padding-right:0;margin-bottom:6px}
-@media (min-width:1000px){body.compact header{padding-block:26px 16px}body.compact h1{font-size:30px}}
+@media (min-width:880px){body.compact header{padding-block:26px 16px}body.compact h1{font-size:30px}}
 .trail{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0;margin:0 0 14px;padding:10px 14px;border:1px solid var(--edge);border-radius:14px;background:rgba(10,13,31,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font:600 14px var(--f-display)}
 .trail button{flex:none;background:none;border:0;padding:4px 0;color:var(--cyan);font:inherit;cursor:pointer}
 .trail button:hover{text-decoration:underline}
 .trail>span[aria-hidden]{color:var(--dim)}
 .trail b{flex:none;font-weight:700}
 .trm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-weight:500}
-@media (min-width:1000px){.trail{top:16px}}
+@media (min-width:880px){.trail{top:16px}}
 .idx{display:grid;gap:2px}
 .idxh{display:block;font:600 12px var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin:2px 0 4px}
 .idxb{font:600 12px var(--f-display);color:var(--muted);margin:10px 0 2px}
@@ -574,11 +574,14 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .alld{margin-top:16px;border-top:1px solid var(--edge);padding-top:10px}
 .alld summary{cursor:pointer;font:600 13px var(--f-display);color:var(--muted);padding:6px 0}
 .alld[open] summary{margin-bottom:8px}
-@media (min-width:1000px){.bchips button[data-blk]{display:none}}
+@media (min-width:880px){.bchips button[data-blk]{display:none}}
 #cmdk{display:none}
 .bar .editfab{position:static;transform:none;width:100%;justify-content:center;margin-top:10px;box-shadow:none}
-@media (max-width:999px){.bar .editfab{padding:9px 14px}}
+@media (max-width:879px){.bar .editfab{padding:9px 14px}}
 .trail{background:rgba(10,13,31,.97)}
 .idxm.on{background:rgba(63,224,255,.1);border-color:rgba(63,224,255,.35)}
-@media (max-width:999px){.dh h2{font-size:24px;line-height:1.15}}
+@media (max-width:879px){.dh h2{font-size:24px;line-height:1.15}}
 .ring small{font-size:10.5px;letter-spacing:.04em}
+/* Lateral a partir de 880 px (cabe no painel de artefato do Claude no computador); entre 880 e 1100 px ela é mais estreita. */
+@media (min-width:880px) and (max-width:1099px){.wrap{grid-template-columns:280px minmax(0,1fr);column-gap:22px}.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:52px}}
+.sheet .idx{margin-bottom:6px}
