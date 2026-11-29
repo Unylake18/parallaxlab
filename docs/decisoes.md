@@ -245,6 +245,14 @@ Render, QA, documentação e ações de Git devem ser proporcionais à etapa e a
 - Dois painéis com escalas diferentes: uma grade por painel (`area=`), o resto liso. Sem gráfico: `papel()` na unidade padrão. A grade entra e sai com FadeIn/FadeOut, nunca com updater.
 - Substitui a regra de eixos presos (`eixos_no_papel` com encaixe, `janela`) de 2026-11-09. yt_0026 trocado já entregue; yt_0027–yt_0029 adotam na próxima rodada de cada um. Detalhe em `docs/padrao_video_longo.md` (seção "Série Cálculo I–IV").
 
+## 2026-11-14 — Conta inteira, sem pular degrau
+
+- Toda conta é desenvolvida na tela do básico ao avançado (fórmula-mãe, origem de cada número, escada completa, glyph map nas manipulações). Vale para longos e curtos novos de Física e Cálculo. Detalhe em `docs/padrao_video_longo.md` §9.
+
+## 2026-11-15 — Narração: a tela mostra, a voz conversa
+
+- A tela mostra a álgebra passo a passo, sem pressa; a voz não lê número por número nem encurta: conversa como professor (ação, resultado, o que o aluno já sabe, porquê, exemplos e aplicações), mantendo o rigor. Vale para vídeos novos. Vale para longos e curtos de todas as séries, não só do Cálculo. Detalhe em `docs/regra_narracao_tela_voz.md`.
+
 ## 2026-11-27 — Duração-alvo dos longos e curto de divulgação
 
 - Decisão do Kaio: a duração-alvo dos longos passa a ser **15–20 min** para vídeo de teoria (antes 8–15 min) e **≈ 30 min** para vídeo de exercícios integradores (antes 25–30 min). Motivo: a média real do Cálculo III ficou entre 15 e 20 min por teoria e ≈ 30 min por exercícios; os 8 min nunca aconteceram e o planejamento não se prende mais a eles.

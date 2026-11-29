@@ -111,6 +111,14 @@ Ao fixar uma cor nova num vídeo, acrescente a linha na tabela "Definidas" com o
 
 Geração, voz, modelo e regras gerais das tags: `docs/roteiro_voz_elevenlabs_v4.md`. Para os longos, valem estas regras a mais:
 
+**Regra-mãe (desde 2026-11-15, vale para todo vídeo novo):** a tela mostra, a voz conversa. Detalhe em `docs/regra_narracao_tela_voz.md`. Resumo:
+- A voz **não lê termo a termo** o que está escrito ("meio, menos três dezesseis avos, mais…").
+- A voz **também não encurta**: a conversa ocupa o tempo que a leitura ocupava.
+- Em conta mecânica, a voz diz a ação e o resultado, como professor ("agora o MMC", "um menos o outro dá isso", "essa fração você já conhece").
+- Em definição, propriedade, símbolo novo e resultado, a voz explica: raciocínio (por que esse passo), exemplos e aplicações palpáveis, intuição antes da conta e interpretação depois. O tom é próximo, e o rigor se mantém.
+- Símbolo novo é lido uma vez ("lê-se…").
+- Ao roteirizar, marque cada linha da coluna como [ensina] ou [mecânica].
+
 - **Explique tudo, sem se preocupar com o tempo da animação.** A fala manda; a cena se estica para acompanhar (`self.wait`, holds,
   âncoras `an(n, k)` que encaixam cada trecho na voz). Nunca cortar um passo didático para caber num tempo de animação.
 - **Nunca a letra solta: sempre o nome completo.** "a distância ao eixo", e não "ésse"; "a velocidade da barra", e não "u";
@@ -180,6 +188,24 @@ Geração, voz, modelo e regras gerais das tags: `docs/roteiro_voz_elevenlabs_v4
 | Preview 960×540 | se o QA reprovar a legibilidade, subir só o traço (1,0 px), nunca a ponta |
 
 Portão de QA `FLASH POR QUADRO`: no quadro `t0−1` de cada termo escrito/voado, a tinta no retângulo de destino é igual à do fundo (≤ 2% de pixels claros) e o termo não aparece completo antes de `t0`. FALHA com qualquer evento.
+
+## 9. Conta inteira: nenhum passo pulado (regra permanente, 2026-11-14)
+
+Toda conta é desenvolvida na tela do básico ao avançado, sem pular degrau e sem "dá" escondido por seta. Cada número mostra de onde veio. Vale para longos e curtos, de Física e de Cálculo; vídeos já entregues não são refeitos.
+
+1. **Fórmula-mãe primeiro.** A expressão geral é escrita antes de qualquer número (ex.: `rot F = ∂Q/∂x − ∂P/∂y`, `ω² = k/m`).
+2. **Origem de cada valor.** Valores com origem no desenho (cota, componente, ponto, célula de tabela) **voam** da fonte (`TransformFromCopy`). Resultado vindo da geometria ganha chave no desenho (base · altura, πr²).
+3. **Escada completa**, com os degraus que costumam ser pulados:
+   - integral: primitiva com colchete `[G]ₐᵇ` → `G(b) − G(a)` com os valores substituídos → número;
+   - substituição: a linha `u = …`, `du = …` e a linha dos limites novos, com o sinal quando o limite inverte;
+   - trigonometria: o triângulo no desenho;
+   - comprimento: saída − entrada;
+   - frações: o MMC, o cancelamento e a simplificação aparecem;
+   - física: unidades conferidas na tela e substituição numérica só depois da expressão literal final.
+4. **Manipulação = `TransformByGlyphMap`** com mapa explícito. No cancelamento, o par acende na mesma cor e some junto. Sem linha órfã começando por "=".
+5. **Resultado reutilizado** vira chip no topo da coluna, nunca linha estacionada no rodapé.
+6. **Ritmo:** a animação não acelera para caber na voz; a cena se estica. A tela nunca escreve em silêncio, e a voz nunca fala de algo que ainda não está na tela.
+7. **Handoff e QA:** todo handoff traz as contas escritas linha a linha. O QA lista cada degrau com o tempo em que aparece e confere a regra `FLASH POR QUADRO` (§8).
 
 
 ## Série Cálculo I–IV (exceção de fundo)

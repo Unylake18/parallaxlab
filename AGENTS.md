@@ -97,6 +97,7 @@ Vale para todo vídeo novo; os já entregues não são refeitos. Detalhe em `doc
 - A tela mostra a álgebra inteira, passo a passo e sem pressa; nunca escreve em silêncio.
 - A voz não lê número por número o que está escrito e não encurta: conversa como professor (ação, resultado, o que o aluno já sabe, porquê, exemplos e aplicações), com rigor.
 - A duração da narração por âncora não cai; o tempo antes usado para ler números passa a ser conversa.
+- Conta inteira, sem pular degrau: ver `docs/padrao_video_longo.md` §9.
 
 ## Documentação
 
