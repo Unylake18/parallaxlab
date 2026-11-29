@@ -34,7 +34,7 @@ que não marca nada) só são listados.
 
 ## Campos
 
-- Módulo: `id` interno (ex.: `10.12`, `EM 2.2`), `disp` = número exibido (ex.: `3.12`), `topics`, `f` (pré-requisitos, pontes, âncora, observação).
+- Módulo: `id` interno (ex.: `10.12`, `EM 2`, um módulo por capítulo do Griffiths), `disp` = número exibido (ex.: `3.12`), `topics`, `f` (pré-requisitos, pontes, âncora, observação).
 - Plano (`plano.<disp>`): `t` = vídeos de teoria (`{t, d, a}`, `{t, d, a, ok: yt_NNNN}` ou reaproveitamento `{t, r: '3.12-T1', u: '10.12', d}`), `e` = nº de exercícios, `ea` = atlas_id dos exercícios, `ed` = conteúdo de cada exercício, `x` = exercícios com vídeo (`{t, ok}`).
 - Vídeo: `id`, `a` atlas_id (longos), `t` título, `m` módulo interno, `s` entregue|producao, `k` longo|curto, `c` tópicos cobertos (`#i`, código da seção ou `all`).
 

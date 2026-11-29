@@ -39,7 +39,8 @@ SAIDA_PADRAO = RAIZ.parent / "docs" / "mapa_interativo" / "mapa_parallax_lab.htm
 STATUS_VIDEO = {"entregue", "producao"}
 FORMATOS = {"longo", "curto"}
 # IDs internos de módulo: "4.10", "EM 7.2", "MA 1.1"...
-RE_ID = re.compile(r"\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) )?\d+\.\d+\b")
+# o Eletromagnetismo usa um módulo por capítulo do Griffiths: "EM 2"
+RE_ID = re.compile(r"\bEM \d+\b(?!\.\d)|\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) )?\d+\.\d+\b")
 # Prefixo do atlas_id por disciplina interna.
 PREFIXO = {"d4": "F1", "d5": "F2", "d6": "F3", "d7": "F4", "em": "EM", "d8": "C1", "d9": "C2", "d10": "C3",
            "d11": "C4", "d13": "AL", "d14": "EDO", "d15": "EDP", "ma": "MA", "mq": "MQ", "fe": "FE",

@@ -45,7 +45,7 @@ const TAG = {
   d5:'Tudo que oscila, flui ou esquenta: ondas, som, fluidos e termodinâmica.',
   d6:'Cargas, campos e circuitos: a primeira viagem pelo eletromagnetismo.',
   d7:'Luz, relatividade e o salto para o mundo quântico.',
-  em:'O Griffiths seção por seção: campos, potenciais, Maxwell e radiação.',
+  em:'O Griffiths (5ª ed.) capítulo por capítulo: campos, potenciais, Maxwell, radiação e relatividade.',
   d8:'Do número real à integral e ao Taylor: o curso inteiro do Guidorizzi, volume 1.',
   d9:'Integral avançada, curvas e todas as ferramentas de várias variáveis (Guidorizzi, volume 2).',
   d10:'Integrais duplas e triplas e o cálculo vetorial até Gauss e Stokes (Guidorizzi, volume 3).',
@@ -89,7 +89,7 @@ function ring(c, n, label){
   return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(140,160,255,.12)" stroke-width="8"/>${segs}</svg><div class="v"><b data-count="${pct}">${pct}%</b><small>${label}</small></div>`;
 }
 function linkify(t, from){
-  return esc(t).replace(/((?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|EM [A-C]\b|EM \d+\.\d+|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `<a href="#" data-go="${x}">${lbl(x, from)}</a>` : x)
+  return esc(t).replace(/((?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|EM \d+\b(?!\.\d)|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `<a href="#" data-go="${x}">${lbl(x, from)}</a>` : x)
     .replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*/g,'');
 }
 function vcard(v, withMod){
@@ -566,7 +566,7 @@ function textoYT(slot){
   const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : null, pontos = it && it.d ? it.d : ((pl.ed || [])[n] || []);
   const vidOf = x => x.ok ? VID1(x.ok) : null, noAr = v => v && v.s === 'entregue' && v.pub && /^https:\/\//.test(v.pub.url || '');
   const antes = S.slice(0, i).filter(x => x.mid === me.mid);
-  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/((?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
+  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
   const dosPre = pre.flatMap(id => (VBY[id] || []).filter(v => v.k === 'longo'));
   const cands = [...antes.map(vidOf).filter(Boolean), ...dosPre].filter((v, j, a) => a.findIndex(z => z.id === v.id) === j);
   const citar = cands.filter(noAr), naoCitar = cands.filter(v => v.s === 'entregue' && !noAr(v));

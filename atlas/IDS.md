@@ -137,55 +137,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F4-4.11 | 7.11 | Estrutura atômica |
 | F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
 | F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
-| EM-1.1 | EM 1.1 | Álgebra vetorial |
-| EM-1.2 | EM 1.2 | Cálculo diferencial |
-| EM-1.3 | EM 1.3 | Cálculo integral |
-| EM-1.4 | EM 1.4 | Coordenadas curvilíneas |
-| EM-1.5 | EM 1.5 | A função delta de Dirac |
-| EM-1.6 | EM 1.6 | Teoria dos campos vetoriais |
-| EM-2.1 | EM 2.1 | O campo elétrico |
-| EM-2.2 | EM 2.2 | Divergente e rotacional do campo eletrostático |
-| EM-2.3 | EM 2.3 | Potencial elétrico |
-| EM-2.4 | EM 2.4 | Trabalho e energia na eletrostática |
-| EM-2.5 | EM 2.5 | Condutores |
-| EM-3.1 | EM 3.1 | Equação de Laplace |
-| EM-3.2 | EM 3.2 | Método das imagens |
-| EM-3.3 | EM 3.3 | Separação de variáveis |
-| EM-3.4 | EM 3.4 | Expansão multipolar |
-| EM-4.1 | EM 4.1 | Polarização |
-| EM-4.2 | EM 4.2 | O campo de um objeto polarizado |
-| EM-4.3 | EM 4.3 | O deslocamento elétrico |
-| EM-4.4 | EM 4.4 | Dielétricos lineares |
-| EM-5.1 | EM 5.1 | A força de Lorentz |
-| EM-5.2 | EM 5.2 | A lei de Biot–Savart |
-| EM-5.3 | EM 5.3 | Divergente e rotacional de B |
-| EM-5.4 | EM 5.4 | O potencial vetor magnético |
-| EM-6.1 | EM 6.1 | Magnetização |
-| EM-6.2 | EM 6.2 | O campo de um objeto magnetizado |
-| EM-6.3 | EM 6.3 | O campo auxiliar H |
-| EM-6.4 | EM 6.4 | Meios lineares e não lineares |
-| EM-7.1 | EM 7.1 | Força eletromotriz |
-| EM-7.2 | EM 7.2 | Indução eletromagnética |
-| EM-7.3 | EM 7.3 | Equações de Maxwell |
-| EM-8.1 | EM 8.1 | Carga e energia |
-| EM-8.2 | EM 8.2 | Momento |
-| EM-8.3 | EM 8.3 | Forças magnéticas não realizam trabalho |
-| EM-9.1 | EM 9.1 | Ondas em uma dimensão |
-| EM-9.2 | EM 9.2 | Ondas eletromagnéticas no vácuo |
-| EM-9.3 | EM 9.3 | Ondas eletromagnéticas na matéria |
-| EM-9.4 | EM 9.4 | Absorção e dispersão |
-| EM-9.5 | EM 9.5 | Ondas guiadas |
-| EM-10.1 | EM 10.1 | A formulação por potenciais |
-| EM-10.2 | EM 10.2 | Distribuições contínuas |
-| EM-10.3 | EM 10.3 | Cargas pontuais |
-| EM-11.1 | EM 11.1 | Radiação de dipolo |
-| EM-11.2 | EM 11.2 | Cargas pontuais |
-| EM-12.1 | EM 12.1 | A teoria da relatividade especial |
-| EM-12.2 | EM 12.2 | Mecânica relativística |
-| EM-12.3 | EM 12.3 | Eletrodinâmica relativística |
-| EM-A | EM A | Cálculo vetorial em coordenadas curvilíneas |
-| EM-B | EM B | O teorema de Helmholtz |
-| EM-C | EM C | Unidades |
+| EM-1 | EM 1 | Análise vetorial |
+| EM-2 | EM 2 | Eletrostática |
+| EM-3 | EM 3 | Potenciais |
+| EM-4 | EM 4 | Campos elétricos na matéria |
+| EM-5 | EM 5 | Magnetostática |
+| EM-6 | EM 6 | Campos magnéticos na matéria |
+| EM-7 | EM 7 | Eletrodinâmica |
+| EM-8 | EM 8 | Leis de conservação |
+| EM-9 | EM 9 | Ondas eletromagnéticas |
+| EM-10 | EM 10 | Potenciais e campos |
+| EM-11 | EM 11 | Radiação |
+| EM-12 | EM 12 | Eletrodinâmica e relatividade |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
 | C1-1.3 | 8.3 | Limite e continuidade |
