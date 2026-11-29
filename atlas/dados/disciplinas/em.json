@@ -94,7 +94,7 @@
      "Pré-requisitos": "9.11, 9.13, 10.6, 10.10, 10.11.",
      "Âncora sugerida": "“Por que o eletromagnetismo sempre fala de dois pontos: onde está a fonte e onde se mede o campo?”",
      "Pontes": "10.1, 10.12, 10.11, 4.9 (força impulsiva).",
-     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 1 (pp. 1–56). Capítulo de preparação: quase tudo é o mesmo vídeo do Cálculo II e III; os vídeos próprios cobrem o que só o Griffiths faz (produtos triplos, transformação de vetores, regras de produto, delta de Dirac e Helmholtz). Dá para começar o curso pelo Cap. 2 e pôr o Cap. 1 na playlist como preparação."
+     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 1 (pp. 1–56). Capítulo de preparação: quase tudo é o mesmo vídeo do Cálculo II e III; os 4 vídeos próprios cobrem o que só o Griffiths faz (vetores e sua transformação, regras de produto, delta de Dirac e Helmholtz). Dá para começar o curso pelo Cap. 2 e pôr o Cap. 1 na playlist como preparação."
     }
    },
    {
@@ -123,13 +123,14 @@
      "propriedades básicas dos condutores (2.5.1);",
      "cargas induzidas (2.5.2);",
      "carga superficial e a força num condutor (2.5.3);",
-     "capacitores (2.5.4)."
+     "capacitores (2.5.4);",
+     "Apêndice C: unidades, SI e gaussiano."
     ],
     "f": {
      "Pré-requisitos": "EM 1.",
      "Âncora sugerida": "“Quando a lei de Gauss realmente permite calcular o campo, e por que escolher qualquer superfície fechada não basta?” (a pergunta do `yt_0001`).",
      "Pontes": "10.1, 10.10.",
-     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 2 (pp. 57–112)."
+     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 2 (pp. 57–112). O Apêndice C (unidades, SI e gaussiano) entra no primeiro vídeo, junto com a lei de Coulomb."
     }
    },
    {
@@ -378,13 +379,12 @@
      "como os campos se transformam (12.3.2);",
      "o tensor do campo (12.3.3);",
      "a eletrodinâmica em notação tensorial (12.3.4);",
-     "potenciais relativísticos (12.3.5);",
-     "Apêndice C: unidades, SI e gaussiano."
+     "potenciais relativísticos (12.3.5)."
     ],
     "f": {
      "Pré-requisitos": "EM 11, 7.6.",
      "Âncora sugerida": "“O magnetismo é a eletricidade vista de outro referencial?”",
-     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 12 (pp. 508–590). Os vídeos de relatividade especial são os mesmos da Física IV 4.6; aqui entram os complementos do Griffiths e o Apêndice C (unidades)."
+     "Observação editorial": "Griffiths, Introduction to Electrodynamics, 5ª ed., cap. 12 (pp. 508–590). Os vídeos de relatividade especial são os mesmos da Física IV 4.6; aqui entram os complementos do Griffiths."
     }
    }
   ],
@@ -395,34 +395,16 @@
   "1": {
    "t": [
     {
-     "t": "Abertura: o que é a eletrodinâmica",
+     "t": "Vetores: operações, produtos triplos, separação e transformação",
      "d": [
-      "Abertura: o que é a eletrodinâmica e os quatro domínios da mecânica (Advertisement)"
-     ],
-     "a": "EM-1-T1"
-    },
-    {
-     "t": "Vetores: operações e componentes",
-     "d": [
+      "Abertura: o que é a eletrodinâmica e os quatro domínios da mecânica (Advertisement)",
       "Operações com vetores (1.1.1)",
-      "Álgebra vetorial em componentes (1.1.2)"
-     ],
-     "a": "EM-1-T2"
-    },
-    {
-     "t": "Produtos triplos e o vetor separação",
-     "d": [
+      "Álgebra vetorial em componentes (1.1.2)",
       "Produtos triplos (1.1.3)",
-      "Vetores posição, deslocamento e separação, `𝓻 = r − r′` (1.1.4)"
-     ],
-     "a": "EM-1-T3"
-    },
-    {
-     "t": "Como os vetores se transformam",
-     "d": [
+      "Vetores posição, deslocamento e separação, `𝓻 = r − r′` (1.1.4)",
       "Como os vetores se transformam (1.1.5)"
      ],
-     "a": "EM-1-T4"
+     "a": "EM-1-T1"
     },
     {
      "t": "Gradiente: interpretação geométrica",
@@ -450,7 +432,7 @@
       "Derivadas segundas e o laplaciano (1.2.7)",
       "Integração por partes (1.3.6)"
      ],
-     "a": "EM-1-T7"
+     "a": "EM-1-T4"
     },
     {
      "t": "Integral de um campo vetorial sobre uma curva",
@@ -526,19 +508,13 @@
      ]
     },
     {
-     "t": "O paradoxo de r̂/r²: divergente zero e fluxo 4π",
+     "t": "Delta de Dirac: o paradoxo de r̂/r² e a carga pontual como densidade",
      "d": [
-      "O divergente de `r̂/r²` (1.5.1)"
-     ],
-     "a": "EM-1-T17"
-    },
-    {
-     "t": "Delta de Dirac em 1D e 3D: a carga pontual como densidade",
-     "d": [
+      "O divergente de `r̂/r²` (1.5.1)",
       "A função delta de Dirac em uma dimensão (1.5.2)",
       "A função delta em três dimensões (1.5.3)"
      ],
-     "a": "EM-1-T18"
+     "a": "EM-1-T14"
     },
     {
      "t": "Teorema de Helmholtz, potenciais e a demonstração",
@@ -547,61 +523,43 @@
       "Potenciais (1.6.2)",
       "Apêndice B: a demonstração do teorema de Helmholtz"
      ],
-     "a": "EM-1-T19"
+     "a": "EM-1-T15"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: álgebra e cálculo diferencial vetorial",
-    "Exercícios: integrais, curvilíneas, delta e Helmholtz"
+    "Exercícios de análise vetorial"
    ],
    "ed": [
     [
-     "Operações com vetores (1.1.1)",
-     "Álgebra vetorial em componentes (1.1.2)",
      "Produtos triplos (1.1.3)",
-     "Vetores posição, deslocamento e separação, `𝓻 = r − r′` (1.1.4)",
      "Como os vetores se transformam (1.1.5)",
-     "Gradiente (1.2.2)",
-     "O divergente (1.2.4)",
-     "O rotacional (1.2.5)",
      "Regras de produto (1.2.6)",
-     "Derivadas segundas e o laplaciano (1.2.7)"
-    ],
-    [
-     "Integrais de linha, de superfície e de volume (1.3.1)",
      "O teorema fundamental para gradientes (1.3.3)",
      "O teorema fundamental para divergentes (Gauss) (1.3.4)",
      "O teorema fundamental para rotacionais (Stokes) (1.3.5)",
      "Coordenadas esféricas (1.4.1)",
-     "Coordenadas cilíndricas (1.4.2)",
      "A função delta em três dimensões (1.5.3)",
      "Potenciais (1.6.2)"
     ]
    ],
    "ea": [
-    "EM-1-E1",
-    "EM-1-E2"
+    "EM-1-E1"
    ]
   },
   "2": {
    "t": [
     {
-     "t": "Coulomb, campo e superposição",
+     "t": "Coulomb, campo, distribuições contínuas e unidades",
      "d": [
       "Introdução: o problema fundamental da eletrodinâmica (2.1.1)",
       "Lei de Coulomb (2.1.2)",
-      "O campo elétrico e a superposição (2.1.3)"
+      "O campo elétrico e a superposição (2.1.3)",
+      "Distribuições contínuas de carga (2.1.4)",
+      "Apêndice C: unidades, SI e gaussiano"
      ],
      "a": "EM-2-T1"
-    },
-    {
-     "t": "Distribuições contínuas de carga",
-     "d": [
-      "Distribuições contínuas de carga (2.1.4)"
-     ],
-     "a": "EM-2-T2"
     },
     {
      "t": "Lei de Gauss",
@@ -629,59 +587,35 @@
      ]
     },
     {
-     "t": "Potencial: E = −∇V, referência e superposição",
+     "t": "Potencial: E = −∇V, Poisson, Laplace e condições de contorno",
      "d": [
       "Introdução ao potencial: `E = −∇V` (2.3.1)",
-      "Comentários sobre o potencial: referência, superposição e unidades (2.3.2)"
+      "Comentários sobre o potencial: referência, superposição e unidades (2.3.2)",
+      "Equações de Poisson e de Laplace (2.3.3)",
+      "O potencial de uma distribuição localizada (2.3.4)",
+      "Condições de contorno (2.3.5)"
+     ],
+     "a": "EM-2-T2"
+    },
+    {
+     "t": "Trabalho e energia: de cargas pontuais a W = (ε₀/2)∫E² dτ",
+     "d": [
+      "O trabalho para mover uma carga (2.4.1)",
+      "A energia de uma distribuição de cargas pontuais (2.4.2)",
+      "A energia de uma distribuição contínua, `W = (ε₀/2)∫E² dτ` (2.4.3)",
+      "Comentários sobre a energia eletrostática (2.4.4)"
      ],
      "a": "EM-2-T3"
     },
     {
-     "t": "Poisson, Laplace e o potencial de uma distribuição",
-     "d": [
-      "Equações de Poisson e de Laplace (2.3.3)",
-      "O potencial de uma distribuição localizada (2.3.4)"
-     ],
-     "a": "EM-2-T4"
-    },
-    {
-     "t": "Condições de contorno: o salto de E e a continuidade de V",
-     "d": [
-      "Condições de contorno (2.3.5)"
-     ],
-     "a": "EM-2-T5"
-    },
-    {
-     "t": "Trabalho e energia de cargas pontuais",
-     "d": [
-      "O trabalho para mover uma carga (2.4.1)",
-      "A energia de uma distribuição de cargas pontuais (2.4.2)"
-     ],
-     "a": "EM-2-T6"
-    },
-    {
-     "t": "Energia no campo, W = (ε₀/2)∫E² dτ, e seus paradoxos",
-     "d": [
-      "A energia de uma distribuição contínua, `W = (ε₀/2)∫E² dτ` (2.4.3)",
-      "Comentários sobre a energia eletrostática (2.4.4)"
-     ],
-     "a": "EM-2-T7"
-    },
-    {
-     "t": "Condutores e cargas induzidas",
+     "t": "Condutores, pressão eletrostática e capacitores",
      "d": [
       "Propriedades básicas dos condutores (2.5.1)",
-      "Cargas induzidas (2.5.2)"
-     ],
-     "a": "EM-2-T8"
-    },
-    {
-     "t": "Pressão eletrostática e capacitores",
-     "d": [
+      "Cargas induzidas (2.5.2)",
       "Carga superficial e a força num condutor (2.5.3)",
       "Capacitores (2.5.4)"
      ],
-     "a": "EM-2-T9"
+     "a": "EM-2-T4"
     }
    ],
    "e": 2,
@@ -714,227 +648,129 @@
   "3": {
    "t": [
     {
-     "t": "Laplace em 1D, 2D e 3D: a propriedade da média",
+     "t": "Equação de Laplace e os teoremas de unicidade",
      "d": [
       "Introdução à equação de Laplace (3.1.1)",
       "A equação de Laplace em uma dimensão (3.1.2)",
       "A equação de Laplace em duas dimensões (3.1.3)",
-      "A equação de Laplace em três dimensões (3.1.4)"
+      "A equação de Laplace em três dimensões (3.1.4)",
+      "Condições de contorno e teoremas de unicidade (3.1.5)",
+      "Condutores e o segundo teorema de unicidade (3.1.6)"
      ],
      "a": "EM-3-T1"
     },
     {
-     "t": "Condições de contorno e o primeiro teorema de unicidade",
+     "t": "Método das imagens: plano e esfera aterrados",
      "d": [
-      "Condições de contorno e teoremas de unicidade (3.1.5)"
+      "O problema clássico das imagens (3.2.1)",
+      "A carga superficial induzida (3.2.2)",
+      "Força e energia (3.2.3)",
+      "Outros problemas de imagens (3.2.4)"
      ],
      "a": "EM-3-T2"
     },
     {
-     "t": "Condutores e o segundo teorema de unicidade",
+     "t": "Separação de variáveis em cartesianas: séries de Fourier",
      "d": [
-      "Condutores e o segundo teorema de unicidade (3.1.6)"
+      "Separação de variáveis em coordenadas cartesianas (3.3.1)"
      ],
      "a": "EM-3-T3"
     },
     {
-     "t": "Carga diante do plano aterrado: imagem, carga induzida, força e energia",
+     "t": "Separação de variáveis em esféricas: Legendre e a esfera num campo uniforme",
      "d": [
-      "O problema clássico das imagens (3.2.1)",
-      "A carga superficial induzida (3.2.2)",
-      "Força e energia (3.2.3)"
+      "Separação de variáveis em coordenadas esféricas (3.3.2)"
      ],
      "a": "EM-3-T4"
     },
     {
-     "t": "Outros problemas de imagens: a esfera aterrada",
+     "t": "Expansão multipolar: monopolo, dipolo e o campo do dipolo",
      "d": [
-      "Outros problemas de imagens (3.2.4)"
-     ],
-     "a": "EM-3-T5"
-    },
-    {
-     "t": "Separação em cartesianas I: a fenda e as séries de Fourier",
-     "d": [
-      "Separação de variáveis em coordenadas cartesianas (3.3.1)"
-     ],
-     "a": "EM-3-T6"
-    },
-    {
-     "t": "Separação em cartesianas II: o tubo e a caixa",
-     "d": [
-      "Separação de variáveis em coordenadas cartesianas (3.3.1)"
-     ],
-     "a": "EM-3-T7"
-    },
-    {
-     "t": "Separação em esféricas: os polinômios de Legendre",
-     "d": [
-      "Separação de variáveis em coordenadas esféricas (3.3.2)"
-     ],
-     "a": "EM-3-T8"
-    },
-    {
-     "t": "Esferas: potencial dado na casca e esfera num campo uniforme",
-     "d": [
-      "Separação de variáveis em coordenadas esféricas (3.3.2)"
-     ],
-     "a": "EM-3-T9"
-    },
-    {
-     "t": "Potenciais aproximados a grandes distâncias",
-     "d": [
-      "Potenciais aproximados a grandes distâncias (3.4.1)"
-     ],
-     "a": "EM-3-T10"
-    },
-    {
-     "t": "Monopolo, dipolo e a escolha da origem",
-     "d": [
+      "Potenciais aproximados a grandes distâncias (3.4.1)",
       "Os termos de monopolo e de dipolo (3.4.2)",
-      "A origem das coordenadas na expansão multipolar (3.4.3)"
-     ],
-     "a": "EM-3-T11"
-    },
-    {
-     "t": "O campo do dipolo elétrico",
-     "d": [
+      "A origem das coordenadas na expansão multipolar (3.4.3)",
       "O campo elétrico de um dipolo (3.4.4)"
      ],
-     "a": "EM-3-T12"
+     "a": "EM-3-T5"
     }
    ],
-   "e": 3,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: Laplace, unicidade e imagens",
-    "Exercícios de separação de variáveis",
-    "Exercícios de expansão multipolar"
+    "Exercícios de potenciais"
    ],
    "ed": [
     [
-     "A equação de Laplace em três dimensões (3.1.4)",
      "Condições de contorno e teoremas de unicidade (3.1.5)",
-     "Força e energia (3.2.3)",
-     "Outros problemas de imagens (3.2.4)"
-    ],
-    [
+     "Outros problemas de imagens (3.2.4)",
      "Separação de variáveis em coordenadas cartesianas (3.3.1)",
-     "Separação de variáveis em coordenadas esféricas (3.3.2)"
-    ],
-    [
-     "Potenciais aproximados a grandes distâncias (3.4.1)",
-     "Os termos de monopolo e de dipolo (3.4.2)",
-     "O campo elétrico de um dipolo (3.4.4)"
+     "Separação de variáveis em coordenadas esféricas (3.3.2)",
+     "Os termos de monopolo e de dipolo (3.4.2)"
     ]
    ],
    "ea": [
-    "EM-3-E1",
-    "EM-3-E2",
-    "EM-3-E3"
+    "EM-3-E1"
    ]
   },
   "4": {
    "t": [
     {
-     "t": "Dielétricos e dipolos induzidos",
+     "t": "Polarização: dipolos induzidos, moléculas polares e P",
      "d": [
       "Dielétricos (4.1.1)",
-      "Dipolos induzidos (4.1.2)"
+      "Dipolos induzidos (4.1.2)",
+      "Alinhamento de moléculas polares (4.1.3)",
+      "A polarização P (4.1.4)"
      ],
      "a": "EM-4-T1"
     },
     {
-     "t": "Moléculas polares, torque p × E e a polarização P",
+     "t": "Cargas ligadas e o campo dentro do dielétrico",
      "d": [
-      "Alinhamento de moléculas polares (4.1.3)",
-      "A polarização P (4.1.4)"
+      "Cargas ligadas: `σ_b = P·n̂` e `ρ_b = −∇·P` (4.2.1)",
+      "Interpretação física das cargas ligadas (4.2.2)",
+      "Campos microscópicos e macroscópicos (4.2.3)"
      ],
      "a": "EM-4-T2"
     },
     {
-     "t": "Cargas ligadas σ_b e ρ_b",
+     "t": "O deslocamento D, o paralelo enganoso e a ambiguidade do cristal",
      "d": [
-      "Cargas ligadas: `σ_b = P·n̂` e `ρ_b = −∇·P` (4.2.1)"
+      "A lei de Gauss na presença de dielétricos: `∇·D = ρ_livre` (4.3.1)",
+      "Um paralelo enganoso (4.3.2)",
+      "Condições de contorno (4.3.3)",
+      "A ambiguidade do cristal (nova na 5ª ed.) (4.3.4)"
      ],
      "a": "EM-4-T3"
     },
     {
-     "t": "Interpretação física e campos micro × macro",
+     "t": "Dielétricos lineares: contorno, energia e forças",
      "d": [
-      "Interpretação física das cargas ligadas (4.2.2)",
-      "Campos microscópicos e macroscópicos (4.2.3)"
-     ],
-     "a": "EM-4-T4"
-    },
-    {
-     "t": "O deslocamento D e o paralelo enganoso",
-     "d": [
-      "A lei de Gauss na presença de dielétricos: `∇·D = ρ_livre` (4.3.1)",
-      "Um paralelo enganoso (4.3.2)"
-     ],
-     "a": "EM-4-T5"
-    },
-    {
-     "t": "Condições de contorno e a ambiguidade do cristal",
-     "d": [
-      "Condições de contorno (4.3.3)",
-      "A ambiguidade do cristal (nova na 5ª ed.) (4.3.4)"
-     ],
-     "a": "EM-4-T6"
-    },
-    {
-     "t": "Suscetibilidade, permissividade e constante dielétrica",
-     "d": [
-      "Suscetibilidade, permissividade e constante dielétrica (4.4.1)"
-     ],
-     "a": "EM-4-T7"
-    },
-    {
-     "t": "Problemas de contorno com dielétricos lineares",
-     "d": [
-      "Problemas de contorno com dielétricos lineares (4.4.2)"
-     ],
-     "a": "EM-4-T8"
-    },
-    {
-     "t": "Energia em sistemas com dielétricos",
-     "d": [
-      "Energia em sistemas com dielétricos (4.4.3)"
-     ],
-     "a": "EM-4-T9"
-    },
-    {
-     "t": "Forças em dielétricos",
-     "d": [
+      "Suscetibilidade, permissividade e constante dielétrica (4.4.1)",
+      "Problemas de contorno com dielétricos lineares (4.4.2)",
+      "Energia em sistemas com dielétricos (4.4.3)",
       "Forças em dielétricos (4.4.4)"
      ],
-     "a": "EM-4-T10"
+     "a": "EM-4-T4"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: polarização, cargas ligadas e D",
-    "Exercícios de dielétricos lineares"
+    "Exercícios de dielétricos"
    ],
    "ed": [
     [
      "A polarização P (4.1.4)",
      "Cargas ligadas: `σ_b = P·n̂` e `ρ_b = −∇·P` (4.2.1)",
      "A lei de Gauss na presença de dielétricos: `∇·D = ρ_livre` (4.3.1)",
-     "Condições de contorno (4.3.3)"
-    ],
-    [
-     "Suscetibilidade, permissividade e constante dielétrica (4.4.1)",
      "Problemas de contorno com dielétricos lineares (4.4.2)",
      "Energia em sistemas com dielétricos (4.4.3)",
      "Forças em dielétricos (4.4.4)"
     ]
    ],
    "ea": [
-    "EM-4-E1",
-    "EM-4-E2"
+    "EM-4-E1"
    ]
   },
   "5": {
@@ -970,128 +806,82 @@
      ]
     },
     {
-     "t": "O potencial vetor A e o calibre ∇·A = 0",
+     "t": "O potencial vetor A e o dipolo magnético",
      "d": [
-      "O potencial vetor (5.4.1)"
-     ],
-     "a": "EM-5-T1"
-    },
-    {
-     "t": "Condições de contorno: o salto de B",
-     "d": [
-      "Condições de contorno (5.4.2)"
-     ],
-     "a": "EM-5-T2"
-    },
-    {
-     "t": "Expansão multipolar de A e o dipolo magnético",
-     "d": [
+      "O potencial vetor (5.4.1)",
+      "Condições de contorno (5.4.2)",
       "Expansão multipolar do potencial vetor (5.4.3)"
      ],
-     "a": "EM-5-T3"
+     "a": "EM-5-T1"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: Lorentz, Biot–Savart e Ampère",
-    "Exercícios de potencial vetor"
+    "Exercícios de magnetostática"
    ],
    "ed": [
     [
      "Forças magnéticas (5.1.2)",
      "O campo magnético de uma corrente estacionária (5.2.2)",
-     "A lei de Ampère (5.3.3)"
-    ],
-    [
+     "A lei de Ampère (5.3.3)",
      "O potencial vetor (5.4.1)",
-     "Condições de contorno (5.4.2)",
      "Expansão multipolar do potencial vetor (5.4.3)"
     ]
    ],
    "ea": [
-    "EM-5-E1",
-    "EM-5-E2"
+    "EM-5-E1"
    ]
   },
   "6": {
    "t": [
     {
-     "t": "Dia, para e ferromagnéticos; torques e forças em dipolos",
+     "t": "Magnetização: dia, para e ferromagnéticos, torques e o spin",
      "d": [
       "Diamagnéticos, paramagnéticos e ferromagnéticos (6.1.1)",
-      "Torques e forças em dipolos magnéticos (6.1.2)"
+      "Torques e forças em dipolos magnéticos (6.1.2)",
+      "Efeito de um campo magnético nas órbitas atômicas (6.1.3)",
+      "A magnetização M (6.1.4)"
      ],
      "a": "EM-6-T1"
     },
     {
-     "t": "Órbitas atômicas, o spin e a magnetização M",
+     "t": "Correntes ligadas e o campo auxiliar H",
      "d": [
-      "Efeito de um campo magnético nas órbitas atômicas (6.1.3)",
-      "A magnetização M (6.1.4)"
+      "Correntes ligadas (6.2.1)",
+      "Interpretação física das correntes ligadas (6.2.2)",
+      "O campo magnético dentro da matéria (6.2.3)",
+      "A lei de Ampère em materiais magnetizados (6.3.1)",
+      "Um paralelo enganoso (6.3.2)",
+      "Condições de contorno (6.3.3)"
      ],
      "a": "EM-6-T2"
     },
     {
-     "t": "Correntes ligadas e sua interpretação",
+     "t": "Meios lineares e ferromagnetismo: histerese e Curie",
      "d": [
-      "Correntes ligadas (6.2.1)",
-      "Interpretação física das correntes ligadas (6.2.2)"
-     ],
-     "a": "EM-6-T3"
-    },
-    {
-     "t": "O campo dentro da matéria e a lei de Ampère com H",
-     "d": [
-      "O campo magnético dentro da matéria (6.2.3)",
-      "A lei de Ampère em materiais magnetizados (6.3.1)"
-     ],
-     "a": "EM-6-T4"
-    },
-    {
-     "t": "O paralelo enganoso e as condições de contorno",
-     "d": [
-      "Um paralelo enganoso (6.3.2)",
-      "Condições de contorno (6.3.3)"
-     ],
-     "a": "EM-6-T5"
-    },
-    {
-     "t": "Suscetibilidade e permeabilidade",
-     "d": [
-      "Suscetibilidade e permeabilidade magnéticas (6.4.1)"
-     ],
-     "a": "EM-6-T6"
-    },
-    {
-     "t": "Ferromagnetismo: domínios, histerese e temperatura de Curie",
-     "d": [
+      "Suscetibilidade e permeabilidade magnéticas (6.4.1)",
       "Ferromagnetismo (6.4.2)"
      ],
-     "a": "EM-6-T7"
+     "a": "EM-6-T3"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: magnetização, correntes ligadas e H",
-    "Exercícios de meios lineares e não lineares"
+    "Exercícios de magnetismo na matéria"
    ],
    "ed": [
     [
      "Torques e forças em dipolos magnéticos (6.1.2)",
      "Correntes ligadas (6.2.1)",
      "A lei de Ampère em materiais magnetizados (6.3.1)",
-     "Condições de contorno (6.3.3)"
-    ],
-    [
-     "Suscetibilidade e permeabilidade magnéticas (6.4.1)",
-     "Ferromagnetismo (6.4.2)"
+     "Condições de contorno (6.3.3)",
+     "Suscetibilidade e permeabilidade magnéticas (6.4.1)"
     ]
    ],
    "ea": [
-    "EM-6-E1",
-    "EM-6-E2"
+    "EM-6-E1"
    ]
   },
   "7": {
@@ -1132,415 +922,247 @@
      ]
     },
     {
-     "t": "A falha de Ampère e a corrente de deslocamento",
+     "t": "A corrente de deslocamento e as equações de Maxwell",
      "d": [
       "A eletrodinâmica antes de Maxwell (7.3.1)",
-      "Como Maxwell consertou a lei de Ampère (7.3.2)"
+      "Como Maxwell consertou a lei de Ampère (7.3.2)",
+      "As equações de Maxwell (7.3.3)",
+      "Carga magnética (7.3.4)"
      ],
      "a": "EM-7-T1"
     },
     {
-     "t": "As equações de Maxwell e a carga magnética",
-     "d": [
-      "As equações de Maxwell (7.3.3)",
-      "Carga magnética (7.3.4)"
-     ],
-     "a": "EM-7-T2"
-    },
-    {
-     "t": "Maxwell na matéria e as condições de contorno",
+     "t": "Maxwell na matéria, condições de contorno e o ímã girando",
      "d": [
       "As equações de Maxwell na matéria (7.3.5)",
-      "Condições de contorno (7.3.6)"
-     ],
-     "a": "EM-7-T3"
-    },
-    {
-     "t": "O campo de um ímã girando",
-     "d": [
+      "Condições de contorno (7.3.6)",
       "O campo de um ímã girando (nova na 5ª ed.) (7.4)"
      ],
-     "a": "EM-7-T4"
+     "a": "EM-7-T2"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: fem, Faraday e indutância",
-    "Exercícios das equações de Maxwell"
+    "Exercícios de eletrodinâmica"
    ],
    "ed": [
     [
-     "Lei de Ohm (7.1.1)",
      "Fem de movimento (7.1.3)",
      "Lei de Faraday (7.2.1)",
-     "O campo elétrico induzido (7.2.2)",
      "Indutância (7.2.3)",
-     "Energia em campos magnéticos (7.2.4)"
-    ],
-    [
      "Como Maxwell consertou a lei de Ampère (7.3.2)",
-     "As equações de Maxwell na matéria (7.3.5)",
-     "Condições de contorno (7.3.6)",
-     "O campo de um ímã girando (nova na 5ª ed.) (7.4)"
+     "Condições de contorno (7.3.6)"
     ]
    ],
    "ea": [
-    "EM-7-E1",
-    "EM-7-E2"
+    "EM-7-E1"
    ]
   },
   "8": {
    "t": [
     {
-     "t": "Continuidade e teorema de Poynting",
+     "t": "Continuidade, Poynting e quem trabalha quando B parece trabalhar",
      "d": [
       "Intermission: a virada do livro, da teoria completa para as consequências",
       "A equação da continuidade (8.1.1)",
-      "O teorema de Poynting (8.1.2)"
+      "O teorema de Poynting (8.1.2)",
+      "Forças magnéticas não realizam trabalho (8.3)"
      ],
      "a": "EM-8-T1"
     },
     {
-     "t": "A terceira lei falha? Duas cargas em movimento",
+     "t": "A terceira lei falha? O tensor das tensões de Maxwell",
      "d": [
-      "A terceira lei de Newton na eletrodinâmica (8.2.1)"
+      "A terceira lei de Newton na eletrodinâmica (8.2.1)",
+      "O tensor das tensões de Maxwell (8.2.2)"
      ],
      "a": "EM-8-T2"
     },
     {
-     "t": "O tensor das tensões de Maxwell",
+     "t": "O campo carrega momento e momento angular",
      "d": [
-      "O tensor das tensões de Maxwell (8.2.2)"
-     ],
-     "a": "EM-8-T3"
-    },
-    {
-     "t": "O campo carrega momento",
-     "d": [
-      "Conservação do momento (8.2.3)"
-     ],
-     "a": "EM-8-T4"
-    },
-    {
-     "t": "Momento angular no campo",
-     "d": [
+      "Conservação do momento (8.2.3)",
       "Momento angular (8.2.4)"
      ],
-     "a": "EM-8-T5"
-    },
-    {
-     "t": "Forças magnéticas não realizam trabalho: quem trabalha, então?",
-     "d": [
-      "Forças magnéticas não realizam trabalho (8.3)"
-     ],
-     "a": "EM-8-T6"
+     "a": "EM-8-T3"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: energia e Poynting",
-    "Exercícios: momento, tensor e momento angular"
+    "Exercícios de leis de conservação"
    ],
    "ed": [
     [
-     "A equação da continuidade (8.1.1)",
-     "O teorema de Poynting (8.1.2)"
-    ],
-    [
+     "O teorema de Poynting (8.1.2)",
      "O tensor das tensões de Maxwell (8.2.2)",
      "Conservação do momento (8.2.3)",
-     "Momento angular (8.2.4)",
-     "Forças magnéticas não realizam trabalho (8.3)"
+     "Momento angular (8.2.4)"
     ]
    ],
    "ea": [
-    "EM-8-E1",
-    "EM-8-E2"
+    "EM-8-E1"
    ]
   },
   "9": {
    "t": [
     {
-     "t": "A equação de onda",
+     "t": "Ondas em uma dimensão: senoidais, reflexão e polarização",
      "d": [
-      "A equação de onda (9.1.1)"
+      "A equação de onda (9.1.1)",
+      "Ondas senoidais (9.1.2)",
+      "Condições de contorno: reflexão e transmissão (9.1.3)",
+      "Polarização (9.1.4)"
      ],
      "a": "EM-9-T1"
     },
     {
-     "t": "Ondas senoidais e notação complexa",
+     "t": "Ondas EM no vácuo: c = 1/√(ε₀μ₀), energia e pressão de radiação",
      "d": [
-      "Ondas senoidais (9.1.2)"
+      "A equação de onda para E e B (9.2.1)",
+      "Ondas planas monocromáticas (9.2.2)",
+      "Energia e momento nas ondas eletromagnéticas (9.2.3)"
      ],
      "a": "EM-9-T2"
     },
     {
-     "t": "Reflexão e transmissão numa corda",
+     "t": "Ondas na matéria: incidência normal e oblíqua, Fresnel e Brewster",
      "d": [
-      "Condições de contorno: reflexão e transmissão (9.1.3)"
+      "Propagação em meios lineares (9.3.1)",
+      "Reflexão e transmissão em incidência normal (9.3.2)",
+      "Reflexão e transmissão em incidência oblíqua (9.3.3)"
      ],
      "a": "EM-9-T3"
     },
     {
-     "t": "Polarização",
+     "t": "Absorção e dispersão: condutores e o modelo do oscilador",
      "d": [
-      "Polarização (9.1.4)"
+      "Ondas eletromagnéticas em condutores (9.4.1)",
+      "Reflexão numa superfície condutora (9.4.2)",
+      "A dependência da permissividade com a frequência (9.4.3)"
      ],
      "a": "EM-9-T4"
     },
     {
-     "t": "Ondas EM no vácuo: E, B e c = 1/√(ε₀μ₀)",
-     "d": [
-      "A equação de onda para E e B (9.2.1)",
-      "Ondas planas monocromáticas (9.2.2)"
-     ],
-     "a": "EM-9-T5"
-    },
-    {
-     "t": "Energia, momento e pressão de radiação",
-     "d": [
-      "Energia e momento nas ondas eletromagnéticas (9.2.3)"
-     ],
-     "a": "EM-9-T6"
-    },
-    {
-     "t": "Ondas em meios lineares e incidência normal",
-     "d": [
-      "Propagação em meios lineares (9.3.1)",
-      "Reflexão e transmissão em incidência normal (9.3.2)"
-     ],
-     "a": "EM-9-T7"
-    },
-    {
-     "t": "Incidência oblíqua: Snell, Fresnel e Brewster",
-     "d": [
-      "Reflexão e transmissão em incidência oblíqua (9.3.3)"
-     ],
-     "a": "EM-9-T8"
-    },
-    {
-     "t": "Ondas em condutores: profundidade de penetração e reflexão",
-     "d": [
-      "Ondas eletromagnéticas em condutores (9.4.1)",
-      "Reflexão numa superfície condutora (9.4.2)"
-     ],
-     "a": "EM-9-T9"
-    },
-    {
-     "t": "Dispersão: o modelo do oscilador",
-     "d": [
-      "A dependência da permissividade com a frequência (9.4.3)"
-     ],
-     "a": "EM-9-T10"
-    },
-    {
-     "t": "Guias de onda: modos TE e frequência de corte",
+     "t": "Ondas guiadas: modos TE e a linha coaxial",
      "d": [
       "Guias de onda (9.5.1)",
-      "Ondas TE num guia retangular (9.5.2)"
-     ],
-     "a": "EM-9-T11"
-    },
-    {
-     "t": "A linha de transmissão coaxial",
-     "d": [
+      "Ondas TE num guia retangular (9.5.2)",
       "A linha de transmissão coaxial (9.5.3)"
      ],
-     "a": "EM-9-T12"
+     "a": "EM-9-T5"
     }
    ],
-   "e": 3,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: ondas em 1D e no vácuo",
-    "Exercícios: ondas na matéria e em condutores",
-    "Exercícios de ondas guiadas"
+    "Exercícios de ondas eletromagnéticas"
    ],
    "ed": [
     [
-     "Ondas senoidais (9.1.2)",
      "Condições de contorno: reflexão e transmissão (9.1.3)",
-     "Polarização (9.1.4)",
-     "Ondas planas monocromáticas (9.2.2)",
-     "Energia e momento nas ondas eletromagnéticas (9.2.3)"
-    ],
-    [
-     "Reflexão e transmissão em incidência normal (9.3.2)",
+     "Energia e momento nas ondas eletromagnéticas (9.2.3)",
      "Reflexão e transmissão em incidência oblíqua (9.3.3)",
      "Ondas eletromagnéticas em condutores (9.4.1)",
-     "A dependência da permissividade com a frequência (9.4.3)"
-    ],
-    [
-     "Guias de onda (9.5.1)",
-     "Ondas TE num guia retangular (9.5.2)",
-     "A linha de transmissão coaxial (9.5.3)"
+     "Ondas TE num guia retangular (9.5.2)"
     ]
    ],
    "ea": [
-    "EM-9-E1",
-    "EM-9-E2",
-    "EM-9-E3"
+    "EM-9-E1"
    ]
   },
   "10": {
    "t": [
     {
-     "t": "Potenciais escalar e vetor na eletrodinâmica",
+     "t": "A formulação por potenciais: calibres de Coulomb e Lorenz",
      "d": [
-      "Potenciais escalar e vetor (10.1.1)"
+      "Potenciais escalar e vetor (10.1.1)",
+      "Transformações de calibre (10.1.2)",
+      "Calibre de Coulomb e calibre de Lorenz (10.1.3)",
+      "A força de Lorentz na forma de potenciais (10.1.4)"
      ],
      "a": "EM-10-T1"
     },
     {
-     "t": "Transformações de calibre: Coulomb e Lorenz",
+     "t": "Potenciais retardados e equações de Jefimenko",
      "d": [
-      "Transformações de calibre (10.1.2)",
-      "Calibre de Coulomb e calibre de Lorenz (10.1.3)"
+      "Potenciais retardados (10.2.1)",
+      "Equações de Jefimenko (10.2.2)"
      ],
      "a": "EM-10-T2"
     },
     {
-     "t": "A força de Lorentz pelos potenciais",
+     "t": "Liénard–Wiechert e os campos de uma carga em movimento",
      "d": [
-      "A força de Lorentz na forma de potenciais (10.1.4)"
-     ],
-     "a": "EM-10-T3"
-    },
-    {
-     "t": "Potenciais retardados",
-     "d": [
-      "Potenciais retardados (10.2.1)"
-     ],
-     "a": "EM-10-T4"
-    },
-    {
-     "t": "Equações de Jefimenko",
-     "d": [
-      "Equações de Jefimenko (10.2.2)"
-     ],
-     "a": "EM-10-T5"
-    },
-    {
-     "t": "Potenciais de Liénard–Wiechert",
-     "d": [
-      "Potenciais de Liénard–Wiechert (10.3.1)"
-     ],
-     "a": "EM-10-T6"
-    },
-    {
-     "t": "Os campos de uma carga em movimento: velocidade e aceleração",
-     "d": [
+      "Potenciais de Liénard–Wiechert (10.3.1)",
       "Os campos de uma carga pontual em movimento (10.3.2)"
      ],
-     "a": "EM-10-T7"
+     "a": "EM-10-T3"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios: calibres e potenciais retardados",
-    "Exercícios de cargas pontuais em movimento"
+    "Exercícios de potenciais e campos"
    ],
    "ed": [
     [
-     "Transformações de calibre (10.1.2)",
      "Calibre de Coulomb e calibre de Lorenz (10.1.3)",
      "Potenciais retardados (10.2.1)",
-     "Equações de Jefimenko (10.2.2)"
-    ],
-    [
      "Potenciais de Liénard–Wiechert (10.3.1)",
      "Os campos de uma carga pontual em movimento (10.3.2)"
     ]
    ],
    "ea": [
-    "EM-10-E1",
-    "EM-10-E2"
+    "EM-10-E1"
    ]
   },
   "11": {
    "t": [
     {
-     "t": "O que é radiação",
+     "t": "O que é radiação e a radiação de dipolo elétrico",
      "d": [
-      "O que é radiação (11.1.1)"
+      "O que é radiação (11.1.1)",
+      "Radiação de dipolo elétrico (11.1.2)"
      ],
      "a": "EM-11-T1"
     },
     {
-     "t": "Radiação de dipolo elétrico",
+     "t": "Dipolo magnético e fonte qualquer",
      "d": [
-      "Radiação de dipolo elétrico (11.1.2)"
+      "Radiação de dipolo magnético (11.1.3)",
+      "Radiação de uma fonte qualquer (11.1.4)"
      ],
      "a": "EM-11-T2"
     },
     {
-     "t": "Radiação de dipolo magnético",
+     "t": "Larmor, Liénard e a reação de radiação",
      "d": [
-      "Radiação de dipolo magnético (11.1.3)"
-     ],
-     "a": "EM-11-T3"
-    },
-    {
-     "t": "Radiação de uma fonte qualquer",
-     "d": [
-      "Radiação de uma fonte qualquer (11.1.4)"
-     ],
-     "a": "EM-11-T4"
-    },
-    {
-     "t": "Fórmula de Larmor",
-     "d": [
-      "A fórmula de Larmor (11.2.1)"
-     ],
-     "a": "EM-11-T5"
-    },
-    {
-     "t": "Fórmula de Liénard",
-     "d": [
-      "A fórmula de Liénard (11.2.2)"
-     ],
-     "a": "EM-11-T6"
-    },
-    {
-     "t": "A fórmula de Abraham–Lorentz",
-     "d": [
-      "A fórmula de Abraham–Lorentz (11.3.1)"
-     ],
-     "a": "EM-11-T7"
-    },
-    {
-     "t": "A autoforça numa partícula carregada",
-     "d": [
+      "A fórmula de Larmor (11.2.1)",
+      "A fórmula de Liénard (11.2.2)",
+      "A fórmula de Abraham–Lorentz (11.3.1)",
       "A autoforça numa partícula carregada (11.3.2)"
      ],
-     "a": "EM-11-T8"
+     "a": "EM-11-T3"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios de radiação de dipolo",
-    "Exercícios: cargas que irradiam e reação de radiação"
+    "Exercícios de radiação"
    ],
    "ed": [
     [
      "Radiação de dipolo elétrico (11.1.2)",
      "Radiação de dipolo magnético (11.1.3)",
-     "Radiação de uma fonte qualquer (11.1.4)"
-    ],
-    [
      "A fórmula de Larmor (11.2.1)",
      "A fórmula de Liénard (11.2.2)",
-     "A fórmula de Abraham–Lorentz (11.3.1)",
-     "A autoforça numa partícula carregada (11.3.2)"
+     "A fórmula de Abraham–Lorentz (11.3.1)"
     ]
    ],
    "ea": [
-    "EM-11-E1",
-    "EM-11-E2"
+    "EM-11-E1"
    ]
   },
   "12": {
@@ -1570,20 +1192,6 @@
      ]
     },
     {
-     "t": "A estrutura do espaço-tempo: quadrivetores e intervalo invariante",
-     "d": [
-      "A estrutura do espaço-tempo (12.1.4)"
-     ],
-     "a": "EM-12-T4"
-    },
-    {
-     "t": "Tempo próprio e velocidade própria",
-     "d": [
-      "Tempo próprio e velocidade própria (12.2.1)"
-     ],
-     "a": "EM-12-T5"
-    },
-    {
      "t": "Energia e momento relativísticos",
      "r": "4.6-T5",
      "u": "7.6",
@@ -1592,81 +1200,55 @@
      ]
     },
     {
-     "t": "Cinemática relativística: colisões e decaimentos",
+     "t": "Espaço-tempo, quadrivetores e tempo próprio",
      "d": [
-      "Cinemática relativística (12.2.3)"
+      "A estrutura do espaço-tempo (12.1.4)",
+      "Tempo próprio e velocidade própria (12.2.1)"
+     ],
+     "a": "EM-12-T5"
+    },
+    {
+     "t": "Cinemática e dinâmica relativísticas",
+     "d": [
+      "Cinemática relativística (12.2.3)",
+      "Dinâmica relativística (12.2.4)"
+     ],
+     "a": "EM-12-T6"
+    },
+    {
+     "t": "O magnetismo como efeito relativístico e a transformação dos campos",
+     "d": [
+      "O magnetismo como fenômeno relativístico (12.3.1)",
+      "Como os campos se transformam (12.3.2)"
      ],
      "a": "EM-12-T7"
     },
     {
-     "t": "Dinâmica relativística",
-     "d": [
-      "Dinâmica relativística (12.2.4)"
-     ],
-     "a": "EM-12-T8"
-    },
-    {
-     "t": "O magnetismo como fenômeno relativístico",
-     "d": [
-      "O magnetismo como fenômeno relativístico (12.3.1)"
-     ],
-     "a": "EM-12-T9"
-    },
-    {
-     "t": "Como os campos se transformam",
-     "d": [
-      "Como os campos se transformam (12.3.2)"
-     ],
-     "a": "EM-12-T10"
-    },
-    {
-     "t": "O tensor do campo e a notação tensorial",
+     "t": "O tensor do campo, a notação tensorial e os potenciais relativísticos",
      "d": [
       "O tensor do campo (12.3.3)",
-      "A eletrodinâmica em notação tensorial (12.3.4)"
-     ],
-     "a": "EM-12-T11"
-    },
-    {
-     "t": "Potenciais relativísticos",
-     "d": [
+      "A eletrodinâmica em notação tensorial (12.3.4)",
       "Potenciais relativísticos (12.3.5)"
      ],
-     "a": "EM-12-T12"
-    },
-    {
-     "t": "Unidades: SI × gaussiano",
-     "d": [
-      "Apêndice C: unidades, SI e gaussiano"
-     ],
-     "a": "EM-12-T13"
+     "a": "EM-12-T8"
     }
    ],
-   "e": 2,
+   "e": 1,
    "n": "",
    "x": [
-    "Exercícios de relatividade e mecânica relativística",
-    "Exercícios de eletrodinâmica relativística"
+    "Exercícios de relatividade e eletrodinâmica"
    ],
    "ed": [
     [
-     "A geometria da relatividade (12.1.2)",
      "As transformações de Lorentz (12.1.3)",
      "A estrutura do espaço-tempo (12.1.4)",
-     "Energia e momento relativísticos (12.2.2)",
      "Cinemática relativística (12.2.3)",
-     "Dinâmica relativística (12.2.4)"
-    ],
-    [
-     "O magnetismo como fenômeno relativístico (12.3.1)",
      "Como os campos se transformam (12.3.2)",
-     "O tensor do campo (12.3.3)",
-     "A eletrodinâmica em notação tensorial (12.3.4)"
+     "O tensor do campo (12.3.3)"
     ]
    ],
    "ea": [
-    "EM-12-E1",
-    "EM-12-E2"
+    "EM-12-E1"
    ]
   }
  }
