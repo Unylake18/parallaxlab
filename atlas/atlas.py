@@ -158,12 +158,26 @@ def _nk(x) -> str:
     return _norm(re.sub(r"[;.\s]+$", "", re.sub(r"[`*]", "", str(x))).strip())
 
 
+def _melhor_topico(tt: list[str], z: str) -> int:
+    """Índice do tópico que melhor casa com a descrição z (ambos normalizados): igual > z começa com o tópico
+    (ou com uma de suas cláusulas separadas por ';') > o tópico começa com z. Empate: o mais específico, depois o primeiro."""
+    best, bi = None, -1
+    for i, t in enumerate(tt):
+        for c in [t] + [x.strip() for x in t.split(";") if x.strip()]:
+            if c == z: k = (3, len(c))
+            elif z.startswith(c): k = (2, len(c))
+            elif c.startswith(z): k = (1, len(z))
+            else: continue
+            if best is None or k > best:
+                best, bi = k, i
+    return bi
+
+
 def _topic_idx(mod: dict, dl: list) -> list[str]:
     tt = [_nk(t) for t in mod["topics"]]
     out = []
     for d in dl:
-        z = _nk(d)
-        i = next((i for i, t in enumerate(tt) if t == z or t.startswith(z) or z.startswith(t)), -1)
+        i = _melhor_topico(tt, _nk(d))
         if i >= 0 and f"#{i}" not in out:
             out.append(f"#{i}")
     return out

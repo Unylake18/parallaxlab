@@ -420,8 +420,13 @@ addEventListener('scroll',function(){b.classList.toggle('on',scrollY>700)},{pass
 /* ===== Marcação de vídeos (salva no atlas, vale para todos) ===== */
 const BASE = {vids: JSON.parse(JSON.stringify(DATA.vids)), plans: JSON.parse(JSON.stringify(PLANS))};
 const nk = x => norm(String(x).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim());
+function melhorTopico(T, z){ let best = null, bi = -1;
+  T.forEach((t, i) => [t].concat(t.split(';').map(x => x.trim()).filter(Boolean)).forEach(c => {
+    const k = c === z ? [3, c.length] : z.startsWith(c) ? [2, c.length] : c.startsWith(z) ? [1, z.length] : null;
+    if (k && (!best || k[0] > best[0] || (k[0] === best[0] && k[1] > best[1]))) { best = k; bi = i; } }));
+  return bi; }
 function topicIdx(mod, dl){ const T = mod.topics.map(nk); const out = [];
-  dl.forEach(d => { const z = nk(d); const i = T.findIndex(t => t === z || t.startsWith(z) || z.startsWith(t)); if (i >= 0 && !out.includes('#' + i)) out.push('#' + i); }); return out; }
+  dl.forEach(d => { const i = melhorTopico(T, nk(d)); if (i >= 0 && !out.includes('#' + i)) out.push('#' + i); }); return out; }
 function applyOV(){
   DATA.vids = JSON.parse(JSON.stringify(BASE.vids));
   const P = JSON.parse(JSON.stringify(BASE.plans)); Object.keys(PLANS).forEach(k => delete PLANS[k]); Object.assign(PLANS, P);
