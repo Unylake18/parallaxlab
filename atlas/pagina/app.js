@@ -176,7 +176,7 @@ function overview(){
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   legend = legend.replace('Entregue</span>', '✓ Entregue</span>').replace('Em produção</span>', '◐ Em produção</span>');
-  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${legend}` + DATA.discs.map(d => {
+  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${constelH()}${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
@@ -249,6 +249,7 @@ function render(){
   else html = discView(DATA.discs.find(x => x.key === state.tab));
   if (html && !q && ['mapa', 'videos', 'avancadas'].includes(state.tab)) html = html.replace('<section class="view', trail({mapa:'Mapa dos módulos', videos:'Vídeos', avancadas:'Outras possíveis'}[state.tab]) + '<section class="view');
   $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
+  if (state.tab === 'mapa' && !q) initConstel();
   document.body.classList.toggle('compact', state.tab !== 'geral' || !!q);
 
 }
@@ -794,3 +795,96 @@ ${contexto(keys)}`;
       const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (ev.clientX - r.left) + 'px'); c.style.setProperty('--my', (ev.clientY - r.top) + 'px'); });
   }, {passive: true});
 })();
+
+// ===== Constelação: todos os módulos como pontos, ligados por pré-requisito =====
+function constelH(){
+  return `<div class="cst" id="cst"><div class="cstchips" id="cstchips" role="group" aria-label="Ir para uma disciplina"></div><div class="cstbox"><canvas id="cstc" aria-label="Mapa dos módulos ligados por pré-requisito. Arraste para mover, use a roda ou dois dedos para o zoom, toque num ponto para ver o módulo."></canvas><div class="csttip" id="csttip" hidden></div><div class="cstzoom"><button type="button" data-z="1.4" aria-label="Aproximar">+</button><button type="button" data-z="0.7" aria-label="Afastar">−</button><button type="button" data-z="0" aria-label="Ver tudo">⤢</button></div></div><div class="cstsel" id="cstsel" aria-live="polite"><p>Toque num ponto para ver o módulo e o que ele pede antes. Arraste para mover e use dois dedos ou a roda para o zoom.</p></div></div>`;
+}
+let CST = null;
+function constelBuild(){
+  if (CST) return CST;
+  const ids = Object.keys(MODS), idx = {}; ids.forEach((id, i) => idx[id] = i);
+  const discs = DATA.discs, di = {}; discs.forEach((d, i) => di[d.key] = i);
+  const nd = discs.length, rnd = (() => { let t = 7; return () => (t = (t * 16807) % 2147483647) / 2147483647; })();
+  const ctr = discs.map((d, i) => { const a = (i / nd) * Math.PI * 2 - Math.PI / 2; return [Math.cos(a) * 560, Math.sin(a) * 380]; });
+  const N = ids.map(id => { const c = ctr[di[MODS[id].d.key]]; return {id, d: di[MODS[id].d.key], x: c[0] + (rnd() - .5) * 80, y: c[1] + (rnd() - .5) * 80, vx: 0, vy: 0}; });
+  const E = [], seen = new Set();
+  ids.forEach(id => { const f = (MODS[id].m.f || {})['Pré-requisitos'] || '';
+    String(f).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, p => { if (MODS[p] && p !== id) { const k = p + '>' + id; if (!seen.has(k)) { seen.add(k); E.push([idx[p], idx[id]]); } } return p; }); });
+  for (let it = 0; it < 160; it++) { const cool = 1 - it / 160;
+    for (let i = 0; i < N.length; i++) { const a = N[i];
+      for (let j = i + 1; j < N.length; j++) { const b = N[j]; let dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy; if (d2 > 4900) continue; d2 = Math.max(d2, 4); const f = 340 / d2; dx *= f; dy *= f; a.vx += dx; a.vy += dy; b.vx -= dx; b.vy -= dy; }
+      const c = ctr[a.d]; a.vx += (c[0] - a.x) * .03; a.vy += (c[1] - a.y) * .03; }
+    E.forEach(([p, q]) => { const a = N[p], b = N[q]; const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, f = (d - 34) * .004 * (a.d === b.d ? 1 : .25); a.vx += dx / d * f * 8; a.vy += dy / d * f * 8; b.vx -= dx / d * f * 8; b.vy -= dy / d * f * 8; });
+    N.forEach(n => { n.x += Math.max(-8, Math.min(8, n.vx)) * cool; n.y += Math.max(-8, Math.min(8, n.vy)) * cool; n.vx *= .55; n.vy *= .55; }); }
+  const adj = ids.map(() => ({in: [], out: []})); E.forEach(([p, q]) => { adj[p].out.push(q); adj[q].in.push(p); });
+  CST = {ids, idx, N, E, adj, ctr, hue: discs.map((d, i) => Math.round(i * 360 / nd * 1.0 + 190) % 360)};
+  return CST;
+}
+function initConstel(){
+  const root = $('#cst'); if (!root) return;
+  const C = constelBuild(), cv = $('#cstc'), tip = $('#csttip'), sel = $('#cstsel'), ctx = cv.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches, discs = DATA.discs;
+  let W = 0, H = 0, dpr = 1, T = {x: 0, y: 0, k: 1}, selId = -1, hover = -1, intro = reduce ? 1 : 0, raf = 0, drag = null;
+  const status = i => best(C.ids[i]);
+  const fit = (pts) => { const xs = pts.map(i => C.N[i].x), ys = pts.map(i => C.N[i].y), x0 = Math.min(...xs) - 40, x1 = Math.max(...xs) + 40, y0 = Math.min(...ys) - 90, y1 = Math.max(...ys) + 40;
+    const k = Math.min(W / (x1 - x0), H / (y1 - y0)); return {k, x: W / 2 - (x0 + x1) / 2 * k, y: H / 2 - (y0 + y1) / 2 * k}; };
+  const all = () => C.N.map((_, i) => i);
+  const size = () => { const r = cv.getBoundingClientRect(); dpr = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); };
+  const want = () => { if (!raf) raf = requestAnimationFrame(draw); };
+  const toS = n => [n.x * T.k + T.x, n.y * T.k + T.y];
+  function draw(t){ raf = 0; if (!cv.isConnected) return;
+    if (intro < 1) { intro = Math.min(1, intro + .045); want(); }
+    const e = 1 - Math.pow(1 - intro, 3);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const hl = new Set(); if (selId >= 0) { hl.add(selId); C.adj[selId].in.forEach(i => hl.add(i)); C.adj[selId].out.forEach(i => hl.add(i)); }
+    C.E.forEach(([p, q]) => { const a = C.N[p], b = C.N[q], on = selId >= 0 && (p === selId || q === selId); const [ax, ay] = toS(a), [bx, by] = toS(b);
+      if ((ax < -20 && bx < -20) || (ax > W + 20 && bx > W + 20) || (ay < -20 && by < -20) || (ay > H + 20 && by > H + 20)) return;
+      ctx.strokeStyle = on ? 'rgba(63,224,255,.85)' : selId >= 0 ? 'rgba(140,160,255,.05)' : 'rgba(140,160,255,.16)'; ctx.lineWidth = on ? 1.6 : .8; ctx.globalAlpha = e;
+      ctx.beginPath(); ctx.moveTo(W / 2 + (ax - W / 2) * e + 0, H / 2 + (ay - H / 2) * e); ctx.lineTo(W / 2 + (bx - W / 2) * e, H / 2 + (by - H / 2) * e); ctx.stroke(); });
+    ctx.globalAlpha = 1;
+    C.N.forEach((n, i) => { const [x0, y0] = toS(n), x = W / 2 + (x0 - W / 2) * e, y = H / 2 + (y0 - H / 2) * e; if (x < -12 || x > W + 12 || y < -12 || y > H + 12) return;
+      const s = status(i), off = !passF(C.ids[i]), dim = selId >= 0 && !hl.has(i), h = C.hue[n.d];
+      const r = (s ? 5 : 3.4) * Math.min(1.9, Math.max(.8, Math.sqrt(T.k))) * (i === selId ? 1.5 : 1);
+      const col = s === 'entregue' ? '67,240,166' : s === 'producao' ? '255,192,70' : null;
+      ctx.globalAlpha = (off ? .15 : dim ? .22 : 1) * (.2 + .8 * e);
+      if (col) { ctx.shadowColor = `rgba(${col},.9)`; ctx.shadowBlur = 10; ctx.fillStyle = `rgb(${col})`; } else { ctx.shadowBlur = 0; ctx.fillStyle = `hsl(${h},75%,66%)`; }
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+      if (i === selId || i === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, y, r + 3, 0, 7); ctx.stroke(); } });
+    ctx.globalAlpha = 1; ctx.textAlign = 'center';
+    discs.forEach((d, di) => { const p = C.ctr[di], x = p[0] * T.k + T.x, y = p[1] * T.k + T.y - 62 * T.k - 8; if (T.k > 2.6 || x < -60 || x > W + 60) return;
+      ctx.font = (W < 500 ? '600 10px' : '600 12px') + ' "Space Grotesk",sans-serif'; ctx.fillStyle = `hsl(${C.hue[di]},80%,76%)`; ctx.globalAlpha = (T.k > 1.8 ? .5 : .9) * e; ctx.fillText(SHORT[d.key] || d.name, x, y); });
+    ctx.globalAlpha = 1;
+    if (T.k > 1.7 || selId >= 0) { ctx.font = '500 10.5px "JetBrains Mono",monospace'; C.N.forEach((n, i) => { if (T.k <= 1.7 && !hl.has(i)) return; const [x, y] = toS(n); if (x < 0 || x > W || y < 0 || y > H) return; ctx.fillStyle = 'rgba(245,247,255,.85)'; ctx.fillText(MODS[C.ids[i]].m.disp, x, y - 9); }); } }
+  function anim(to){ if (reduce) { T = to; want(); return; } const from = {...T}; let p = 0; const step = () => { p = Math.min(1, p + .06); const q = 1 - Math.pow(1 - p, 3); T = {k: from.k + (to.k - from.k) * q, x: from.x + (to.x - from.x) * q, y: from.y + (to.y - from.y) * q}; draw(); if (p < 1) requestAnimationFrame(step); }; step(); }
+  function pick(px, py){ let b = -1, bd = 14 * 14; C.N.forEach((n, i) => { const [x, y] = toS(n), d = (x - px) ** 2 + (y - py) ** 2; if (d < bd) { bd = d; b = i; } }); return b; }
+  function choose(i){ selId = i; const id = C.ids[i], M = MODS[id], m = M.m, s = status(i);
+    const names = list => list.map(j => `<button type="button" data-pick="${j}">${esc(lbl(C.ids[j], M.d.key))} · ${esc(MODS[C.ids[j]].m.name)}</button>`).join('') || '<em>nenhum</em>';
+    sel.innerHTML = `<div class="cselh"><div><small>${esc(M.d.name.split(' — ')[0])} · ${esc(m.disp)}</small><b>${esc(m.name)}</b></div><span class="cselst ${s ? ST[s][0] : ''}">${s ? ST[s][1] : 'Sem vídeo'}</span></div><div class="cselg"><div><small>Pede antes</small>${names(C.adj[i].in)}</div><div><small>Abre caminho para</small>${names(C.adj[i].out)}</div></div><button type="button" class="cselgo" data-go="${id}">Abrir módulo</button>`;
+    const n = C.N[i], [x, y] = toS(n); if (x < 40 || x > W - 40 || y < 40 || y > H - 40) anim({k: T.k, x: W / 2 - n.x * T.k, y: H / 2 - n.y * T.k}); want(); }
+  root.__cst = {choose, ids: C.ids};
+  size(); T = fit(all()); const home = {...T};
+  const chips = $('#cstchips'); chips.innerHTML = `<button type="button" data-d="all" aria-pressed="true">Tudo</button>` + discs.map((d, i) => `<button type="button" data-d="${i}" style="--h:${C.hue[i]}">${esc(SHORT[d.key] || d.name)}</button>`).join('');
+  chips.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const pts = b.dataset.d === 'all' ? all() : all().filter(i => C.N[i].d === +b.dataset.d); anim(fit(pts)); });
+  sel.addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) choose(+b.dataset.pick); });
+  root.querySelector('.cstzoom').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const z = +b.dataset.z; if (!z) { anim(home); return; }
+    const k = Math.max(.4, Math.min(8, T.k * z)); anim({k, x: W / 2 - (W / 2 - T.x) * k / T.k, y: H / 2 - (H / 2 - T.y) * k / T.k}); });
+  const pts = new Map();
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); const r = cv.getBoundingClientRect(); pts.set(e.pointerId, [e.clientX - r.left, e.clientY - r.top]); drag = {moved: 0, t: {...T}, p: [...pts.values()][0], d0: pts.size === 2 ? Math.hypot(...[...pts.values()].reduce((a, v) => [a[0] - v[0], a[1] - v[1]], [0, 0])) : 0}; });
+  cv.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+    if (pts.has(e.pointerId)) { pts.set(e.pointerId, [px, py]);
+      if (pts.size === 2) { const v = [...pts.values()], d = Math.hypot(v[0][0] - v[1][0], v[0][1] - v[1][1]), cx = (v[0][0] + v[1][0]) / 2, cy = (v[0][1] + v[1][1]) / 2; if (drag.d0) { const k = Math.max(.4, Math.min(8, drag.t.k * d / drag.d0)); T = {k, x: cx - (cx - drag.t.x) * k / drag.t.k, y: cy - (cy - drag.t.y) * k / drag.t.k}; drag.moved = 9; want(); } }
+      else if (drag) { const dx = px - drag.p[0], dy = py - drag.p[1]; drag.moved += Math.abs(e.movementX || 0) + Math.abs(e.movementY || 0); T = {k: drag.t.k, x: drag.t.x + dx, y: drag.t.y + dy}; want(); }
+      return; }
+    const h = pick(px, py); if (h !== hover) { hover = h; cv.style.cursor = h >= 0 ? 'pointer' : 'grab';
+      if (h >= 0) { const n = C.N[h], m = MODS[C.ids[h]].m, [x, y] = toS(n); tip.hidden = false; tip.textContent = m.disp + ' · ' + m.name; tip.style.left = Math.min(W - 160, Math.max(4, x + 12)) + 'px'; tip.style.top = Math.max(4, y - 30) + 'px'; } else tip.hidden = true; want(); } });
+  const up = e => { const r = cv.getBoundingClientRect(), had = pts.has(e.pointerId); const px = e.clientX - r.left, py = e.clientY - r.top; pts.delete(e.pointerId);
+    if (had && drag && drag.moved < 6 && pts.size === 0) { const h = pick(px, py); if (h >= 0) choose(h); else if (selId >= 0) { selId = -1; sel.innerHTML = '<p>Toque num ponto para ver o módulo e o que ele pede antes.</p>'; want(); } }
+    if (pts.size < 2 && drag) drag.d0 = 0; if (!pts.size) drag = null; };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', e => { pts.delete(e.pointerId); drag = null; });
+  cv.addEventListener('pointerleave', () => { hover = -1; tip.hidden = true; want(); });
+  cv.addEventListener('wheel', e => { e.preventDefault(); const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top, k = Math.max(.4, Math.min(8, T.k * (e.deltaY < 0 ? 1.15 : 1 / 1.15))); T = {k, x: px - (px - T.x) * k / T.k, y: py - (py - T.y) * k / T.k}; want(); }, {passive: false});
+  new ResizeObserver(() => { if (!cv.isConnected) return; const w = W; size(); if (!w) T = fit(all()); want(); }).observe(cv);
+  want();
+}

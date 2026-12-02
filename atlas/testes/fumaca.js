@@ -106,6 +106,14 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       confere(await p.evaluate(() => { const r = document.querySelector('#pmcopy').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }), `${nome}: botão de copiar fora da tela`);
       await p.click('#pmx');
     }
+    // constelação: aba Mapa com o canvas, seleção de um módulo mostra pré-requisitos
+    await p.evaluate(() => { document.querySelector('[data-tab="mapa"]').click(); });
+    await p.waitForTimeout(900);
+    confere(await p.$('#cstc'), `${nome}: constelação não apareceu`);
+    await p.evaluate(() => { const r = document.querySelector('#cst').__cst; r.choose(r.ids.indexOf('5.1')); });
+    await p.waitForTimeout(300);
+    confere(await p.$('#cstsel [data-go="5.1"]'), `${nome}: painel do módulo selecionado não abriu`);
+    confere(await p.$$eval('#cstsel [data-pick]', e => e.length) > 0, `${nome}: constelação sem ligações de pré-requisito`);
     await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
