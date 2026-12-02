@@ -108,6 +108,12 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       confere(await p.evaluate(() => { const r = document.querySelector('#pmcopy').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }), `${nome}: botão de copiar fora da tela`);
       await p.click('#pmx');
     }
+    // modo foco: um módulo por vez e trilha de episódios no plano
+    await p.evaluate(() => document.querySelector('[data-tab="d5"]').click()); await p.waitForTimeout(700);
+    confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: modo foco deveria abrir um módulo só`);
+    confere(await p.$('#main .m.open .track .stop'), `${nome}: trilha de episódios não apareceu`);
+    await p.evaluate(() => document.querySelector('#main .mrail .rm:nth-child(2)').click()); await p.waitForTimeout(500);
+    confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: trocar de módulo deveria manter só um aberto`);
     // meta semanal: o botão + grava e o painel mostra a meta
     await p.evaluate(() => document.querySelector('[data-tab="geral"]').click()); await p.waitForTimeout(500);
     const mais = await p.$('[data-meta="1"]');
