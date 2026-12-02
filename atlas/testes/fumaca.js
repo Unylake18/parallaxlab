@@ -42,7 +42,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.addStyleTag({content: '[hidden]:not([hidden=until-found i]){display:none!important}'});
     await p.waitForTimeout(1000);
 
-    const st0 = await p.$eval('#stats', e => e.innerText);
+    const st0 = await p.evaluate(() => (() => { const d = document.createElement('div'); d.innerHTML = dadosH(); return d.textContent; })());
     confere(/\d/.test(st0), `${nome}: contadores vazios`);
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
@@ -61,7 +61,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.fill('#spid', 'yt_teste');
       await p.click('#spsave');
       await p.waitForTimeout(600);
-      const st1 = await p.$eval('#stats', e => e.innerText);
+      const st1 = await p.evaluate(() => (() => { const d = document.createElement('div'); d.innerHTML = dadosH(); return d.textContent; })());
       confere(numeros(st1) !== numeros(st0), `${nome}: contadores não mudaram após marcar em produção`);
       await p.evaluate(() => { const s = document.querySelectorAll('.m.open .track .stop'); s[s.length - 1].click(); });
       const ex = await p.$('.m.open .pv > li.ex.pick .stb');

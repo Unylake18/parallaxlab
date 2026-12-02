@@ -1,3 +1,4 @@
+var DS = {k: 'tudo', s: 'todas', v: 'disc', d: ''};
 var FOCO = (() => { try { return localStorage.getItem('pl-foco') !== '0'; } catch(e) { return true; } })();
 var FASES_ORD = ['pauta', 'roteiro', 'preview', 'voz', 'final'];
 var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', final: 'final'};
@@ -179,7 +180,7 @@ function discView(d){
   return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
 function overview(){
-  return `<section class="view">${planosH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+  return `<section class="view">${planosH()}${discCards()}${dadosH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
 }
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
@@ -244,7 +245,6 @@ function render(){
   const semLab = {tudo:'Sem vídeo', longo:'Sem longo', curto:'Sem curto'}[state.k];
   $('#filters').innerHTML = FILTERS.map(([k,l]) => `<button class="chip" data-f="${k}" aria-pressed="${state.f===k}">${k in ST ? `<span class="lamp ${ST[k][0]}"></span>` : ''}${k === 'sem' ? semLab : l}</button>`).join('');
   renderNav(!!q);
-  hero();
   let html;
   if (q) {
     html = DATA.discs.map(d => { const [b, n] = blocksHtml(d, q); return n ? `<h2 class="dhs">${esc(d.name.split(' — ')[0])}</h2>${b}` : ''; }).join('');
@@ -264,25 +264,6 @@ function render(){
     if (on && !document.querySelector('#main .m.open')) { const d = DATA.discs.find(x => x.key === state.tab), ms = d.blocks.flatMap(b => b.ids).filter(id => MODS[id]);
       const pick = ms.find(id => best(id) === 'producao') || ms.find(id => !best(id)) || ms[0], el = pick && document.getElementById('m-' + pick.replace(/\W/g, '_')); if (el) toggle(el, true); } }
 
-}
-let heroKey = '';
-function hero(){
-  if (heroKey === state.k) return; heroKey = state.k;
-  const c = {entregue:0,producao:0}; DATA.vids.forEach(v => { if (inK(v)) c[v.s]++; });
-  const all = []; DATA.discs.forEach(d => all.push(...d.mods));
-  const cv = cover(all);
-  $('#heroRing').innerHTML = ring(cv, NMOD, `${cv.entregue}/${NMOD} módulos`);
-  $('#stats').innerHTML = ORDER.map(k => `<div class="stat ${ST[k][0]}"><b data-count="${c[k]}">${c[k]}</b><small><span class="lamp"></span>${ST[k][1]}</small></div>`).join('')
-    + `<div class="stat"><b data-count="${NMOD - cv.entregue - cv.producao}">${NMOD - cv.entregue - cv.producao}</b><small><span class="lamp" style="border:1px solid var(--dim)"></span>Módulos ${{tudo:'sem vídeo', longo:'sem longo', curto:'sem curto'}[state.k]}</small></div>`;
-  { const A = planAll(); $('#planbn').innerHTML = `<span class="pbk">Plano de produção</span><span class="pbv"><b data-count="${A.t + A.e}">${A.t + A.e}</b> vídeos</span><span class="pbv"><b data-count="${A.t}">${A.t}</b> de teoria</span><span class="pbv"><b data-count="${A.e}">${A.e}</b> de exercícios</span><span class="pbv"><b data-count="${A.ok}">${A.ok}</b> já existem</span><span class="pbv hot"><b>${hrs(A.min)}</b> a produzir</span>`; }
-  { const e = cv.entregue/NMOD*100, p = cv.producao/NMOD*100;
-    $('#seq').innerHTML = `<i style="width:${e}%;background:var(--ok)"></i><i style="width:${p}%;background:var(--prod)"></i>`; }
-  if (!RM && !hero.done) document.querySelectorAll('header [data-count]').forEach(el => {
-    const end = +el.dataset.count, pct = el.textContent.endsWith('%'), t0 = performance.now();
-    const step = t => { const p = Math.min(1, (t - t0)/700), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(end*e) + (pct ? '%' : ''); if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  });
 }
 function setTab(t){
   state.tab = t; state.q = ''; $('#q').value = '';
@@ -381,11 +362,12 @@ addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLower
 /* Céu interativo: parallax, constelação perto do cursor, ondas no clique */
 (() => {
   const cv = $('#sky'), cx = cv.getContext('2d'); let W, H, stars = [], nodes = [], waves = [], dpr = Math.min(2, devicePixelRatio || 1);
-  let mx = 0, my = 0, tx = 0, ty = 0, px = -9999, py = -9999, pa = 0, lastMove = 0;
+  let pool = [], down = false, eaten = 0, mx = 0, my = 0, tx = 0, ty = 0, px = -9999, py = -9999, pa = 0, lastMove = 0;
   const COL = ['63,224,255','143,123,255','255,79,216'];
   addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; lastMove = performance.now(); if (e.pointerType === 'mouse') { tx = (e.clientX / innerWidth - .5); ty = (e.clientY / innerHeight - .5); } }, {passive: true});
   document.addEventListener('pointerleave', () => { px = py = -9999; });
-  addEventListener('pointerdown', e => { if (e.target.closest('input,textarea,.stpop,#pal')) return; px = e.clientX; py = e.clientY; lastMove = performance.now();
+  addEventListener('pointerup', () => { down = false; }, {passive: true}); addEventListener('pointercancel', () => { down = false; }, {passive: true});
+  addEventListener('pointerdown', e => { if (e.target.closest('input,textarea,.stpop,#pal')) return; down = true; px = e.clientX; py = e.clientY; lastMove = performance.now();
     waves.push({x: e.clientX, y: e.clientY, t: performance.now(), c: COL[waves.length % 3]}); if (waves.length > 6) waves.shift();
     for (const n of nodes) { const dx = n.x - e.clientX, dy = n.y - e.clientY, d = Math.hypot(dx, dy) || 1; if (d < 260) { const f = (260 - d)/260*3.2; n.vx += dx/d*f; n.vy += dy/d*f; } }
     if (RM) draw(performance.now()); }, {passive: true});
@@ -410,6 +392,20 @@ addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLower
         const db = Math.hypot(b.x - px, b.y - py), boost = pa > .02 ? Math.max(0, 1 - Math.min(da, db)/260)*pa : 0, al = (1 - d/130)*(.07 + .38*boost);
         if (al > .01) { cx.strokeStyle = `rgba(${a.c},${al})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); } }
       cx.fillStyle = `rgba(${a.c},${.45 + .5*la})`; cx.beginPath(); cx.arc(a.x, a.y, a.r + 1.4*la, 0, 6.29); cx.fill(); }
+    if (!RM && !document.body.classList.contains('compact')) {
+      const bh = window.__bh, hole = bh && t - bh.t < 250 ? bh : null, cap = W > 720 ? 320 : 150;
+      let nb = 1.2 + Math.random(); while (pool.length < cap && nb-- > 0) pool.push({x: Math.random()*W, y: Math.random()*H, vx: (Math.random()-.5)*.3, vy: (Math.random()-.5)*.3, a: 0, r: .7 + Math.random()*1.4, c: COL[(Math.random()*3)|0], k: 0, born: t});
+      for (let i = pool.length - 1; i >= 0; i--) { const s = pool[i];
+        if (!s.k && down && px > -999) { const dx = px - s.x, dy = py - s.y, d = Math.hypot(dx, dy) || 1; if (d < 240) { const f = Math.min(1, 40/d)*.22 + .05; s.vx += dx/d*f; s.vy += dy/d*f; s.vx *= .9; s.vy *= .9; } }
+        if (hole) { const dx = hole.x - s.x, dy = hole.y - s.y, d = Math.hypot(dx, dy) || 1, reach = hole.r*4.2;
+          if (d < reach) { const f = Math.min(2.2, (hole.r*hole.r*5)/(d*d)) * .35; s.vx += dx/d*f - dy/d*f*.35; s.vy += dy/d*f + dx/d*f*.35; }
+          if (d < hole.r*.9 && !s.k) { s.k = 1; s.dead = t; eaten++; if (eaten % 5 === 0) window.__bhFlash = t; } }
+        s.vx *= .985; s.vy *= .985; s.x += s.vx; s.y += s.vy;
+        s.a = s.k ? Math.max(0, 1 - (t - s.dead)/380) : Math.min(1, (t - s.born)/600);
+        if (s.k && t - s.dead > 380 || s.x < -40 || s.x > W + 40 || s.y < -40 || s.y > H + 40) { pool[i] = pool[pool.length - 1]; pool.pop(); continue; }
+        const sp = Math.hypot(s.vx, s.vy), rr = s.k ? s.r*s.a : s.r;
+        if (s.k || sp > 1.2) { const L = Math.min(14, sp*(s.k ? 5 : 3)); cx.strokeStyle = s.k ? `rgba(255,150,50,${.8*s.a})` : `rgba(${s.c},${.35*s.a})`; cx.lineWidth = Math.max(.6, rr); cx.beginPath(); cx.moveTo(s.x, s.y); cx.lineTo(s.x - s.vx/(sp||1)*L, s.y - s.vy/(sp||1)*L); cx.stroke(); }
+        cx.fillStyle = s.k ? `rgba(255,170,70,${s.a})` : `rgba(${s.c},${.35 + .55*s.a})`; cx.beginPath(); cx.arc(s.x, s.y, rr + (down && !s.k && sp > .6 ? .5 : 0), 0, 6.29); cx.fill(); } }
     waves = waves.filter(w => t - w.t < 1700);
     for (const w of waves) { const k = (t - w.t)/1700, R = 20 + (t - w.t)*.55; cx.strokeStyle = `rgba(${w.c},${.55*(1 - k)})`; cx.lineWidth = 2*(1 - k) + .5; cx.beginPath(); cx.arc(w.x, w.y, R, 0, 6.29); cx.stroke();
       cx.strokeStyle = `rgba(${w.c},${.25*(1 - k)})`; cx.beginPath(); cx.arc(w.x, w.y, R*.62, 0, 6.29); cx.stroke(); }
@@ -486,9 +482,8 @@ function applyOV(){
   Object.keys(VBY).forEach(k => delete VBY[k]); DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
   for (let i = PIDX.length - 1; i >= 0; i--) if (PIDX[i].k === 'v') PIDX.splice(i, 1);
   DATA.vids.forEach(v => MODS[v.m] && PIDX.push({k:'v', id:v.m, t:v.t, s:v.id.replace('_',' ') + ' · ' + lbl(v.m, ''), h:nrm(v.t + ' ' + v.id + ' ' + v.id.replace('_',' '))}));
-  heroKey = '';
 }
-function rerender(){ hero.done = true; const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
+function rerender(){ const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
   render(); open.forEach(u => { const el = document.getElementById('m-' + u.replace(/\W/g,'_')); if (el) { el.classList.add('open'); el.querySelector('.mh').setAttribute('aria-expanded', 'true'); selEp(el); } });
   scrollTo(0, y); }
 const ATLAS_URL = 'https://claude.ai/artifact/TFdJzpBzZSEbuvUeHUng2j';
@@ -918,25 +913,26 @@ function initPlanos(){
     { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; geo.forEach(G => G.quad.forEach(v => { x0 = Math.min(x0, v[0]); x1 = Math.max(x1, v[0]); y0 = Math.min(y0, v[1]); y1 = Math.max(y1, v[1]); }));
       const m = 36, bw = Math.max(40, x1 - x0), bh = Math.max(40, y1 - y0), r = Math.min((W - 2 * m) / bw, (H - 2 * m) / bh), tg = Math.max(.35, Math.min(1, fit.s * r));
       fit.s += (tg - fit.s) * .05; fit.ox += (W / 2 - (x0 + x1) / 2) * .05; fit.oy += (H / 2 - (y0 + y1) / 2) * .05; }
-    const o = project([0, 0, 0], cam), orr = .2 * o[3], tt = T / 1000, pul = RMo ? 1 : 1 + .06 * Math.sin(tt * 1.6);
-    const orb = (front) => { const X = o[0], Y = o[1], hr = orr * .78, sy = Math.max(.12, Math.abs(Math.sin(cam.pitch))), tilt2 = RMo ? 0 : Math.sin(tt * .1) * .05;
-      ctx.save(); ctx.translate(X, Y); ctx.rotate(tilt2);
-      const disk = (half) => { ctx.save(); ctx.beginPath(); if (half === 'back') ctx.rect(-hr * 5, -hr * 5, hr * 10, hr * 5); else ctx.rect(-hr * 5, 0, hr * 10, hr * 5); ctx.clip();
-        ctx.globalCompositeOperation = 'lighter'; ctx.scale(1, sy);
-        for (let i = 0; i < 4; i++) { const r0 = hr * (1.35 + i * .42), r1 = r0 + hr * .38, g = ctx.createRadialGradient(0, 0, r0, 0, 0, r1);
-          const col = ['255,214,170', '255,120,190', '170,120,255', '63,224,255'][i]; g.addColorStop(0, 'rgba(' + col + ',0)'); g.addColorStop(.35, 'rgba(' + col + ',' + (.55 - i * .1) + ')'); g.addColorStop(1, 'rgba(' + col + ',0)');
-          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r1, 0, 7); ctx.fill(); }
-        ctx.restore(); };
-      if (!front) { let g = ctx.createRadialGradient(0, 0, hr, 0, 0, hr * 5.2); g.addColorStop(0, 'rgba(255,120,190,.16)'); g.addColorStop(.35, 'rgba(120,110,255,.1)'); g.addColorStop(1, 'rgba(63,224,255,0)');
-        ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, hr * 5.2, 0, 7); ctx.fill(); ctx.globalCompositeOperation = 'source-over';
-        disk('back');
-        ctx.globalCompositeOperation = 'lighter'; const lens = ctx.createRadialGradient(0, 0, hr * .98, 0, 0, hr * 1.7); lens.addColorStop(0, 'rgba(255,230,200,.5)'); lens.addColorStop(.3, 'rgba(255,130,190,.28)'); lens.addColorStop(1, 'rgba(63,224,255,0)'); ctx.fillStyle = lens; ctx.beginPath(); ctx.arc(0, 0, hr * 1.7, 0, 7); ctx.fill(); ctx.globalCompositeOperation = 'source-over';
+    const o = project([0, 0, 0], cam), orr = .2 * o[3], rc0 = cv.getBoundingClientRect();
+    window.__bh = {x: rc0.left + o[0], y: rc0.top + o[1], r: orr * 1.05, t: performance.now()};
+    const tt = T / 1000, pul = RMo ? 1 : 1 + .06 * Math.sin(tt * 1.6);
+    const orb = (front) => { const X = o[0], Y = o[1], hr = orr * 1.05, sy = .07 + .14 * Math.abs(Math.sin(cam.pitch)), bright = RMo ? 1 : 1 + .05 * Math.sin(tt * 1.3);
+      ctx.save(); ctx.translate(X, Y); ctx.globalCompositeOperation = 'source-over';
+      const disk = (half) => { for (const side of [-1, 1]) { ctx.save(); ctx.beginPath(); const y0 = half === 'back' ? -hr * 6 : 0; ctx.rect(side < 0 ? -hr * 6 : 0, y0, hr * 6, hr * 6); ctx.clip();
+          ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = (side < 0 ? 1 : .68) * bright; ctx.scale(1, sy);
+          const R1 = hr * 4.6, g = ctx.createRadialGradient(0, 0, hr * .96, 0, 0, R1);
+          g.addColorStop(0, 'rgba(255,242,214,0)'); g.addColorStop(.04, 'rgba(255,246,225,1)'); g.addColorStop(.14, 'rgba(255,179,71,.95)'); g.addColorStop(.42, 'rgba(255,122,26,.62)'); g.addColorStop(.75, 'rgba(194,65,12,.28)'); g.addColorStop(1, 'rgba(194,65,12,0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R1, 0, 7); ctx.fill(); ctx.restore(); } };
+      if (!front) {
+        ctx.globalCompositeOperation = 'lighter'; let g = ctx.createRadialGradient(0, 0, hr, 0, 0, hr * 5.5); g.addColorStop(0, 'rgba(255,150,60,.22)'); g.addColorStop(.4, 'rgba(255,110,30,.08)'); g.addColorStop(1, 'rgba(255,110,30,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, hr * 5.5, 0, 7); ctx.fill();
+        g = ctx.createRadialGradient(0, -hr * .12, hr * .98, 0, -hr * .12, hr * 1.95); g.addColorStop(0, 'rgba(255,236,200,.95)'); g.addColorStop(.12, 'rgba(255,190,90,.7)'); g.addColorStop(.45, 'rgba(255,125,30,.28)'); g.addColorStop(1, 'rgba(255,110,30,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, -hr * .12, hr * 1.95, 0, 7); ctx.fill();
+        ctx.globalCompositeOperation = 'source-over'; disk('back');
+      } else {
         ctx.fillStyle = '#000'; ctx.beginPath(); ctx.arc(0, 0, hr, 0, 7); ctx.fill();
-        ctx.lineWidth = Math.max(1.2, hr * .05); const pr = ctx.createLinearGradient(-hr, -hr, hr, hr); pr.addColorStop(0, 'rgba(255,240,220,.95)'); pr.addColorStop(.5, 'rgba(255,150,200,.9)'); pr.addColorStop(1, 'rgba(120,200,255,.9)');
-        ctx.strokeStyle = pr; ctx.shadowColor = 'rgba(255,170,210,.9)'; ctx.shadowBlur = hr * .5; ctx.beginPath(); ctx.arc(0, 0, hr * 1.02, 0, 7); ctx.stroke(); ctx.shadowBlur = 0; }
-      else { disk('front'); ctx.fillStyle = '#000'; ctx.save(); ctx.beginPath(); ctx.rect(-hr * 5, 0, hr * 10, hr * 5); ctx.clip(); ctx.scale(1, sy); ctx.beginPath(); ctx.arc(0, 0, hr * 1.2, 0, 7); ctx.restore(); }
+        ctx.save(); ctx.globalCompositeOperation = 'lighter'; const fl = Math.max(0, 1 - (performance.now() - (window.__bhFlash || 0)) / 520); ctx.lineWidth = Math.max(1.3, hr * .045) * (1 + fl * 1.8); ctx.shadowColor = 'rgba(255,170,70,.95)'; ctx.shadowBlur = hr * (.45 + fl * 1.2); ctx.strokeStyle = 'rgba(255,244,222,.95)'; ctx.beginPath(); ctx.arc(0, 0, hr * 1.01, 0, 7); ctx.stroke(); ctx.restore();
+        disk('front'); }
       ctx.restore(); }; let orbDone = false;
-    geo.forEach(G => { if (!orbDone && G.z > 0) { orb(false); orbDone = true; }
+    geo.forEach(G => { if (!orbDone && G.z > 0) { orb(false); orb(true); orbDone = true; }
       const depth = (G.z + 1.4) / 2.8, hot = hover && hover.G.p === G.p, [c1, c2] = hue(G.p.d), a = .05 + .14 * depth + (hot ? .12 : 0), q = G.quad, lg = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]);
       lg.addColorStop(0, c1 + a + ')'); lg.addColorStop(1, c2 + a * .7 + ')'); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath();
       ctx.fillStyle = lg; ctx.fill();
@@ -954,8 +950,7 @@ function initPlanos(){
         if (al > .05) { const fl = det < 0, o0 = fl ? q[1] : q[0], bx = fl ? [-ex[0], -ex[1]] : ex, sz = Math.min(5.2, G.wd * 100 * .9 / (nm.length * .56));
           ctx.save(); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath(); ctx.clip(); ctx.setTransform(dpr * bx[0] / (G.wd * 100), dpr * bx[1] / (G.wd * 100), dpr * ey[0] / (G.hg * 100), dpr * ey[1] / (G.hg * 100), dpr * o0[0], dpr * o0[1]);
           ctx.font = `600 ${sz}px "Space Grotesk",system-ui,sans-serif`; ctx.textBaseline = 'top'; ctx.fillStyle = `rgba(245,247,255,${al})`; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 3; ctx.fillText(nm, 3.2, 3.4); ctx.restore(); } } });
-    if (!orbDone) orb(false);
-    orb(true);
+    if (!orbDone) { orb(false); orb(true); }
     if (hover) { const pos = {}; geo.forEach(G => G.dots.forEach(x => { pos[x.mm.id] = x.q; })); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(63,224,255,.42)';
       C.E.forEach(([pi, qi]) => { const pid = C.ids[pi], qid = C.ids[qi]; if (MODS[qid].d !== hover.G.p.d || MODS[pid].d === hover.G.p.d) return; const a = pos[qid], b = pos[pid]; if (!a || !b) return;
         ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo((a[0] + b[0]) / 2 * .6 + W * .2, (a[1] + b[1]) / 2 * .6 + H * .188, b[0], b[1]); ctx.stroke(); }); } }
@@ -976,3 +971,39 @@ function initPlanos(){
   cv.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); vel = (e.key === 'ArrowLeft' ? -1 : 1) * .03; dirty = true; } });
   sec.__planos = {planes, geo: () => geo, hit}; requestAnimationFrame(frame);
 }
+
+/* Dados do canal: filtros interativos sobre os vídeos, por disciplina e por módulo */
+function dadosH(){
+  const okv = v => (DS.k === 'tudo' || v.k === DS.k) && (DS.s === 'todas' || v.s === DS.s);
+  const modInfo = m => { const vs = (VBY[m.id] || []).filter(okv); return {m, vs, L: vs.filter(v => v.k === 'longo').length, C: vs.filter(v => v.k === 'curto').length, st: vs.some(v => v.s === 'entregue') ? 'entregue' : vs.length ? 'producao' : ''}; };
+  const all = DATA.discs.map(d => ({d, mods: d.mods.map(modInfo)}));
+  const sel = DS.d ? all.filter(x => x.d.key === DS.d) : all;
+  const flat = sel.flatMap(x => x.mods), vids = flat.flatMap(x => x.vs);
+  const nL = vids.filter(v => v.k === 'longo').length, nC = vids.filter(v => v.k === 'curto').length, nE = vids.filter(v => v.s === 'entregue').length, nP = vids.filter(v => v.s === 'producao').length;
+  const cov = flat.filter(x => x.st).length, tot = flat.length, pla = DS.d ? planSum(DS.d) : planAll();
+  const chip = (g, k, l, on, extra) => `<button type="button" class="dchip" data-dg="${g}" data-dv="${esc(k)}" aria-pressed="${on}">${extra || ''}${l}</button>`;
+  const ctl = `<div class="dctl"><div class="dgrp" role="group" aria-label="Formato"><span>Formato</span>${[['tudo','Todos'],['longo','Longos'],['curto','Curtos']].map(([k,l]) => chip('k', k, l, DS.k === k)).join('')}</div>
+    <div class="dgrp" role="group" aria-label="Situação"><span>Situação</span>${[['todas','Todas'],['entregue','Entregue'],['producao','Em produção']].map(([k,l]) => chip('s', k, l, DS.s === k, k in ST ? `<i class="lamp ${ST[k][0]}"></i>` : '')).join('')}</div>
+    <div class="dgrp" role="group" aria-label="Visão"><span>Visão</span>${[['disc','Por disciplina'],['mod','Por módulo'],['vid','Lista de vídeos']].map(([k,l]) => chip('v', k, l, DS.v === k)).join('')}</div>
+    <label class="dsel"><span>Disciplina</span><select data-dsel><option value="">Todas</option>${DATA.discs.map(d => `<option value="${d.key}"${DS.d === d.key ? ' selected' : ''}>${esc(FAM[d.key])}</option>`).join('')}</select></label></div>`;
+  const kp = (n, l, c) => `<div class="dkp ${c || ''}"><b>${n}</b><small>${l}</small></div>`;
+  const kpis = `<div class="dkpi">${kp(vids.length, 'vídeos', 'all')}${kp(nL, 'longos')}${kp(nC, 'curtos')}${kp(nE, 'entregues', 'ok')}${kp(nP, 'em produção', 'prod')}${kp(cov + '/' + tot, 'módulos com vídeo')}${pla ? kp(pla.t + pla.e, 'vídeos no plano') + kp(hrs(pla.min), 'a produzir') : ''}</div>`;
+  let body = '';
+  if (DS.v === 'disc') {
+    const mx = Math.max(1, ...sel.map(x => x.mods.reduce((a, m) => a + m.vs.length, 0)));
+    body = `<div class="dbars">${sel.map(x => { const n = x.mods.length, e = x.mods.filter(m => m.st === 'entregue').length, p = x.mods.filter(m => m.st === 'producao').length, nv = x.mods.reduce((a, m) => a + m.vs.length, 0), L = x.mods.reduce((a, m) => a + m.L, 0), C = x.mods.reduce((a, m) => a + m.C, 0);
+      return `<button type="button" class="drow" data-ddisc="${x.d.key}"><span class="dn2">${esc(FAM[x.d.key])}</span><span class="dbar" title="${e} entregue(s), ${p} em produção, ${n - e - p} sem vídeo (módulos)"><i class="e" style="width:${e / n * 100}%"></i><i class="p" style="width:${p / n * 100}%"></i></span><span class="dnum"><b>${nv}</b> vídeos · ${L} longos · ${C} curtos · ${e + p}/${n} módulos</span></button>`; }).join('')}</div><p class="dnote">Barra: módulos com vídeo entregue (verde) e em produção (âmbar) de cada disciplina. Toque numa linha para ver os módulos.</p>`;
+  } else if (DS.v === 'mod') {
+    body = sel.map(x => `<div class="dmg"><h3>${esc(FAM[x.d.key])}</h3><div class="dgrid">${x.mods.map(m => `<button type="button" class="dmod ${m.st ? ST[m.st][0] : ''}" data-go="${m.m.id}" title="${esc(m.m.disp + ' ' + m.m.name)}"><b>${esc(m.m.disp)}</b><span>${esc(m.m.name)}</span><em>${m.L ? m.L + 'L' : ''}${m.L && m.C ? ' · ' : ''}${m.C ? m.C + 'C' : ''}</em></button>`).join('')}</div></div>`).join('') + '<p class="dnote">L = longos, C = curtos. Verde: com vídeo entregue; âmbar: em produção; vazio: sem vídeo neste filtro.</p>';
+  } else {
+    body = vids.length ? `<div class="dvl">${vids.slice().sort((a, b) => a.id < b.id ? -1 : 1).map(v => { const pub = v.pub && /^https:\/\//.test(v.pub.url || '') ? v.pub.url : '', r = MODS[v.m]; return `<div class="dv"><span class="kind ${v.k}">${v.k === 'longo' ? 'LONGO' : 'CURTO'}<em>${v.id.split('_')[1]}</em></span><span>${esc(v.t)}</span><small>${r ? esc(SH[r.d.key] || FAM[r.d.key]) + ' ' + esc(r.m.disp) : ''} · ${ST[v.s][1]}${pub ? ` · <a href="${esc(pub)}" target="_blank" rel="noopener">no ar</a>` : ''}</small></div>`; }).join('')}</div>` : '<p class="dnote">Nenhum vídeo com esse filtro.</p>';
+  }
+  return `<section class="dados" id="dados"><div class="sechr"><h2 class="sech">Dados do canal</h2></div>${ctl}${kpis}${body}</section>`;
+}
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-dg]'); const r = e.target.closest('[data-ddisc]');
+  if (!c && !r) return;
+  if (c) DS[c.dataset.dg] = c.dataset.dv; else { DS.d = r.dataset.ddisc; DS.v = 'mod'; }
+  const el = document.getElementById('dados'); if (el) { const y = scrollY; el.outerHTML = dadosH(); scrollTo(0, y); }
+});
+document.addEventListener('change', e => { const x = e.target.closest('[data-dsel]'); if (!x) return; DS.d = x.value; const el = document.getElementById('dados'); if (el) el.outerHTML = dadosH(); });
