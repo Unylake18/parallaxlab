@@ -774,3 +774,5 @@ body:not(.compact) .brandb{gap:8px}
 /* planos sem quadro: o canvas flutua no fundo da página */
 .pls{border:0!important;background:none!important;border-radius:0!important;overflow:visible}
 body:not(.compact) .pls{border:0;background:none}
+.plsleg .mk{margin:0;padding:0}.plsleg .mk.plan{background:none;border:1.5px solid var(--plan);border-radius:50%;width:10px;height:10px}
+body:not(.compact) .pls{margin-top:20px}
