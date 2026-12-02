@@ -599,6 +599,14 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .mlink{float:right;margin:0 0 8px 12px;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
 .mlink:hover{border-color:var(--cyan);background:rgba(63,224,255,.08)}
 @media (max-width:879px){.mlink{float:none;display:block;margin:0 0 10px auto}}
+
+/* Prompt completo de cada vídeo (2026-12-02) */
+.pbtn{display:block;margin:8px 0 0;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
+.pbtn:hover,.pbtn:focus-visible{border-color:var(--cyan);background:rgba(63,224,255,.08);outline:0}
+.pmbox{width:min(760px,100%)}
+#pmtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
+#pmet{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.06);color:var(--fg);font:600 14px var(--f-body)}
+.pmn{margin:6px 0 0;font:500 12px var(--f-body);color:var(--muted)}
 </style>
 
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -628,7 +636,7 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 <div class="editbar" id="editbar" hidden><span class="edot"></span><span><b>Modo edição</b> · toque na situação de cada vídeo do plano para marcar. Fica salvo para todos que abrem o atlas.</span><button type="button" id="editoff">Concluir</button></div>
 <main id="main"></main>
 <button type="button" class="editfab" id="editfab" hidden aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span>Marcar vídeos</span></button>
-<div class="dsdlg" id="emdlg" hidden><div class="dsbox embox" role="dialog" aria-modal="true" aria-labelledby="emh"><button type="button" class="dsx" id="emx" aria-label="Fechar">×</button><p class="sph" id="emh"><small>Ementa → cobertura</small>Conferir a ementa de uma disciplina</p><label class="dsl" for="emtx">Programa da disciplina</label><textarea id="emtx" rows="7" placeholder="Cole aqui o programa (ementa) da disciplina"></textarea><p class="dsl">Comparar com (até 4)</p><div class="emdiscs" id="emdiscs"></div><div class="spf"><button type="button" id="emgo" class="pri">Conferir</button></div><div id="emres" aria-live="polite"></div></div></div><div class="dsdlg" id="dsdlg" hidden><div class="dsbox" role="dialog" aria-modal="true" aria-labelledby="dsh"><button type="button" class="dsx" id="dsx" aria-label="Fechar">×</button><p class="sph" id="dsh"></p><div class="dscit" id="dscit"></div><label class="dsl" for="dstx">Descrição sugerida</label><textarea id="dstx" readonly rows="10"></textarea><div class="spf"><button type="button" id="dscopy" class="pri">Copiar texto</button></div></div></div><div class="stpop" id="stpop" hidden role="dialog" aria-label="Situação do vídeo"><p class="sph" id="sph"></p><div class="spo"><button type="button" data-st="sem"><span class="lamp none"></span>Sem vídeo</button><button type="button" data-st="producao"><span class="lamp prod"></span>Em produção</button><button type="button" data-st="entregue"><span class="lamp ok"></span>Entregue</button></div><label class="spid">ID do vídeo <input id="spid" placeholder="ex.: yt_0065" autocomplete="off" spellcheck="false" maxlength="24"></label><label class="spid">No ar <input id="spurl" placeholder="link do YouTube, se já publicado" autocomplete="off" spellcheck="false" maxlength="200" inputmode="url"></label><button type="button" id="spdesc" class="spdesc">Texto para o YouTube e o que pode citar</button><div class="spf"><button type="button" id="sprev">Voltar ao plano original</button><button type="button" id="spsave" class="pri">Salvar</button></div></div>
+<div class="dsdlg" id="emdlg" hidden><div class="dsbox embox" role="dialog" aria-modal="true" aria-labelledby="emh"><button type="button" class="dsx" id="emx" aria-label="Fechar">×</button><p class="sph" id="emh"><small>Ementa → cobertura</small>Conferir a ementa de uma disciplina</p><label class="dsl" for="emtx">Programa da disciplina</label><textarea id="emtx" rows="7" placeholder="Cole aqui o programa (ementa) da disciplina"></textarea><p class="dsl">Comparar com (até 4)</p><div class="emdiscs" id="emdiscs"></div><div class="spf"><button type="button" id="emgo" class="pri">Conferir</button></div><div id="emres" aria-live="polite"></div></div></div><div class="dsdlg" id="dsdlg" hidden><div class="dsbox" role="dialog" aria-modal="true" aria-labelledby="dsh"><button type="button" class="dsx" id="dsx" aria-label="Fechar">×</button><p class="sph" id="dsh"></p><div class="dscit" id="dscit"></div><label class="dsl" for="dstx">Descrição sugerida</label><textarea id="dstx" readonly rows="10"></textarea><div class="spf"><button type="button" id="dscopy" class="pri">Copiar texto</button></div></div></div><div class="dsdlg" id="pmdlg" hidden><div class="dsbox pmbox" role="dialog" aria-modal="true" aria-labelledby="pmh"><button type="button" class="dsx" id="pmx" aria-label="Fechar">×</button><p class="sph" id="pmh"></p><label class="dsl" for="pmet">O que pedir agora</label><select id="pmet"></select><label class="dsl" for="pmtx">Prompt</label><textarea id="pmtx" readonly rows="14"></textarea><p class="pmn" id="pmn"></p><div class="spf"><button type="button" id="pmcopy" class="pri">Copiar prompt</button></div></div></div><div class="stpop" id="stpop" hidden role="dialog" aria-label="Situação do vídeo"><p class="sph" id="sph"></p><div class="spo"><button type="button" data-st="sem"><span class="lamp none"></span>Sem vídeo</button><button type="button" data-st="producao"><span class="lamp prod"></span>Em produção</button><button type="button" data-st="entregue"><span class="lamp ok"></span>Entregue</button></div><label class="spid">ID do vídeo <input id="spid" placeholder="ex.: yt_0065" autocomplete="off" spellcheck="false" maxlength="24"></label><label class="spid">No ar <input id="spurl" placeholder="link do YouTube, se já publicado" autocomplete="off" spellcheck="false" maxlength="200" inputmode="url"></label><button type="button" id="spdesc" class="spdesc">Texto para o YouTube e o que pode citar</button><div class="spf"><button type="button" id="sprev">Voltar ao plano original</button><button type="button" id="spsave" class="pri">Salvar</button></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
 <div class="scrim" id="scrim" hidden></div>
@@ -654,6 +662,7 @@ const VID1 = id => (DATA.vids || []).find(v => v.id === id);
 let OV = {};
 const SLAB = {sem:'Sem vídeo', producao:'Em produção', entregue:'Entregue'};
 const slotState = (slot, ok) => OV[slot] ? OV[slot].s : ok ? ((VID1(ok) || {}).s || 'entregue') : 'sem';
+const promptBtn = slot => `<button type="button" class="pbtn" data-prompt="${esc(slot)}">Copiar prompt do vídeo</button>`;
 const stb = (slot, ok) => { const st = slotState(slot, ok); return `<button type="button" class="stb s-${st}" data-slot="${esc(slot)}" aria-label="Situação: ${SLAB[st]}. Mudar">${SLAB[st]}</button>`; };
 const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace('_', ' ') : x; const pub = v && v.s === 'entregue' && v.pub;
   const url = pub && /^https:\/\//.test(pub.url || '') ? pub.url : '';
@@ -769,9 +778,9 @@ function modHtml(m){
     const det = (arr, head) => arr && arr.length ? `<div class="det"><b>${head}</b><ul>${arr.map(z => `<li>${fmt(cap(z))}</li>`).join('')}</ul></div>` : '';
     const src = u => MODS[u] ? SH[MODS[u].d.key] : '';
     const li = t => { nT++; const SL = `${DK}|${m.disp}|T${nT}`; if (isRe(t)) return `<li class="re${(t.d || []).length ? ' hd' : ''}" ${(t.d || []).length ? 'tabindex="0" data-det' : ''}><i>↺</i><div><small>${m.disp}-T${nT} · reaproveita ${esc(src(t.u))} ${esc(t.r)}</small><a href="#" data-go="${t.u}">${esc(t.t)}</a>${det(t.d, 'Vídeo de outra disciplina, entra na playlist desta')}</div></li>`; const o = typeof t !== 'string' ? t : {t}; const ok = o.ok, cp = o.t.startsWith('Complemento'), dd = o.d || [];
-      return `<li class="${cp ? 'cp ' : ''}${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'pd ' : 'dn ') : ''}${dd.length ? 'hd' : ''}" ${dd.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? '●' : '✓') : nT}</i><div><small>${m.disp}-T${nT} · ${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'em produção' : 'longo entregue') : cp ? 'complemento · 15–20 min' : 'teoria · 15–20 min'}</small>${esc(o.t)}${ok ? okTag(ok) : ''}${dd.length ? `<span class="nd">${dd.length} ${dd.length > 1 ? 'pontos' : 'ponto'} · toque ou passe o mouse</span>` : ''}${det(dd, ok ? 'Já coberto neste vídeo' : 'O que será tratado')}</div>${stb(SL, ok)}</li>`; };
+      return `<li class="${cp ? 'cp ' : ''}${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'pd ' : 'dn ') : ''}${dd.length ? 'hd' : ''}" ${dd.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? '●' : '✓') : nT}</i><div><small>${m.disp}-T${nT} · ${ok ? (VID1(ok) && VID1(ok).s === 'producao' ? 'em produção' : 'longo entregue') : cp ? 'complemento · 15–20 min' : 'teoria · 15–20 min'}</small>${esc(o.t)}${ok ? okTag(ok) : ''}${dd.length ? `<span class="nd">${dd.length} ${dd.length > 1 ? 'pontos' : 'ponto'} · toque ou passe o mouse</span>` : ''}${det(dd, ok ? 'Já coberto neste vídeo' : 'O que será tratado')}${promptBtn(SL)}</div>${stb(SL, ok)}</li>`; };
     const exs = (pl.er || []).map(x => `<li class="re ex"><i>↺</i><div><small>reaproveita ${esc(src(x.u))} ${esc(x.r)} · exercícios</small><a href="#" data-go="${x.u}">Integrador de ${esc(src(x.u))} ${esc(MODS[x.u] ? MODS[x.u].m.disp : '')}</a></div></li>`).join('');
-    b += `<div class="plan"><div class="planh"><b>Plano de vídeos</b><span>proposta · ${c.t} teoria${c.e ? ' + ' + c.e + ' exercício' + (c.e > 1 ? 's' : '') : ''}${c.r ? ' · ' + c.r + ' reaproveitado' + (c.r > 1 ? 's' : '') : ''}</span></div><ol class="pv">` + pl.t.map(li).join('') + (pl.x ? pl.x.map((q, i) => { const ok = typeof q !== 'string' ? q.ok : null, tt = ok ? q.t : q, ed = (pl.ed || [])[i] || []; const pd = ok && VID1(ok) && VID1(ok).s === 'producao'; return `<li class="ex ${ok ? (pd ? 'pd ' : 'dn ') : ''}${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (pd ? '●' : '✓') : '★'}</i><div><small>${m.disp}-E${i + 1} · exercícios${ok ? (pd ? ' · em produção' : ' · longo entregue') : ' · ≈ 30 min'}</small>${esc(tt)}${ok ? okTag(ok) : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, ok)}</li>`; }).join('') : pl.e ? Array.from({length: pl.e}, (_, i) => { const ed = (pl.ed || [])[i] || []; return `<li class="ex ${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>★</i><div><small>${m.disp}-E${i + 1} · exercícios · ≈ 30 min</small>Integrador do módulo${pl.e == 1 && pl.n ? ` · ${esc(pl.n)}` : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, null)}</li>`; }).join('') : '') + exs + (!pl.e && !exs ? `<li class="ex off"><i>★</i><div><small>exercícios</small>${esc(pl.n)}</div></li>` : '') + `</ol></div>`; }
+    b += `<div class="plan"><div class="planh"><b>Plano de vídeos</b><span>proposta · ${c.t} teoria${c.e ? ' + ' + c.e + ' exercício' + (c.e > 1 ? 's' : '') : ''}${c.r ? ' · ' + c.r + ' reaproveitado' + (c.r > 1 ? 's' : '') : ''}</span></div><ol class="pv">` + pl.t.map(li).join('') + (pl.x ? pl.x.map((q, i) => { const ok = typeof q !== 'string' ? q.ok : null, tt = ok ? q.t : q, ed = (pl.ed || [])[i] || []; const pd = ok && VID1(ok) && VID1(ok).s === 'producao'; return `<li class="ex ${ok ? (pd ? 'pd ' : 'dn ') : ''}${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>${ok ? (pd ? '●' : '✓') : '★'}</i><div><small>${m.disp}-E${i + 1} · exercícios${ok ? (pd ? ' · em produção' : ' · longo entregue') : ' · ≈ 30 min'}</small>${esc(tt)}${ok ? okTag(ok) : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}${promptBtn(`${DK}|${m.disp}|E${i + 1}`)}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, ok)}</li>`; }).join('') : pl.e ? Array.from({length: pl.e}, (_, i) => { const ed = (pl.ed || [])[i] || []; return `<li class="ex ${ed.length ? 'hd' : ''}" ${ed.length ? 'tabindex="0" data-det' : ''}><i>★</i><div><small>${m.disp}-E${i + 1} · exercícios · ≈ 30 min</small>Integrador do módulo${pl.e == 1 && pl.n ? ` · ${esc(pl.n)}` : ''}${ed.length ? `<span class="nd">problemas de ${ed.length} ${ed.length > 1 ? 'tópicos' : 'tópico'} · toque ou passe o mouse</span>` : ''}${det(ed, 'Problemas que entram')}${promptBtn(`${DK}|${m.disp}|E${i + 1}`)}</div>${stb(`${DK}|${m.disp}|E${i + 1}`, null)}</li>`; }).join('') : '') + exs + (!pl.e && !exs ? `<li class="ex off"><i>★</i><div><small>exercícios</small>${esc(pl.n)}</div></li>` : '') + `</ol></div>`; }
   const kl = state.k === 'longo' ? 'longo' : state.k === 'curto' ? 'curto' : 'vídeo';
   b += `<p class="f"><b>Vídeos</b></p>` + (v.length ? `<div class="vl">${v.map(x => vcard(x, false)).join('')}</div>` : `<p class="none">Nenhum ${kl} ainda.</p>`);
   const key = m.id.replace(/\W/g,'_');
@@ -942,6 +951,7 @@ $('#scrim').addEventListener('click', () => sheet(false));
 addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
+  const pb = e.target.closest('[data-prompt]'); if (pb) { abrirPrompt(pb.dataset.prompt); return; }
   const cp = e.target.closest('[data-copy]'); if (cp) { copiaRef(cp.dataset.copy); return; }
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
   if (e.target.closest('#cmdk')) { pal(true); return; }
@@ -1054,7 +1064,7 @@ addEventListener('scroll',function(){b.classList.toggle('on',scrollY>700)},{pass
     document.addEventListener('mouseover', e => { const li = e.target.closest && e.target.closest('.pv li[data-det]'); if (li) { if (li !== cur) show(li); } else if (cur) hide(); });
     document.addEventListener('scroll', hide, true);
   }
-  document.addEventListener('click', e => { if (e.target.closest('a,.stb,.stpop')) return; const li = e.target.closest && e.target.closest('.pv li[data-det]'); if (li) { li.classList.toggle('x'); hide(); } });
+  document.addEventListener('click', e => { if (e.target.closest('a,.stb,.stpop,.pbtn')) return; const li = e.target.closest && e.target.closest('.pv li[data-det]'); if (li) { li.classList.toggle('x'); hide(); } });
   document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.pv li[data-det]')) { e.preventDefault(); e.target.classList.toggle('x'); hide(); } });
 })();
 
@@ -1239,6 +1249,110 @@ function textoYT(slot){
   dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
   $('#dscopy').addEventListener('click', async () => { const t = $('#dstx'); try { await navigator.clipboard.writeText(t.value); toast('Texto copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
+})();
+
+
+/* ===== Prompt completo de cada vídeo (2026-12-02) ===== */
+const LIV_FIS = 'Moysés, Curso de Física Básica (rigor e os problemas mais difíceis) + Sears/Young & Freedman, Física (didática, exemplos, aplicações e base dos exercícios); Feynman, Lições de Física, como consulta teórica';
+const limpaT = t => String(t).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim();
+// "5.1" é o código interno do módulo: para quem não tem o Atlas, vira "Fís. II 2.1 (Movimento harmônico simples)"
+const nomeRef = t => limpaT(t).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE) \d+\.\d+|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `${SH[MODS[x].d.key]} ${MODS[x].m.disp} (${limpaT(MODS[x].m.name)})` : x);
+const PM_REGRAS = `SOBRE O CANAL E O PADRÃO DE PRODUÇÃO (valem para todo vídeo)
+- Parallax Lab: canal faceless de física e matemática. Animação em Manim (2D é a base); 3D só em Three.js, onde a câmera trabalha (nunca 3D dentro do Manim, nunca Blender). Voz ElevenLabs; nos longos a legenda é um .srt separado.
+- Formato longo horizontal 16:9 (1920×1080; preview 960×540 a 15 fps). Teoria: 15–20 min, uma ideia por vídeo. Exercícios integradores: cerca de 30 min. A voz fala ≈ 3 palavras por segundo (use 3 para orçar a duração). A duração é sempre completa: não ofereça cortar âncoras.
+- A TELA mostra a álgebra inteira, passo a passo e sem pressa, e nunca escreve em silêncio. Conta inteira, sem pular degrau: primitiva com colchete → valores substituídos → número; substituição com a linha u/du e a linha dos limites novos; trigonometria com o triângulo no desenho; resultado vindo da geometria com chave no desenho. Nada de "dá" nem seta pulando degrau.
+- Escrita da álgebra em modo caneta: termo novo é traçado glifo a glifo, da esquerda para a direita, com traço finíssimo; nada existe na tela antes da vez do termo; manipulação entre linhas com TransformByGlyphMap ou TransformMatchingTex; nunca FadeIn de linha pronta.
+- Toda definição formal com figura própria. Vetores finos. Variável definida na tela com a cor da sua grandeza; cores fortes e MathTex colorido (o canal não pode parecer "muito branco"). Rótulos curtos em maiúsculas, fonte Space Grotesk. Pouca escrita fora da álgebra.
+- Nada de efeito visual que eu não pedi: partículas, brilho, sombras, 3D complexo. Física: fundo azul espacial, nunca quase preto (a Física II tem padrão próprio: fundo parado e grade só nos painéis de gráfico). Cálculo I–IV: fundo violeta liso com grade de papel que nasce dos eixos, nas cenas 2D de borda a borda.
+- Canto superior esquerdo em duas linhas: título do vídeo pequeno e apagado; título da cena em branco. No quadro do Manim de 16 × 9, 1 unidade = 120 px a 1080p.
+- NARRAÇÃO: português do Brasil, estilo professor de cursinho, variáveis pelo nome, com conectivos. A tela mostra a conta; a voz conversa: nas contas mecânicas diz a ação e o resultado, sem ler número por número; nos conceitos explica com exemplos e aplicações, sempre com rigor. Letras são soletradas; θ é sempre "téta". Audio tags do ElevenLabs v4 entre colchetes [ ] (nunca "slowly"). Cada âncora traz gatilhos (coluna e palco) com intervalos de 5 a 40 s. A voz é um áudio contínuo; a cena segue a voz.
+- Nunca cite como existente um vídeo que não está no ar. Para o que ainda não existe, diga só "vamos ver no módulo de …". O vídeo termina com um CTA com prévia. Descrições para publicar: sem emojis, só texto.
+- Todo handoff para o Claude Code (a ferramenta de código que implementa no meu repositório) precisa ser AUTOCONTIDO: ela não enxerga as minhas pastas de pautas. Matemática, física, storyboard, textos e critérios de QA que eu aprovar são especificação de implementação.
+
+FLUXO DE TRABALHO (nesta ordem; avalio e aprovo cada etapa)
+1. Proposta do vídeo: roteiro por âncoras, contas linha a linha, números verificados por script (sympy), cobertura dos livros seção a seção.
+2. Quadros-alvo: a imagem do estado final de cada beat importante.
+3. HANDOFF v1 do preview silencioso para o Claude Code.
+4. Eu rodo o preview, avalio quadro a quadro e voltamos com correções (v2, v3…) até a tela fechar.
+5. Narração v1 (texto da fala com audio tags), que passa pelo refino do Gemini/GPT.
+6. Só depois do preview aprovado e da narração refinada sai o HANDOFF FINAL: voz, 1080p e entrega. Nunca antes disso voz, SRT, render final ou publicação. A primeira entrega é sempre um preview v1, mesmo que o pedido diga "final". Sempre há refinos antes de fecharmos.`;
+const PM_ETAPAS = {
+  tudo: {n: '1 a 4 · proposta, quadros, handoff e narração', t: `Vamos construir este vídeo em quatro entregas, na ordem: (1) proposta; (2) quadros-alvo; (3) handoff v1 do preview; (4) narração v1 para refino. Entregue SÓ a etapa 1 agora, no formato abaixo, e me pergunte se pode seguir para a 2 quando eu avaliar. Em cada etapa, aponte o que depende de decisão minha.\n\n` },
+  proposta: {n: '1 · proposta', t: `` },
+  quadros: {n: '2 · quadros-alvo', t: `` },
+  handoff: {n: '3 · handoff v1 do preview', t: `` },
+  narracao: {n: '4 · narração v1', t: `` },
+};
+const PM_FORMATO = {
+  proposta: `ETAPA 1 · PROPOSTA DO VÍDEO. Entregue, nesta ordem:
+(a) a ideia única do vídeo e o gancho (uma pergunta, um fenômeno ou um objeto físico que gera a equação), em duas ou três frases;
+(b) o roteiro em âncoras numeradas (B1-1, B1-2…), cada uma com o que aparece na tela e o que a voz diz;
+(c) toda a matemática escrita linha a linha, sem pular degrau, com os números conferidos por um script sympy que eu possa rodar;
+(d) uma tabela de cobertura seção a seção dos livros indicados, com o que entra, o que fica fora e por quê;
+(e) a divisão com os vídeos vizinhos do módulo (o que este vídeo NÃO trata);
+(f) a duração estimada (palavras ÷ 3 = segundos) e as decisões que dependem de mim.`,
+  quadros: `ETAPA 2 · QUADROS-ALVO. Com a proposta aprovada, entregue uma imagem por beat importante (1920×1080, ou 960×540 com a mesma composição), mostrando exatamente o estado final daquela cena: a álgebra escrita, os rótulos nas cores das grandezas, tudo dentro da grade e legível, sem sobreposição e sem terço vazio. Regenere a folha de contato sempre que um quadro mudar. Se não puder gerar imagens, descreva cada quadro com as coordenadas em unidades do Manim.`,
+  handoff: `ETAPA 3 · HANDOFF v1 DO PREVIEW. Escreva o handoff para o Claude Code, AUTOCONTIDO, só para um preview silencioso (960×540, 15 fps): matemática e física fechadas, storyboard por beat com referência aos quadros-alvo, lotes de implementação, parâmetros (cores, posições em unidades do Manim, durações), cenas Three.js quando houver 3D (com o timeline.json das coordenadas de tela que o Manim precisa prender), portões de QA e o relatório de entrega esperado. Sem voz, SRT, master final ou publicação.`,
+  narracao: `ETAPA 4 · NARRAÇÃO v1 PARA REFINO. Escreva o texto da fala por âncora, com audio tags [ ] do ElevenLabs v4, ≈ 3 palavras por segundo, gatilhos (coluna e palco) com intervalos de 5 a 40 s, seguindo a regra "a tela mostra a álgebra inteira, a voz conversa". Informe a contagem de palavras e a duração estimada por âncora e no total. Esta versão vai para o refino do Gemini/GPT antes de qualquer voz: marque o que é escolha sua.`,
+};
+function promptVideo(slot, etapa){
+  const [dk, disp, sl] = slot.split('|'), d = DATA.discs.find(x => x.key === dk); if (!d) return null;
+  const mod = d.mods.find(x => x.disp === disp), pl = planOf(dk, disp); if (!mod || !pl) return null;
+  const S = slotsOf(d), me = S.find(x => x.slot === slot); if (!me) return null;
+  const isE = sl[0] === 'E', n = +sl.slice(1) - 1, it = isE ? (pl.x && pl.x[n]) : pl.t[n];
+  const o = typeof it === 'string' ? {t: it} : (it || {t: me.t}), pontos = isE ? ((pl.ed || [])[n] || []) : (o.d || []);
+  const aid = isE ? (pl.ea || [])[n] : o.a, v = me.ok ? VID1(me.ok) : null, serie = FAM[dk] || d.name;
+  const livros = d.livros || (/^d[4-7]$/.test(dk) ? LIV_FIS : 'a bibliografia da disciplina indicada no Atlas Parallax');
+  const f = mod.f || {}, yt = textoYT(slot);
+  const mine = isE ? [] : topicIdx(mod, pontos), cob = {};
+  pl.t.forEach((t, i) => { if (!isRe(t)) topicIdx(mod, t.d || []).forEach(k => (cob[k] = cob[k] || []).push(`${disp}-T${i + 1}`)); });
+  const tops = mod.topics.map((t, i) => `${mine.includes('#' + i) ? '→' : ' '} ${i + 1}. ${limpaT(t)}${cob['#' + i] ? ' (' + cob['#' + i].join(', ') + ')' : ''}`);
+  const vids = [];
+  pl.t.forEach((t, i) => { const q = typeof t === 'string' ? {t} : t, lab = `${disp}-T${i + 1}`;
+    if (isRe(q)) { const sd = MODS[q.u] && MODS[q.u].d; vids.push(`- ${lab} · ${q.t} · reaproveitado de ${sd ? SH[sd.key] : ''} ${q.r} (só entra na playlist; não refazer)`); return; }
+    const vv = q.ok ? VID1(q.ok) : null; vids.push(`- ${lab} · ${q.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); });
+  for (let i = 0; i < (pl.e || 0); i++) { const q = pl.x && pl.x[i], oo = typeof q === 'string' ? {t: q} : (q || {t: 'Integrador do módulo'}), lab = `${disp}-E${i + 1}`, vv = oo.ok ? VID1(oo.ok) : null;
+    vids.push(`- ${lab} · ${oo.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); }
+  const vl = x => `- ${x.t}${x.pub && x.pub.url ? ': ' + x.pub.url : ''}`;
+  const L = [`Quero seguir com a produção de UM vídeo longo do canal Parallax Lab. Você vai atuar como meu parceiro de roteiro e produção. Responda em português do Brasil. Abaixo está tudo o que precisa: o vídeo, o lugar dele no curso, as regras do canal e o que entregar agora.`, '',
+    'O VÍDEO',
+    `- Título provisório: ${me.t}`,
+    `- Código no Atlas: ${aid || me.lab} · ${serie}, módulo ${disp} (${limpaT(mod.name)}), vídeo ${me.lab}`,
+    `- Tipo: ${isE ? 'exercícios integradores do módulo, cerca de 30 min' : o.t.startsWith('Complemento') ? 'complemento (extensão), 15–20 min' : 'teoria, 15–20 min, uma ideia única'}`,
+    `- Situação hoje: ${v ? (v.s === 'entregue' ? `já entregue (${v.id})` : `em produção (${v.id})`) : 'ainda não existe; a numeração yt_NNNN · EP. NN é provisória e eu confirmo'}`,
+    `- Livros de referência: ${livros}`];
+  if (f['Âncora sugerida']) L.push(`- Pergunta-âncora do módulo: ${limpaT(f['Âncora sugerida'])}`);
+  if (f['Pré-requisitos']) L.push(`- Pré-requisitos: ${nomeRef(f['Pré-requisitos'])}`);
+  if (f['Pontes']) L.push(`- Pontes: ${nomeRef(f['Pontes'])}`);
+  if (f['Observação editorial']) L.push(`- Observação editorial: ${nomeRef(f['Observação editorial'])}`);
+  L.push('', isE ? 'PROBLEMAS E TÓPICOS QUE ESTE VÍDEO INTEGRA' : 'O QUE ESTE VÍDEO TRATA (pontos do plano)');
+  L.push(...(pontos.length ? pontos.map(z => `- ${limpaT(z)}`) : ['- (o plano ainda não detalha; proponha a partir dos tópicos do módulo)']));
+  if (isE) L.push('Monte um conjunto progressivo de problemas dos livros indicados (base: o livro didático; os mais difíceis do livro de rigor), resolvidos com a conta inteira.');
+  L.push('', `TÓPICOS DO MÓDULO ${disp} (→ = este vídeo; entre parênteses, o vídeo do plano que também os trata)`, ...tops,
+    '', `VÍDEOS DO MÓDULO ${disp}`, ...vids);
+  if (pl.n) L.push(`Nota do plano: ${limpaT(pl.n)}`);
+  L.push('', 'O QUE PODE SER CITADO');
+  if (yt && yt.citar.length) L.push('Já no ar (pode citar e pedir para assistir antes):', ...yt.citar.map(vl));
+  else L.push('Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar: não cite nenhum.');
+  if (yt && yt.naoCitar.length) L.push('Entregues, mas sem link: não cite até publicar:', ...yt.naoCitar.map(vl));
+  L.push('Qualquer outro vídeo do plano ainda não existe: não o trate como existente; no máximo "vamos ver no módulo de …".');
+  L.push('', PM_REGRAS, '', 'O QUE FAZER AGORA', (PM_ETAPAS[etapa] || PM_ETAPAS.tudo).t + (PM_FORMATO[etapa] || PM_FORMATO.proposta));
+  return {rot: `${SH[dk] || serie} · ${me.lab}`, titulo: me.t, texto: L.join('\n')};
+}
+function abrirPrompt(slot){ const dlg = document.getElementById('pmdlg'); if (!dlg) return; dlg.dataset.slot = slot;
+  const r = promptVideo(slot, document.getElementById('pmet').value); if (!r) { toast('Sem plano para este vídeo.'); return; }
+  document.getElementById('pmh').innerHTML = `<small>${esc(r.rot)}</small>${esc(r.titulo)}`; document.getElementById('pmtx').value = r.texto;
+  document.getElementById('pmn').textContent = `${r.texto.length.toLocaleString('pt-BR')} caracteres · cole numa conversa nova do Claude, do GPT ou do Gemini`;
+  dlg.hidden = false; document.getElementById('pmcopy').focus(); }
+(() => {
+  const dlg = $('#pmdlg'); if (!dlg) return; document.body.appendChild(dlg);
+  $('#pmet').innerHTML = Object.entries(PM_ETAPAS).map(([k, e]) => `<option value="${k}">${esc(e.n)}</option>`).join('');
+  const fechar = () => { dlg.hidden = true; };
+  $('#pmx').addEventListener('click', fechar);
+  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
+  $('#pmet').addEventListener('change', () => abrirPrompt(dlg.dataset.slot));
+  $('#pmcopy').addEventListener('click', async () => { const t = $('#pmtx'); try { await navigator.clipboard.writeText(t.value); toast('Prompt copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
 })();
 
 /* ===== Fase 3: fase de produção e ementa → cobertura ===== */

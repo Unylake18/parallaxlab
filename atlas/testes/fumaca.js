@@ -88,6 +88,18 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }
+    // prompt completo do vídeo: botão em cada item do plano, com a etapa escolhida
+    const pb = await p.$('.m.open .pv .pbtn');
+    confere(pb, `${nome}: item do plano sem botão de prompt`);
+    if (pb) {
+      await pb.click();
+      const tx = await p.$eval('#pmtx', e => e.value);
+      confere(/Parallax Lab/.test(tx) && /ESTE VÍDEO/.test(tx) && /FLUXO DE TRABALHO/.test(tx) && /ETAPA 1/.test(tx), `${nome}: prompt do vídeo incompleto`);
+      await p.selectOption('#pmet', 'quadros');
+      confere(/ETAPA 2/.test(await p.$eval('#pmtx', e => e.value)), `${nome}: etapa do prompt não mudou`);
+      confere(await p.evaluate(() => { const r = document.querySelector('#pmcopy').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }), `${nome}: botão de copiar fora da tela`);
+      await p.click('#pmx');
+    }
     await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
     confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);

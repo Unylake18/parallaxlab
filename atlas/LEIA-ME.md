@@ -88,3 +88,12 @@ Extraído byte a byte da versão 53 publicada (2026-11-27): o build reproduz o H
 Em 2026-11-28: atlas_id emitidos (1.045 vídeos planejados) e as 10 marcações do banco incorporadas aos dados-base.
 Em 2026-11-28 (Fase 2): status calculado do repositório, selo "no ar" com link do YouTube, curto de
 divulgação ligado ao longo, gancho no `entregar.py` e GitHub Action.
+
+## Prompt de cada vídeo
+
+Cada item do plano (teoria e exercícios; os reaproveitados não) tem o botão "Copiar prompt do vídeo". Ele abre um
+diálogo com o prompt completo para colar no Claude, no GPT ou no Gemini: o vídeo (código, módulo, tópicos, pergunta-âncora,
+pré-requisitos com nome), o lugar dele no módulo e o que já existe, o que pode ser citado (só o que está no ar), as regras do canal
+(tela × voz, conta inteira, caneta, cores, fundo, 3D em Three.js, narração com audio tags) e o fluxo (proposta → quadros-alvo →
+handoff v1 do preview → correções → narração para refino → handoff final). O seletor escolhe a etapa a pedir agora. O texto das
+regras e das etapas está em `PM_REGRAS`, `PM_ETAPAS` e `PM_FORMATO` (`pagina/app.js`); mudou a regra do canal, muda lá.

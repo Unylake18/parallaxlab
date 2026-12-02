@@ -596,3 +596,11 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .mlink{float:right;margin:0 0 8px 12px;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
 .mlink:hover{border-color:var(--cyan);background:rgba(63,224,255,.08)}
 @media (max-width:879px){.mlink{float:none;display:block;margin:0 0 10px auto}}
+
+/* Prompt completo de cada vídeo (2026-12-02) */
+.pbtn{display:block;margin:8px 0 0;background:none;border:1px solid var(--edge2);border-radius:999px;padding:6px 12px;color:var(--cyan);font:600 12px var(--f-display);cursor:pointer;min-height:32px}
+.pbtn:hover,.pbtn:focus-visible{border-color:var(--cyan);background:rgba(63,224,255,.08);outline:0}
+.pmbox{width:min(760px,100%)}
+#pmtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
+#pmet{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.06);color:var(--fg);font:600 14px var(--f-body)}
+.pmn{margin:6px 0 0;font:500 12px var(--f-body);color:var(--muted)}
