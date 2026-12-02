@@ -392,8 +392,17 @@ addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLower
         const db = Math.hypot(b.x - px, b.y - py), boost = pa > .02 ? Math.max(0, 1 - Math.min(da, db)/260)*pa : 0, al = (1 - d/130)*(.07 + .38*boost);
         if (al > .01) { cx.strokeStyle = `rgba(${a.c},${al})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); } }
       cx.fillStyle = `rgba(${a.c},${.45 + .5*la})`; cx.beginPath(); cx.arc(a.x, a.y, a.r + 1.4*la, 0, 6.29); cx.fill(); }
-    if (!RM && !document.body.classList.contains('compact')) {
-      const bh = window.__bh, hole = bh && t - bh.t < 250 ? bh : null, cap = W > 720 ? 320 : 150;
+    const inner = document.body.classList.contains('compact');
+    let bgh = null; if (inner && W > 720) { const r = W > 720 ? 30 : 21; bgh = {x: W - (W > 720 ? 170 : 62), y: W > 720 ? 48 : 46, r, t};
+      cx.save(); cx.translate(bgh.x, bgh.y); const sy = .09, br = RM ? 1 : 1 + .05*Math.sin(t*.0013);
+      cx.globalCompositeOperation = 'lighter'; let g = cx.createRadialGradient(0, 0, r, 0, 0, r*5); g.addColorStop(0, 'rgba(255,150,60,.16)'); g.addColorStop(1, 'rgba(255,110,30,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(0, 0, r*5, 0, 6.29); cx.fill();
+      g = cx.createRadialGradient(0, -r*.1, r*.98, 0, -r*.1, r*1.9); g.addColorStop(0, 'rgba(255,236,200,.8)'); g.addColorStop(.15, 'rgba(255,170,80,.5)'); g.addColorStop(1, 'rgba(255,110,30,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(0, -r*.1, r*1.9, 0, 6.29); cx.fill();
+      cx.globalCompositeOperation = 'source-over'; cx.fillStyle = '#000'; cx.beginPath(); cx.arc(0, 0, r, 0, 6.29); cx.fill();
+      const fl = Math.max(0, 1 - (performance.now() - (window.__bhFlash || 0))/520);
+      cx.globalCompositeOperation = 'lighter'; cx.strokeStyle = 'rgba(255,244,222,.9)'; cx.lineWidth = 1.3*(1 + fl*1.8); cx.beginPath(); cx.arc(0, 0, r*1.02, 0, 6.29); cx.stroke();
+      cx.save(); cx.scale(1, sy); cx.globalAlpha = .9*br; g = cx.createRadialGradient(0, 0, r*.96, 0, 0, r*4.6); g.addColorStop(0, 'rgba(255,242,214,0)'); g.addColorStop(.04, 'rgba(255,246,225,1)'); g.addColorStop(.14, 'rgba(255,179,71,.95)'); g.addColorStop(.42, 'rgba(255,122,26,.6)'); g.addColorStop(1, 'rgba(194,65,12,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(0, 0, r*4.6, 0, 6.29); cx.fill(); cx.restore(); cx.restore(); }
+    if (!RM) {
+      const bh = window.__bh, hole = inner ? bgh : (bh && t - bh.t < 250 ? bh : null), cap = W > 720 ? 320 : 150;
       let nb = 1.2 + Math.random(); while (pool.length < cap && nb-- > 0) pool.push({x: Math.random()*W, y: Math.random()*H, vx: (Math.random()-.5)*.3, vy: (Math.random()-.5)*.3, a: 0, r: .7 + Math.random()*1.4, c: COL[(Math.random()*3)|0], k: 0, born: t});
       for (let i = pool.length - 1; i >= 0; i--) { const s = pool[i];
         if (!s.k && down && px > -999) { const dx = px - s.x, dy = py - s.y, d = Math.hypot(dx, dy) || 1; if (d < 240) { const f = Math.min(1, 40/d)*.22 + .05; s.vx += dx/d*f; s.vy += dy/d*f; s.vx *= .9; s.vy *= .9; } }
