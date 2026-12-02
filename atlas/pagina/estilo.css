@@ -765,3 +765,12 @@ body.compact .brandb{flex-direction:row;align-items:center;gap:14px}
 body.compact .logo{width:120px}
 body.compact .brandb h1{font-size:22px;cursor:pointer}
 @media (max-width:720px){.brandb h1{padding-right:0}}
+body.compact .logo{order:-1}
+body:not(.compact) .brandb{gap:8px}
+@media (max-width:720px){
+  body:not(.compact) .plsleg{top:auto;bottom:12px;left:12px;right:12px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+}
+
+/* planos sem quadro: o canvas flutua no fundo da página */
+.pls{border:0!important;background:none!important;border-radius:0!important;overflow:visible}
+body:not(.compact) .pls{border:0;background:none}

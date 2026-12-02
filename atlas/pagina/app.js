@@ -888,7 +888,7 @@ function initPlanos(){
   const C = constelBuild(), D = DATA.discs, N = D.length;
   const planes = D.map((d, i) => ({d, i, mods: d.blocks.flatMap(b => b.ids).filter(id => MODS[id]).map(id => ({id, m: MODS[id].m}))}));
   const stat = id => best(id);
-  let W = 0, H = 0, dpr = 1, rot = .35, vel = 0, tx = 0, ty = 0, px = 0, py = 0, t0 = performance.now(), alive = true, hover = null, drag = null, dirty = true, k = RMo ? 1 : 0, geo = [];
+  let T = 0, W = 0, H = 0, dpr = 1, rot = .35, vel = 0, tx = 0, ty = 0, px = 0, py = 0, t0 = performance.now(), alive = true, hover = null, drag = null, dirty = true, k = RMo ? 1 : 0, geo = [];
   const size = () => { const r = cv.getBoundingClientRect(); if (!r.width) return; dpr = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); dirty = true; };
   new ResizeObserver(size).observe(cv); size();
   const ease = x => 1 - Math.pow(1 - x, 3);
@@ -897,7 +897,9 @@ function initPlanos(){
     const f = W > 720 ? Math.min(W * .95, H * 1.9) * .78 : Math.min(W * 1.2, H * 1.3), s = f / (3.4 - z);
     return [W * (W > 720 ? .5 : .5) + x * s, H * (W > 720 ? .46 : .4) - y * s, z, s]; }
   const hue = d => FISICA.has(d.key) ? ['rgba(63,224,255,', 'rgba(42,61,255,'] : ['rgba(143,123,255,', 'rgba(255,79,216,'];
-  function frame(now){ if (!alive || !cv.isConnected) { alive = false; return; } requestAnimationFrame(frame);
+  function frame(now){ if (!alive || !cv.isConnected) { alive = false; return; } requestAnimationFrame(frame); T = now;
+    if (!RMo && !drag && !hover && k >= 1) { rot += .0011 + Math.abs(vel) * 0; dirty = true; }
+    if (!RMo && W) dirty = true;
     if (!RMo && k < 1) { k = Math.min(1, (now - t0) / 1100); dirty = true; }
     if (!drag && Math.abs(vel) > 1e-4) { rot += vel; vel *= .93; dirty = true; }
     const nx = px + (tx - px) * .08, ny = py + (ty - py) * .08; if (Math.abs(nx - px) + Math.abs(ny - py) > 1e-4) { px = nx; py = ny; dirty = true; }
@@ -911,13 +913,30 @@ function initPlanos(){
       const cols = Math.ceil(Math.sqrt(p.mods.length * 1.6)), rows = Math.ceil(p.mods.length / cols);
       const dots = p.mods.map((mm, j) => { const u = (-.5 + (j % cols + .5) / cols) * w * .86, v = (.5 - (Math.floor(j / cols) + .5) / rows) * h * .62 - h * .1; return {mm, q: project(P(u, v), cam)}; });
       return {p, quad, dots, lab: project(P(-w / 2 + .03, h / 2 - .05), cam), z: project(c, cam)[2]}; }).sort((a, b) => a.z - b.z);
-    const o = project([0, 0, 0], cam), orr = .2 * o[3], g = ctx.createRadialGradient(o[0] - orr * .3, o[1] - orr * .35, orr * .1, o[0], o[1], orr * 2.6);
-    g.addColorStop(0, 'rgba(245,247,255,.95)'); g.addColorStop(.22, 'rgba(63,224,255,.55)'); g.addColorStop(.5, 'rgba(143,123,255,.2)'); g.addColorStop(1, 'rgba(255,79,216,0)');
-    const orb = () => { ctx.fillStyle = g; ctx.beginPath(); ctx.arc(o[0], o[1], orr * 2.6, 0, 7); ctx.fill(); }; let orbDone = false;
+    const o = project([0, 0, 0], cam), orr = .2 * o[3], tt = T / 1000, pul = RMo ? 1 : 1 + .06 * Math.sin(tt * 1.6);
+    const orb = () => { const X = o[0], Y = o[1];
+      ctx.save(); ctx.globalCompositeOperation = 'lighter';
+      let g = ctx.createRadialGradient(X, Y, 0, X, Y, orr * 3.6 * pul); g.addColorStop(0, 'rgba(120,200,255,.42)'); g.addColorStop(.3, 'rgba(110,120,255,.2)'); g.addColorStop(.65, 'rgba(255,79,216,.07)'); g.addColorStop(1, 'rgba(255,79,216,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y, orr * 3.6 * pul, 0, 7); ctx.fill();
+      const ang = tt * .12; ctx.lineCap = 'round';
+      [[0, 1.9], [Math.PI / 2, 1.9], [Math.PI / 4, 1.1], [-Math.PI / 4, 1.1]].forEach(([a0, len]) => { const L = orr * 2.6 * len * pul;
+        const lg = ctx.createLinearGradient(X - Math.cos(a0 + ang) * L, Y - Math.sin(a0 + ang) * L, X + Math.cos(a0 + ang) * L, Y + Math.sin(a0 + ang) * L);
+        lg.addColorStop(0, 'rgba(63,224,255,0)'); lg.addColorStop(.5, 'rgba(235,245,255,.55)'); lg.addColorStop(1, 'rgba(255,79,216,0)');
+        ctx.strokeStyle = lg; ctx.lineWidth = len > 1.5 ? 1.2 : .8; ctx.beginPath(); ctx.moveTo(X - Math.cos(a0 + ang) * L, Y - Math.sin(a0 + ang) * L); ctx.lineTo(X + Math.cos(a0 + ang) * L, Y + Math.sin(a0 + ang) * L); ctx.stroke(); });
+      g = ctx.createRadialGradient(X, Y, 0, X, Y, orr * 1.15); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.28, 'rgba(210,240,255,.95)'); g.addColorStop(.6, 'rgba(63,224,255,.55)'); g.addColorStop(1, 'rgba(63,224,255,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y, orr * 1.15, 0, 7); ctx.fill();
+      for (let i = 0; i < 26; i++) { const ph = i / 26 * Math.PI * 2 + tt * (.18 + (i % 3) * .05), rr = (.5 + (i * 37 % 100) / 100 * .85) * R * .95, p3 = project([Math.sin(ph) * rr, Math.sin(ph * 2 + i) * .04, Math.cos(ph) * rr], cam);
+        ctx.fillStyle = i % 2 ? 'rgba(63,224,255,.55)' : 'rgba(255,79,216,.5)'; ctx.beginPath(); ctx.arc(p3[0], p3[1], .8 + p3[3] * .0016, 0, 7); ctx.fill(); }
+      ctx.restore(); }; let orbDone = false;
     geo.forEach(G => { if (!orbDone && G.z > 0) { orb(); orbDone = true; }
       const depth = (G.z + 1.4) / 2.8, hot = hover && hover.G.p === G.p, [c1, c2] = hue(G.p.d), a = .05 + .14 * depth + (hot ? .12 : 0), q = G.quad, lg = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]);
       lg.addColorStop(0, c1 + a + ')'); lg.addColorStop(1, c2 + a * .7 + ')'); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath();
-      ctx.fillStyle = lg; ctx.fill(); ctx.lineWidth = hot ? 1.4 : 1; ctx.strokeStyle = c1 + (.18 + .5 * depth + (hot ? .3 : 0)) + ')'; ctx.stroke();
+      ctx.fillStyle = lg; ctx.fill();
+      const hv = G.p.hv = (G.p.hv || 0) + ((hot ? 1 : 0) - (G.p.hv || 0)) * .18, ea = .22 + .55 * depth + hv * .3;
+      ctx.save(); ctx.shadowColor = c1 + (.5 + .4 * hv) + ')'; ctx.shadowBlur = 8 + 12 * hv + 6 * depth; ctx.lineWidth = 1.1 + hv * .8; ctx.lineJoin = 'round';
+      const eg = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]); eg.addColorStop(0, c1 + ea + ')'); eg.addColorStop(1, c2 + ea * .9 + ')'); ctx.strokeStyle = eg; ctx.stroke(); ctx.restore();
+      ctx.save(); ctx.strokeStyle = 'rgba(245,247,255,' + (.35 + .5 * depth + hv * .15) + ')'; ctx.lineWidth = 1.6; ctx.lineCap = 'round';
+      q.forEach((v, i) => { const nx = q[(i + 1) % 4], pv = q[(i + 3) % 4], l = .16; ctx.beginPath(); ctx.moveTo(v[0] + (pv[0] - v[0]) * l, v[1] + (pv[1] - v[1]) * l); ctx.lineTo(v[0], v[1]); ctx.lineTo(v[0] + (nx[0] - v[0]) * l, v[1] + (nx[1] - v[1]) * l); ctx.stroke(); }); ctx.restore();
       G.dots.forEach(({mm, q: d}) => { const r = Math.max(1.3, d[3] * .011) * (hover && hover.dot && hover.dot.mm === mm ? 1.7 : 1), s = stat(mm.id); ctx.globalAlpha = .25 + .75 * depth; ctx.beginPath(); ctx.arc(d[0], d[1], r, 0, 7);
         if (s === 'entregue') { ctx.fillStyle = '#43f0a6'; ctx.shadowColor = 'rgba(67,240,166,.8)'; ctx.shadowBlur = 6; ctx.fill(); ctx.shadowBlur = 0; }
         else if (s === 'producao') { ctx.strokeStyle = '#ffc046'; ctx.lineWidth = 1.4; ctx.stroke(); ctx.beginPath(); ctx.arc(d[0], d[1], r, Math.PI / 2, Math.PI * 1.5); ctx.fillStyle = '#ffc046'; ctx.fill(); }
