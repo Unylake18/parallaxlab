@@ -123,7 +123,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.waitForTimeout(400);
     if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height === 0; }), `${nome}: Início deveria abrir sem a lateral`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
-    confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
+    confere(await p.evaluate(() => document.querySelector('header .logo').getBoundingClientRect().width <= 400 && document.querySelector('header .logo').naturalWidth > 0), `${nome}: logo do cabeçalho ausente ou deformada`);
     // ementa → cobertura (Claude simulado)
     await p.click('[data-ementa]');
     await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');

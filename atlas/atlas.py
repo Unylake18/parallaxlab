@@ -523,7 +523,8 @@ def gerar(data: dict, plans: dict) -> str:
     js = js.replace("__DATA__", _json(data), 1).replace("__PLANS__", _json(plans), 1)
     html = (PAGINA / "estrutura.html").read_text(encoding="utf-8")
     css = (PAGINA / "estilo.css").read_text(encoding="utf-8")
-    return html.replace("__CSS__", css, 1).replace("__JS__", js, 1)
+    logo = (PAGINA / "logo.b64").read_text(encoding="utf-8").strip()
+    return html.replace("__CSS__", css, 1).replace("__JS__", js, 1).replace("__LOGO__", logo, 1)
 
 
 def main() -> None:
