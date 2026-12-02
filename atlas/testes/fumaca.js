@@ -121,7 +121,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     confere(await p.$$eval('#cstsel [data-pick]', e => e.length) > 0, `${nome}: constelação sem ligações de pré-requisito`);
     await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
-    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height > 200; }), `${nome}: lateral sem a lista de disciplinas`);
+    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height === 0; }), `${nome}: Início deveria abrir sem a lateral`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
     confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
     // ementa → cobertura (Claude simulado)

@@ -728,3 +728,31 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .foco .stop.dn span{color:var(--fg)}
 .foco .tcount{margin:6px 0 8px}
 .foco .tp::before{content:"Tópicos do módulo";display:block;margin:0 0 8px -18px;font:700 15px var(--f-display);color:var(--fg)}
+
+/* Início como capa de site: navegação em planos grande e centralizada, sem lateral */
+body:not(.compact) .wrap{display:block;max-width:1320px}
+body:not(.compact) header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 36px;padding-block:30px 12px}
+body:not(.compact) header .lede{font-size:16px;max-width:46ch;margin:8px 0 0}
+body:not(.compact) header .ring,body:not(.compact) header .seq,body:not(.compact) header .planbn{display:none}
+body:not(.compact) .stats{grid-column:auto;display:flex;gap:10px;flex-wrap:wrap}
+body:not(.compact) .stat{padding:10px 16px;border-radius:14px;display:flex;align-items:baseline;gap:10px}
+body:not(.compact) .stat b{font-size:26px}
+body:not(.compact) .stat small{margin:0}
+body:not(.compact) .bar,body:not(.compact) .bar.hide{position:static;transform:none;margin:0 0 6px;padding:0;border:0;background:none;max-height:none;overflow:visible;display:flex;justify-content:center}
+body:not(.compact) .bar>:not(.cmdk){display:none}
+body:not(.compact) .cmdk{width:min(460px,100%);justify-content:flex-start;padding:12px 16px;border-radius:999px}
+body:not(.compact) .pls{height:clamp(480px,76vh,860px);margin:8px 0 28px;border-radius:28px;border-color:var(--edge2)}
+body:not(.compact) .plsh{font-size:13px;left:50%;transform:translateX(-50%);bottom:16px}
+body:not(.compact) .plsleg{bottom:16px;right:20px}
+@media (max-width:720px){body:not(.compact) header{padding-block:18px 6px}body:not(.compact) .stats{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}body:not(.compact) .stat{display:block}body:not(.compact) .pls{height:62vh;min-height:420px;border-radius:22px}}
+body:not(.compact) .wrap{padding-inline:14px}
+body:not(.compact) .bar #cmdk{display:flex}
+body:not(.compact) .bar #filters,body:not(.compact) .bar #kinds,body:not(.compact) .bar .search,body:not(.compact) .bar .nav{display:none}
+body:not(.compact) header{flex-direction:column;align-items:center;text-align:center;gap:10px}
+body:not(.compact) header .lede{margin:8px auto 0}
+body:not(.compact) .eyebrow{justify-content:center}
+body:not(.compact) .stats{justify-content:center}
+@media (max-width:720px){body:not(.compact) .pls{height:54vh;min-height:380px}}
+body:not(.compact) .bar{align-items:center;gap:10px;flex-wrap:wrap}
+body:not(.compact) .bar .editfab{display:inline-flex;width:auto;margin:0;padding-inline:16px}
+body:not(.compact) .bar .editfab[hidden]{display:none}
