@@ -1736,26 +1736,29 @@ function initPlanos(){
       const quad = [P(-w / 2, h / 2), P(w / 2, h / 2), P(w / 2, -h / 2), P(-w / 2, -h / 2)].map(q => project(q, cam));
       const cols = Math.ceil(Math.sqrt(p.mods.length * 1.6)), rows = Math.ceil(p.mods.length / cols);
       const dots = p.mods.map((mm, j) => { const u = (-.5 + (j % cols + .5) / cols) * w * .86, v = (.5 - (Math.floor(j / cols) + .5) / rows) * h * .62 - h * .1; return {mm, q: project(P(u, v), cam)}; });
-      return {p, quad, dots, lab: project(P(-w / 2 + .03, h / 2 - .05), cam), z: project(c, cam)[2]}; }).sort((a, b) => a.z - b.z);
+      return {p, quad, dots, wd: w, hg: h, lab: project(P(-w / 2 + .03, h / 2 - .05), cam), z: project(c, cam)[2]}; }).sort((a, b) => a.z - b.z);
     { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; geo.forEach(G => G.quad.forEach(v => { x0 = Math.min(x0, v[0]); x1 = Math.max(x1, v[0]); y0 = Math.min(y0, v[1]); y1 = Math.max(y1, v[1]); }));
       const m = 36, bw = Math.max(40, x1 - x0), bh = Math.max(40, y1 - y0), r = Math.min((W - 2 * m) / bw, (H - 2 * m) / bh), tg = Math.max(.35, Math.min(1, fit.s * r));
       fit.s += (tg - fit.s) * .05; fit.ox += (W / 2 - (x0 + x1) / 2) * .05; fit.oy += (H / 2 - (y0 + y1) / 2) * .05; }
     const o = project([0, 0, 0], cam), orr = .2 * o[3], tt = T / 1000, pul = RMo ? 1 : 1 + .06 * Math.sin(tt * 1.6);
-    const orb = () => { const X = o[0], Y = o[1];
-      ctx.save(); ctx.globalCompositeOperation = 'lighter';
-      let g = ctx.createRadialGradient(X, Y, 0, X, Y, orr * 3.6 * pul); g.addColorStop(0, 'rgba(120,200,255,.42)'); g.addColorStop(.3, 'rgba(110,120,255,.2)'); g.addColorStop(.65, 'rgba(255,79,216,.07)'); g.addColorStop(1, 'rgba(255,79,216,0)');
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y, orr * 3.6 * pul, 0, 7); ctx.fill();
-      const ang = tt * .12; ctx.lineCap = 'round';
-      [[0, 1.9], [Math.PI / 2, 1.9], [Math.PI / 4, 1.1], [-Math.PI / 4, 1.1]].forEach(([a0, len]) => { const L = orr * 2.6 * len * pul;
-        const lg = ctx.createLinearGradient(X - Math.cos(a0 + ang) * L, Y - Math.sin(a0 + ang) * L, X + Math.cos(a0 + ang) * L, Y + Math.sin(a0 + ang) * L);
-        lg.addColorStop(0, 'rgba(63,224,255,0)'); lg.addColorStop(.5, 'rgba(235,245,255,.55)'); lg.addColorStop(1, 'rgba(255,79,216,0)');
-        ctx.strokeStyle = lg; ctx.lineWidth = len > 1.5 ? 1.2 : .8; ctx.beginPath(); ctx.moveTo(X - Math.cos(a0 + ang) * L, Y - Math.sin(a0 + ang) * L); ctx.lineTo(X + Math.cos(a0 + ang) * L, Y + Math.sin(a0 + ang) * L); ctx.stroke(); });
-      g = ctx.createRadialGradient(X, Y, 0, X, Y, orr * 1.15); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.28, 'rgba(210,240,255,.95)'); g.addColorStop(.6, 'rgba(63,224,255,.55)'); g.addColorStop(1, 'rgba(63,224,255,0)');
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y, orr * 1.15, 0, 7); ctx.fill();
-      for (let i = 0; i < 26; i++) { const ph = i / 26 * Math.PI * 2 + tt * (.18 + (i % 3) * .05), rr = (.5 + (i * 37 % 100) / 100 * .85) * R * .95, p3 = project([Math.sin(ph) * rr, Math.sin(ph * 2 + i) * .04, Math.cos(ph) * rr], cam);
-        ctx.fillStyle = i % 2 ? 'rgba(63,224,255,.55)' : 'rgba(255,79,216,.5)'; ctx.beginPath(); ctx.arc(p3[0], p3[1], .8 + p3[3] * .0016, 0, 7); ctx.fill(); }
+    const orb = (front) => { const X = o[0], Y = o[1], hr = orr * .78, sy = Math.max(.12, Math.abs(Math.sin(cam.pitch))), tilt2 = RMo ? 0 : Math.sin(tt * .1) * .05;
+      ctx.save(); ctx.translate(X, Y); ctx.rotate(tilt2);
+      const disk = (half) => { ctx.save(); ctx.beginPath(); if (half === 'back') ctx.rect(-hr * 5, -hr * 5, hr * 10, hr * 5); else ctx.rect(-hr * 5, 0, hr * 10, hr * 5); ctx.clip();
+        ctx.globalCompositeOperation = 'lighter'; ctx.scale(1, sy);
+        for (let i = 0; i < 4; i++) { const r0 = hr * (1.35 + i * .42), r1 = r0 + hr * .38, g = ctx.createRadialGradient(0, 0, r0, 0, 0, r1);
+          const col = ['255,214,170', '255,120,190', '170,120,255', '63,224,255'][i]; g.addColorStop(0, 'rgba(' + col + ',0)'); g.addColorStop(.35, 'rgba(' + col + ',' + (.55 - i * .1) + ')'); g.addColorStop(1, 'rgba(' + col + ',0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r1, 0, 7); ctx.fill(); }
+        ctx.restore(); };
+      if (!front) { let g = ctx.createRadialGradient(0, 0, hr, 0, 0, hr * 5.2); g.addColorStop(0, 'rgba(255,120,190,.16)'); g.addColorStop(.35, 'rgba(120,110,255,.1)'); g.addColorStop(1, 'rgba(63,224,255,0)');
+        ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, hr * 5.2, 0, 7); ctx.fill(); ctx.globalCompositeOperation = 'source-over';
+        disk('back');
+        ctx.globalCompositeOperation = 'lighter'; const lens = ctx.createRadialGradient(0, 0, hr * .98, 0, 0, hr * 1.7); lens.addColorStop(0, 'rgba(255,230,200,.5)'); lens.addColorStop(.3, 'rgba(255,130,190,.28)'); lens.addColorStop(1, 'rgba(63,224,255,0)'); ctx.fillStyle = lens; ctx.beginPath(); ctx.arc(0, 0, hr * 1.7, 0, 7); ctx.fill(); ctx.globalCompositeOperation = 'source-over';
+        ctx.fillStyle = '#000'; ctx.beginPath(); ctx.arc(0, 0, hr, 0, 7); ctx.fill();
+        ctx.lineWidth = Math.max(1.2, hr * .05); const pr = ctx.createLinearGradient(-hr, -hr, hr, hr); pr.addColorStop(0, 'rgba(255,240,220,.95)'); pr.addColorStop(.5, 'rgba(255,150,200,.9)'); pr.addColorStop(1, 'rgba(120,200,255,.9)');
+        ctx.strokeStyle = pr; ctx.shadowColor = 'rgba(255,170,210,.9)'; ctx.shadowBlur = hr * .5; ctx.beginPath(); ctx.arc(0, 0, hr * 1.02, 0, 7); ctx.stroke(); ctx.shadowBlur = 0; }
+      else { disk('front'); ctx.fillStyle = '#000'; ctx.save(); ctx.beginPath(); ctx.rect(-hr * 5, 0, hr * 10, hr * 5); ctx.clip(); ctx.scale(1, sy); ctx.beginPath(); ctx.arc(0, 0, hr * 1.2, 0, 7); ctx.restore(); }
       ctx.restore(); }; let orbDone = false;
-    geo.forEach(G => { if (!orbDone && G.z > 0) { orb(); orbDone = true; }
+    geo.forEach(G => { if (!orbDone && G.z > 0) { orb(false); orbDone = true; }
       const depth = (G.z + 1.4) / 2.8, hot = hover && hover.G.p === G.p, [c1, c2] = hue(G.p.d), a = .05 + .14 * depth + (hot ? .12 : 0), q = G.quad, lg = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]);
       lg.addColorStop(0, c1 + a + ')'); lg.addColorStop(1, c2 + a * .7 + ')'); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath();
       ctx.fillStyle = lg; ctx.fill();
@@ -1768,8 +1771,13 @@ function initPlanos(){
         if (s === 'entregue') { ctx.fillStyle = '#43f0a6'; ctx.shadowColor = 'rgba(67,240,166,.8)'; ctx.shadowBlur = 6; ctx.fill(); ctx.shadowBlur = 0; }
         else if (s === 'producao') { ctx.strokeStyle = '#ffc046'; ctx.lineWidth = 1.4; ctx.stroke(); ctx.beginPath(); ctx.arc(d[0], d[1], r, Math.PI / 2, Math.PI * 1.5); ctx.fillStyle = '#ffc046'; ctx.fill(); }
         else { ctx.strokeStyle = 'rgba(142,166,255,.85)'; ctx.lineWidth = 1; ctx.stroke(); } ctx.globalAlpha = 1; });
-      if (depth > (W > 720 ? .6 : .8)) { const fs = Math.max(10, Math.min(15, G.lab[3] * .045)); ctx.font = `500 ${fs}px "Space Grotesk",system-ui,sans-serif`; ctx.fillStyle = `rgba(245,247,255,${Math.min(1, (depth - .6) * 3)})`; ctx.fillText(SHORT[G.p.d.key] || G.p.d.name, G.lab[0], G.lab[1] + fs * .4); } });
-    if (!orbDone) orb();
+      { const nm = SHORT[G.p.d.key] || G.p.d.name, ex = [q[1][0] - q[0][0], q[1][1] - q[0][1]], ey = [q[3][0] - q[0][0], q[3][1] - q[0][1]], det = ex[0] * ey[1] - ex[1] * ey[0], face = Math.abs(det) / ((Math.hypot(ex[0], ex[1]) * Math.hypot(ey[0], ey[1])) || 1);
+        const al = Math.min(1, face * 2.2) * Math.min(1, .25 + depth * 1.1);
+        if (al > .05) { const fl = det < 0, o0 = fl ? q[1] : q[0], bx = fl ? [-ex[0], -ex[1]] : ex, sz = Math.min(5.2, G.wd * 100 * .9 / (nm.length * .56));
+          ctx.save(); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath(); ctx.clip(); ctx.setTransform(dpr * bx[0] / (G.wd * 100), dpr * bx[1] / (G.wd * 100), dpr * ey[0] / (G.hg * 100), dpr * ey[1] / (G.hg * 100), dpr * o0[0], dpr * o0[1]);
+          ctx.font = `600 ${sz}px "Space Grotesk",system-ui,sans-serif`; ctx.textBaseline = 'top'; ctx.fillStyle = `rgba(245,247,255,${al})`; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 3; ctx.fillText(nm, 3.2, 3.4); ctx.restore(); } } });
+    if (!orbDone) orb(false);
+    orb(true);
     if (hover) { const pos = {}; geo.forEach(G => G.dots.forEach(x => { pos[x.mm.id] = x.q; })); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(63,224,255,.42)';
       C.E.forEach(([pi, qi]) => { const pid = C.ids[pi], qid = C.ids[qi]; if (MODS[qid].d !== hover.G.p.d || MODS[pid].d === hover.G.p.d) return; const a = pos[qid], b = pos[pid]; if (!a || !b) return;
         ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo((a[0] + b[0]) / 2 * .6 + W * .2, (a[1] + b[1]) / 2 * .6 + H * .188, b[0], b[1]); ctx.stroke(); }); } }
