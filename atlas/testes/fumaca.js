@@ -47,6 +47,12 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
     await p.click('#editfab');
+    // esteira de produção: avançar a etapa grava a fase no banco e o cartão muda de coluna
+    confere(await p.$('.est .ecol'), `${nome}: esteira de produção não apareceu`);
+    const av = await p.$('.est .ecm button[aria-label="Avançar etapa"]:not([disabled])');
+    if (av) { await av.click(); await p.waitForTimeout(600);
+      confere(await p.evaluate(() => [...window.__store.values()].some(d => d.f && d.s === 'producao')), `${nome}: etapa da esteira não foi gravada`); }
+    else falhas.push(`${nome}: esteira sem botão de avançar`);
     // "Ir para…": Ctrl K no computador, botão Buscar da barra inferior no celular
     if (nome === 'celular') await p.click('#bsearch'); else await p.keyboard.press('Control+k');
     await p.fill('#palq', 'teorema de stokes no espaco');

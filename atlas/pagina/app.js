@@ -1,3 +1,4 @@
+var FASES_ORD = ['pauta', 'roteiro', 'preview', 'voz', 'final'];
 var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', final: 'final'};
 
 const DATA = __DATA__;
@@ -170,7 +171,7 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${nowH}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+  return `<section class="view">${esteiraH(now)}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
 }
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
@@ -305,6 +306,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
   const pb = e.target.closest('[data-prompt]'); if (pb) { abrirPrompt(pb.dataset.prompt); return; }
+  const fs = e.target.closest('[data-fase]'); if (fs) { if (window.moveFase) { const [sl, f] = fs.dataset.fase.split('|').reduce((a, p, i, r) => i === r.length - 1 ? [r.slice(0, i).join('|'), p] : a, []); window.moveFase(sl, f); } return; }
   const cp = e.target.closest('[data-copy]'); if (cp) { copiaRef(cp.dataset.copy); return; }
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
   if (e.target.closest('#cmdk')) { pal(true); return; }
@@ -451,6 +453,7 @@ function applyOV(){
     if (!v && prev) { v = DATA.vids.find(x => x.id === prev); if (v) v.id = id; }
     if (v) v.s = o.s;
     else { v = {id, t: item.t, m: mod.id, s: o.s, n: '', serie: FAM[dk] || '', k: 'longo', c: isT ? topicIdx(mod, item.d || []) : []}; DATA.vids.push(v); }
+    if (o.s === 'producao' && o.f && FASE[o.f]) v.fase = o.f;
     if (o.url && o.s === 'entregue') v.pub = {d: (v.pub && v.pub.d) || String(o.at || '').slice(0, 10), url: o.url};
   });
   DATA.vids = DATA.vids.filter(v => !drop.has(v.id));
@@ -458,6 +461,15 @@ function applyOV(){
   for (let i = PIDX.length - 1; i >= 0; i--) if (PIDX[i].k === 'v') PIDX.splice(i, 1);
   DATA.vids.forEach(v => MODS[v.m] && PIDX.push({k:'v', id:v.m, t:v.t, s:v.id.replace('_',' ') + ' · ' + lbl(v.m, ''), h:nrm(v.t + ' ' + v.id + ' ' + v.id.replace('_',' '))}));
   heroKey = '';
+}
+function esteiraH(now){
+  if (!now.length) return '';
+  const slotOf = {}; DATA.discs.forEach(d => slotsOf(d).forEach(x => { if (x.ok) slotOf[x.ok] = x.slot; }));
+  const col = f => now.filter(v => (v.fase || '') === f);
+  const cols = (col('').length ? [''] : []).concat(FASES_ORD);
+  const card = v => { const sl = slotOf[v.id], i = FASES_ORD.indexOf(v.fase || '');
+    return `<div class="ec"><button type="button" class="ecg" data-go="${v.m}"><b>${esc(v.t)}</b><small>${v.id.replace('_', ' ')} · ${lbl(v.m, '')}</small></button>${sl ? `<span class="ecm"><button type="button" data-fase="${esc(sl)}|${i > 0 ? FASES_ORD[i - 1] : ''}" aria-label="Voltar etapa"${i < 0 || (i === 0) ? ' disabled' : ''}>←</button><button type="button" data-fase="${esc(sl)}|${FASES_ORD[i + 1] || FASES_ORD[0]}" aria-label="Avançar etapa"${i === FASES_ORD.length - 1 ? ' disabled' : ''}>→</button></span>` : ''}</div>`; };
+  return `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Esteira de produção · ${now.length} em andamento</div><div class="est">${cols.map(f => `<div class="ecol"><h4>${f ? esc(FASE[f]) : 'sem etapa'}<i>${col(f).length}</i></h4>${col(f).map(card).join('') || '<p class="ecv">vazio</p>'}</div>`).join('')}</div><p class="estd">No modo "Marcar vídeos", as setas movem o vídeo de etapa e a posição fica salva para todos.</p></div>`;
 }
 function rerender(){ hero.done = true; const open = [...document.querySelectorAll('#main .m.open')].map(m => m.dataset.uid), y = scrollY;
   render(); open.forEach(u => { const el = document.getElementById('m-' + u.replace(/\W/g,'_')); if (el) { el.classList.add('open'); el.querySelector('.mh').setAttribute('aria-expanded', 'true'); } });
@@ -515,28 +527,30 @@ function nextH(){
     const st = OV[slot] || baseState(slot); pick = st.s;
     pop.querySelectorAll('[data-st]').forEach(b => b.setAttribute('aria-pressed', b.dataset.st === pick));
     const okId = (li && li.querySelector('.okv')) ? (OV[slot] && OV[slot].id) || baseState(slot).id : (OV[slot] && OV[slot].id) || '';
-    $('#spid').value = okId && !okId.startsWith('novo_') ? okId : '';
+    $('#spid').value = okId && !okId.startsWith('novo_') ? okId : ''; $('#spfase').value = (OV[slot] && OV[slot].f) || ''; $('#spfl').hidden = pick !== 'producao';
     const bv = BASE.vids.find(v => v.id === (st.id || okId)); $('#spurl').value = (OV[slot] && OV[slot].url) || (bv && bv.pub && bv.pub.url) || '';
     pop.hidden = false; const w = pop.offsetWidth, h = pop.offsetHeight;
     const nav = $('#bnav'), navH = nav && getComputedStyle(nav).display !== 'none' ? nav.offsetHeight : 0, baixo = innerHeight - navH - 12;
     let x = Math.min(innerWidth - w - 12, Math.max(12, r.right - w)), y = r.bottom + 8; if (y + h > baixo) y = r.top - h - 8; if (y < 12) y = Math.max(12, Math.min(baixo - h, r.bottom + 8));
     pop.style.left = x + 'px'; pop.style.top = y + 'px'; }
-  pop.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; pick = b.dataset.st; pop.querySelectorAll('[data-st]').forEach(z => z.setAttribute('aria-pressed', z === b)); });
+  pop.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; pick = b.dataset.st; pop.querySelectorAll('[data-st]').forEach(z => z.setAttribute('aria-pressed', z === b)); $('#spfl').hidden = pick !== 'producao'; });
   let busy = false;
-  async function save(st, id, url){ if (!cur || busy) return; const slot = cur, ref = col.doc(docId(slot)), base = baseState(slot);
+  async function save(st, id, url, fase){ if (!cur || busy) return; const slot = cur, ref = col.doc(docId(slot)), base = baseState(slot);
     const clean = String(id || '').trim().replace(/\s+/g, '_').slice(0, 24);
+    const f = st === 'producao' && FASE[fase] ? fase : '';
     const link = st === 'entregue' ? String(url || '').trim().slice(0, 200) : '';
     if (link && !/^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(link)) { toast('O link precisa ser do YouTube (https://youtu.be/…).'); return; }
     const bv = BASE.vids.find(v => v.id === (clean || base.id)), blink = (bv && bv.pub && bv.pub.url) || '';
     busy = true;
-    try { if (st === base.s && (!clean || clean === base.id) && link === blink) await ref.delete();
+    try { if (st === base.s && (!clean || clean === base.id) && link === blink && !f) await ref.delete();
       else { const it = (() => { const [dk, disp, sl] = slot.split('|'), pl = (BASE.plans[dk] || {})[disp], n = +sl.slice(1) - 1, q = sl[0] === 'T' ? pl.t[n] : (pl.x || [])[n]; return typeof q === 'string' ? q : (q && q.t) || 'Integrador do módulo'; })();
-        await ref.set({slot, s: st, id: clean, t: it, at: new Date().toISOString(), ...(link ? {url: link} : {})}); }
-      toast(link ? 'Marcado como no ar ▶' : st === 'entregue' ? 'Marcado como entregue ✓' : st === 'producao' ? 'Marcado em produção' : 'Voltou para sem vídeo');
+        await ref.set({slot, s: st, id: clean, t: it, at: new Date().toISOString(), ...(link ? {url: link} : {}), ...(f ? {f} : {})}); }
+      toast(f ? 'Etapa: ' + FASE[f] : link ? 'Marcado como no ar ▶' : st === 'entregue' ? 'Marcado como entregue ✓' : st === 'producao' ? 'Marcado em produção' : 'Voltou para sem vídeo');
       pop.hidden = true;
     } catch(e) { toast(e && e.code === 'invalid_argument' ? 'Sem permissão para marcar aqui.' : 'Não salvou; tente de novo.'); }
     busy = false; }
-  const doSave = () => save(pick, $('#spid').value, $('#spurl').value);
+  const doSave = () => save(pick, $('#spid').value, $('#spurl').value, $('#spfase').value);
+  window.moveFase = async (slot, f) => { if (busy) return; cur = slot; const st = OV[slot] || baseState(slot); await save('producao', st.id || '', '', f); };
   $('#spsave').addEventListener('click', doSave);
   ['#spid', '#spurl'].forEach(q => $(q).addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); doSave(); } }));
   $('#sprev').addEventListener('click', async () => { if (!cur || busy) return; busy = true; try { await col.doc(docId(cur)).delete(); toast('Voltou ao plano original'); pop.hidden = true; } catch(e){ toast('Não salvou; tente de novo.'); } busy = false; });
