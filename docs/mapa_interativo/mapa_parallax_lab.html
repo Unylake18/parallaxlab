@@ -7,7 +7,7 @@
   --void:#05060f; --ink:#0a0d1f; --glass:rgba(20,24,52,.62); --glass2:rgba(34,40,82,.55); --edge:rgba(140,160,255,.16); --edge2:rgba(140,160,255,.3);
   --fg:#eef0ff; --muted:#98a0cc; --dim:#7c84b8;
   --cyan:#3fe0ff; --mag:#ff4fd8; --grad:linear-gradient(100deg,#3fe0ff 0%,#8f7bff 50%,#ff4fd8 100%);
-  --ok:#43f0a6; --prod:#ffc046; --plan:#8ea6ff;
+  --ok:#43f0a6; --prod:#ffc046; --plan:#8ea6ff; --ex:#ff7eb6;
   --f-display:"Space Grotesk",system-ui,sans-serif; --f-body:"Source Sans 3",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
   color-scheme:dark;
 }
@@ -280,8 +280,8 @@ footer code{color:var(--muted)}
 .pv li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:10px 12px;border-radius:12px;background:var(--glass);border:1px solid var(--edge);font-size:15px;line-height:1.35}
 .pv li i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--glass2);border:1px solid var(--edge2);font:700 13px var(--f-mono);font-style:normal;color:var(--fg)}
 .pv small{display:block;font:500 10.5px var(--f-mono);color:var(--muted);letter-spacing:.04em;margin-bottom:2px}
-.pv li.ex{border-color:rgba(255,192,70,.4);background:linear-gradient(120deg,rgba(255,192,70,.1),rgba(255,192,70,.02))}
-.pv li.ex i{background:var(--prod);color:#1a1200;border:0}
+.pv li.ex{border-color:rgba(255,126,182,.45);background:linear-gradient(120deg,rgba(255,126,182,.1),rgba(255,126,182,.02))}
+.pv li.ex i{background:var(--ex);color:#2a0618;border:0}
 .pv li.ex.off{opacity:.7;border-style:dashed}
 .plsum{margin:10px 0 0;font-size:14px;color:var(--muted)}.plsum b{color:var(--cyan);font-family:var(--f-display)}
 .dpl{display:block;color:var(--cyan);margin-bottom:2px}
@@ -331,7 +331,7 @@ footer code{color:var(--muted)}
 /* ===== visual v3 ===== */
 .strip{display:inline-flex;gap:2px;align-items:center;margin-right:7px;vertical-align:middle}
 .sg{display:inline-block;width:5px;height:12px;border-radius:2px;background:var(--cyan);box-shadow:0 0 6px -1px var(--cyan)}
-.sg.ex{width:9px;background:var(--prod);box-shadow:0 0 6px -1px var(--prod)}
+.sg.ex{width:9px;background:var(--ex);box-shadow:0 0 6px -1px var(--ex)}
 .sg.dn{background:var(--ok);box-shadow:0 0 6px -1px var(--ok)}
 .sg.re{background:#8f7bff;box-shadow:none;opacity:.8}
 .sg.cp{background:transparent;border:1px dashed var(--cyan);box-shadow:none}
@@ -607,6 +607,9 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 #pmtx{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.04);color:var(--fg);font:500 13px/1.5 var(--f-mono);resize:vertical}
 #pmet{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--edge2);background:rgba(255,255,255,.06);color:var(--fg);font:600 14px var(--f-body)}
 .pmn{margin:6px 0 0;font:500 12px var(--f-body);color:var(--muted)}
+/* exercício já entregue ou em produção volta à cor da situação (verde / âmbar); rosa só para exercício ainda sem vídeo */
+.pv li.ex.dn{border-color:rgba(70,230,150,.4);background:var(--glass)}
+.pv li.ex.pd{border-color:rgba(255,192,70,.45);background:var(--glass)}
 </style>
 
 <canvas id="sky" aria-hidden="true"></canvas>
