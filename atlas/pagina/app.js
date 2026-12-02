@@ -770,3 +770,13 @@ ${contexto(keys)}`;
   $('#emres').addEventListener('click', e => { if (e.target.closest('[data-go]')) dlg.hidden = true; });
 })();
 
+// holofote: guarda a posição do cursor no cartão sob o mouse (uma escrita por quadro)
+(() => {
+  if (!matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  let raf = 0, ev = null;
+  document.addEventListener('pointermove', e => {
+    ev = e; if (raf) return;
+    raf = requestAnimationFrame(() => { raf = 0; const c = ev.target.closest && ev.target.closest('.stat,.dc,.pn button'); if (!c) return;
+      const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (ev.clientX - r.left) + 'px'); c.style.setProperty('--my', (ev.clientY - r.top) + 'px'); });
+  }, {passive: true});
+})();
