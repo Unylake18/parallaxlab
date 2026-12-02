@@ -1314,14 +1314,15 @@ function promptVideo(slot, etapa){
   const vids = [];
   pl.t.forEach((t, i) => { const q = typeof t === 'string' ? {t} : t, lab = `${disp}-T${i + 1}`;
     if (isRe(q)) { const sd = MODS[q.u] && MODS[q.u].d; vids.push(`- ${lab} · ${q.t} · reaproveitado de ${sd ? SH[sd.key] : ''} ${q.r} (só entra na playlist; não refazer)`); return; }
-    const vv = q.ok ? VID1(q.ok) : null; vids.push(`- ${lab} · ${q.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); });
+    const vv = q.ok ? VID1(q.ok) : null; vids.push(`- ${lab}${epTag(pl, i)} · ${q.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); });
   for (let i = 0; i < (pl.e || 0); i++) { const q = pl.x && pl.x[i], oo = typeof q === 'string' ? {t: q} : (q || {t: 'Integrador do módulo'}), lab = `${disp}-E${i + 1}`, vv = oo.ok ? VID1(oo.ok) : null;
-    vids.push(`- ${lab} · ${oo.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); }
+    vids.push(`- ${lab}${epTag(pl, pl.t.length + i)} · ${oo.t} · ${vv ? (vv.s === 'entregue' ? 'ENTREGUE ' : 'em produção ') + vv.id : 'ainda não existe'}${lab === me.lab ? '   ← ESTE VÍDEO' : ''}`); }
   const vl = x => `- ${x.t}${x.pub && x.pub.url ? ': ' + x.pub.url : ''}`;
   const L = [`Quero seguir com a produção de UM vídeo longo do canal Parallax Lab. Você vai atuar como meu parceiro de roteiro e produção. Responda em português do Brasil. Abaixo está tudo o que precisa: o vídeo, o lugar dele no curso, as regras do canal e o que entregar agora.`, '',
     'O VÍDEO',
     `- Título provisório: ${me.t}`,
     `- Código no Atlas: ${aid || me.lab} · ${serie}, módulo ${disp} (${limpaT(mod.name)}), vídeo ${me.lab}`,
+    ...(pl.eps && pl.eps[(isE ? pl.t.length : 0) + n] ? [`- Numeração: ${serie.toUpperCase()} · EP. ${String(pl.eps[(isE ? pl.t.length : 0) + n]).padStart(2, '0')} · ${me.ok || 'yt_' + String(72 + pl.eps[(isE ? pl.t.length : 0) + n]).padStart(4, '0')} (usar no título, na pasta e nos nomes de arquivo)`] : []),
     `- Tipo: ${isE ? 'exercícios integradores do módulo, cerca de 30 min' : o.t.startsWith('Complemento') ? 'complemento (extensão), 15–20 min' : 'teoria, 15–20 min, uma ideia única'}`,
     `- Situação hoje: ${v ? (v.s === 'entregue' ? `já entregue (${v.id})` : `em produção (${v.id})`) : 'ainda não existe; a numeração yt_NNNN · EP. NN é provisória e eu confirmo'}`,
     `- Livros de referência: ${livros}`];
