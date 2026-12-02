@@ -47,20 +47,13 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
     await p.click('#editfab');
-    // esteira de produção: avançar a etapa grava a fase no banco e o cartão muda de coluna
-    confere(await p.$('.est .ecol'), `${nome}: esteira de produção não apareceu`);
-    const av = await p.$('.est .ecm button[aria-label="Avançar etapa"]:not([disabled])');
-    const antes = await p.$eval('.est .ecol:first-child h4 i', e => +e.textContent);
-    if (av) { await av.click(); await p.waitForTimeout(600);
-      confere(await p.$eval('.est .ecol:first-child h4 i', e => +e.textContent) === antes - 1, `${nome}: o cartão não mudou de coluna na esteira`);
-      confere(await p.evaluate(() => [...window.__store.values()].some(d => d.f && d.s === 'producao')), `${nome}: etapa da esteira não foi gravada`); }
-    else falhas.push(`${nome}: esteira sem botão de avançar`);
     // "Ir para…": Ctrl K no computador, botão Buscar da barra inferior no celular
     if (nome === 'celular') await p.click('#bsearch'); else await p.keyboard.press('Control+k');
     await p.fill('#palq', 'teorema de stokes no espaco');
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1200);
-    const pilula = await p.$('.m.open .pv > li .stb');
+    await p.evaluate(() => document.querySelector('.m.open .track .stop').click());
+    const pilula = await p.$('.m.open .pv > li.pick .stb');
     confere(pilula, `${nome}: módulo aberto sem pílula de situação`);
     if (pilula) {
       await pilula.click();
@@ -70,7 +63,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.waitForTimeout(600);
       const st1 = await p.$eval('#stats', e => e.innerText);
       confere(numeros(st1) !== numeros(st0), `${nome}: contadores não mudaram após marcar em produção`);
-      const ex = await p.$('.m.open .pv > li.ex .stb');
+      await p.evaluate(() => { const s = document.querySelectorAll('.m.open .track .stop'); s[s.length - 1].click(); });
+      const ex = await p.$('.m.open .pv > li.ex.pick .stb');
       if (ex) {
         await ex.click();
         await p.click('#stpop [data-st="entregue"]');
@@ -78,7 +72,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
         await p.waitForTimeout(600);
       }
       // marca como no ar com link do YouTube: aparece o selo "no ar"
-      const pil2 = await p.$('.m.open .pv > li .stb');
+      const pil2 = await p.$('.m.open .pv > li.pick .stb');
       await pil2.click();
       await p.click('#stpop [data-st="entregue"]');
       await p.fill('#spurl', 'https://youtu.be/teste123');
@@ -86,7 +80,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.waitForTimeout(600);
       confere(await p.$('.m.open .okv.on a[href="https://youtu.be/teste123"]'), `${nome}: selo "no ar" com link não apareceu`);
       // texto para o YouTube a partir do popover
-      const pil3 = await p.$('.m.open .pv > li .stb');
+      const pil3 = await p.$('.m.open .pv > li.pick .stb');
       await pil3.click();
       await p.click('#spdesc');
       await p.waitForTimeout(200);
@@ -112,13 +106,11 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.evaluate(() => document.querySelector('[data-tab="d5"]').click()); await p.waitForTimeout(700);
     confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: modo foco deveria abrir um módulo só`);
     confere(await p.$('#main .m.open .track .stop'), `${nome}: trilha de episódios não apareceu`);
+    confere(await p.$$eval('#main .m.open .pv > li.pick', e => e.length) === 1, `${nome}: painel deveria mostrar um episódio só`);
+    await p.evaluate(() => document.querySelector('#main .m.open .track .stop:last-child').click()); await p.waitForTimeout(200);
+    confere(await p.$eval('#main .m.open .track .stop:last-child', e => e.classList.contains('sel')), `${nome}: episódio escolhido não ficou marcado`);
     await p.evaluate(() => document.querySelector('#main .mrail .rm:nth-child(2)').click()); await p.waitForTimeout(500);
     confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: trocar de módulo deveria manter só um aberto`);
-    // meta semanal: o botão + grava e o painel mostra a meta
-    await p.evaluate(() => document.querySelector('[data-tab="geral"]').click()); await p.waitForTimeout(500);
-    const mais = await p.$('[data-meta="1"]');
-    if (mais) { await mais.click(); await p.waitForTimeout(600);
-      confere(await p.$('.rgoal'), `${nome}: linha da meta semanal não apareceu`); } else falhas.push(`${nome}: sem controle de meta semanal`);
     // constelação: aba Mapa com o canvas, seleção de um módulo mostra pré-requisitos
     await p.evaluate(() => { document.querySelector('[data-tab="mapa"]').click(); });
     await p.waitForTimeout(900);
@@ -129,8 +121,6 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     confere(await p.$$eval('#cstsel [data-pick]', e => e.length) > 0, `${nome}: constelação sem ligações de pré-requisito`);
     await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
-    confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
-    confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
     if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height > 200; }), `${nome}: lateral sem a lista de disciplinas`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
     confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);

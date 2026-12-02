@@ -703,3 +703,28 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .cstsw button{border:1px solid var(--edge);background:var(--glass);color:var(--muted);border-radius:999px;padding:7px 14px;font:600 13px var(--f-display);cursor:pointer}
 .cstsw button[aria-pressed=true]{color:var(--fg);border-color:var(--cyan);background:var(--glass2)}
 @media (max-width:720px){.plsleg{top:12px;bottom:auto;right:12px;gap:4px}.plsh{display:none}}
+
+/* módulo em foco: âncora, trilha de episódios, painel do episódio escolhido, tópicos */
+.foco .m.open .body{display:flex;flex-direction:column}
+.foco .m.open .body>*{order:5}
+.foco .m.open .body>.mlink{order:0;align-self:flex-end}
+.foco .m.open .body>.anchor{order:1}
+.foco .m.open .body>.plan{order:2}
+.foco .m.open .body>.tcount,.foco .m.open .body>.tp2,.foco .m.open .body>.tp{order:3}
+.foco .m.open .body>.f{order:4}
+.foco .anchor{background:none;border:0;padding:0;margin:2px 0 14px;font:500 clamp(20px,2.6vw,28px)/1.2 var(--f-display);letter-spacing:-.02em;text-wrap:balance;max-width:30ch}
+.foco .anchor b{display:none}
+.foco .plan{background:none;border:0;padding:0;margin:0 0 18px}
+.foco .plan .planh{margin-bottom:2px}
+.foco .pv li:not(.pick){display:none}
+.foco .pv li.pick{display:grid}
+.foco .pv li .det{display:block;margin-top:10px;padding-top:10px;border-top:1px dashed var(--edge2)}
+.foco .pv li .nd{display:none}
+.foco .pv li.hd{cursor:default}
+.foco .pv .pbtn{background:var(--grad);color:#05060f;border:0;font-weight:600;font-size:13px;min-height:36px;padding:8px 14px;border-radius:10px;margin-top:12px;box-shadow:0 4px 18px rgba(143,123,255,.3)}
+.foco .pv .pbtn:hover,.foco .pv .pbtn:focus-visible{color:#05060f;filter:brightness(1.12)}
+.foco .stop .tkm{width:20px;height:20px;margin-top:2px}
+.foco .stop b{font-size:12.5px}
+.foco .stop.dn span{color:var(--fg)}
+.foco .tcount{margin:6px 0 8px}
+.foco .tp::before{content:"Tópicos do módulo";display:block;margin:0 0 8px -18px;font:700 15px var(--f-display);color:var(--fg)}
