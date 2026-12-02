@@ -183,12 +183,12 @@ function overview(){
   const legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   const now = DATA.vids.filter(v => v.s === 'producao' && inK(v));
   const nowH = now.length ? `<div class="nowrap"><div class="nowh"><span class="lamp prod"></span>Em produção agora</div>${now.map(v => `<button class="nowc" data-go="${v.m}"><span>${esc(v.t)}</span><span class="vcode">${lbl(v.m, '')}</span><small>${v.id.replace('_',' ')} · ${v.k === 'longo' ? 'longo' : 'curto'}${v.serie ? ' · ' + esc(v.serie) : ''}${v.fase ? ` · <b class="fz">${esc(FASE[v.fase] || v.fase)}</b>` : ''}</small></button>`).join('')}</div>` : '';
-  return `<section class="view">${esteiraH(now)}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+  return `<section class="view">${planosH()}${esteiraH(now)}${nextH()}${ritmoH()}${discCards()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
 }
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
   legend = legend.replace('Entregue</span>', '✓ Entregue</span>').replace('Em produção</span>', '◐ Em produção</span>');
-  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${constelH()}${legend}` + DATA.discs.map(d => {
+  return `<section class="view mapa"><div class="dh"><div><div><h2>Mapa dos módulos</h2><p class="ref">Os ${NMOD} módulos das ${DATA.discs.length} disciplinas, na ordem da grade. Toque num módulo para abrir.</p></div></div></div>${(() => { const ch = constelH(), i = ch.indexOf('<div class="cst"'); return ch.slice(0, i) + planosH() + ch.slice(i).replace('class="cst"', 'class="cst" hidden'); })()}${legend}` + DATA.discs.map(d => {
     const c = cover(d.mods), pct = Math.round(100*(c.entregue)/d.mods.length);
     const tile = m => { const b = best(m.id), n = VS(m.id).length;
       const off = !passF(m.id) ? ' off' : '';
@@ -261,7 +261,8 @@ function render(){
   else html = discView(DATA.discs.find(x => x.key === state.tab));
   if (html && !q && ['mapa', 'videos', 'avancadas'].includes(state.tab)) html = html.replace('<section class="view', trail({mapa:'Mapa dos módulos', videos:'Vídeos', avancadas:'Outras possíveis'}[state.tab]) + '<section class="view');
   $('#main').innerHTML = html || '<p class="empty">Nada encontrado com esse filtro.</p>';
-  if (state.tab === 'mapa' && !q) initConstel();
+  if (state.tab === 'mapa' && !q) { initConstel(); initPlanos(); }
+  if (state.tab === 'geral' && !q) initPlanos();
   document.body.classList.toggle('compact', state.tab !== 'geral' || !!q);
   { const isD = !q && !!DATA.discs.find(x => x.key === state.tab), on = FOCO && isD; document.body.classList.toggle('foco', on);
     if (on && !document.querySelector('#main .m.open')) { const d = DATA.discs.find(x => x.key === state.tab), ms = d.blocks.flatMap(b => b.ids).filter(id => MODS[id]);
@@ -323,6 +324,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
   const pb = e.target.closest('[data-prompt]'); if (pb) { abrirPrompt(pb.dataset.prompt); return; }
+  const cv2 = e.target.closest('[data-cstv]'); if (cv2) { const rede = cv2.dataset.cstv === 'rede'; document.querySelectorAll('.cstsw button').forEach(b => b.setAttribute('aria-pressed', b === cv2)); const a = $('#pls'), r = $('#cst'); if (a) a.hidden = rede; if (r) r.hidden = !rede; return; }
   const fo = e.target.closest('[data-foco]'); if (fo) { FOCO = !FOCO; try { localStorage.setItem('pl-foco', FOCO ? '1' : '0'); } catch(er){} render(); return; }
   const tk = e.target.closest('[data-tk]'); if (tk) { const pl = tk.closest('.plan'), li = pl && pl.querySelectorAll('.pv li')[+tk.dataset.tk]; if (li) { pl.querySelectorAll('.track .stop').forEach(z => z.classList.toggle('sel', z === tk)); li.scrollIntoView({block: 'center', behavior: RM ? 'auto' : 'smooth'}); li.classList.add('x'); li.classList.remove('flash'); void li.offsetWidth; li.classList.add('flash'); } return; }
   const mt = e.target.closest('[data-meta]'); if (mt) { if (window.setMeta) window.setMeta(META + +mt.dataset.meta); return; }
@@ -826,9 +828,9 @@ ${contexto(keys)}`;
 
 // ===== Constelação: todos os módulos como pontos, ligados por pré-requisito =====
 function constelH(){
-  return `<div class="cst" id="cst"><div class="cstchips" id="cstchips" role="group" aria-label="Ir para uma disciplina"></div><div class="cstbox"><canvas id="cstc" aria-label="Mapa dos módulos ligados por pré-requisito. Arraste para mover, use a roda ou dois dedos para o zoom, toque num ponto para ver o módulo."></canvas><div class="csttip" id="csttip" hidden></div><div class="cstzoom"><button type="button" data-z="1.4" aria-label="Aproximar">+</button><button type="button" data-z="0.7" aria-label="Afastar">−</button><button type="button" data-z="0" aria-label="Ver tudo">⤢</button></div></div><div class="cstsel" id="cstsel" aria-live="polite"><p>Toque num ponto para ver o módulo e o que ele pede antes. Arraste para mover e use dois dedos ou a roda para o zoom.</p></div></div>`;
+  return `<div class="cstsw" role="group" aria-label="Forma de ver"><button type="button" data-cstv="planos" aria-pressed="true">Planos por disciplina</button><button type="button" data-cstv="rede" aria-pressed="false">Rede de pré-requisitos</button></div><div class="cst" id="cst"><div class="cstchips" id="cstchips" role="group" aria-label="Ir para uma disciplina"></div><div class="cstbox"><canvas id="cstc" aria-label="Mapa dos módulos ligados por pré-requisito. Arraste para mover, use a roda ou dois dedos para o zoom, toque num ponto para ver o módulo."></canvas><div class="csttip" id="csttip" hidden></div><div class="cstzoom"><button type="button" data-z="1.4" aria-label="Aproximar">+</button><button type="button" data-z="0.7" aria-label="Afastar">−</button><button type="button" data-z="0" aria-label="Ver tudo">⤢</button></div></div><div class="cstsel" id="cstsel" aria-live="polite"><p>Toque num ponto para ver o módulo e o que ele pede antes. Arraste para mover e use dois dedos ou a roda para o zoom.</p></div></div>`;
 }
-let CST = null;
+var CST = null;
 function constelBuild(){
   if (CST) return CST;
   const ids = Object.keys(MODS), idx = {}; ids.forEach((id, i) => idx[id] = i);
@@ -915,4 +917,71 @@ function initConstel(){
   cv.addEventListener('wheel', e => { e.preventDefault(); const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top, k = Math.max(.4, Math.min(8, T.k * (e.deltaY < 0 ? 1.15 : 1 / 1.15))); T = {k, x: px - (px - T.x) * k / T.k, y: py - (py - T.y) * k / T.k}; want(); }, {passive: false});
   new ResizeObserver(() => { if (!cv.isConnected) return; const w = W; size(); if (!w) T = fit(all()); want(); }).observe(cv);
   want();
+}
+
+// ===== Planos por disciplina: cada disciplina é um plano de vidro em volta de um orbe; arraste/mouse desloca em paralaxe =====
+const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms']);
+function planosH(){
+  return `<div class="pls" id="pls"><canvas id="plsc" tabindex="0" aria-label="Disciplinas como planos em volta de um orbe. Arraste para girar, passe o mouse para ver, toque num plano para abrir a disciplina e num ponto para abrir o módulo."></canvas><div class="plstip" id="plstip"></div><div class="plsleg"><span><i class="mk ok"></i>entregue</span><span><i class="mk prod"></i>em produção</span><span><i class="mk plan"></i>sem vídeo</span></div><p class="plsh">Arraste para girar · toque num plano para abrir</p></div>`;
+}
+function initPlanos(){
+  const sec = $('#pls'); if (!sec) return;
+  const cv = $('#plsc'), ctx = cv.getContext('2d'), tip = $('#plstip'), RMo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const C = constelBuild(), D = DATA.discs, N = D.length;
+  const planes = D.map((d, i) => ({d, i, mods: d.blocks.flatMap(b => b.ids).filter(id => MODS[id]).map(id => ({id, m: MODS[id].m}))}));
+  const stat = id => best(id);
+  let W = 0, H = 0, dpr = 1, rot = .35, vel = 0, tx = 0, ty = 0, px = 0, py = 0, t0 = performance.now(), alive = true, hover = null, drag = null, dirty = true, k = RMo ? 1 : 0, geo = [];
+  const size = () => { const r = cv.getBoundingClientRect(); if (!r.width) return; dpr = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); dirty = true; };
+  new ResizeObserver(size).observe(cv); size();
+  const ease = x => 1 - Math.pow(1 - x, 3);
+  function project(p, cam){ const cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw), cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+    let x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; const y2 = y * cp - z * sp; z = y * sp + z * cp; y = y2;
+    const f = W > 720 ? Math.min(W * .95, H * 1.9) * .78 : Math.min(W * 1.2, H * 1.3), s = f / (3.4 - z);
+    return [W * (W > 720 ? .5 : .5) + x * s, H * (W > 720 ? .46 : .4) - y * s, z, s]; }
+  const hue = d => FISICA.has(d.key) ? ['rgba(63,224,255,', 'rgba(42,61,255,'] : ['rgba(143,123,255,', 'rgba(255,79,216,'];
+  function frame(now){ if (!alive || !cv.isConnected) { alive = false; return; } requestAnimationFrame(frame);
+    if (!RMo && k < 1) { k = Math.min(1, (now - t0) / 1100); dirty = true; }
+    if (!drag && Math.abs(vel) > 1e-4) { rot += vel; vel *= .93; dirty = true; }
+    const nx = px + (tx - px) * .08, ny = py + (ty - py) * .08; if (Math.abs(nx - px) + Math.abs(ny - py) > 1e-4) { px = nx; py = ny; dirty = true; }
+    if (!dirty || !W) return; dirty = false; draw(); }
+  function draw(){
+    const e = ease(k), cam = {yaw: rot + px * .35, pitch: -.32 - py * .12}; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const R = 1.25;
+    geo = planes.map(p => { const th = p.i / N * Math.PI * 2, lift = ((p.i % 3) - 1) * .16 * e, c = [Math.sin(th) * R * e, lift, Math.cos(th) * R * e], rt = [Math.cos(th), 0, -Math.sin(th)];
+      const w = .5, h = .36 * (.25 + .75 * e), P = (u, v) => [c[0] + rt[0] * u, c[1] + v, c[2] + rt[2] * u];
+      const quad = [P(-w / 2, h / 2), P(w / 2, h / 2), P(w / 2, -h / 2), P(-w / 2, -h / 2)].map(q => project(q, cam));
+      const cols = Math.ceil(Math.sqrt(p.mods.length * 1.6)), rows = Math.ceil(p.mods.length / cols);
+      const dots = p.mods.map((mm, j) => { const u = (-.5 + (j % cols + .5) / cols) * w * .86, v = (.5 - (Math.floor(j / cols) + .5) / rows) * h * .62 - h * .1; return {mm, q: project(P(u, v), cam)}; });
+      return {p, quad, dots, lab: project(P(-w / 2 + .03, h / 2 - .05), cam), z: project(c, cam)[2]}; }).sort((a, b) => a.z - b.z);
+    const o = project([0, 0, 0], cam), orr = .2 * o[3], g = ctx.createRadialGradient(o[0] - orr * .3, o[1] - orr * .35, orr * .1, o[0], o[1], orr * 2.6);
+    g.addColorStop(0, 'rgba(245,247,255,.95)'); g.addColorStop(.22, 'rgba(63,224,255,.55)'); g.addColorStop(.5, 'rgba(143,123,255,.2)'); g.addColorStop(1, 'rgba(255,79,216,0)');
+    const orb = () => { ctx.fillStyle = g; ctx.beginPath(); ctx.arc(o[0], o[1], orr * 2.6, 0, 7); ctx.fill(); }; let orbDone = false;
+    geo.forEach(G => { if (!orbDone && G.z > 0) { orb(); orbDone = true; }
+      const depth = (G.z + 1.4) / 2.8, hot = hover && hover.G.p === G.p, [c1, c2] = hue(G.p.d), a = .05 + .14 * depth + (hot ? .12 : 0), q = G.quad, lg = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]);
+      lg.addColorStop(0, c1 + a + ')'); lg.addColorStop(1, c2 + a * .7 + ')'); ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1])); ctx.closePath();
+      ctx.fillStyle = lg; ctx.fill(); ctx.lineWidth = hot ? 1.4 : 1; ctx.strokeStyle = c1 + (.18 + .5 * depth + (hot ? .3 : 0)) + ')'; ctx.stroke();
+      G.dots.forEach(({mm, q: d}) => { const r = Math.max(1.3, d[3] * .011) * (hover && hover.dot && hover.dot.mm === mm ? 1.7 : 1), s = stat(mm.id); ctx.globalAlpha = .25 + .75 * depth; ctx.beginPath(); ctx.arc(d[0], d[1], r, 0, 7);
+        if (s === 'entregue') { ctx.fillStyle = '#43f0a6'; ctx.shadowColor = 'rgba(67,240,166,.8)'; ctx.shadowBlur = 6; ctx.fill(); ctx.shadowBlur = 0; }
+        else if (s === 'producao') { ctx.strokeStyle = '#ffc046'; ctx.lineWidth = 1.4; ctx.stroke(); ctx.beginPath(); ctx.arc(d[0], d[1], r, Math.PI / 2, Math.PI * 1.5); ctx.fillStyle = '#ffc046'; ctx.fill(); }
+        else { ctx.strokeStyle = 'rgba(142,166,255,.85)'; ctx.lineWidth = 1; ctx.stroke(); } ctx.globalAlpha = 1; });
+      if (depth > (W > 720 ? .6 : .8)) { const fs = Math.max(10, Math.min(15, G.lab[3] * .045)); ctx.font = `500 ${fs}px "Space Grotesk",system-ui,sans-serif`; ctx.fillStyle = `rgba(245,247,255,${Math.min(1, (depth - .6) * 3)})`; ctx.fillText(SHORT[G.p.d.key] || G.p.d.name, G.lab[0], G.lab[1] + fs * .4); } });
+    if (!orbDone) orb();
+    if (hover) { const pos = {}; geo.forEach(G => G.dots.forEach(x => { pos[x.mm.id] = x.q; })); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(63,224,255,.42)';
+      C.E.forEach(([pi, qi]) => { const pid = C.ids[pi], qid = C.ids[qi]; if (MODS[qid].d !== hover.G.p.d || MODS[pid].d === hover.G.p.d) return; const a = pos[qid], b = pos[pid]; if (!a || !b) return;
+        ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo((a[0] + b[0]) / 2 * .6 + W * .2, (a[1] + b[1]) / 2 * .6 + H * .188, b[0], b[1]); ctx.stroke(); }); } }
+  const inQuad = (x, y, q) => { let s = 0; for (let i = 0; i < 4; i++) { const a = q[i], b = q[(i + 1) % 4], c = (b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0]); if (c !== 0) { if (s && Math.sign(c) !== s) return false; s = Math.sign(c); } } return true; };
+  const hit = (x, y) => { for (let i = geo.length - 1; i >= 0; i--) { const G = geo[i]; if (!inQuad(x, y, G.quad)) continue; let dot = null, best2 = 81; G.dots.forEach(d => { const dd = (d.q[0] - x) ** 2 + (d.q[1] - y) ** 2; if (dd < best2) { best2 = dd; dot = d; } }); return {G, dot}; } return null; };
+  const showTip = (h, x, y) => { if (!h) { tip.classList.remove('on'); return; } const d = h.G.p.d, s = h.dot && stat(h.dot.mm.id);
+    tip.innerHTML = h.dot ? `<b>${esc(h.dot.mm.m.disp)} ${esc(h.dot.mm.m.name)}</b><small>${esc(SHORT[d.key] || d.name)} · ${s ? ST[s][1].toLowerCase() : 'sem vídeo'}</small>` : `<b>${esc(SHORT[d.key] || d.name)}</b><small>${h.G.p.mods.length} módulos · ${Math.round(100 * cover(d.mods).entregue / d.mods.length)}% entregue</small>`;
+    tip.classList.add('on'); const tw = tip.offsetWidth, th = tip.offsetHeight; tip.style.left = Math.min(W - tw - 10, Math.max(10, x + 14)) + 'px'; tip.style.top = Math.max(10, Math.min(H - th - 10, y - th - 12)) + 'px'; };
+  const loc = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  cv.addEventListener('pointermove', e => { const [x, y] = loc(e); if (drag) { const dx = x - drag.x; drag.moved += Math.abs(dx); rot += dx * .006; vel = dx * .006; drag.x = x; dirty = true; tip.classList.remove('on'); return; }
+    if (e.pointerType === 'mouse') { tx = x / W - .5; ty = y / H - .5; } const h = hit(x, y); hover = h; dirty = true; showTip(h, x, y); cv.style.cursor = h ? 'pointer' : 'grab'; });
+  cv.addEventListener('pointerleave', () => { hover = null; tx = ty = 0; dirty = true; tip.classList.remove('on'); });
+  cv.addEventListener('pointerdown', e => { const [x] = loc(e); drag = {x, moved: 0}; vel = 0; cv.classList.add('drag'); });
+  cv.addEventListener('pointerup', e => { if (!drag) return; const mv = drag.moved; drag = null; cv.classList.remove('drag');
+    if (mv < 6) { const [x, y] = loc(e), h = hit(x, y); if (h) { if (h.dot) go(h.dot.mm.id); else { setTab(h.G.p.d.key); render(); scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); } } } });
+  cv.addEventListener('pointercancel', () => { drag = null; cv.classList.remove('drag'); });
+  cv.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); vel = (e.key === 'ArrowLeft' ? -1 : 1) * .03; dirty = true; } });
+  sec.__planos = {planes, geo: () => geo, hit}; requestAnimationFrame(frame);
 }
