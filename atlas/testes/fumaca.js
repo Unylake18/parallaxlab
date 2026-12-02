@@ -14,7 +14,7 @@ const mock = `(() => {
     metadata: {fromCache: false, hasPendingWrites: false}})), size: store.size, empty: !store.size,
     docChanges: () => [], metadata: {fromCache: false, hasPendingWrites: false}});
   const fire = () => setTimeout(() => subs.forEach(f => f(snap())), 30);
-  const col = {doc: id => ({id, set: async b => { store.set(id, b); fire(); },
+  const col = {doc: id => ({id, onSnapshot: f => { subs.push(() => f({exists: store.has(id), data: () => store.get(id)})); setTimeout(() => f({exists: store.has(id), data: () => store.get(id)}), 30); return () => {}; }, set: async b => { store.set(id, b); fire(); },
     ['delete']: async () => { store['delete'](id); fire(); }}),
     onSnapshot: f => { subs.push(f); fire(); return () => {}; }};
   window.__store = store;
@@ -50,7 +50,9 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     // esteira de produção: avançar a etapa grava a fase no banco e o cartão muda de coluna
     confere(await p.$('.est .ecol'), `${nome}: esteira de produção não apareceu`);
     const av = await p.$('.est .ecm button[aria-label="Avançar etapa"]:not([disabled])');
+    const antes = await p.$eval('.est .ecol:first-child h4 i', e => +e.textContent);
     if (av) { await av.click(); await p.waitForTimeout(600);
+      confere(await p.$eval('.est .ecol:first-child h4 i', e => +e.textContent) === antes - 1, `${nome}: o cartão não mudou de coluna na esteira`);
       confere(await p.evaluate(() => [...window.__store.values()].some(d => d.f && d.s === 'producao')), `${nome}: etapa da esteira não foi gravada`); }
     else falhas.push(`${nome}: esteira sem botão de avançar`);
     // "Ir para…": Ctrl K no computador, botão Buscar da barra inferior no celular
@@ -106,6 +108,11 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       confere(await p.evaluate(() => { const r = document.querySelector('#pmcopy').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }), `${nome}: botão de copiar fora da tela`);
       await p.click('#pmx');
     }
+    // meta semanal: o botão + grava e o painel mostra a meta
+    await p.evaluate(() => document.querySelector('[data-tab="geral"]').click()); await p.waitForTimeout(500);
+    const mais = await p.$('[data-meta="1"]');
+    if (mais) { await mais.click(); await p.waitForTimeout(600);
+      confere(await p.$('.rgoal'), `${nome}: linha da meta semanal não apareceu`); } else falhas.push(`${nome}: sem controle de meta semanal`);
     // constelação: aba Mapa com o canvas, seleção de um módulo mostra pré-requisitos
     await p.evaluate(() => { document.querySelector('[data-tab="mapa"]').click(); });
     await p.waitForTimeout(900);

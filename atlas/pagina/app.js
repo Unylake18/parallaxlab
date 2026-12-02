@@ -1,3 +1,4 @@
+var META = 0;
 var FASES_ORD = ['pauta', 'roteiro', 'preview', 'voz', 'final'];
 var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', final: 'final'};
 
@@ -307,6 +308,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
 document.addEventListener('click', e => {
   const bk = e.target.closest('[data-blk]'); if (bk) { const el = document.getElementById(bk.dataset.blk); if (el) scrollTo({top: el.getBoundingClientRect().top + scrollY - 90, behavior: RM ? 'auto' : 'smooth'}); return; }
   const pb = e.target.closest('[data-prompt]'); if (pb) { abrirPrompt(pb.dataset.prompt); return; }
+  const mt = e.target.closest('[data-meta]'); if (mt) { if (window.setMeta) window.setMeta(META + +mt.dataset.meta); return; }
   const fs = e.target.closest('[data-fase]'); if (fs) { if (window.moveFase) { const [sl, f] = fs.dataset.fase.split('|').reduce((a, p, i, r) => i === r.length - 1 ? [r.slice(0, i).join('|'), p] : a, []); window.moveFase(sl, f); } return; }
   const cp = e.target.closest('[data-copy]'); if (cp) { copiaRef(cp.dataset.copy); return; }
   const ex = e.target.closest('[data-expand]'); if (ex) { document.querySelectorAll('#main .m').forEach(m => toggle(m, ex.dataset.expand === '1')); return; }
@@ -506,10 +508,12 @@ function nextH(){
   const col = db.collection('status');
   let timer = setTimeout(() => toast('As marcações ainda não carregaram; mostrando o plano base.'), 10000);
   col.onSnapshot(snap => { if (!snap.metadata.fromCache) clearTimeout(timer);
-    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
+    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', f: typeof b.f === 'string' && FASE[b.f] ? b.f : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
     OV = nv; applyOV(); rerender(); },
     () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
+  try { db.collection('meta').doc('semana').onSnapshot(d => { const n = d && d.exists !== false && d.data ? +((d.data() || {}).n) : 0; META = n > 0 && n < 100 ? Math.round(n) : 0; rerender(); }, () => {}); } catch(e){}
   if (!can) return;
+  window.setMeta = async n => { n = Math.max(0, Math.min(99, n | 0)); try { if (n) await db.collection('meta').doc('semana').set({n, at: new Date().toISOString()}); else await db.collection('meta').doc('semana').delete(); toast(n ? 'Meta: ' + n + ' por semana' : 'Meta removida'); } catch(e) { toast('Não salvou a meta; tente de novo.'); } };
   const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false; $('.bar').insertBefore(fab, $('.bar .nav'));
   const setEdit = on => { document.body.classList.toggle('editing', on); fab.setAttribute('aria-pressed', on); bar.hidden = !on; fab.querySelector('span').textContent = on ? 'Concluir' : 'Marcar vídeos'; if (!on) pop.hidden = true;
     try { localStorage.setItem('pl-edit', on ? '1' : ''); } catch(e){} };
@@ -565,21 +569,28 @@ function nextH(){
 function isoDia(t){ return new Date(t).toISOString().slice(0, 10); }
 function segunda(t){ const d = new Date(t); const w = (d.getUTCDay() + 6) % 7; return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - w * 864e5; }
 function fmtDia(iso){ const [y, m, d] = iso.split('-'); return `${+d}/${+m}`; }
+function metaH(cont, sem){
+  const atual = cont[cont.length - 1] ? cont[cont.length - 1].length : 0; let seq = 0;
+  if (META) { for (let i = cont.length - 2; i >= 0 && cont[i].length >= META; i--) seq++; if (atual >= META) seq++; }
+  const ctl = `<span class="rmeta"><button type="button" data-meta="-1" aria-label="Diminuir a meta">−</button><b>${META || '–'}</b><button type="button" data-meta="1" aria-label="Aumentar a meta">+</button></span>`;
+  const pct = META ? Math.min(100, Math.round(atual / META * 100)) : 0;
+  return `<div class="rgoalbox"><div class="rgl"><span>Meta semanal ${ctl}</span>${META ? `<span class="rgp">esta semana: <b>${atual}</b> de ${META}${seq > 1 ? ` · ${seq} semanas seguidas batendo a meta` : ''}</span>` : '<span class="rgp rgoff">Defina quantos vídeos por semana você quer entregar.</span>'}</div>${META ? `<div class="rgbar" role="progressbar" aria-valuemin="0" aria-valuemax="${META}" aria-valuenow="${Math.min(atual, META)}"><i style="width:${pct}%"></i></div>` : ''}</div>`;
+}
 function ritmoH(){
   const DIA = 864e5, hoje = Date.now(), ent = DATA.vids.filter(v => v.s === 'entregue' && v.d && inK(v));
   if (!ent.length) return '';
   const s0 = segunda(hoje), sem8 = Array.from({length: 8}, (_, i) => s0 - (7 - i) * 7 * DIA);
   const cont8 = sem8.map(w => ent.filter(v => { const t = Date.parse(v.d); return t >= w && t < w + 7 * DIA; }));
   const ini = Math.min(4, Math.max(0, cont8.findIndex(c => c.length))), sem = sem8.slice(ini), cont = cont8.slice(ini);
-  const max = Math.max(1, ...cont.map(c => c.length));
+  const max = Math.max(1, META, ...cont.map(c => c.length));
   const ult4 = ent.filter(v => Date.parse(v.d) >= hoje - 28 * DIA), media = ult4.length / 4;
   const barras = cont.map((c, i) => { const l = c.filter(v => v.k === 'longo').length, k = c.length - l;
-    return `<div class="rb" title="semana de ${fmtDia(isoDia(sem[i]))}: ${l} longo(s), ${k} curto(s)"><div class="rbc"><i class="l" style="height:${l / max * 100}%"></i><i class="k" style="height:${k / max * 100}%"></i></div><b>${c.length || ''}</b><small>${fmtDia(isoDia(sem[i]))}</small></div>`; }).join('');
+    return `<div class="rb${META && c.length >= META ? ' hit' : ''}" title="semana de ${fmtDia(isoDia(sem[i]))}: ${l} longo(s), ${k} curto(s)"><div class="rbc"><i class="l" style="height:${l / max * 100}%"></i><i class="k" style="height:${k / max * 100}%"></i></div><b>${c.length || ''}</b><small>${fmtDia(isoDia(sem[i]))}</small></div>`; }).join('');
   const prev = DATA.discs.map(d => { const n = ult4.filter(v => v.k === 'longo' && MODS[v.m] && MODS[v.m].d.key === d.key).length; if (!n) return '';
     const falta = slotsOf(d).filter(x => !x.ok || !VID1(x.ok) || VID1(x.ok).s !== 'entregue').length, semanas = falta / (n / 4);
     return `<li><span>${esc(SH[d.key] || FAM[d.key])}</span><span>${(n / 4).toFixed(1).replace('.', ',')} longos por semana · faltam ${falta}</span><b>${falta ? '≈ ' + fmtMes(hoje + semanas * 7 * DIA) : 'completa'}</b></li>`; }).filter(Boolean).join('');
   const aprox = ent.some(v => v.da);
-  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas ${sem.length} semanas">${barras}</div><p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
+  return `<div class="ritmo"><div class="nexth">Ritmo de entregas</div><div class="rgrid"><div><div class="rbars" role="img" aria-label="Entregas por semana nas últimas ${sem.length} semanas">${META ? `<span class="rgoal" style="bottom:calc(${META / max * 100}% * .72 + 31px)"><em>meta ${META}</em></span>` : ''}${barras}</div>${metaH(cont, sem)}<p class="rleg"><span><i class="l"></i>longos</span><span><i class="k"></i>curtos</span><span>média das últimas 4 semanas: <b>${media.toFixed(1).replace('.', ',')}</b> por semana</span></p></div>${prev ? `<div><p class="rsub">Previsão no ritmo atual</p><ul class="rprev">${prev}</ul></div>` : ''}</div>${aprox ? '<p class="rnota">Datas até 27/11/2026 são aproximadas: é o dia em que o atlas registrou a entrega.</p>' : ''}</div>`;
 }
 function fmtMes(t){ const d = new Date(t); return ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
 

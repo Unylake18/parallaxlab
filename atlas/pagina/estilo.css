@@ -658,3 +658,15 @@ body.compact .eyebrow{padding-right:0;margin-bottom:6px}
 .cselg button{display:block;width:100%;text-align:left;margin:0 0 4px;padding:6px 9px;border-radius:9px;border:1px solid var(--edge);background:var(--glass2);color:var(--fg);font:500 13px var(--f-body);cursor:pointer}
 .cselg em{font-size:13px;color:var(--muted)}
 .cselgo{border:1px solid var(--cyan);background:rgba(63,224,255,.1);color:var(--cyan);border-radius:999px;padding:8px 16px;font:700 13px var(--f-display);cursor:pointer;min-height:36px}
+
+/* meta semanal */
+.rbars{position:relative}
+.rgoal{position:absolute;left:0;right:0;border-top:1.5px dashed rgba(255,126,182,.8);pointer-events:none}.rgoal em{position:absolute;right:0;top:-16px;font:600 10px var(--f-mono);font-style:normal;color:var(--ex)}
+.rb.hit b{color:var(--ok)}
+.rgoalbox{margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--edge);background:var(--glass)}
+.rgl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;font:600 13px var(--f-display)}
+.rgp{font:500 12.5px var(--f-body);color:var(--muted)}.rgp b{color:var(--fg);font-family:var(--f-display)}.rgoff{opacity:.85}
+.rmeta{display:inline-flex;align-items:center;gap:8px;margin-left:8px}.rmeta b{min-width:20px;text-align:center;font:700 16px var(--f-display);color:var(--fg)}
+.rmeta button{display:none;width:28px;height:28px;border-radius:8px;border:1px solid var(--edge2);background:var(--glass2);color:var(--cyan);font:700 15px var(--f-display);cursor:pointer}
+.editing .rmeta button{display:inline-block}
+.rgbar{height:6px;border-radius:99px;background:rgba(140,160,255,.14);margin-top:8px;overflow:hidden}.rgbar i{display:block;height:100%;border-radius:99px;background:var(--grad);transition:width .5s}
