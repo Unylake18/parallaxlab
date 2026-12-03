@@ -210,15 +210,29 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | C4-4.13 | 11.13 | Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis |
 | C4-4.14 | 11.14 | Teoremas de existência e unicidade de soluções |
 | C4-4.15 | 11.15 | Tipos especiais de equações |
-| AL-1.1 | 13.1 | Sistemas lineares |
-| AL-1.2 | 13.2 | Espaços vetoriais |
-| AL-1.3 | 13.3 | Transformações lineares |
-| AL-1.4 | 13.4 | Determinantes |
-| AL-1.5 | 13.5 | Autovalores e autovetores |
-| AL-1.6 | 13.6 | Produto interno e ortogonalidade |
-| AL-1.7 | 13.7 | Formas quadráticas |
-| AL-1.8 | 13.8 | Aplicações |
-| AL-1.9 | 13.9 | Decomposições matriciais |
+| AL-1.1 | 13.1 | Sistemas lineares e eliminação de Gauss |
+| AL-1.2 | 13.10 | Matrizes, inversa e aplicações |
+| AL-1.3 | 13.4 | Determinantes |
+| AL-1.4 | 13.11 | Vetores em ℝⁿ e a geometria dos sistemas |
+| AL-1.5 | 13.2 | Espaços vetoriais, base e dimensão |
+| AL-1.6 | 13.12 | Espaços fundamentais e posto |
+| AL-1.7 | 13.3 | Transformações lineares e sua geometria |
+| AL-1.8 | 13.5 | Autovalores e diagonalização |
+| AL-1.9 | 13.8 | Sistemas dinâmicos: Markov, EDO e populações |
+| AL-1.10 | 13.6 | Produto interno, Gram–Schmidt e mínimos quadrados |
+| AL-1.11 | 13.7 | Diagonalização ortogonal e formas quadráticas |
+| AL-1.12 | 13.9 | Álgebra linear no computador: LU, PageRank e SVD |
+| A2-1.1 | A2 1.1 | Espaços quociente e espaço dual |
+| A2-1.2 | A2 1.2 | Subespaços invariantes e polinômio mínimo |
+| A2-1.3 | A2 1.3 | Triangularização, diagonalização e operadores que comutam |
+| A2-1.4 | A2 1.4 | Produto interno complexo, bases ortonormais e projeções |
+| A2-1.5 | A2 1.5 | O operador adjunto: autoadjuntos e normais |
+| A2-1.6 | A2 1.6 | O teorema espectral |
+| A2-1.7 | A2 1.7 | Operadores positivos, isometrias e decomposição polar |
+| A2-1.8 | A2 1.8 | Decomposição em valores singulares |
+| A2-1.9 | A2 1.9 | Autovetores generalizados e operadores nilpotentes |
+| A2-1.10 | A2 1.10 | Forma de Jordan, traço e exponencial de matriz |
+| A2-1.11 | A2 1.11 | Formas bilineares, determinante e produto tensorial |
 | EDO-1.1 | 14.1 | Introdução às equações diferenciais |
 | EDO-1.2 | 14.2 | EDO de 1ª ordem: separáveis e lineares |
 | EDO-1.3 | 14.3 | EDO de 1ª ordem: exatas, fator integrante, Bernoulli e Riccati |
@@ -236,12 +250,46 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | EDO-1.15 | 14.15 | Plano de fase de sistemas lineares |
 | EDO-1.16 | 14.16 | Sistemas autônomos não lineares e estabilidade |
 | EDO-1.17 | 14.17 | Métodos numéricos |
-| EDP-1.1 | 15.1 | Equação da onda |
-| EDP-1.2 | 15.2 | Equação do calor e difusão |
-| EDP-1.3 | 15.3 | Equação de Laplace |
-| EDP-1.4 | 15.4 | Condições de contorno e separação de variáveis |
-| EDP-1.5 | 15.5 | Séries de Fourier |
-| EDP-1.6 | 15.6 | Transformada de Fourier |
+| VC-1.1 | VC 1.1 | Números complexos como geometria |
+| VC-1.2 | VC 1.2 | Funções complexas como transformações |
+| VC-1.3 | VC 1.3 | Derivada complexa e equações de Cauchy–Riemann |
+| VC-1.4 | VC 1.4 | Funções harmônicas e unicidade |
+| VC-1.5 | VC 1.5 | Logaritmo, ramos e expoentes complexos |
+| VC-1.6 | VC 1.6 | Integral de contorno e teorema de Cauchy |
+| VC-1.7 | VC 1.7 | Fórmula integral de Cauchy e suas consequências |
+| VC-1.8 | VC 1.8 | Séries de Taylor e de Laurent |
+| VC-1.9 | VC 1.9 | Singularidades e resíduos |
+| VC-1.10 | VC 1.10 | Integrais reais por resíduos |
+| VC-1.11 | VC 1.11 | Princípio do argumento e teorema de Rouché |
+| VC-1.12 | VC 1.12 | Mapeamento conforme e aplicações |
+| EDP-1.1 | 15.7 | De onde vêm as EDPs |
+| EDP-1.2 | 15.8 | EDP de 1ª ordem e características |
+| EDP-1.3 | 15.1 | Equação da onda em uma dimensão |
+| EDP-1.4 | 15.2 | Equação do calor na reta |
+| EDP-1.5 | 15.9 | Reflexões e fontes |
+| EDP-1.6 | 15.4 | Separação de variáveis e modos normais |
+| EDP-1.7 | 15.5 | Séries de Fourier |
+| EDP-1.8 | 15.10 | Contorno não homogêneo e expansão em autofunções |
+| EDP-1.9 | 15.3 | Equação de Laplace e funções harmônicas |
+| EDP-1.10 | 15.11 | Identidades e funções de Green |
+| EDP-1.11 | 15.12 | O tambor e a bola: Bessel, Legendre e linhas nodais |
+| EDP-1.12 | 15.13 | Problemas de autovalor e Sturm–Liouville |
+| EDP-1.13 | 15.6 | Distribuições, transformada de Fourier e fontes |
+| EDP-1.14 | 15.14 | Ondas no espaço e a equação de Schrödinger |
+| EDP-1.15 | 15.15 | EDP não lineares: choques e sólitons |
+| CN-1.1 | CN 1.1 | Erros e aritmética de ponto flutuante |
+| CN-1.2 | CN 1.2 | Zeros de funções: bissecção e ponto fixo |
+| CN-1.3 | CN 1.3 | Newton, secante e ordem de convergência |
+| CN-1.4 | CN 1.4 | Sistemas lineares: métodos diretos |
+| CN-1.5 | CN 1.5 | Normas, condicionamento e métodos iterativos |
+| CN-1.6 | CN 1.6 | Interpolação e splines |
+| CN-1.7 | CN 1.7 | Teoria da aproximação: mínimos quadrados, Chebyshev e FFT |
+| CN-1.8 | CN 1.8 | Derivação e integração numérica |
+| CN-1.9 | CN 1.9 | EDO numéricas: Euler e Runge–Kutta |
+| CN-1.10 | CN 1.10 | Estabilidade, equações rígidas e integradores simpléticos |
+| CN-1.11 | CN 1.11 | Autovalores numéricos |
+| CN-1.12 | CN 1.12 | Sistemas não lineares e problemas de contorno |
+| CN-1.13 | CN 1.13 | EDP numéricas e elementos finitos |
 | MA-1.1 | MA 1.1 | Vínculos e coordenadas generalizadas |
 | MA-1.2 | MA 1.2 | Cálculo variacional e princípio de Hamilton |
 | MA-1.3 | MA 1.3 | Equações de Lagrange |

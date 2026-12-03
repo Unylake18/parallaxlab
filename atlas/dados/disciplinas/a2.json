@@ -1,0 +1,623 @@
+{
+ "disciplina": {
+  "key": "a2",
+  "num": 0,
+  "name": "Álgebra Linear II",
+  "intro": [],
+  "ordem": "",
+  "livros": "Axler, Linear Algebra Done Right (4ª ed.) · Anton e Rorres, Elementary Linear Algebra (10ª ed.)",
+  "tag": "Operadores, teorema espectral, SVD e Jordan: a álgebra linear que a quântica e a engenharia usam.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Estrutura dos operadores",
+    "ids": [
+     "A2 1.1",
+     "A2 1.2",
+     "A2 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Espaços com produto interno",
+    "ids": [
+     "A2 1.4",
+     "A2 1.5",
+     "A2 1.6",
+     "A2 1.7",
+     "A2 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Espaços complexos e Jordan",
+    "ids": [
+     "A2 1.9",
+     "A2 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Álgebra multilinear",
+    "ids": [
+     "A2 1.11"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "A2 1.1",
+    "name": "Espaços quociente e espaço dual",
+    "novo": true,
+    "topics": [
+     "produtos de espaços vetoriais;",
+     "espaços quociente;",
+     "funcionais lineares e espaço dual;",
+     "base dual e transformação dual."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; 13.12.",
+     "Âncora sugerida": "“O que sobra de um espaço quando você ignora uma direção?”",
+     "Base bibliográfica": "T1: Axler 3E · T2: Axler 3F"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "A2 1.2",
+    "name": "Subespaços invariantes e polinômio mínimo",
+    "novo": true,
+    "topics": [
+     "subespaços invariantes;",
+     "existência de autovalores em espaços complexos;",
+     "polinômio mínimo;",
+     "Cayley–Hamilton pelo polinômio mínimo."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.1; 13.5.",
+     "Âncora sugerida": "“Por que todo operador num espaço complexo tem um autovetor, sem usar determinante?”",
+     "Base bibliográfica": "T1: Axler 4, 5A · T2: Axler 5B"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "A2 1.3",
+    "name": "Triangularização, diagonalização e operadores que comutam",
+    "novo": true,
+    "topics": [
+     "matrizes triangulares superiores;",
+     "critérios de diagonalização;",
+     "operadores que comutam;",
+     "diagonalização simultânea."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.2.",
+     "Âncora sugerida": "“Quando duas medidas podem ser feitas ao mesmo tempo?”",
+     "Base bibliográfica": "T1: Axler 5C · T2: Axler 5D · T3: Axler 5E"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "A2 1.4",
+    "name": "Produto interno complexo, bases ortonormais e projeções",
+    "novo": true,
+    "topics": [
+     "produto interno complexo e norma;",
+     "desigualdade de Cauchy–Schwarz;",
+     "bases ortonormais;",
+     "teorema de representação de Riesz;",
+     "complemento ortogonal e projeções;",
+     "problemas de minimização."
+    ],
+    "f": {
+     "Pré-requisitos": "13.6; A2 1.2.",
+     "Âncora sugerida": "“Como medir o ângulo entre duas funções?”",
+     "Base bibliográfica": "T1: Axler 6A · T2: Axler 6B · T3: Axler 6C"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "A2 1.5",
+    "name": "O operador adjunto: autoadjuntos e normais",
+    "novo": true,
+    "topics": [
+     "operador adjunto;",
+     "operadores autoadjuntos e autovalores reais;",
+     "operadores normais."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.4.",
+     "Âncora sugerida": "“Por que as grandezas medidas na quântica são sempre números reais?”",
+     "Base bibliográfica": "T1: Axler 7A · T2: Axler 7A"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "A2 1.6",
+    "name": "O teorema espectral",
+    "novo": true,
+    "topics": [
+     "teorema espectral complexo;",
+     "teorema espectral real."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.5.",
+     "Âncora sugerida": "“Por que um observável sempre tem uma base de estados bem definidos?”",
+     "Base bibliográfica": "T1: Axler 7B · T2: Axler 7B; Anton e Rorres 7.2"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "A2 1.7",
+    "name": "Operadores positivos, isometrias e decomposição polar",
+    "novo": true,
+    "topics": [
+     "operadores positivos;",
+     "raiz quadrada de um operador;",
+     "isometrias e operadores unitários;",
+     "fatorações: polar, QR e Cholesky."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.6.",
+     "Âncora sugerida": "“Todo operador é um esticão seguido de uma rotação?”",
+     "Base bibliográfica": "T1: Axler 7C · T2: Axler 7D"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "A2 1.8",
+    "name": "Decomposição em valores singulares",
+    "novo": true,
+    "topics": [
+     "valores singulares e SVD;",
+     "norma do operador;",
+     "aproximação de posto baixo;",
+     "compressão de imagens com SVD."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.7.",
+     "Âncora sugerida": "“Como guardar uma foto com 5% dos números?”",
+     "Base bibliográfica": "T1: Axler 7E · T2: Axler 7F · T3: Anton e Rorres 9.5–9.6"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "A2 1.9",
+    "name": "Autovetores generalizados e operadores nilpotentes",
+    "novo": true,
+    "topics": [
+     "autovetores generalizados;",
+     "operadores nilpotentes;",
+     "decomposição em autoespaços generalizados."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.3.",
+     "Âncora sugerida": "“O que fazer quando faltam autovetores?”",
+     "Base bibliográfica": "T1: Axler 8A · T2: Axler 8A–8B"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "A2 1.10",
+    "name": "Forma de Jordan, traço e exponencial de matriz",
+    "novo": true,
+    "topics": [
+     "forma canônica de Jordan;",
+     "traço de um operador;",
+     "exponencial de matriz e sistemas lineares de EDO."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.9; 14.14.",
+     "Âncora sugerida": "“Como resolver um sistema de EDO que não dá para diagonalizar?”",
+     "Base bibliográfica": "T1: Axler 8C · T2: Axler 8D · T3: Anton e Rorres 5.4; Axler 8C"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "A2 1.11",
+    "name": "Formas bilineares, determinante e produto tensorial",
+    "novo": true,
+    "topics": [
+     "formas bilineares e quadráticas;",
+     "formas multilineares alternadas;",
+     "determinante como forma alternada;",
+     "produto tensorial."
+    ],
+    "f": {
+     "Pré-requisitos": "A2 1.10.",
+     "Âncora sugerida": "“O que é, afinal, um tensor?”",
+     "Base bibliográfica": "T1: Axler 9A · T2: Axler 9B–9C · T3: Axler 9D"
+    },
+    "disp": "1.11"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Produtos e quocientes de espaços vetoriais",
+     "d": [
+      "Produtos de espaços vetoriais",
+      "Espaços quociente"
+     ],
+     "a": "A2-1.1-T1"
+    },
+    {
+     "t": "Espaço dual e funcionais lineares",
+     "d": [
+      "Funcionais lineares e espaço dual",
+      "Base dual e transformação dual"
+     ],
+     "a": "A2-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produtos de espaços vetoriais",
+     "Espaços quociente",
+     "Funcionais lineares e espaço dual",
+     "Base dual e transformação dual"
+    ]
+   ],
+   "ea": [
+    "A2-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Subespaços invariantes e a existência de autovalores sem determinante",
+     "d": [
+      "Subespaços invariantes",
+      "Existência de autovalores em espaços complexos"
+     ],
+     "a": "A2-1.2-T1"
+    },
+    {
+     "t": "O polinômio mínimo",
+     "d": [
+      "Polinômio mínimo",
+      "Cayley–Hamilton pelo polinômio mínimo"
+     ],
+     "a": "A2-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Subespaços invariantes",
+     "Existência de autovalores em espaços complexos",
+     "Polinômio mínimo",
+     "Cayley–Hamilton pelo polinômio mínimo"
+    ]
+   ],
+   "ea": [
+    "A2-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Matrizes triangulares superiores",
+     "d": [
+      "Matrizes triangulares superiores"
+     ],
+     "a": "A2-1.3-T1"
+    },
+    {
+     "t": "Operadores diagonalizáveis",
+     "d": [
+      "Critérios de diagonalização"
+     ],
+     "a": "A2-1.3-T2"
+    },
+    {
+     "t": "Operadores que comutam e diagonalização simultânea",
+     "d": [
+      "Operadores que comutam",
+      "Diagonalização simultânea"
+     ],
+     "a": "A2-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Matrizes triangulares superiores",
+     "Critérios de diagonalização",
+     "Operadores que comutam",
+     "Diagonalização simultânea"
+    ]
+   ],
+   "ea": [
+    "A2-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Produto interno e norma em espaços complexos",
+     "d": [
+      "Produto interno complexo e norma",
+      "Desigualdade de Cauchy–Schwarz"
+     ],
+     "a": "A2-1.4-T1"
+    },
+    {
+     "t": "Bases ortonormais e Gram–Schmidt",
+     "d": [
+      "Bases ortonormais",
+      "Teorema de representação de Riesz"
+     ],
+     "a": "A2-1.4-T2"
+    },
+    {
+     "t": "Complemento ortogonal e problemas de minimização",
+     "d": [
+      "Complemento ortogonal e projeções",
+      "Problemas de minimização"
+     ],
+     "a": "A2-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produto interno complexo e norma",
+     "Desigualdade de Cauchy–Schwarz",
+     "Bases ortonormais",
+     "Teorema de representação de Riesz",
+     "Complemento ortogonal e projeções",
+     "Problemas de minimização"
+    ]
+   ],
+   "ea": [
+    "A2-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "O operador adjunto",
+     "d": [
+      "Operador adjunto"
+     ],
+     "a": "A2-1.5-T1"
+    },
+    {
+     "t": "Operadores autoadjuntos e normais",
+     "d": [
+      "Operadores autoadjuntos e autovalores reais",
+      "Operadores normais"
+     ],
+     "a": "A2-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operador adjunto",
+     "Operadores autoadjuntos e autovalores reais",
+     "Operadores normais"
+    ]
+   ],
+   "ea": [
+    "A2-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Teorema espectral complexo",
+     "d": [
+      "Teorema espectral complexo"
+     ],
+     "a": "A2-1.6-T1"
+    },
+    {
+     "t": "Teorema espectral real e matrizes simétricas",
+     "d": [
+      "Teorema espectral real"
+     ],
+     "a": "A2-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema espectral complexo",
+     "Teorema espectral real"
+    ]
+   ],
+   "ea": [
+    "A2-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Operadores positivos e raiz quadrada de operador",
+     "d": [
+      "Operadores positivos",
+      "Raiz quadrada de um operador"
+     ],
+     "a": "A2-1.7-T1"
+    },
+    {
+     "t": "Isometrias, operadores unitários e decomposição polar",
+     "d": [
+      "Isometrias e operadores unitários",
+      "Fatorações: polar, QR e Cholesky"
+     ],
+     "a": "A2-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores positivos",
+     "Raiz quadrada de um operador",
+     "Isometrias e operadores unitários",
+     "Fatorações: polar, QR e Cholesky"
+    ]
+   ],
+   "ea": [
+    "A2-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Valores singulares e a SVD",
+     "d": [
+      "Valores singulares e SVD"
+     ],
+     "a": "A2-1.8-T1"
+    },
+    {
+     "t": "Norma do operador e aproximação de posto baixo",
+     "d": [
+      "Norma do operador",
+      "Aproximação de posto baixo"
+     ],
+     "a": "A2-1.8-T2"
+    },
+    {
+     "t": "SVD na prática: compressão de imagens",
+     "d": [
+      "Compressão de imagens com SVD"
+     ],
+     "a": "A2-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Valores singulares e SVD",
+     "Norma do operador",
+     "Aproximação de posto baixo",
+     "Compressão de imagens com SVD"
+    ]
+   ],
+   "ea": [
+    "A2-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Autovetores generalizados",
+     "d": [
+      "Autovetores generalizados"
+     ],
+     "a": "A2-1.9-T1"
+    },
+    {
+     "t": "Operadores nilpotentes e a decomposição em autoespaços generalizados",
+     "d": [
+      "Operadores nilpotentes",
+      "Decomposição em autoespaços generalizados"
+     ],
+     "a": "A2-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Autovetores generalizados",
+     "Operadores nilpotentes",
+     "Decomposição em autoespaços generalizados"
+    ]
+   ],
+   "ea": [
+    "A2-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "A forma canônica de Jordan",
+     "d": [
+      "Forma canônica de Jordan"
+     ],
+     "a": "A2-1.10-T1"
+    },
+    {
+     "t": "O traço",
+     "d": [
+      "Traço de um operador"
+     ],
+     "a": "A2-1.10-T2"
+    },
+    {
+     "t": "Exponencial de matriz e sistemas de EDO",
+     "d": [
+      "Exponencial de matriz e sistemas lineares de EDO"
+     ],
+     "a": "A2-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Forma canônica de Jordan",
+     "Traço de um operador",
+     "Exponencial de matriz e sistemas lineares de EDO"
+    ]
+   ],
+   "ea": [
+    "A2-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Formas bilineares e quadráticas",
+     "d": [
+      "Formas bilineares e quadráticas"
+     ],
+     "a": "A2-1.11-T1"
+    },
+    {
+     "t": "Formas alternadas e o determinante",
+     "d": [
+      "Formas multilineares alternadas",
+      "Determinante como forma alternada"
+     ],
+     "a": "A2-1.11-T2"
+    },
+    {
+     "t": "Produto tensorial",
+     "d": [
+      "Produto tensorial"
+     ],
+     "a": "A2-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Formas bilineares e quadráticas",
+     "Formas multilineares alternadas",
+     "Determinante como forma alternada",
+     "Produto tensorial"
+    ]
+   ],
+   "ea": [
+    "A2-1.11-E1"
+   ]
+  }
+ }
+}

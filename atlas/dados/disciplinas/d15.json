@@ -4,144 +4,375 @@
   "num": 15,
   "name": "Equações Diferenciais Parciais e métodos de Fourier",
   "intro": [],
+  "ordem": "",
+  "livros": "Strauss, Partial Differential Equations: An Introduction (2ª ed.)",
+  "tag": "Da corda dedilhada aos sólitons: primeiro a reta, depois a fronteira, depois o plano e o espaço.",
   "blocks": [
    {
-    "area": "Equações diferenciais",
-    "name": "EDP e Fourier",
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "De onde vêm as EDPs",
+    "ids": [
+     "15.7",
+     "15.8"
+    ]
+   },
+   {
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "Ondas e difusões na reta",
     "ids": [
      "15.1",
      "15.2",
-     "15.3",
+     "15.9"
+    ]
+   },
+   {
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "Fronteiras e Fourier",
+    "ids": [
      "15.4",
      "15.5",
-     "15.6"
+     "15.10"
+    ]
+   },
+   {
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "Laplace e Green",
+    "ids": [
+     "15.3",
+     "15.11"
+    ]
+   },
+   {
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "Plano, espaço e autovalores",
+    "ids": [
+     "15.12",
+     "15.13",
+     "15.6",
+     "15.14"
+    ]
+   },
+   {
+    "area": "Equações Diferenciais Parciais e métodos de Fourier",
+    "name": "Não lineares",
+    "ids": [
+     "15.15"
     ]
    }
   ],
   "mods": [
    {
-    "id": "15.1",
-    "name": "Equação da onda",
+    "id": "15.7",
+    "name": "De onde vêm as EDPs",
     "novo": false,
     "topics": [
-     "equação da onda;",
-     "modos normais;",
-     "a solução de d'Alembert."
+     "o que é uma EDP e o que é uma solução;",
+     "dedução física das equações de transporte, onda, difusão e Laplace;",
+     "a equação de Schrödinger do hidrogênio como EDP;",
+     "condições iniciais e de contorno com significado físico;",
+     "problemas bem postos e o exemplo de Hadamard;",
+     "equações elípticas, parabólicas e hiperbólicas."
     ],
     "f": {
-     "Pré-requisitos": "9.10, 14.6.",
-     "Âncora sugerida": "“Por que qualquer onda numa corda é a soma de duas ondas viajando em sentidos opostos?”"
+     "Pré-requisitos": "10.3; 14.1.",
+     "Âncora sugerida": "“O que a tinta num tubo, a corda do violão e o átomo de hidrogênio têm em comum?”",
+     "Base bibliográfica": "T1: Strauss 1.1 · T2: Strauss 1.3 · T3: Strauss 1.4 · T4: Strauss 1.5–1.6"
     },
     "disp": "1.1"
    },
    {
-    "id": "15.2",
-    "name": "Equação do calor e difusão",
+    "id": "15.8",
+    "name": "EDP de 1ª ordem e características",
     "novo": false,
     "topics": [
-     "equação do calor;",
-     "difusão."
+     "equação de transporte;",
+     "curvas características;",
+     "equações lineares de 1ª ordem com coeficientes variáveis."
     ],
     "f": {
-     "Pré-requisitos": "9.10, 14.5.",
-     "Âncora sugerida": "“Por que o calor se espalha e apaga os detalhes?”"
+     "Pré-requisitos": "15.7.",
+     "Âncora sugerida": "“Por que um engarrafamento anda para trás enquanto os carros andam para a frente?”",
+     "Base bibliográfica": "T1: Strauss 1.2 · T2: Strauss 1.2"
     },
     "disp": "1.2"
    },
    {
-    "id": "15.3",
-    "name": "Equação de Laplace",
+    "id": "15.1",
+    "name": "Equação da onda em uma dimensão",
     "novo": false,
     "topics": [
-     "equação de Laplace;",
-     "funções harmônicas e a propriedade da média."
+     "fórmula de d'Alembert;",
+     "a corda dedilhada;",
+     "domínio de dependência e região de influência;",
+     "conservação da energia da onda."
     ],
     "f": {
-     "Pré-requisitos": "9.10, 9.14; 10.12 ajuda.",
-     "Âncora sugerida": "“Como achar a temperatura de equilíbrio dentro de uma placa?”"
+     "Pré-requisitos": "15.8.",
+     "Âncora sugerida": "“Por que a corda dedilhada vira dois pulsos que correm em sentidos opostos?”",
+     "Base bibliográfica": "T1: Strauss 2.1 · T2: Strauss 2.2"
     },
     "disp": "1.3"
    },
    {
-    "id": "15.4",
-    "name": "Condições de contorno e separação de variáveis",
+    "id": "15.2",
+    "name": "Equação do calor na reta",
     "novo": false,
     "topics": [
-     "condições de contorno;",
-     "separação de variáveis."
+     "princípio do máximo;",
+     "unicidade e estabilidade pela energia;",
+     "solução na reta inteira e o núcleo do calor;",
+     "função erro;",
+     "comparação entre ondas e difusões."
     ],
     "f": {
-     "Pré-requisitos": "15.1, 15.2 ou 15.3; 14.6.",
-     "Âncora sugerida": "“Como uma EDP se quebra em várias EDOs?”"
+     "Pré-requisitos": "15.7.",
+     "Âncora sugerida": "“Por que uma gota de tinta se espalha como uma gaussiana?”",
+     "Base bibliográfica": "T1: Strauss 2.3 · T2: Strauss 2.4 · T3: Strauss 2.5"
     },
     "disp": "1.4"
+   },
+   {
+    "id": "15.9",
+    "name": "Reflexões e fontes",
+    "novo": false,
+    "topics": [
+     "difusão na semirreta e extensões par e ímpar;",
+     "reflexão de ondas;",
+     "difusão com fonte e o princípio de Duhamel;",
+     "ondas com fonte."
+    ],
+    "f": {
+     "Pré-requisitos": "15.1; 15.2.",
+     "Âncora sugerida": "“Por que a onda volta de cabeça para baixo quando bate na ponta presa?”",
+     "Base bibliográfica": "T1: Strauss 3.1 · T2: Strauss 3.2 · T3: Strauss 3.3–3.4"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "15.4",
+    "name": "Separação de variáveis e modos normais",
+    "novo": false,
+    "topics": [
+     "separação de variáveis com condição de Dirichlet;",
+     "modos normais e harmônicos;",
+     "condição de Neumann e o modo zero;",
+     "condição de Robin e autovalores por gráfico."
+    ],
+    "f": {
+     "Pré-requisitos": "15.1; 15.2.",
+     "Âncora sugerida": "“Por que uma corda de violão só toca certas notas?”",
+     "Base bibliográfica": "T1: Strauss 4.1 · T2: Strauss 4.2 · T3: Strauss 4.3"
+    },
+    "disp": "1.6"
    },
    {
     "id": "15.5",
     "name": "Séries de Fourier",
     "novo": false,
     "topics": [
-     "séries de Fourier;",
-     "modos normais como base;",
+     "coeficientes de Fourier;",
+     "funções pares, ímpares, periódicas e forma complexa;",
+     "ortogonalidade e séries de Fourier gerais;",
+     "convergência L², pontual e uniforme;",
+     "identidade de Parseval;",
      "fenômeno de Gibbs."
     ],
     "f": {
-     "Pré-requisitos": "11.9, 11.2; pode andar junto com 15.4.",
-     "Âncora sugerida": "“Como somar senos para fazer uma onda quadrada?”"
+     "Pré-requisitos": "15.4; 11.9.",
+     "Âncora sugerida": "“Por que toda série de Fourier passa 9% do ponto num salto?”",
+     "Base bibliográfica": "T1: Strauss 5.1–5.2 · T2: Strauss 5.3 · T3: Strauss 5.4 · T4: Strauss 5.5"
     },
-    "disp": "1.5"
+    "disp": "1.7"
+   },
+   {
+    "id": "15.10",
+    "name": "Contorno não homogêneo e expansão em autofunções",
+    "novo": false,
+    "topics": [
+     "condições de contorno não homogêneas;",
+     "expansão em autofunções com fonte."
+    ],
+    "f": {
+     "Pré-requisitos": "15.5.",
+     "Âncora sugerida": "“Como resolver o calor numa barra com as pontas em temperaturas diferentes?”",
+     "Base bibliográfica": "T1: Strauss 5.6 · T2: Strauss 5.6"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "15.3",
+    "name": "Equação de Laplace e funções harmônicas",
+    "novo": false,
+    "topics": [
+     "princípio do máximo para funções harmônicas;",
+     "laplaciano em coordenadas polares e esféricas;",
+     "Laplace em retângulos e cubos;",
+     "fórmula de Poisson no disco;",
+     "propriedade do valor médio;",
+     "círculos, cunhas e anéis."
+    ],
+    "f": {
+     "Pré-requisitos": "15.4; 10.12.",
+     "Âncora sugerida": "“Por que a temperatura no centro de um disco é a média da borda?”",
+     "Base bibliográfica": "T1: Strauss 6.1 · T2: Strauss 6.2 · T3: Strauss 6.3 · T4: Strauss 6.4"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "15.11",
+    "name": "Identidades e funções de Green",
+    "novo": false,
+    "topics": [
+     "primeira identidade de Green;",
+     "princípio de Dirichlet: energia mínima;",
+     "segunda identidade de Green e solução fundamental;",
+     "funções de Green;",
+     "semiespaço e esfera pelo método das imagens."
+    ],
+    "f": {
+     "Pré-requisitos": "15.3; 10.10.",
+     "Âncora sugerida": "“Como a carga imagem do eletromagnetismo resolve uma EDP?”",
+     "Base bibliográfica": "T1: Strauss 7.1 · T2: Strauss 7.2 · T3: Strauss 7.3–7.4"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "15.12",
+    "name": "O tambor e a bola: Bessel, Legendre e linhas nodais",
+    "novo": false,
+    "topics": [
+     "método de Fourier em várias dimensões;",
+     "vibrações de um tambor circular;",
+     "funções de Bessel;",
+     "vibrações numa bola;",
+     "funções de Legendre e harmônicos esféricos;",
+     "conjuntos nodais e degenerescência."
+    ],
+    "f": {
+     "Pré-requisitos": "15.5; 15.3.",
+     "Âncora sugerida": "“Por que um tambor não tem harmônicos como uma corda?”",
+     "Base bibliográfica": "T1: Strauss 10.1 · T2: Strauss 10.2, 10.5 · T3: Strauss 10.3, 10.6 · T4: Strauss 10.4"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "15.13",
+    "name": "Problemas de autovalor e Sturm–Liouville",
+    "novo": false,
+    "topics": [
+     "autovalores como mínimos da energia potencial;",
+     "cálculo de autovalores por Rayleigh–Ritz;",
+     "operadores diferenciais simétricos e Sturm–Liouville;",
+     "completude e separação de variáveis;",
+     "assintótica dos autovalores (lei de Weyl)."
+    ],
+    "f": {
+     "Pré-requisitos": "15.12; 13.6.",
+     "Âncora sugerida": "“Dá para ouvir a forma de um tambor?”",
+     "Base bibliográfica": "T1: Strauss 11.1–11.2 · T2: Strauss 11.3–11.5 · T3: Strauss 11.6"
+    },
+    "disp": "1.12"
    },
    {
     "id": "15.6",
-    "name": "Transformada de Fourier",
-    "novo": true,
+    "name": "Distribuições, transformada de Fourier e fontes",
+    "novo": false,
     "topics": [
-     "a transformada de Fourier;",
-     "largura de um sinal × largura do espectro;",
-     "a figura de difração como transformada da abertura."
+     "distribuições e a delta de Dirac;",
+     "funções de Green revisitadas;",
+     "transformada de Fourier;",
+     "funções fonte;",
+     "transformada de Laplace em EDP."
     ],
     "f": {
-     "Pré-requisitos": "15.5, 9.3.",
-     "Âncora sugerida": "“Por que a figura de difração é a transformada de Fourier da fenda?”",
-     "Pontes": "7.4, 7.9."
+     "Pré-requisitos": "15.11; FM 1.10.",
+     "Âncora sugerida": "“O que é uma função que vale zero em todo lugar e tem integral 1?”",
+     "Base bibliográfica": "T1: Strauss 12.1–12.2 · T2: Strauss 12.3–12.4 · T3: Strauss 12.5"
     },
-    "disp": "1.6"
+    "disp": "1.13"
+   },
+   {
+    "id": "15.14",
+    "name": "Ondas no espaço e a equação de Schrödinger",
+    "novo": false,
+    "topics": [
+     "energia e causalidade em três dimensões;",
+     "fórmula de Kirchhoff;",
+     "princípio de Huygens em 3D e em 2D;",
+     "raios, singularidades e fontes;",
+     "equações de difusão e de Schrödinger no espaço;",
+     "o átomo de hidrogênio."
+    ],
+    "f": {
+     "Pré-requisitos": "15.1; 15.12.",
+     "Âncora sugerida": "“Por que um trovão chega nítido em 3D, mas num mundo 2D o som ficaria ecoando?”",
+     "Base bibliográfica": "T1: Strauss 9.1 · T2: Strauss 9.2 · T3: Strauss 9.3 · T4: Strauss 9.4–9.5"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "15.15",
+    "name": "EDP não lineares: choques e sólitons",
+    "novo": false,
+    "topics": [
+     "ondas de choque e características que se cruzam;",
+     "condição de Rankine–Hugoniot;",
+     "sólitons e a equação de KdV;",
+     "ondas na água."
+    ],
+    "f": {
+     "Pré-requisitos": "15.8; 15.14.",
+     "Âncora sugerida": "“Como uma onda solitária percorreu quilômetros de um canal sem se desfazer?”",
+     "Base bibliográfica": "T1: Strauss 14.1 · T2: Strauss 14.2 · T3: Strauss 14.5"
+    },
+    "disp": "1.15"
    }
-  ],
-  "ordem": ""
+  ]
  },
  "plano": {
   "1.1": {
    "t": [
     {
-     "t": "Equação da onda",
+     "t": "O que é uma EDP",
      "d": [
-      "Equação da onda"
+      "O que é uma EDP e o que é uma solução"
      ],
      "a": "EDP-1.1-T1"
     },
     {
-     "t": "Modos normais",
+     "t": "Sete fenômenos, sete equações: transporte, corda, tambor, difusão, calor, Laplace e Schrödinger",
      "d": [
-      "Modos normais"
+      "Dedução física das equações de transporte, onda, difusão e Laplace",
+      "A equação de Schrödinger do hidrogênio como EDP"
      ],
      "a": "EDP-1.1-T2"
     },
     {
-     "t": "Solução de d’Alembert",
+     "t": "Condições iniciais e de contorno: Dirichlet, Neumann e Robin",
      "d": [
-      "A solução de d'Alembert"
+      "Condições iniciais e de contorno com significado físico"
      ],
      "a": "EDP-1.1-T3"
+    },
+    {
+     "t": "Problema bem posto e os três tipos de equação",
+     "d": [
+      "Problemas bem postos e o exemplo de Hadamard",
+      "Equações elípticas, parabólicas e hiperbólicas"
+     ],
+     "a": "EDP-1.1-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Equação da onda",
-     "Modos normais",
-     "A solução de d'Alembert"
+     "O que é uma EDP e o que é uma solução",
+     "Dedução física das equações de transporte, onda, difusão e Laplace",
+     "A equação de Schrödinger do hidrogênio como EDP",
+     "Condições iniciais e de contorno com significado físico",
+     "Problemas bem postos e o exemplo de Hadamard",
+     "Equações elípticas, parabólicas e hiperbólicas"
     ]
    ],
    "ea": [
@@ -151,16 +382,17 @@
   "1.2": {
    "t": [
     {
-     "t": "Equação do calor",
+     "t": "Equação de transporte e curvas características",
      "d": [
-      "Equação do calor"
+      "Equação de transporte",
+      "Curvas características"
      ],
      "a": "EDP-1.2-T1"
     },
     {
-     "t": "Difusão",
+     "t": "Coeficientes variáveis e o método das características",
      "d": [
-      "Difusão"
+      "Equações lineares de 1ª ordem com coeficientes variáveis"
      ],
      "a": "EDP-1.2-T2"
     }
@@ -169,8 +401,9 @@
    "n": "",
    "ed": [
     [
-     "Equação do calor",
-     "Difusão"
+     "Equação de transporte",
+     "Curvas características",
+     "Equações lineares de 1ª ordem com coeficientes variáveis"
     ]
    ],
    "ea": [
@@ -180,47 +413,71 @@
   "1.3": {
    "t": [
     {
-     "t": "Equação de Laplace e funções harmônicas",
+     "t": "A fórmula de d'Alembert e a corda dedilhada",
      "d": [
-      "Equação de Laplace"
+      "Fórmula de d'Alembert",
+      "A corda dedilhada"
      ],
      "a": "EDP-1.3-T1"
     },
     {
-     "t": "Propriedade da média",
+     "t": "Causalidade e energia",
      "d": [
-      "Funções harmônicas e a propriedade da média"
+      "Domínio de dependência e região de influência",
+      "Conservação da energia da onda"
      ],
      "a": "EDP-1.3-T2"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 1.4",
-   "ea": []
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fórmula de d'Alembert",
+     "A corda dedilhada",
+     "Domínio de dependência e região de influência",
+     "Conservação da energia da onda"
+    ]
+   ],
+   "ea": [
+    "EDP-1.3-E1"
+   ]
   },
   "1.4": {
    "t": [
     {
-     "t": "Condições de contorno",
+     "t": "Princípio do máximo, unicidade e estabilidade",
      "d": [
-      "Condições de contorno"
+      "Princípio do máximo",
+      "Unicidade e estabilidade pela energia"
      ],
      "a": "EDP-1.4-T1"
     },
     {
-     "t": "Separação de variáveis",
+     "t": "O núcleo do calor: a gaussiana que se espalha",
      "d": [
-      "Separação de variáveis"
+      "Solução na reta inteira e o núcleo do calor",
+      "Função erro"
      ],
      "a": "EDP-1.4-T2"
+    },
+    {
+     "t": "Onda e difusão lado a lado",
+     "d": [
+      "Comparação entre ondas e difusões"
+     ],
+     "a": "EDP-1.4-T3"
     }
    ],
    "e": 1,
-   "n": "cobre também 1.3",
+   "n": "",
    "ed": [
     [
-     "Condições de contorno",
-     "Separação de variáveis"
+     "Princípio do máximo",
+     "Unicidade e estabilidade pela energia",
+     "Solução na reta inteira e o núcleo do calor",
+     "Função erro",
+     "Comparação entre ondas e difusões"
     ]
    ],
    "ea": [
@@ -230,23 +487,24 @@
   "1.5": {
    "t": [
     {
-     "t": "Séries de Fourier",
+     "t": "Difusão na semirreta: o método das imagens",
      "d": [
-      "Séries de Fourier"
+      "Difusão na semirreta e extensões par e ímpar"
      ],
      "a": "EDP-1.5-T1"
     },
     {
-     "t": "Modos normais como base",
+     "t": "Reflexão de ondas numa ponta presa",
      "d": [
-      "Modos normais como base"
+      "Reflexão de ondas"
      ],
      "a": "EDP-1.5-T2"
     },
     {
-     "t": "Fenômeno de Gibbs",
+     "t": "Fontes e o princípio de Duhamel",
      "d": [
-      "Fenômeno de Gibbs"
+      "Difusão com fonte e o princípio de Duhamel",
+      "Ondas com fonte"
      ],
      "a": "EDP-1.5-T3"
     }
@@ -255,9 +513,10 @@
    "n": "",
    "ed": [
     [
-     "Séries de Fourier",
-     "Modos normais como base",
-     "Fenômeno de Gibbs"
+     "Difusão na semirreta e extensões par e ímpar",
+     "Reflexão de ondas",
+     "Difusão com fonte e o princípio de Duhamel",
+     "Ondas com fonte"
     ]
    ],
    "ea": [
@@ -267,23 +526,24 @@
   "1.6": {
    "t": [
     {
-     "t": "A transformada de Fourier",
+     "t": "Condição de Dirichlet: modos normais e harmônicos",
      "d": [
-      "A transformada de Fourier"
+      "Separação de variáveis com condição de Dirichlet",
+      "Modos normais e harmônicos"
      ],
      "a": "EDP-1.6-T1"
     },
     {
-     "t": "Largura do sinal × largura do espectro",
+     "t": "Condição de Neumann: pontas livres",
      "d": [
-      "Largura de um sinal × largura do espectro"
+      "Condição de Neumann e o modo zero"
      ],
      "a": "EDP-1.6-T2"
     },
     {
-     "t": "Difração como transformada da abertura",
+     "t": "Condição de Robin: autovalores pelo gráfico",
      "d": [
-      "A figura de difração como transformada da abertura"
+      "Condição de Robin e autovalores por gráfico"
      ],
      "a": "EDP-1.6-T3"
     }
@@ -292,13 +552,401 @@
    "n": "",
    "ed": [
     [
-     "A transformada de Fourier",
-     "Largura de um sinal × largura do espectro",
-     "A figura de difração como transformada da abertura"
+     "Separação de variáveis com condição de Dirichlet",
+     "Modos normais e harmônicos",
+     "Condição de Neumann e o modo zero",
+     "Condição de Robin e autovalores por gráfico"
     ]
    ],
    "ea": [
     "EDP-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Os coeficientes de Fourier",
+     "d": [
+      "Coeficientes de Fourier",
+      "Funções pares, ímpares, periódicas e forma complexa"
+     ],
+     "a": "EDP-1.7-T1"
+    },
+    {
+     "t": "Ortogonalidade e séries de Fourier gerais",
+     "d": [
+      "Ortogonalidade e séries de Fourier gerais"
+     ],
+     "a": "EDP-1.7-T2"
+    },
+    {
+     "t": "Convergência e completude: L², pontual e uniforme",
+     "d": [
+      "Convergência L², pontual e uniforme",
+      "Identidade de Parseval"
+     ],
+     "a": "EDP-1.7-T3"
+    },
+    {
+     "t": "O fenômeno de Gibbs",
+     "d": [
+      "Fenômeno de Gibbs"
+     ],
+     "a": "EDP-1.7-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Coeficientes de Fourier",
+     "Funções pares, ímpares, periódicas e forma complexa",
+     "Ortogonalidade e séries de Fourier gerais",
+     "Convergência L², pontual e uniforme",
+     "Identidade de Parseval",
+     "Fenômeno de Gibbs"
+    ]
+   ],
+   "ea": [
+    "EDP-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Subtrair a parte estacionária",
+     "d": [
+      "Condições de contorno não homogêneas"
+     ],
+     "a": "EDP-1.8-T1"
+    },
+    {
+     "t": "Expansão em autofunções com fonte",
+     "d": [
+      "Expansão em autofunções com fonte"
+     ],
+     "a": "EDP-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condições de contorno não homogêneas",
+     "Expansão em autofunções com fonte"
+    ]
+   ],
+   "ea": [
+    "EDP-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Princípio do máximo e o laplaciano em outras coordenadas",
+     "d": [
+      "Princípio do máximo para funções harmônicas",
+      "Laplaciano em coordenadas polares e esféricas"
+     ],
+     "a": "EDP-1.9-T1"
+    },
+    {
+     "t": "Retângulos e cubos",
+     "d": [
+      "Laplace em retângulos e cubos"
+     ],
+     "a": "EDP-1.9-T2"
+    },
+    {
+     "t": "A fórmula de Poisson e a propriedade do valor médio",
+     "d": [
+      "Fórmula de Poisson no disco",
+      "Propriedade do valor médio"
+     ],
+     "a": "EDP-1.9-T3"
+    },
+    {
+     "t": "Cunhas, anéis e o exterior do círculo",
+     "d": [
+      "Círculos, cunhas e anéis"
+     ],
+     "a": "EDP-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio do máximo para funções harmônicas",
+     "Laplaciano em coordenadas polares e esféricas",
+     "Laplace em retângulos e cubos",
+     "Fórmula de Poisson no disco",
+     "Propriedade do valor médio",
+     "Círculos, cunhas e anéis"
+    ]
+   ],
+   "ea": [
+    "EDP-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "A primeira identidade de Green e o princípio de Dirichlet",
+     "d": [
+      "Primeira identidade de Green",
+      "Princípio de Dirichlet: energia mínima"
+     ],
+     "a": "EDP-1.10-T1"
+    },
+    {
+     "t": "A segunda identidade e a solução fundamental",
+     "d": [
+      "Segunda identidade de Green e solução fundamental"
+     ],
+     "a": "EDP-1.10-T2"
+    },
+    {
+     "t": "Funções de Green e o método das imagens",
+     "d": [
+      "Funções de Green",
+      "Semiespaço e esfera pelo método das imagens"
+     ],
+     "a": "EDP-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Primeira identidade de Green",
+     "Princípio de Dirichlet: energia mínima",
+     "Segunda identidade de Green e solução fundamental",
+     "Funções de Green",
+     "Semiespaço e esfera pelo método das imagens"
+    ]
+   ],
+   "ea": [
+    "EDP-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "O método de Fourier no retângulo e na caixa",
+     "d": [
+      "Método de Fourier em várias dimensões"
+     ],
+     "a": "EDP-1.11-T1"
+    },
+    {
+     "t": "Vibrações do tambor e as funções de Bessel",
+     "d": [
+      "Vibrações de um tambor circular",
+      "Funções de Bessel"
+     ],
+     "a": "EDP-1.11-T2"
+    },
+    {
+     "t": "Vibrações na bola e as funções de Legendre",
+     "d": [
+      "Vibrações numa bola",
+      "Funções de Legendre e harmônicos esféricos"
+     ],
+     "a": "EDP-1.11-T3"
+    },
+    {
+     "t": "Linhas nodais: a areia na placa vibrante",
+     "d": [
+      "Conjuntos nodais e degenerescência"
+     ],
+     "a": "EDP-1.11-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método de Fourier em várias dimensões",
+     "Vibrações de um tambor circular",
+     "Funções de Bessel",
+     "Vibrações numa bola",
+     "Funções de Legendre e harmônicos esféricos",
+     "Conjuntos nodais e degenerescência"
+    ]
+   ],
+   "ea": [
+    "EDP-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Autovalores como mínimos da energia: o quociente de Rayleigh",
+     "d": [
+      "Autovalores como mínimos da energia potencial",
+      "Cálculo de autovalores por Rayleigh–Ritz"
+     ],
+     "a": "EDP-1.12-T1"
+    },
+    {
+     "t": "Operadores simétricos e Sturm–Liouville",
+     "d": [
+      "Operadores diferenciais simétricos e Sturm–Liouville",
+      "Completude e separação de variáveis"
+     ],
+     "a": "EDP-1.12-T2"
+    },
+    {
+     "t": "A lei de Weyl: ouvir a forma de um tambor",
+     "d": [
+      "Assintótica dos autovalores (lei de Weyl)"
+     ],
+     "a": "EDP-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Autovalores como mínimos da energia potencial",
+     "Cálculo de autovalores por Rayleigh–Ritz",
+     "Operadores diferenciais simétricos e Sturm–Liouville",
+     "Completude e separação de variáveis",
+     "Assintótica dos autovalores (lei de Weyl)"
+    ]
+   ],
+   "ea": [
+    "EDP-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Distribuições e a delta de Dirac",
+     "d": [
+      "Distribuições e a delta de Dirac",
+      "Funções de Green revisitadas"
+     ],
+     "a": "EDP-1.13-T1"
+    },
+    {
+     "t": "A transformada de Fourier e as funções fonte",
+     "d": [
+      "Transformada de Fourier",
+      "Funções fonte"
+     ],
+     "a": "EDP-1.13-T2"
+    },
+    {
+     "t": "Técnicas com a transformada de Laplace",
+     "d": [
+      "Transformada de Laplace em EDP"
+     ],
+     "a": "EDP-1.13-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Distribuições e a delta de Dirac",
+     "Funções de Green revisitadas",
+     "Transformada de Fourier",
+     "Funções fonte",
+     "Transformada de Laplace em EDP"
+    ]
+   ],
+   "ea": [
+    "EDP-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Energia, causalidade e o cone de luz",
+     "d": [
+      "Energia e causalidade em três dimensões"
+     ],
+     "a": "EDP-1.14-T1"
+    },
+    {
+     "t": "A fórmula de Kirchhoff e o princípio de Huygens",
+     "d": [
+      "Fórmula de Kirchhoff",
+      "Princípio de Huygens em 3D e em 2D"
+     ],
+     "a": "EDP-1.14-T2"
+    },
+    {
+     "t": "Raios e singularidades: a óptica geométrica",
+     "d": [
+      "Raios, singularidades e fontes"
+     ],
+     "a": "EDP-1.14-T3"
+    },
+    {
+     "t": "Difusão e Schrödinger no espaço; o átomo de hidrogênio",
+     "d": [
+      "Equações de difusão e de Schrödinger no espaço",
+      "O átomo de hidrogênio"
+     ],
+     "a": "EDP-1.14-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia e causalidade em três dimensões",
+     "Fórmula de Kirchhoff",
+     "Princípio de Huygens em 3D e em 2D",
+     "Raios, singularidades e fontes",
+     "Equações de difusão e de Schrödinger no espaço",
+     "O átomo de hidrogênio"
+    ]
+   ],
+   "ea": [
+    "EDP-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Ondas de choque e Rankine–Hugoniot",
+     "d": [
+      "Ondas de choque e características que se cruzam",
+      "Condição de Rankine–Hugoniot"
+     ],
+     "a": "EDP-1.15-T1"
+    },
+    {
+     "t": "Sólitons e a equação de KdV",
+     "d": [
+      "Sólitons e a equação de KdV"
+     ],
+     "a": "EDP-1.15-T2"
+    },
+    {
+     "t": "Ondas na água",
+     "d": [
+      "Ondas na água"
+     ],
+     "a": "EDP-1.15-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ondas de choque e características que se cruzam",
+     "Condição de Rankine–Hugoniot",
+     "Sólitons e a equação de KdV",
+     "Ondas na água"
+    ]
+   ],
+   "ea": [
+    "EDP-1.15-E1"
    ]
   }
  }

@@ -4,37 +4,49 @@
   "num": 13,
   "name": "Álgebra Linear",
   "intro": [],
+  "ordem": "",
+  "livros": "Anton e Rorres, Elementary Linear Algebra: Applications Version (10ª ed.) · Boldrini et al., Álgebra Linear (3ª ed.)",
+  "tag": "Dos sistemas lineares ao PageRank, com uma aplicação real em cada passo.",
   "blocks": [
    {
     "area": "Álgebra Linear",
-    "name": "Sistemas e espaços vetoriais",
+    "name": "Sistemas e matrizes",
     "ids": [
      "13.1",
-     "13.2"
-    ]
-   },
-   {
-    "area": "Álgebra Linear",
-    "name": "Transformações e determinantes",
-    "ids": [
-     "13.3",
+     "13.10",
      "13.4"
     ]
    },
    {
     "area": "Álgebra Linear",
-    "name": "Autovalores e ortogonalidade",
+    "name": "Espaços vetoriais",
     "ids": [
+     "13.11",
+     "13.2",
+     "13.12"
+    ]
+   },
+   {
+    "area": "Álgebra Linear",
+    "name": "Transformações e autovalores",
+    "ids": [
+     "13.3",
      "13.5",
+     "13.8"
+    ]
+   },
+   {
+    "area": "Álgebra Linear",
+    "name": "Ortogonalidade",
+    "ids": [
      "13.6",
      "13.7"
     ]
    },
    {
     "area": "Álgebra Linear",
-    "name": "Aplicações e decomposições",
+    "name": "Álgebra linear no computador",
     "ids": [
-     "13.8",
      "13.9"
     ]
    }
@@ -42,162 +54,247 @@
   "mods": [
    {
     "id": "13.1",
-    "name": "Sistemas lineares",
+    "name": "Sistemas lineares e eliminação de Gauss",
     "novo": false,
     "topics": [
-     "sistemas lineares e eliminação de Gauss;",
-     "interpretação geométrica: interseção de retas e de planos;",
-     "sistemas sem solução e com infinitas soluções."
+     "sistemas lineares e matriz aumentada;",
+     "interpretação geométrica: nenhuma, uma ou infinitas soluções;",
+     "operações elementares e forma escalonada;",
+     "eliminação de Gauss–Jordan e variáveis livres;",
+     "os primeiros usos da álgebra linear."
     ],
     "f": {
-     "Pré-requisitos": "nenhum; GA 1.4 ajuda.",
-     "Âncora sugerida": "“Por que três planos podem se cruzar num ponto, numa reta ou em lugar nenhum?”"
+     "Pré-requisitos": "Ensino médio.",
+     "Âncora sugerida": "“Como os chineses resolviam sistemas há 2 mil anos com varetas num tabuleiro?”",
+     "Base bibliográfica": "T1: Anton e Rorres 1.1 · T2: Anton e Rorres 1.2 · T3: Anton e Rorres 1.2, 10.3"
     },
     "disp": "1.1"
    },
    {
-    "id": "13.2",
-    "name": "Espaços vetoriais",
+    "id": "13.10",
+    "name": "Matrizes, inversa e aplicações",
     "novo": false,
     "topics": [
-     "vetores e subespaços;",
-     "independência linear;",
-     "base e dimensão."
+     "operações com matrizes;",
+     "propriedades algébricas e a matriz identidade;",
+     "matrizes elementares e cálculo da inversa;",
+     "matrizes diagonais, triangulares e simétricas;",
+     "fluxo em redes e circuitos;",
+     "balanceamento de equações químicas;",
+     "modelos de entrada e saída de Leontief."
     ],
     "f": {
-     "Pré-requisitos": "13.1, 9.6.",
-     "Âncora sugerida": "“O que quer dizer um conjunto de vetores ser independente?”"
+     "Pré-requisitos": "13.1.",
+     "Âncora sugerida": "“Como um economista previu a produção de um país inteiro com uma matriz?”",
+     "Base bibliográfica": "T1: Anton e Rorres 1.3–1.4 · T2: Anton e Rorres 1.5–1.7 · T3: Anton e Rorres 1.8 · T4: Anton e Rorres 1.9"
     },
     "disp": "1.2"
-   },
-   {
-    "id": "13.3",
-    "name": "Transformações lineares",
-    "novo": false,
-    "topics": [
-     "transformações lineares;",
-     "matriz de uma transformação;",
-     "composição como produto de matrizes."
-    ],
-    "f": {
-     "Pré-requisitos": "13.2.",
-     "Âncora sugerida": "“Por que toda transformação linear cabe numa matriz?”"
-    },
-    "disp": "1.3"
    },
    {
     "id": "13.4",
     "name": "Determinantes",
     "novo": false,
     "topics": [
-     "determinantes;",
-     "determinante como fator de área e de volume."
+     "expansão em cofatores;",
+     "cálculo por escalonamento;",
+     "propriedades e determinante do produto;",
+     "determinante como fator de área e volume;",
+     "regra de Cramer e a adjunta."
     ],
     "f": {
-     "Pré-requisitos": "13.3.",
-     "Âncora sugerida": "“Por que o determinante mede quanto uma transformação estica a área?”",
-     "Pontes": "10.4 (Jacobiano)."
+     "Pré-requisitos": "13.10.",
+     "Âncora sugerida": "“Por que um número decide se o sistema tem solução e quanto a área estica?”",
+     "Base bibliográfica": "T1: Anton e Rorres 2.1 · T2: Anton e Rorres 2.2–2.3 · T3: Anton e Rorres 2.3"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "13.11",
+    "name": "Vetores em ℝⁿ e a geometria dos sistemas",
+    "novo": false,
+    "topics": [
+     "vetores em ℝⁿ;",
+     "norma, produto escalar e distância;",
+     "ortogonalidade e projeção ortogonal;",
+     "geometria dos sistemas lineares;",
+     "produto vetorial."
+    ],
+    "f": {
+     "Pré-requisitos": "13.1; GA 1.1.",
+     "Âncora sugerida": "“O que é um vetor de 100 dimensões?”",
+     "Base bibliográfica": "T1: Anton e Rorres 3.1–3.2 · T2: Anton e Rorres 3.3 · T3: Anton e Rorres 3.4–3.5"
     },
     "disp": "1.4"
    },
    {
-    "id": "13.5",
-    "name": "Autovalores e autovetores",
+    "id": "13.2",
+    "name": "Espaços vetoriais, base e dimensão",
     "novo": false,
     "topics": [
-     "autovalores e autovetores;",
-     "diagonalização."
+     "espaços vetoriais reais;",
+     "subespaços;",
+     "independência linear;",
+     "coordenadas e base;",
+     "dimensão;",
+     "mudança de base."
     ],
     "f": {
-     "Pré-requisitos": "13.4.",
-     "Âncora sugerida": "“Quais direções uma transformação não gira?”",
-     "Pontes": "5.13, 14.15."
+     "Pré-requisitos": "13.11.",
+     "Âncora sugerida": "“O que polinômios, funções e setas têm em comum?”",
+     "Base bibliográfica": "T1: Anton e Rorres 4.1–4.2 · T2: Anton e Rorres 4.3 · T3: Anton e Rorres 4.4–4.5 · T4: Anton e Rorres 4.6"
     },
     "disp": "1.5"
    },
    {
-    "id": "13.6",
-    "name": "Produto interno e ortogonalidade",
+    "id": "13.12",
+    "name": "Espaços fundamentais e posto",
     "novo": false,
     "topics": [
-     "produto interno;",
-     "ortogonalidade;",
-     "Gram–Schmidt;",
-     "projeções;",
-     "mínimos quadrados."
+     "espaço linha, espaço coluna e núcleo;",
+     "posto e nulidade;",
+     "os espaços fundamentais de uma matriz."
     ],
     "f": {
      "Pré-requisitos": "13.2.",
-     "Âncora sugerida": "“Como achar a reta que melhor passa por pontos que não se alinham?”"
+     "Âncora sugerida": "“Por que todo sistema linear se resume a quatro subespaços?”",
+     "Base bibliográfica": "T1: Anton e Rorres 4.7 · T2: Anton e Rorres 4.8"
     },
     "disp": "1.6"
    },
    {
-    "id": "13.7",
-    "name": "Formas quadráticas",
+    "id": "13.3",
+    "name": "Transformações lineares e sua geometria",
     "novo": false,
     "topics": [
-     "formas quadráticas;",
-     "eixos principais de uma cônica."
+     "transformações matriciais;",
+     "propriedades: injetiva, sobrejetiva, composição;",
+     "geometria dos operadores em ℝ²;",
+     "computação gráfica;",
+     "transformações lineares gerais e isomorfismo;",
+     "matriz de uma transformação e semelhança."
     ],
     "f": {
-     "Pré-requisitos": "13.5, 13.6.",
-     "Âncora sugerida": "“Por que toda elipse inclinada vira uma elipse reta num eixo girado?”"
+     "Pré-requisitos": "13.12.",
+     "Âncora sugerida": "“Como uma matriz gira, reflete e cisalha uma imagem?”",
+     "Base bibliográfica": "T1: Anton e Rorres 4.9–4.10 · T2: Anton e Rorres 4.11, 10.10 · T3: Anton e Rorres 8.1–8.5"
     },
     "disp": "1.7"
    },
    {
-    "id": "13.8",
-    "name": "Aplicações",
+    "id": "13.5",
+    "name": "Autovalores e diagonalização",
     "novo": false,
     "topics": [
-     "aplicações a rotações, modos normais e mecânica/quântica."
+     "autovalores e autovetores;",
+     "polinômio característico;",
+     "diagonalização e potências de matrizes;",
+     "espaços vetoriais complexos e autovalores complexos."
     ],
     "f": {
-     "Pré-requisitos": "13.5.",
-     "Âncora sugerida": "“Como os modos normais saem dos autovetores?”"
+     "Pré-requisitos": "13.4; 13.3.",
+     "Âncora sugerida": "“Quais direções uma transformação não consegue girar?”",
+     "Base bibliográfica": "T1: Anton e Rorres 5.1 · T2: Anton e Rorres 5.2 · T3: Anton e Rorres 5.3"
     },
     "disp": "1.8"
    },
    {
-    "id": "13.9",
-    "name": "Decomposições matriciais",
+    "id": "13.8",
+    "name": "Sistemas dinâmicos: Markov, EDO e populações",
     "novo": false,
     "topics": [
-     "decomposições matriciais como expansão posterior;",
-     "decomposição em valores singulares (SVD)."
+     "sistemas dinâmicos e cadeias de Markov;",
+     "sistemas de equações diferenciais lineares;",
+     "crescimento populacional por idade (Leslie);",
+     "manejo e colheita sustentável."
     ],
     "f": {
-     "Pré-requisitos": "13.5, 13.6.",
-     "Âncora sugerida": "“Por que toda matriz é uma rotação, um esticamento e outra rotação?” (com rigor: rotações ou reflexões)."
+     "Pré-requisitos": "13.5; 14.14.",
+     "Âncora sugerida": "“Para onde vai o clima de amanhã se só depende do de hoje?”",
+     "Base bibliográfica": "T1: Anton e Rorres 4.12, 10.5 · T2: Anton e Rorres 5.4 · T3: Anton e Rorres 10.17–10.18"
     },
     "disp": "1.9"
+   },
+   {
+    "id": "13.6",
+    "name": "Produto interno, Gram–Schmidt e mínimos quadrados",
+    "novo": false,
+    "topics": [
+     "produtos internos;",
+     "ângulo e ortogonalidade em espaços com produto interno;",
+     "processo de Gram–Schmidt;",
+     "decomposição QR;",
+     "melhor aproximação e mínimos quadrados;",
+     "ajuste de dados;",
+     "aproximação de funções e séries de Fourier."
+    ],
+    "f": {
+     "Pré-requisitos": "13.2; 13.11.",
+     "Âncora sugerida": "“Qual é a reta que melhor passa por pontos que não estão alinhados?”",
+     "Base bibliográfica": "T1: Anton e Rorres 6.1–6.2 · T2: Anton e Rorres 6.3 · T3: Anton e Rorres 6.4–6.5 · T4: Anton e Rorres 6.6"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "13.7",
+    "name": "Diagonalização ortogonal e formas quadráticas",
+    "novo": false,
+    "topics": [
+     "matrizes ortogonais;",
+     "diagonalização ortogonal de matrizes simétricas;",
+     "formas quadráticas e eixos principais de cônicas;",
+     "otimização com formas quadráticas;",
+     "matrizes hermitianas, unitárias e normais."
+    ],
+    "f": {
+     "Pré-requisitos": "13.6.",
+     "Âncora sugerida": "“Como achar os eixos de uma elipse inclinada sem desenhar?”",
+     "Base bibliográfica": "T1: Anton e Rorres 7.1–7.2 · T2: Anton e Rorres 7.3 · T3: Anton e Rorres 7.4–7.5"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "13.9",
+    "name": "Álgebra linear no computador: LU, PageRank e SVD",
+    "novo": false,
+    "topics": [
+     "decomposição LU;",
+     "método da potência;",
+     "mecanismos de busca e PageRank;",
+     "decomposição em valores singulares;",
+     "compressão de dados com SVD."
+    ],
+    "f": {
+     "Pré-requisitos": "13.7.",
+     "Âncora sugerida": "“Como o Google decidiu qual página aparece primeiro?”",
+     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6"
+    },
+    "disp": "1.12"
    }
-  ],
-  "ordem": ""
+  ]
  },
  "plano": {
   "1.1": {
    "t": [
     {
-     "t": "Sistemas lineares e matrizes aumentadas",
+     "t": "O que é um sistema linear: retas, planos e as três possibilidades",
      "d": [
-      "Sistemas lineares e eliminação de Gauss"
+      "Sistemas lineares e matriz aumentada",
+      "Interpretação geométrica: nenhuma, uma ou infinitas soluções"
      ],
      "a": "AL-1.1-T1"
     },
     {
-     "t": "Eliminação de Gauss",
+     "t": "Eliminação de Gauss e forma escalonada",
      "d": [
-      "Sistemas lineares e eliminação de Gauss"
+      "Operações elementares e forma escalonada",
+      "Eliminação de Gauss–Jordan e variáveis livres"
      ],
      "a": "AL-1.1-T2"
     },
     {
-     "t": "Interpretação geométrica: sem solução e infinitas soluções",
+     "t": "Os Nove Capítulos: a eliminação antes de Gauss",
      "d": [
-      "Interpretação geométrica: interseção de retas e de planos",
-      "Sistemas sem solução e com infinitas soluções"
+      "Os primeiros usos da álgebra linear"
      ],
      "a": "AL-1.1-T3"
     }
@@ -206,9 +303,11 @@
    "n": "",
    "ed": [
     [
-     "Sistemas lineares e eliminação de Gauss",
-     "Interpretação geométrica: interseção de retas e de planos",
-     "Sistemas sem solução e com infinitas soluções"
+     "Sistemas lineares e matriz aumentada",
+     "Interpretação geométrica: nenhuma, uma ou infinitas soluções",
+     "Operações elementares e forma escalonada",
+     "Eliminação de Gauss–Jordan e variáveis livres",
+     "Os primeiros usos da álgebra linear"
     ]
    ],
    "ea": [
@@ -218,34 +317,48 @@
   "1.2": {
    "t": [
     {
-     "t": "Vetores e subespaços",
+     "t": "Operações com matrizes e o produto como composição",
      "d": [
-      "Vetores e subespaços"
+      "Operações com matrizes",
+      "Propriedades algébricas e a matriz identidade"
      ],
      "a": "AL-1.2-T1"
     },
     {
-     "t": "Independência linear",
+     "t": "A inversa: matrizes elementares e o algoritmo",
      "d": [
-      "Independência linear"
+      "Matrizes elementares e cálculo da inversa",
+      "Matrizes diagonais, triangulares e simétricas"
      ],
      "a": "AL-1.2-T2"
     },
     {
-     "t": "Base e dimensão",
+     "t": "Redes, circuitos e balanceamento químico",
      "d": [
-      "Base e dimensão"
+      "Fluxo em redes e circuitos",
+      "Balanceamento de equações químicas"
      ],
      "a": "AL-1.2-T3"
+    },
+    {
+     "t": "O modelo de Leontief",
+     "d": [
+      "Modelos de entrada e saída de Leontief"
+     ],
+     "a": "AL-1.2-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Vetores e subespaços",
-     "Independência linear",
-     "Base e dimensão"
+     "Operações com matrizes",
+     "Propriedades algébricas e a matriz identidade",
+     "Matrizes elementares e cálculo da inversa",
+     "Matrizes diagonais, triangulares e simétricas",
+     "Fluxo em redes e circuitos",
+     "Balanceamento de equações químicas",
+     "Modelos de entrada e saída de Leontief"
     ]
    ],
    "ea": [
@@ -255,28 +368,38 @@
   "1.3": {
    "t": [
     {
-     "t": "Transformações lineares e a matriz de uma transformação",
+     "t": "Expansão em cofatores",
      "d": [
-      "Transformações lineares",
-      "Matriz de uma transformação"
+      "Expansão em cofatores"
      ],
      "a": "AL-1.3-T1"
     },
     {
-     "t": "Composição como produto de matrizes",
+     "t": "Determinante por escalonamento e suas propriedades",
      "d": [
-      "Composição como produto de matrizes"
+      "Cálculo por escalonamento",
+      "Propriedades e determinante do produto"
      ],
      "a": "AL-1.3-T2"
+    },
+    {
+     "t": "Determinante como área e volume; regra de Cramer",
+     "d": [
+      "Determinante como fator de área e volume",
+      "Regra de Cramer e a adjunta"
+     ],
+     "a": "AL-1.3-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Transformações lineares",
-     "Matriz de uma transformação",
-     "Composição como produto de matrizes"
+     "Expansão em cofatores",
+     "Cálculo por escalonamento",
+     "Propriedades e determinante do produto",
+     "Determinante como fator de área e volume",
+     "Regra de Cramer e a adjunta"
     ]
    ],
    "ea": [
@@ -286,28 +409,38 @@
   "1.4": {
    "t": [
     {
-     "t": "Definição e propriedades",
+     "t": "Vetores em ℝ², ℝ³ e ℝⁿ; norma e distância",
      "d": [
-      "Definição",
-      "Propriedades"
+      "Vetores em ℝⁿ",
+      "Norma, produto escalar e distância"
      ],
      "a": "AL-1.4-T1"
     },
     {
-     "t": "Determinante como fator de área e de volume",
+     "t": "Ortogonalidade e projeções",
      "d": [
-      "Determinantes",
-      "Determinante como fator de área e de volume"
+      "Ortogonalidade e projeção ortogonal"
      ],
      "a": "AL-1.4-T2"
+    },
+    {
+     "t": "A geometria dos sistemas e o produto vetorial",
+     "d": [
+      "Geometria dos sistemas lineares",
+      "Produto vetorial"
+     ],
+     "a": "AL-1.4-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Determinantes",
-     "Determinante como fator de área e de volume"
+     "Vetores em ℝⁿ",
+     "Norma, produto escalar e distância",
+     "Ortogonalidade e projeção ortogonal",
+     "Geometria dos sistemas lineares",
+     "Produto vetorial"
     ]
    ],
    "ea": [
@@ -317,34 +450,46 @@
   "1.5": {
    "t": [
     {
-     "t": "Autovalores e autovetores: a ideia",
+     "t": "Espaços vetoriais e subespaços",
      "d": [
-      "Autovalores e autovetores"
+      "Espaços vetoriais reais",
+      "Subespaços"
      ],
      "a": "AL-1.5-T1"
     },
     {
-     "t": "Polinômio característico e como calcular",
+     "t": "Independência linear",
      "d": [
-      "Polinômio característico",
-      "Como calcular"
+      "Independência linear"
      ],
      "a": "AL-1.5-T2"
     },
     {
-     "t": "Diagonalização",
+     "t": "Base, coordenadas e dimensão",
      "d": [
-      "Diagonalização"
+      "Coordenadas e base",
+      "Dimensão"
      ],
      "a": "AL-1.5-T3"
+    },
+    {
+     "t": "Mudança de base",
+     "d": [
+      "Mudança de base"
+     ],
+     "a": "AL-1.5-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Autovalores e autovetores",
-     "Diagonalização"
+     "Espaços vetoriais reais",
+     "Subespaços",
+     "Independência linear",
+     "Coordenadas e base",
+     "Dimensão",
+     "Mudança de base"
     ]
    ],
    "ea": [
@@ -354,38 +499,28 @@
   "1.6": {
    "t": [
     {
-     "t": "Produto interno e ortogonalidade",
+     "t": "Espaço linha, espaço coluna e núcleo",
      "d": [
-      "Produto interno",
-      "Ortogonalidade"
+      "Espaço linha, espaço coluna e núcleo"
      ],
      "a": "AL-1.6-T1"
     },
     {
-     "t": "Gram–Schmidt e projeções",
+     "t": "Posto, nulidade e o teorema do posto",
      "d": [
-      "Gram–Schmidt",
-      "Projeções"
+      "Posto e nulidade",
+      "Os espaços fundamentais de uma matriz"
      ],
      "a": "AL-1.6-T2"
-    },
-    {
-     "t": "Mínimos quadrados",
-     "d": [
-      "Mínimos quadrados"
-     ],
-     "a": "AL-1.6-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Produto interno",
-     "Ortogonalidade",
-     "Gram–Schmidt",
-     "Projeções",
-     "Mínimos quadrados"
+     "Espaço linha, espaço coluna e núcleo",
+     "Posto e nulidade",
+     "Os espaços fundamentais de uma matriz"
     ]
    ],
    "ea": [
@@ -395,46 +530,79 @@
   "1.7": {
    "t": [
     {
-     "t": "Formas quadráticas",
+     "t": "Transformações matriciais de ℝⁿ em ℝᵐ",
      "d": [
-      "Formas quadráticas"
+      "Transformações matriciais",
+      "Propriedades: injetiva, sobrejetiva, composição"
      ],
      "a": "AL-1.7-T1"
     },
     {
-     "t": "Eixos principais de uma cônica",
+     "t": "Rotação, reflexão, cisalhamento e projeção no plano",
      "d": [
-      "Eixos principais de uma cônica"
+      "Geometria dos operadores em ℝ²",
+      "Computação gráfica"
      ],
      "a": "AL-1.7-T2"
+    },
+    {
+     "t": "Transformações lineares gerais, isomorfismo e semelhança",
+     "d": [
+      "Transformações lineares gerais e isomorfismo",
+      "Matriz de uma transformação e semelhança"
+     ],
+     "a": "AL-1.7-T3"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 1.8",
-   "ea": []
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformações matriciais",
+     "Propriedades: injetiva, sobrejetiva, composição",
+     "Geometria dos operadores em ℝ²",
+     "Computação gráfica",
+     "Transformações lineares gerais e isomorfismo",
+     "Matriz de uma transformação e semelhança"
+    ]
+   ],
+   "ea": [
+    "AL-1.7-E1"
+   ]
   },
   "1.8": {
    "t": [
     {
-     "t": "Aplicação a rotações",
+     "t": "Autovalores e autovetores: as direções que não giram",
      "d": [
-      "Aplicações a rotações, modos normais e mecânica/quântica"
+      "Autovalores e autovetores",
+      "Polinômio característico"
      ],
      "a": "AL-1.8-T1"
     },
     {
-     "t": "Aplicação a modos normais e mecânica/quântica",
+     "t": "Diagonalização",
      "d": [
-      "Aplicações a rotações, modos normais e mecânica/quântica"
+      "Diagonalização e potências de matrizes"
      ],
      "a": "AL-1.8-T2"
+    },
+    {
+     "t": "Autovalores complexos: a rotação escondida",
+     "d": [
+      "Espaços vetoriais complexos e autovalores complexos"
+     ],
+     "a": "AL-1.8-T3"
     }
    ],
    "e": 1,
-   "n": "cobre também 1.7",
+   "n": "",
    "ed": [
     [
-     "Aplicações a rotações, modos normais e mecânica/quântica"
+     "Autovalores e autovetores",
+     "Polinômio característico",
+     "Diagonalização e potências de matrizes",
+     "Espaços vetoriais complexos e autovalores complexos"
     ]
    ],
    "ea": [
@@ -444,30 +612,173 @@
   "1.9": {
    "t": [
     {
-     "t": "Decomposições matriciais (visão geral)",
+     "t": "Cadeias de Markov e o estado estacionário",
      "d": [
-      "Decomposições matriciais como expansão posterior"
+      "Sistemas dinâmicos e cadeias de Markov"
      ],
      "a": "AL-1.9-T1"
     },
     {
-     "t": "Decomposição em valores singulares (SVD)",
+     "t": "Sistemas de EDO lineares pela diagonalização",
      "d": [
-      "Decomposição em valores singulares (SVD)"
+      "Sistemas de equações diferenciais lineares"
      ],
      "a": "AL-1.9-T2"
+    },
+    {
+     "t": "Matriz de Leslie: a população por faixa etária",
+     "d": [
+      "Crescimento populacional por idade (Leslie)",
+      "Manejo e colheita sustentável"
+     ],
+     "a": "AL-1.9-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Decomposições matriciais como expansão posterior",
-     "Decomposição em valores singulares (SVD)"
+     "Sistemas dinâmicos e cadeias de Markov",
+     "Sistemas de equações diferenciais lineares",
+     "Crescimento populacional por idade (Leslie)",
+     "Manejo e colheita sustentável"
     ]
    ],
    "ea": [
     "AL-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Produto interno, ângulo e ortogonalidade",
+     "d": [
+      "Produtos internos",
+      "Ângulo e ortogonalidade em espaços com produto interno"
+     ],
+     "a": "AL-1.10-T1"
+    },
+    {
+     "t": "Gram–Schmidt e a decomposição QR",
+     "d": [
+      "Processo de Gram–Schmidt",
+      "Decomposição QR"
+     ],
+     "a": "AL-1.10-T2"
+    },
+    {
+     "t": "Melhor aproximação e mínimos quadrados",
+     "d": [
+      "Melhor aproximação e mínimos quadrados",
+      "Ajuste de dados"
+     ],
+     "a": "AL-1.10-T3"
+    },
+    {
+     "t": "Aproximação de funções e séries de Fourier",
+     "d": [
+      "Aproximação de funções e séries de Fourier"
+     ],
+     "a": "AL-1.10-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produtos internos",
+     "Ângulo e ortogonalidade em espaços com produto interno",
+     "Processo de Gram–Schmidt",
+     "Decomposição QR",
+     "Melhor aproximação e mínimos quadrados",
+     "Ajuste de dados",
+     "Aproximação de funções e séries de Fourier"
+    ]
+   ],
+   "ea": [
+    "AL-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Matrizes ortogonais e diagonalização ortogonal",
+     "d": [
+      "Matrizes ortogonais",
+      "Diagonalização ortogonal de matrizes simétricas"
+     ],
+     "a": "AL-1.11-T1"
+    },
+    {
+     "t": "Formas quadráticas e cônicas",
+     "d": [
+      "Formas quadráticas e eixos principais de cônicas"
+     ],
+     "a": "AL-1.11-T2"
+    },
+    {
+     "t": "Otimização com formas quadráticas; matrizes hermitianas",
+     "d": [
+      "Otimização com formas quadráticas",
+      "Matrizes hermitianas, unitárias e normais"
+     ],
+     "a": "AL-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Matrizes ortogonais",
+     "Diagonalização ortogonal de matrizes simétricas",
+     "Formas quadráticas e eixos principais de cônicas",
+     "Otimização com formas quadráticas",
+     "Matrizes hermitianas, unitárias e normais"
+    ]
+   ],
+   "ea": [
+    "AL-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Decomposição LU",
+     "d": [
+      "Decomposição LU"
+     ],
+     "a": "AL-1.12-T1"
+    },
+    {
+     "t": "Método da potência e o PageRank",
+     "d": [
+      "Método da potência",
+      "Mecanismos de busca e PageRank"
+     ],
+     "a": "AL-1.12-T2"
+    },
+    {
+     "t": "SVD e compressão de imagens",
+     "d": [
+      "Decomposição em valores singulares",
+      "Compressão de dados com SVD"
+     ],
+     "a": "AL-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Decomposição LU",
+     "Método da potência",
+     "Mecanismos de busca e PageRank",
+     "Decomposição em valores singulares",
+     "Compressão de dados com SVD"
+    ]
+   ],
+   "ea": [
+    "AL-1.12-E1"
    ]
   }
  }

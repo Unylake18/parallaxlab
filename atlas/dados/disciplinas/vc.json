@@ -1,0 +1,767 @@
+{
+ "disciplina": {
+  "key": "vc",
+  "num": 0,
+  "name": "Variáveis Complexas",
+  "intro": [],
+  "ordem": "",
+  "livros": "Churchill e Brown, Complex Variables and Applications (8ª ed.)",
+  "tag": "Multiplicar é girar: do plano complexo aos resíduos e ao mapeamento conforme.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "O plano complexo",
+    "ids": [
+     "VC 1.1",
+     "VC 1.2"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Funções analíticas",
+    "ids": [
+     "VC 1.3",
+     "VC 1.4",
+     "VC 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Integração complexa",
+    "ids": [
+     "VC 1.6",
+     "VC 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Séries e resíduos",
+    "ids": [
+     "VC 1.8",
+     "VC 1.9",
+     "VC 1.10",
+     "VC 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Mapeamento conforme",
+    "ids": [
+     "VC 1.12"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "VC 1.1",
+    "name": "Números complexos como geometria",
+    "novo": true,
+    "topics": [
+     "soma, produto e propriedades algébricas;",
+     "vetores, módulo e conjugado;",
+     "forma exponencial e argumento;",
+     "produtos e potências na forma exponencial;",
+     "raízes de números complexos;",
+     "regiões no plano complexo."
+    ],
+    "f": {
+     "Pré-requisitos": "13.11; ensino médio.",
+     "Âncora sugerida": "“Por que multiplicar por i é girar 90°?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 1 (§1–6) · T2: Churchill e Brown cap. 1 (§7–9) · T3: Churchill e Brown cap. 1 (§10–11)"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "VC 1.2",
+    "name": "Funções complexas como transformações",
+    "novo": true,
+    "topics": [
+     "funções de variável complexa;",
+     "mapeamentos;",
+     "mapeamentos pela função exponencial;",
+     "limites, limites no infinito e continuidade."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.1.",
+     "Âncora sugerida": "“Como desenhar uma função que leva um plano em outro plano?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 2 (§12–13) · T2: Churchill e Brown cap. 2 (§14); cap. 3 (§29) · T3: Churchill e Brown cap. 2 (§15–18)"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "VC 1.3",
+    "name": "Derivada complexa e equações de Cauchy–Riemann",
+    "novo": true,
+    "topics": [
+     "derivadas e fórmulas de derivação;",
+     "equações de Cauchy–Riemann;",
+     "condições suficientes e coordenadas polares;",
+     "funções analíticas e exemplos."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.2; 9.11.",
+     "Âncora sugerida": "“Por que ser derivável no plano complexo é tão exigente?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 2 (§19–20) · T2: Churchill e Brown cap. 2 (§21–23) · T3: Churchill e Brown cap. 2 (§24–25)"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "VC 1.4",
+    "name": "Funções harmônicas e unicidade",
+    "novo": true,
+    "topics": [
+     "funções harmônicas;",
+     "funções analíticas determinadas de modo único;",
+     "princípio de reflexão."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.3.",
+     "Âncora sugerida": "“Por que a temperatura de uma chapa é a parte real de uma função complexa?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 2 (§26) · T2: Churchill e Brown cap. 2 (§27–28)"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "VC 1.5",
+    "name": "Logaritmo, ramos e expoentes complexos",
+    "novo": true,
+    "topics": [
+     "função logaritmo;",
+     "ramos e derivadas do logaritmo;",
+     "identidades do logaritmo;",
+     "expoentes complexos;",
+     "funções trigonométricas e hiperbólicas;",
+     "inversas trigonométricas e hiperbólicas."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.3.",
+     "Âncora sugerida": "“Quanto vale i elevado a i?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 3 (§30–32) · T2: Churchill e Brown cap. 3 (§33–34) · T3: Churchill e Brown cap. 3 (§35–38)"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "VC 1.6",
+    "name": "Integral de contorno e teorema de Cauchy",
+    "novo": true,
+    "topics": [
+     "funções w(t), contornos e integrais de contorno;",
+     "exemplos com cortes de ramo;",
+     "limitante superior (ML);",
+     "primitivas e independência do caminho;",
+     "teorema de Cauchy–Goursat;",
+     "domínios simplesmente e multiplamente conexos."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.5; 10.6.",
+     "Âncora sugerida": "“Por que dar uma volta completa em torno de uma região sem buracos dá zero?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 4 (§39–45) · T2: Churchill e Brown cap. 4 (§47–49) · T3: Churchill e Brown cap. 4 (§50–53)"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "VC 1.7",
+    "name": "Fórmula integral de Cauchy e suas consequências",
+    "novo": true,
+    "topics": [
+     "fórmula integral de Cauchy e sua extensão para derivadas;",
+     "teorema de Liouville;",
+     "teorema fundamental da álgebra;",
+     "princípio do módulo máximo."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.6.",
+     "Âncora sugerida": "“Como os valores na borda decidem tudo o que acontece dentro?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 4 (§54–56) · T2: Churchill e Brown cap. 4 (§57) · T3: Churchill e Brown cap. 4 (§58–59)"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "VC 1.8",
+    "name": "Séries de Taylor e de Laurent",
+    "novo": true,
+    "topics": [
+     "convergência de sequências e séries;",
+     "séries de Taylor;",
+     "séries de Laurent;",
+     "convergência absoluta e uniforme;",
+     "integração, derivação, unicidade e produto de séries."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.7; 11.8.",
+     "Âncora sugerida": "“Por que a série de 1/(1+x²) para de convergir em x = 1, se a função é tão suave?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 5 (§60–64) · T2: Churchill e Brown cap. 5 (§65–68) · T3: Churchill e Brown cap. 5 (§69–73)"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "VC 1.9",
+    "name": "Singularidades e resíduos",
+    "novo": true,
+    "topics": [
+     "pontos singulares isolados;",
+     "resíduos e teorema dos resíduos de Cauchy;",
+     "três tipos de pontos singulares;",
+     "resíduos em polos;",
+     "zeros de funções analíticas e polos;",
+     "comportamento perto de singularidades."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.8.",
+     "Âncora sugerida": "“Como um único número resume o comportamento de uma função perto de um ponto?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 6 (§74–77) · T2: Churchill e Brown cap. 6 (§78–80) · T3: Churchill e Brown cap. 6 (§81–84)"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "VC 1.10",
+    "name": "Integrais reais por resíduos",
+    "novo": true,
+    "topics": [
+     "integrais impróprias;",
+     "integrais da análise de Fourier e lema de Jordan;",
+     "caminhos indentados;",
+     "integração ao longo de um corte de ramo;",
+     "integrais definidas de senos e cossenos;",
+     "transformada de Laplace inversa."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.9.",
+     "Âncora sugerida": "“Como calcular uma integral real dando a volta pelo plano complexo?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 7 (§85–88) · T2: Churchill e Brown cap. 7 (§89–91) · T3: Churchill e Brown cap. 7 (§92, 95–96)"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "VC 1.11",
+    "name": "Princípio do argumento e teorema de Rouché",
+    "novo": true,
+    "topics": [
+     "princípio do argumento;",
+     "teorema de Rouché;",
+     "contagem de zeros e estabilidade (ponte com Nyquist)."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.9.",
+     "Âncora sugerida": "“Como contar as raízes de uma equação sem resolvê-la?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 7 (§93) · T2: Churchill e Brown cap. 7 (§94)"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "VC 1.12",
+    "name": "Mapeamento conforme e aplicações",
+    "novo": true,
+    "topics": [
+     "transformação w = 1/z e transformações de Möbius;",
+     "mapeamentos por sen z e z², superfícies de Riemann;",
+     "preservação de ângulos e fatores de escala;",
+     "transformação de funções harmônicas e de condições de contorno;",
+     "temperaturas estacionárias;",
+     "potencial eletrostático;",
+     "escoamento de fluidos: em volta de um canto e de um cilindro;",
+     "transformação de Schwarz–Christoffel;",
+     "fórmula integral de Poisson e problema de Dirichlet."
+    ],
+    "f": {
+     "Pré-requisitos": "VC 1.4; VC 1.10.",
+     "Âncora sugerida": "“Como transformar o escoamento em volta de um cilindro no escoamento em volta de uma asa?”",
+     "Base bibliográfica": "T1: Churchill e Brown cap. 8 · T2: Churchill e Brown cap. 9 · T3: Churchill e Brown cap. 10 · T4: Churchill e Brown cap. 11–12"
+    },
+    "disp": "1.12"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Soma, produto e o plano complexo",
+     "d": [
+      "Soma, produto e propriedades algébricas",
+      "Vetores, módulo e conjugado"
+     ],
+     "a": "VC-1.1-T1"
+    },
+    {
+     "t": "Forma exponencial: multiplicar é girar e esticar",
+     "d": [
+      "Forma exponencial e argumento",
+      "Produtos e potências na forma exponencial"
+     ],
+     "a": "VC-1.1-T2"
+    },
+    {
+     "t": "Raízes da unidade e o polígono regular",
+     "d": [
+      "Raízes de números complexos",
+      "Regiões no plano complexo"
+     ],
+     "a": "VC-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Soma, produto e propriedades algébricas",
+     "Vetores, módulo e conjugado",
+     "Forma exponencial e argumento",
+     "Produtos e potências na forma exponencial",
+     "Raízes de números complexos",
+     "Regiões no plano complexo"
+    ]
+   ],
+   "ea": [
+    "VC-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Funções de variável complexa e mapeamentos",
+     "d": [
+      "Funções de variável complexa",
+      "Mapeamentos"
+     ],
+     "a": "VC-1.2-T1"
+    },
+    {
+     "t": "A exponencial transforma retas em círculos",
+     "d": [
+      "Mapeamentos pela função exponencial"
+     ],
+     "a": "VC-1.2-T2"
+    },
+    {
+     "t": "Limites e continuidade no plano",
+     "d": [
+      "Limites, limites no infinito e continuidade"
+     ],
+     "a": "VC-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções de variável complexa",
+     "Mapeamentos",
+     "Mapeamentos pela função exponencial",
+     "Limites, limites no infinito e continuidade"
+    ]
+   ],
+   "ea": [
+    "VC-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "A derivada complexa como giro e escala local",
+     "d": [
+      "Derivadas e fórmulas de derivação"
+     ],
+     "a": "VC-1.3-T1"
+    },
+    {
+     "t": "As equações de Cauchy–Riemann",
+     "d": [
+      "Equações de Cauchy–Riemann",
+      "Condições suficientes e coordenadas polares"
+     ],
+     "a": "VC-1.3-T2"
+    },
+    {
+     "t": "Funções analíticas",
+     "d": [
+      "Funções analíticas e exemplos"
+     ],
+     "a": "VC-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Derivadas e fórmulas de derivação",
+     "Equações de Cauchy–Riemann",
+     "Condições suficientes e coordenadas polares",
+     "Funções analíticas e exemplos"
+    ]
+   ],
+   "ea": [
+    "VC-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Funções harmônicas e conjugadas harmônicas",
+     "d": [
+      "Funções harmônicas"
+     ],
+     "a": "VC-1.4-T1"
+    },
+    {
+     "t": "Unicidade e princípio de reflexão",
+     "d": [
+      "Funções analíticas determinadas de modo único",
+      "Princípio de reflexão"
+     ],
+     "a": "VC-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções harmônicas",
+     "Funções analíticas determinadas de modo único",
+     "Princípio de reflexão"
+    ]
+   ],
+   "ea": [
+    "VC-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "O logaritmo complexo e seus ramos",
+     "d": [
+      "Função logaritmo",
+      "Ramos e derivadas do logaritmo"
+     ],
+     "a": "VC-1.5-T1"
+    },
+    {
+     "t": "Expoentes complexos",
+     "d": [
+      "Identidades do logaritmo",
+      "Expoentes complexos"
+     ],
+     "a": "VC-1.5-T2"
+    },
+    {
+     "t": "Trigonométricas e hiperbólicas complexas",
+     "d": [
+      "Funções trigonométricas e hiperbólicas",
+      "Inversas trigonométricas e hiperbólicas"
+     ],
+     "a": "VC-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função logaritmo",
+     "Ramos e derivadas do logaritmo",
+     "Identidades do logaritmo",
+     "Expoentes complexos",
+     "Funções trigonométricas e hiperbólicas",
+     "Inversas trigonométricas e hiperbólicas"
+    ]
+   ],
+   "ea": [
+    "VC-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Contornos e integrais de contorno",
+     "d": [
+      "Funções w(t), contornos e integrais de contorno",
+      "Exemplos com cortes de ramo"
+     ],
+     "a": "VC-1.6-T1"
+    },
+    {
+     "t": "Limitantes e primitivas",
+     "d": [
+      "Limitante superior (ML)",
+      "Primitivas e independência do caminho"
+     ],
+     "a": "VC-1.6-T2"
+    },
+    {
+     "t": "O teorema de Cauchy–Goursat",
+     "d": [
+      "Teorema de Cauchy–Goursat",
+      "Domínios simplesmente e multiplamente conexos"
+     ],
+     "a": "VC-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções w(t), contornos e integrais de contorno",
+     "Exemplos com cortes de ramo",
+     "Limitante superior (ML)",
+     "Primitivas e independência do caminho",
+     "Teorema de Cauchy–Goursat",
+     "Domínios simplesmente e multiplamente conexos"
+    ]
+   ],
+   "ea": [
+    "VC-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "A fórmula integral de Cauchy",
+     "d": [
+      "Fórmula integral de Cauchy e sua extensão para derivadas"
+     ],
+     "a": "VC-1.7-T1"
+    },
+    {
+     "t": "Liouville e o teorema fundamental da álgebra",
+     "d": [
+      "Teorema de Liouville",
+      "Teorema fundamental da álgebra"
+     ],
+     "a": "VC-1.7-T2"
+    },
+    {
+     "t": "O princípio do módulo máximo",
+     "d": [
+      "Princípio do módulo máximo"
+     ],
+     "a": "VC-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fórmula integral de Cauchy e sua extensão para derivadas",
+     "Teorema de Liouville",
+     "Teorema fundamental da álgebra",
+     "Princípio do módulo máximo"
+    ]
+   ],
+   "ea": [
+    "VC-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Séries de Taylor e o raio de convergência",
+     "d": [
+      "Convergência de sequências e séries",
+      "Séries de Taylor"
+     ],
+     "a": "VC-1.8-T1"
+    },
+    {
+     "t": "Séries de Laurent",
+     "d": [
+      "Séries de Laurent"
+     ],
+     "a": "VC-1.8-T2"
+    },
+    {
+     "t": "Convergência uniforme e operações com séries",
+     "d": [
+      "Convergência absoluta e uniforme",
+      "Integração, derivação, unicidade e produto de séries"
+     ],
+     "a": "VC-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Convergência de sequências e séries",
+     "Séries de Taylor",
+     "Séries de Laurent",
+     "Convergência absoluta e uniforme",
+     "Integração, derivação, unicidade e produto de séries"
+    ]
+   ],
+   "ea": [
+    "VC-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Singularidades isoladas e resíduos",
+     "d": [
+      "Pontos singulares isolados",
+      "Resíduos e teorema dos resíduos de Cauchy"
+     ],
+     "a": "VC-1.9-T1"
+    },
+    {
+     "t": "Polos, singularidades removíveis e essenciais",
+     "d": [
+      "Três tipos de pontos singulares",
+      "Resíduos em polos"
+     ],
+     "a": "VC-1.9-T2"
+    },
+    {
+     "t": "Zeros, polos e Casorati–Weierstrass",
+     "d": [
+      "Zeros de funções analíticas e polos",
+      "Comportamento perto de singularidades"
+     ],
+     "a": "VC-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Pontos singulares isolados",
+     "Resíduos e teorema dos resíduos de Cauchy",
+     "Três tipos de pontos singulares",
+     "Resíduos em polos",
+     "Zeros de funções analíticas e polos",
+     "Comportamento perto de singularidades"
+    ]
+   ],
+   "ea": [
+    "VC-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Integrais impróprias e o lema de Jordan",
+     "d": [
+      "Integrais impróprias",
+      "Integrais da análise de Fourier e lema de Jordan"
+     ],
+     "a": "VC-1.10-T1"
+    },
+    {
+     "t": "Caminhos indentados e cortes de ramo",
+     "d": [
+      "Caminhos indentados",
+      "Integração ao longo de um corte de ramo"
+     ],
+     "a": "VC-1.10-T2"
+    },
+    {
+     "t": "Integrais de senos e cossenos e a Laplace inversa",
+     "d": [
+      "Integrais definidas de senos e cossenos",
+      "Transformada de Laplace inversa"
+     ],
+     "a": "VC-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Integrais impróprias",
+     "Integrais da análise de Fourier e lema de Jordan",
+     "Caminhos indentados",
+     "Integração ao longo de um corte de ramo",
+     "Integrais definidas de senos e cossenos",
+     "Transformada de Laplace inversa"
+    ]
+   ],
+   "ea": [
+    "VC-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "O princípio do argumento",
+     "d": [
+      "Princípio do argumento"
+     ],
+     "a": "VC-1.11-T1"
+    },
+    {
+     "t": "O teorema de Rouché e a estabilidade",
+     "d": [
+      "Teorema de Rouché",
+      "Contagem de zeros e estabilidade (ponte com Nyquist)"
+     ],
+     "a": "VC-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio do argumento",
+     "Teorema de Rouché",
+     "Contagem de zeros e estabilidade (ponte com Nyquist)"
+    ]
+   ],
+   "ea": [
+    "VC-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Transformações de Möbius e mapeamentos elementares",
+     "d": [
+      "Transformação w = 1/z e transformações de Möbius",
+      "Mapeamentos por sen z e z², superfícies de Riemann"
+     ],
+     "a": "VC-1.12-T1"
+    },
+    {
+     "t": "Conformidade: ângulos preservados e condições de contorno",
+     "d": [
+      "Preservação de ângulos e fatores de escala",
+      "Transformação de funções harmônicas e de condições de contorno"
+     ],
+     "a": "VC-1.12-T2"
+    },
+    {
+     "t": "Temperaturas, eletrostática e escoamentos em 2D",
+     "d": [
+      "Temperaturas estacionárias",
+      "Potencial eletrostático",
+      "Escoamento de fluidos: em volta de um canto e de um cilindro"
+     ],
+     "a": "VC-1.12-T3"
+    },
+    {
+     "t": "Schwarz–Christoffel e a fórmula de Poisson",
+     "d": [
+      "Transformação de Schwarz–Christoffel",
+      "Fórmula integral de Poisson e problema de Dirichlet"
+     ],
+     "a": "VC-1.12-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformação w = 1/z e transformações de Möbius",
+     "Mapeamentos por sen z e z², superfícies de Riemann",
+     "Preservação de ângulos e fatores de escala",
+     "Transformação de funções harmônicas e de condições de contorno",
+     "Temperaturas estacionárias",
+     "Potencial eletrostático",
+     "Escoamento de fluidos: em volta de um canto e de um cilindro",
+     "Transformação de Schwarz–Christoffel",
+     "Fórmula integral de Poisson e problema de Dirichlet"
+    ]
+   ],
+   "ea": [
+    "VC-1.12-E1"
+   ]
+  }
+ }
+}
