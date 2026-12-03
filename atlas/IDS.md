@@ -254,10 +254,10 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MA-1.10 | MA 1.10 | Colchetes de Poisson e transformações canônicas |
 | MA-1.11 | MA 1.11 | Equação de Hamilton–Jacobi |
 | MA-1.12 | MA 1.12 | Sistemas não lineares e caos |
-| MA-1.13 | MA 1.13 | Variáveis ação–ângulo e invariantes adiabáticos |
-| MA-1.14 | MA 1.14 | Teoria de perturbação canônica |
-| MA-1.15 | MA 1.15 | Caos hamiltoniano: Poincaré, KAM e mapas |
-| MA-1.16 | MA 1.16 | Meios contínuos e campos clássicos |
+| MA-1.13 | MA 1.13 | Variáveis ação–ângulo |
+| MA-1.14 | MA 1.14 | Teoria de perturbação canônica e invariantes adiabáticos |
+| MA-1.15 | MA 1.15 | Caos hamiltoniano: KAM, Poincaré e Hénon–Heiles |
+| MA-1.16 | MA 1.16 | Sistemas contínuos e campos clássicos |
 | MQ-1.1 | MQ 1.1 | Função de onda e interpretação estatística |
 | MQ-1.2 | MQ 1.2 | Equação de Schrödinger independente do tempo |
 | MQ-1.3 | MQ 1.3 | Potenciais unidimensionais |
@@ -277,10 +277,10 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MQ-1.17 | MQ 1.17 | Espalhamento |
 | MQ-1.18 | MQ 1.18 | Emaranhamento e fundamentos |
 | MQ-1.19 | MQ 1.19 | Sistemas de dois níveis, esfera de Bloch e oscilações de Rabi |
-| MQ-1.20 | MQ 1.20 | Simetrias discretas: paridade e reversão temporal |
-| MQ-1.21 | MQ 1.21 | Operadores tensoriais e teorema de Wigner–Eckart |
+| MQ-1.20 | MQ 1.20 | Simetrias discretas: paridade, rede e reversão temporal |
+| MQ-1.21 | MQ 1.21 | Rotações, operadores tensoriais e o teorema de Wigner–Eckart |
 | MQ-1.22 | MQ 1.22 | Estrutura hiperfina e a linha de 21 cm |
-| MQ-1.23 | MQ 1.23 | Aproximação adiabática e fase de Berry |
+| MQ-1.23 | MQ 1.23 | Aproximação adiabática, fase de Berry e Aharonov–Bohm |
 | MQ-1.24 | MQ 1.24 | Integrais de trajetória (extensão) |
 | FE-1.1 | FE 1.1 | Termodinâmica revisitada |
 | FE-1.2 | FE 1.2 | Microcanônico e entropia de Boltzmann |
@@ -310,11 +310,11 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FM-1.11 | FM 1.11 | Funções de Green |
 | FM-1.12 | FM 1.12 | Transformadas integrais |
 | FM-1.13 | FM 1.13 | Tensores |
-| FM-1.14 | FM 1.14 | Teoria de grupos: introdução |
+| FM-1.14 | FM 1.14 | Grupos abstratos |
 | FM-1.15 | FM 1.15 | Representações e caracteres |
 | FM-1.16 | FM 1.16 | Grupos pontuais: simetria de cristais e moléculas |
-| FM-1.17 | FM 1.17 | Grupos contínuos: SO(3) e SU(2) |
-| FM-1.18 | FM 1.18 | Simetria em mecânica quântica |
+| FM-1.17 | FM 1.17 | O grupo das rotações: SO(3) e SU(2) |
+| FM-1.18 | FM 1.18 | Simetria em mecânica quântica: Wigner–Eckart e reversão temporal |
 | FC-1.1 | FC 1.1 | Medidas e incertezas |
 | FC-1.2 | FC 1.2 | Propagação de erros e ajuste de curvas |
 | FC-1.3 | FC 1.3 | Instrumentação e sinais |
@@ -326,9 +326,9 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FC-1.9 | FC 1.9 | EDPs numéricas |
 | FC-1.10 | FC 1.10 | Dinâmica molecular |
 | FC-1.11 | FC 1.11 | A carga e a massa do elétron: Thomson e Millikan |
-| FC-1.12 | FC 1.12 | Luz em pacotes: fotoelétrico, Balmer e Compton |
-| FC-1.13 | FC 1.13 | Níveis de energia medidos: Franck–Hertz e Moseley |
-| FC-1.14 | FC 1.14 | Spin e ondas de matéria em laboratório |
+| FC-1.12 | FC 1.12 | Luz em pacotes: corpo negro, fotoelétrico e Compton medidos |
+| FC-1.13 | FC 1.13 | O átomo medido: Rutherford, Balmer, Franck–Hertz e Moseley |
+| FC-1.14 | FC 1.14 | Spin e ondas de matéria no laboratório |
 | MS-1.1 | MS 1.1 | Equilíbrio e reações de apoio |
 | MS-1.2 | MS 1.2 | Treliças e estruturas |
 | MS-1.3 | MS 1.3 | Esforços internos |

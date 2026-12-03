@@ -265,66 +265,78 @@
    },
    {
     "id": "MA 1.13",
-    "name": "Variáveis ação–ângulo e invariantes adiabáticos",
+    "name": "Variáveis ação–ângulo",
     "novo": true,
     "topics": [
-     "separação de Hamilton–Jacobi;",
-     "ação–ângulo no oscilador e no problema de Kepler;",
-     "invariante adiabático (o pêndulo que encurta);",
-     "ponte com Bohr–Sommerfeld."
+     "função característica de Hamilton;",
+     "separação de variáveis em Hamilton–Jacobi;",
+     "coordenadas ignoráveis e o problema de Kepler;",
+     "variáveis ação–ângulo em um grau de liberdade;",
+     "o oscilador harmônico em ação–ângulo;",
+     "ação–ângulo em sistemas completamente separáveis;",
+     "Kepler em ação–ângulo e Bohr–Sommerfeld."
     ],
     "f": {
      "Pré-requisitos": "MA 1.11.",
-     "Base bibliográfica": "Goldstein cap. 10; Lemos"
+     "Âncora sugerida": "“Por que o átomo de Bohr parece sair direto da mecânica clássica?”",
+     "Base bibliográfica": "T1: Goldstein 10.3–10.5 · T2: Goldstein 10.2, 10.6 · T3: Goldstein 10.7–10.8"
     },
     "disp": "1.13"
    },
    {
     "id": "MA 1.14",
-    "name": "Teoria de perturbação canônica",
+    "name": "Teoria de perturbação canônica e invariantes adiabáticos",
     "novo": true,
     "topics": [
-     "perturbação dependente do tempo;",
-     "perturbação independente do tempo;",
-     "avanço do periélio e precessão;",
-     "ressonâncias."
+     "perturbação canônica dependente do tempo;",
+     "exemplos: precessão de órbitas;",
+     "perturbação canônica independente do tempo;",
+     "invariantes adiabáticos;",
+     "partícula carregada em campo magnético lentamente variável."
     ],
     "f": {
      "Pré-requisitos": "MA 1.13.",
-     "Base bibliográfica": "Goldstein cap. 12"
+     "Âncora sugerida": "“Por que a amplitude de um pêndulo cresce quando você encurta o fio devagar?”",
+     "Base bibliográfica": "T1: Goldstein 12.1–12.3 · T2: Goldstein 12.4 · T3: Goldstein 12.5"
     },
     "disp": "1.14"
    },
    {
     "id": "MA 1.15",
-    "name": "Caos hamiltoniano: Poincaré, KAM e mapas",
+    "name": "Caos hamiltoniano: KAM, Poincaré e Hénon–Heiles",
     "novo": true,
     "topics": [
-     "seções de Poincaré em sistemas conservativos;",
-     "teorema KAM;",
-     "mapas conservativos (padrão, Hénon);",
-     "emaranhados homoclínicos (qualitativo)."
+     "movimento periódico e toros;",
+     "perturbações e o teorema KAM;",
+     "mapas de Poincaré em sistemas conservativos;",
+     "o hamiltoniano de Hénon–Heiles;",
+     "atratores e trajetórias caóticas;",
+     "bifurcações e ressonância paramétrica;",
+     "fractais e dimensão."
     ],
     "f": {
      "Pré-requisitos": "MA 1.12; MA 1.14.",
-     "Base bibliográfica": "Goldstein cap. 11; Lemos"
+     "Âncora sugerida": "“Por que o sistema solar ainda não se desfez?”",
+     "Base bibliográfica": "T1: Goldstein 11.1–11.2 · T2: Goldstein 11.5–11.6 · T3: Goldstein 11.3–11.4, 11.7–11.9"
     },
     "disp": "1.15"
    },
    {
     "id": "MA 1.16",
-    "name": "Meios contínuos e campos clássicos",
+    "name": "Sistemas contínuos e campos clássicos",
     "novo": true,
     "topics": [
      "da cadeia de massas à corda contínua;",
-     "densidade lagrangiana e equações de Euler–Lagrange para campos;",
-     "densidade hamiltoniana e tensor de tensão;",
-     "Noether para campos;",
-     "ponte com eletromagnetismo e teoria quântica de campos."
+     "formulação lagrangiana para sistemas contínuos;",
+     "tensor energia–momento e conservação;",
+     "formulação hamiltoniana de campos;",
+     "teoria de campos relativística: Klein–Gordon e eletromagnetismo;",
+     "teorema de Noether para campos."
     ],
     "f": {
      "Pré-requisitos": "MA 1.6; MA 1.4; 15.1.",
-     "Base bibliográfica": "Goldstein cap. 13; Lemos"
+     "Âncora sugerida": "“Como a corda de violão vira uma teoria de campos?”",
+     "Base bibliográfica": "T1: Goldstein 13.1 · T2: Goldstein 13.2–13.3 · T3: Goldstein 13.4–13.6 · T4: Goldstein 13.7"
     },
     "disp": "1.16"
    }
@@ -823,30 +835,42 @@
   "1.13": {
    "t": [
     {
-     "t": "Separação de Hamilton–Jacobi",
+     "t": "Separação de variáveis em Hamilton–Jacobi e o problema de Kepler",
      "d": [
-      "Separação de Hamilton–Jacobi",
-      "Ação–ângulo no oscilador e no problema de Kepler"
+      "Função característica de Hamilton",
+      "Separação de variáveis em Hamilton–Jacobi",
+      "Coordenadas ignoráveis e o problema de Kepler"
      ],
      "a": "MA-1.13-T1"
     },
     {
-     "t": "Invariante adiabático (o pêndulo que encurta)",
+     "t": "Ação–ângulo em um grau de liberdade",
      "d": [
-      "Invariante adiabático (o pêndulo que encurta)",
-      "Ponte com Bohr–Sommerfeld"
+      "Variáveis ação–ângulo em um grau de liberdade",
+      "O oscilador harmônico em ação–ângulo"
      ],
      "a": "MA-1.13-T2"
+    },
+    {
+     "t": "Sistemas separáveis e Kepler em ação–ângulo: a ponte com Bohr–Sommerfeld",
+     "d": [
+      "Ação–ângulo em sistemas completamente separáveis",
+      "Kepler em ação–ângulo e Bohr–Sommerfeld"
+     ],
+     "a": "MA-1.13-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Separação de Hamilton–Jacobi",
-     "Ação–ângulo no oscilador e no problema de Kepler",
-     "Invariante adiabático (o pêndulo que encurta)",
-     "Ponte com Bohr–Sommerfeld"
+     "Função característica de Hamilton",
+     "Separação de variáveis em Hamilton–Jacobi",
+     "Coordenadas ignoráveis e o problema de Kepler",
+     "Variáveis ação–ângulo em um grau de liberdade",
+     "O oscilador harmônico em ação–ângulo",
+     "Ação–ângulo em sistemas completamente separáveis",
+     "Kepler em ação–ângulo e Bohr–Sommerfeld"
     ]
    ],
    "ea": [
@@ -856,30 +880,38 @@
   "1.14": {
    "t": [
     {
-     "t": "Perturbação dependente do tempo e perturbação independente do tempo",
+     "t": "Perturbação canônica dependente do tempo e a precessão das órbitas",
      "d": [
-      "Perturbação dependente do tempo",
-      "Perturbação independente do tempo"
+      "Perturbação canônica dependente do tempo",
+      "Exemplos: precessão de órbitas"
      ],
      "a": "MA-1.14-T1"
     },
     {
-     "t": "Avanço do periélio e precessão e ressonâncias",
+     "t": "Perturbação independente do tempo",
      "d": [
-      "Avanço do periélio e precessão",
-      "Ressonâncias"
+      "Perturbação canônica independente do tempo"
      ],
      "a": "MA-1.14-T2"
+    },
+    {
+     "t": "Invariantes adiabáticos: o pêndulo que encurta",
+     "d": [
+      "Invariantes adiabáticos",
+      "Partícula carregada em campo magnético lentamente variável"
+     ],
+     "a": "MA-1.14-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Perturbação dependente do tempo",
-     "Perturbação independente do tempo",
-     "Avanço do periélio e precessão",
-     "Ressonâncias"
+     "Perturbação canônica dependente do tempo",
+     "Exemplos: precessão de órbitas",
+     "Perturbação canônica independente do tempo",
+     "Invariantes adiabáticos",
+     "Partícula carregada em campo magnético lentamente variável"
     ]
    ],
    "ea": [
@@ -889,30 +921,42 @@
   "1.15": {
    "t": [
     {
-     "t": "Seções de Poincaré em sistemas conservativos e teorema KAM",
+     "t": "Movimento periódico, perturbações e o teorema KAM",
      "d": [
-      "Seções de Poincaré em sistemas conservativos",
-      "Teorema KAM"
+      "Movimento periódico e toros",
+      "Perturbações e o teorema KAM"
      ],
      "a": "MA-1.15-T1"
     },
     {
-     "t": "Mapas conservativos (padrão, Hénon)",
+     "t": "Seções de Poincaré e o hamiltoniano de Hénon–Heiles",
      "d": [
-      "Mapas conservativos (padrão, Hénon)",
-      "Emaranhados homoclínicos (qualitativo)"
+      "Mapas de Poincaré em sistemas conservativos",
+      "O hamiltoniano de Hénon–Heiles"
      ],
      "a": "MA-1.15-T2"
+    },
+    {
+     "t": "Atratores, bifurcações, ressonância paramétrica e fractais",
+     "d": [
+      "Atratores e trajetórias caóticas",
+      "Bifurcações e ressonância paramétrica",
+      "Fractais e dimensão"
+     ],
+     "a": "MA-1.15-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Seções de Poincaré em sistemas conservativos",
-     "Teorema KAM",
-     "Mapas conservativos (padrão, Hénon)",
-     "Emaranhados homoclínicos (qualitativo)"
+     "Movimento periódico e toros",
+     "Perturbações e o teorema KAM",
+     "Mapas de Poincaré em sistemas conservativos",
+     "O hamiltoniano de Hénon–Heiles",
+     "Atratores e trajetórias caóticas",
+     "Bifurcações e ressonância paramétrica",
+     "Fractais e dimensão"
     ]
    ],
    "ea": [
@@ -922,22 +966,34 @@
   "1.16": {
    "t": [
     {
-     "t": "Densidade hamiltoniana e tensor de tensão e Noether para campos",
+     "t": "Da cadeia de massas à corda contínua",
      "d": [
-      "Densidade hamiltoniana e tensor de tensão",
-      "Noether para campos",
-      "Ponte com eletromagnetismo e teoria quântica de campos"
+      "Da cadeia de massas à corda contínua"
      ],
      "a": "MA-1.16-T1"
     },
     {
-     "t": "Densidade hamiltoniana e tensor de tensão e Noether para campos",
+     "t": "Densidade lagrangiana e o tensor energia–momento",
      "d": [
-      "Densidade hamiltoniana e tensor de tensão",
-      "Noether para campos",
-      "Ponte com eletromagnetismo e teoria quântica de campos"
+      "Formulação lagrangiana para sistemas contínuos",
+      "Tensor energia–momento e conservação"
      ],
      "a": "MA-1.16-T2"
+    },
+    {
+     "t": "Formulação hamiltoniana e campos relativísticos: Klein–Gordon e eletromagnetismo",
+     "d": [
+      "Formulação hamiltoniana de campos",
+      "Teoria de campos relativística: Klein–Gordon e eletromagnetismo"
+     ],
+     "a": "MA-1.16-T3"
+    },
+    {
+     "t": "O teorema de Noether para campos",
+     "d": [
+      "Teorema de Noether para campos"
+     ],
+     "a": "MA-1.16-T4"
     }
    ],
    "e": 1,
@@ -945,10 +1001,11 @@
    "ed": [
     [
      "Da cadeia de massas à corda contínua",
-     "Densidade lagrangiana e equações de Euler–Lagrange para campos",
-     "Densidade hamiltoniana e tensor de tensão",
-     "Noether para campos",
-     "Ponte com eletromagnetismo e teoria quântica de campos"
+     "Formulação lagrangiana para sistemas contínuos",
+     "Tensor energia–momento e conservação",
+     "Formulação hamiltoniana de campos",
+     "Teoria de campos relativística: Klein–Gordon e eletromagnetismo",
+     "Teorema de Noether para campos"
     ]
    ],
    "ea": [
