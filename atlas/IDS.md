@@ -250,6 +250,9 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | EDO-1.15 | 14.15 | Plano de fase de sistemas lineares |
 | EDO-1.16 | 14.16 | Sistemas autônomos não lineares e estabilidade |
 | EDO-1.17 | 14.17 | Métodos numéricos |
+| EDO-1.18 | 14.18 | Equações de diferenças: a logística discreta e o caos |
+| EDO-1.19 | 14.19 | Frobenius e a equação de Bessel |
+| EDO-1.20 | 14.20 | Ciclos limite e caos: van der Pol, Hopf e Lorenz |
 | VC-1.1 | VC 1.1 | Números complexos como geometria |
 | VC-1.2 | VC 1.2 | Funções complexas como transformações |
 | VC-1.3 | VC 1.3 | Derivada complexa e equações de Cauchy–Riemann |
