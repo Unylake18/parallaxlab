@@ -71,7 +71,7 @@
     "f": {
      "Pré-requisitos": "6.12, 5.3.",
      "Âncora sugerida": "“A luz empurra?” (pressão de radiação e velas solares).",
-     "Pontes": "EM 9.2."
+     "Pontes": "EM 9."
     },
     "disp": "4.1"
    },
@@ -97,7 +97,7 @@
     "f": {
      "Pré-requisitos": "7.1; 8.9 (Fermat como otimização).",
      "Âncora sugerida": "“Por que a luz parece escolher o caminho mais rápido?” (com rigor: o tempo é estacionário, nem sempre mínimo).",
-     "Pontes": "EM 9.3."
+     "Pontes": "EM 9."
     },
     "disp": "4.2"
    },
@@ -156,7 +156,7 @@
     "f": {
      "Pré-requisitos": "7.1.",
      "Âncora sugerida": "“Por que óculos polarizados apagam o reflexo da água?”",
-     "Pontes": "EM 9.3 (ângulo de Brewster)."
+     "Pontes": "EM 9 (ângulo de Brewster)."
     },
     "disp": "4.5"
    },
@@ -180,7 +180,7 @@
     "f": {
      "Pré-requisitos": "4.2 (Galileu), 4.9.",
      "Âncora sugerida": "“Por que dois observadores discordam sobre o que aconteceu ao mesmo tempo?”",
-     "Pontes": "EM 12.1, EM 12.2."
+     "Pontes": "EM 12."
     },
     "disp": "4.6"
    },
@@ -194,7 +194,8 @@
      "Wien;",
      "Stefan–Boltzmann;",
      "catástrofe ultravioleta;",
-     "quantização."
+     "quantização;",
+     "calor específico dos sólidos como evidência quântica (Einstein, 1907)."
     ],
     "f": {
      "Pré-requisitos": "5.8, 7.1.",
@@ -210,7 +211,8 @@
      "efeito fotoelétrico;",
      "energia e momento do fóton;",
      "espalhamento Compton;",
-     "dualidade onda-partícula."
+     "dualidade onda-partícula;",
+     "produção e aniquilação de pares."
     ],
     "f": {
      "Pré-requisitos": "7.7, 7.6.",
@@ -226,7 +228,8 @@
      "de Broglie;",
      "interferência de matéria;",
      "princípio de incerteza;",
-     "pacotes de onda em nível introdutório."
+     "pacotes de onda em nível introdutório;",
+     "Davisson–Germer e a difração de elétrons como experimento."
     ],
     "f": {
      "Pré-requisitos": "7.8, 7.3.",
@@ -644,6 +647,13 @@
       "Quantização"
      ],
      "a": "F4-4.7-T2"
+    },
+    {
+     "t": "Calor específico dos sólidos: Einstein, 1907",
+     "d": [
+      "Calor específico dos sólidos como evidência quântica (Einstein, 1907)"
+     ],
+     "a": "F4-4.7-T3"
     }
    ],
    "e": 1,
@@ -655,7 +665,8 @@
      "Wien",
      "Stefan–Boltzmann",
      "Catástrofe ultravioleta",
-     "Quantização"
+     "Quantização",
+     "Calor específico dos sólidos como evidência quântica (Einstein, 1907)"
     ]
    ],
    "ea": [
@@ -679,6 +690,13 @@
       "Dualidade onda-partícula"
      ],
      "a": "F4-4.8-T2"
+    },
+    {
+     "t": "Produção e aniquilação de pares",
+     "d": [
+      "Produção e aniquilação de pares"
+     ],
+     "a": "F4-4.8-T3"
     }
    ],
    "e": 1,
@@ -688,7 +706,8 @@
      "Efeito fotoelétrico",
      "Energia e momento do fóton",
      "Espalhamento Compton",
-     "Dualidade onda-partícula"
+     "Dualidade onda-partícula",
+     "Produção e aniquilação de pares"
     ]
    ],
    "ea": [
@@ -712,6 +731,13 @@
       "Pacotes de onda em nível introdutório"
      ],
      "a": "F4-4.9-T2"
+    },
+    {
+     "t": "Davisson–Germer e a difração de elétrons",
+     "d": [
+      "Davisson–Germer e a difração de elétrons como experimento"
+     ],
+     "a": "F4-4.9-T3"
     }
    ],
    "e": 1,
@@ -721,7 +747,8 @@
      "De Broglie",
      "Interferência de matéria",
      "Princípio de incerteza",
-     "Pacotes de onda em nível introdutório"
+     "Pacotes de onda em nível introdutório",
+     "Davisson–Germer e a difração de elétrons como experimento"
     ]
    ],
    "ea": [

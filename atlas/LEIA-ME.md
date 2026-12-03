@@ -34,7 +34,7 @@ que não marca nada) só são listados.
 
 ## Campos
 
-- Módulo: `id` interno (ex.: `10.12`, `EM 2.2`), `disp` = número exibido (ex.: `3.12`), `topics`, `f` (pré-requisitos, pontes, âncora, observação).
+- Módulo: `id` interno (ex.: `10.12`, `EM 2`, um módulo por capítulo do Griffiths), `disp` = número exibido (ex.: `3.12`), `topics`, `f` (pré-requisitos, pontes, âncora, observação).
 - Plano (`plano.<disp>`): `t` = vídeos de teoria (`{t, d, a}`, `{t, d, a, ok: yt_NNNN}` ou reaproveitamento `{t, r: '3.12-T1', u: '10.12', d}`), `e` = nº de exercícios, `ea` = atlas_id dos exercícios, `ed` = conteúdo de cada exercício, `x` = exercícios com vídeo (`{t, ok}`).
 - Vídeo: `id`, `a` atlas_id (longos), `t` título, `m` módulo interno, `s` entregue|producao, `k` longo|curto, `c` tópicos cobertos (`#i`, código da seção ou `all`).
 
@@ -88,3 +88,12 @@ Extraído byte a byte da versão 53 publicada (2026-11-27): o build reproduz o H
 Em 2026-11-28: atlas_id emitidos (1.045 vídeos planejados) e as 10 marcações do banco incorporadas aos dados-base.
 Em 2026-11-28 (Fase 2): status calculado do repositório, selo "no ar" com link do YouTube, curto de
 divulgação ligado ao longo, gancho no `entregar.py` e GitHub Action.
+
+## Prompt de cada vídeo
+
+Cada item do plano (teoria e exercícios; os reaproveitados não) tem o botão "Copiar prompt do vídeo". Ele abre um
+diálogo com o prompt completo para colar no Claude, no GPT ou no Gemini: o vídeo (código, módulo, tópicos, pergunta-âncora,
+pré-requisitos com nome), o lugar dele no módulo e o que já existe, o que pode ser citado (só o que está no ar), as regras do canal
+(tela × voz, conta inteira, caneta, cores, fundo, 3D em Three.js, narração com audio tags) e o fluxo (proposta → quadros-alvo →
+handoff v1 do preview → correções → narração para refino → handoff final). O seletor escolhe a etapa a pedir agora. O texto das
+regras e das etapas está em `PM_REGRAS`, `PM_ETAPAS` e `PM_FORMATO` (`pagina/app.js`); mudou a regra do canal, muda lá.

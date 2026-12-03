@@ -5,7 +5,7 @@
   "name": "Física Experimental e Computacional",
   "intro": [],
   "ordem": "",
-  "livros": "Taylor, Introdução à Análise de Erros · Bevington & Robinson · Newman, Computational Physics · Giordano & Nakanishi, Computational Physics",
+  "livros": "Taylor, Introdução à Análise de Erros · Bevington & Robinson · Newman, Computational Physics · Giordano & Nakanishi, Computational Physics · Eisberg e Resnick, Física Quântica",
   "tag": "Medir, ajustar e simular: o laboratório e o computador como ferramentas.",
   "blocks": [
    {
@@ -28,6 +28,16 @@
      "FC 1.8",
      "FC 1.9",
      "FC 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Experimentos que fundaram a quântica",
+    "ids": [
+     "FC 1.11",
+     "FC 1.12",
+     "FC 1.13",
+     "FC 1.14"
     ]
    }
   ],
@@ -197,6 +207,79 @@
      "Pontes": "FE 1.13."
     },
     "disp": "1.10"
+   },
+   {
+    "id": "FC 1.11",
+    "name": "A carga e a massa do elétron: Thomson e Millikan",
+    "novo": true,
+    "topics": [
+     "raios catódicos e o e/m de Thomson;",
+     "gota de óleo de Millikan;",
+     "análise de dados e incertezas do experimento."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.1; 6.7.",
+     "Âncora sugerida": "“Como se pesa um elétron?”",
+     "Base bibliográfica": "T1: Thornton e Rex; Moysés vol. 4 · T2: Thornton e Rex; Moysés vol. 4",
+     "Observação editorial": "Fonte própria pendente: Thornton e Rex ou Moysés vol. 4 (o Eisberg não traz estes dois experimentos)."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FC 1.12",
+    "name": "Luz em pacotes: corpo negro, fotoelétrico e Compton medidos",
+    "novo": true,
+    "topics": [
+     "radiação de cavidade medida;",
+     "a lei de Planck na termometria;",
+     "efeito fotoelétrico medido;",
+     "a reta de Millikan e h/e;",
+     "efeito Compton medido;",
+     "raios X de freamento e o limite de Duane–Hunt."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.11; 7.7; 7.8.",
+     "Âncora sugerida": "“Como Millikan, tentando derrubar Einstein, mediu a constante de Planck?”",
+     "Base bibliográfica": "T1: Eisberg–Resnick 1-2–1-5 · T2: Eisberg–Resnick 2-2–2-3 · T3: Eisberg–Resnick 2-4, 2-6"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FC 1.13",
+    "name": "O átomo medido: Rutherford, Balmer, Franck–Hertz e Moseley",
+    "novo": true,
+    "topics": [
+     "modelo de Thomson e espalhamento de Rutherford;",
+     "estabilidade do átomo nuclear;",
+     "espectros atômicos;",
+     "série de Balmer;",
+     "experimento de Franck–Hertz;",
+     "espectros discretos de raios X;",
+     "lei de Moseley."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.12; 7.11.",
+     "Âncora sugerida": "“Como se descobriu que o átomo é quase todo vazio?”",
+     "Base bibliográfica": "T1: Eisberg–Resnick 4-1–4-3 · T2: Eisberg–Resnick 4-4 · T3: Eisberg–Resnick 4-8 · T4: Eisberg–Resnick 9-8"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "FC 1.14",
+    "name": "Spin e ondas de matéria no laboratório",
+    "novo": true,
+    "topics": [
+     "experimento de Stern–Gerlach e o spin do elétron;",
+     "difração de elétrons: Davisson–Germer e G. P. Thomson;",
+     "dupla fenda com elétrons (Tonomura);",
+     "dualidade onda–partícula."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.13; 7.9; MQ 1.10.",
+     "Âncora sugerida": "“Um elétron passa pelas duas fendas ao mesmo tempo?”",
+     "Base bibliográfica": "T1: Eisberg–Resnick 8-3 · T2: Eisberg–Resnick 3-1 · T3: Eisberg–Resnick 3-2"
+    },
+    "disp": "1.14"
    }
   ]
  },
@@ -551,6 +634,170 @@
    ],
    "ea": [
     "FC-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "O e/m de Thomson",
+     "d": [
+      "Raios catódicos e o e/m de Thomson"
+     ],
+     "a": "FC-1.11-T1"
+    },
+    {
+     "t": "A gota de óleo de Millikan",
+     "d": [
+      "Gota de óleo de Millikan",
+      "Análise de dados e incertezas do experimento"
+     ],
+     "a": "FC-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Raios catódicos e o e/m de Thomson",
+     "Gota de óleo de Millikan",
+     "Análise de dados e incertezas do experimento"
+    ]
+   ],
+   "ea": [
+    "FC-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "A radiação de cavidade medida e o pirômetro de Planck",
+     "d": [
+      "Radiação de cavidade medida",
+      "A lei de Planck na termometria"
+     ],
+     "a": "FC-1.12-T1"
+    },
+    {
+     "t": "O fotoelétrico medido: h/e",
+     "d": [
+      "Efeito fotoelétrico medido",
+      "A reta de Millikan e h/e"
+     ],
+     "a": "FC-1.12-T2"
+    },
+    {
+     "t": "Compton e os raios X de freamento",
+     "d": [
+      "Efeito Compton medido",
+      "Raios X de freamento e o limite de Duane–Hunt"
+     ],
+     "a": "FC-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Radiação de cavidade medida",
+     "A lei de Planck na termometria",
+     "Efeito fotoelétrico medido",
+     "A reta de Millikan e h/e",
+     "Efeito Compton medido",
+     "Raios X de freamento e o limite de Duane–Hunt"
+    ]
+   ],
+   "ea": [
+    "FC-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Rutherford: o espalhamento alfa",
+     "d": [
+      "Modelo de Thomson e espalhamento de Rutherford",
+      "Estabilidade do átomo nuclear"
+     ],
+     "a": "FC-1.13-T1"
+    },
+    {
+     "t": "Espectros atômicos e a série de Balmer",
+     "d": [
+      "Espectros atômicos",
+      "Série de Balmer"
+     ],
+     "a": "FC-1.13-T2"
+    },
+    {
+     "t": "Franck–Hertz: níveis de energia medidos com elétrons",
+     "d": [
+      "Experimento de Franck–Hertz"
+     ],
+     "a": "FC-1.13-T3"
+    },
+    {
+     "t": "Raios X característicos e a lei de Moseley",
+     "d": [
+      "Espectros discretos de raios X",
+      "Lei de Moseley"
+     ],
+     "a": "FC-1.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Modelo de Thomson e espalhamento de Rutherford",
+     "Estabilidade do átomo nuclear",
+     "Espectros atômicos",
+     "Série de Balmer",
+     "Experimento de Franck–Hertz",
+     "Espectros discretos de raios X",
+     "Lei de Moseley"
+    ]
+   ],
+   "ea": [
+    "FC-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Stern–Gerlach: o spin aparece",
+     "d": [
+      "Experimento de Stern–Gerlach e o spin do elétron"
+     ],
+     "a": "FC-1.14-T1"
+    },
+    {
+     "t": "Davisson–Germer e G. P. Thomson",
+     "d": [
+      "Difração de elétrons: Davisson–Germer e G. P. Thomson"
+     ],
+     "a": "FC-1.14-T2"
+    },
+    {
+     "t": "Dupla fenda com elétrons, um de cada vez",
+     "d": [
+      "Dupla fenda com elétrons (Tonomura)",
+      "Dualidade onda–partícula"
+     ],
+     "a": "FC-1.14-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Experimento de Stern–Gerlach e o spin do elétron",
+     "Difração de elétrons: Davisson–Germer e G. P. Thomson",
+     "Dupla fenda com elétrons (Tonomura)",
+     "Dualidade onda–partícula"
+    ]
+   ],
+   "ea": [
+    "FC-1.14-E1"
    ]
   }
  }

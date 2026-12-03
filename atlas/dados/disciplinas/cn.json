@@ -1,0 +1,866 @@
+{
+ "disciplina": {
+  "key": "cn",
+  "num": 0,
+  "name": "Cálculo Numérico",
+  "intro": [],
+  "ordem": "",
+  "livros": "Burden e Faires, Numerical Analysis (9ª ed.) · Ruggiero e Lopes, Cálculo Numérico (2ª ed.)",
+  "tag": "Como o computador faz as contas que não têm fórmula, e quando ele erra.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Erros e equações",
+    "ids": [
+     "CN 1.1",
+     "CN 1.2",
+     "CN 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Álgebra linear numérica",
+    "ids": [
+     "CN 1.4",
+     "CN 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Aproximação",
+    "ids": [
+     "CN 1.6",
+     "CN 1.7",
+     "CN 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Equações diferenciais",
+    "ids": [
+     "CN 1.9",
+     "CN 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Autovalores e problemas não lineares",
+    "ids": [
+     "CN 1.11",
+     "CN 1.12"
+    ]
+   },
+   {
+    "area": "",
+    "name": "EDP no computador",
+    "ids": [
+     "CN 1.13"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "CN 1.1",
+    "name": "Erros e aritmética de ponto flutuante",
+    "novo": true,
+    "topics": [
+     "representação em ponto flutuante;",
+     "erros de arredondamento;",
+     "cancelamento catastrófico;",
+     "algoritmos, estabilidade e taxa de convergência."
+    ],
+    "f": {
+     "Pré-requisitos": "8.16; 13.1.",
+     "Âncora sugerida": "“Por que 0,1 + 0,2 não dá 0,3 no computador?”",
+     "Base bibliográfica": "T1: Burden e Faires 1.2 · T2: Burden e Faires 1.2–1.3"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "CN 1.2",
+    "name": "Zeros de funções: bissecção e ponto fixo",
+    "novo": true,
+    "topics": [
+     "método da bissecção;",
+     "iteração de ponto fixo e condição de convergência."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.1; 8.5.",
+     "Âncora sugerida": "“Como achar a raiz de uma equação que não tem fórmula?”",
+     "Base bibliográfica": "T1: Burden e Faires 2.1 · T2: Burden e Faires 2.2"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "CN 1.3",
+    "name": "Newton, secante e ordem de convergência",
+    "novo": true,
+    "topics": [
+     "método de Newton;",
+     "secante e falsa posição;",
+     "análise de erro de métodos iterativos;",
+     "aceleração de Aitken e Steffensen;",
+     "zeros de polinômios e método de Müller;",
+     "bacias de atração de Newton no plano complexo."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.2; 8.7.",
+     "Âncora sugerida": "“Por que o método de Newton desenha um fractal?”",
+     "Base bibliográfica": "T1: Burden e Faires 2.3 · T2: Burden e Faires 2.4–2.5 · T3: Burden e Faires 2.6"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "CN 1.4",
+    "name": "Sistemas lineares: métodos diretos",
+    "novo": true,
+    "topics": [
+     "eliminação de Gauss no computador;",
+     "estratégias de pivotamento;",
+     "fatoração LU;",
+     "matrizes simétricas positivas definidas e Cholesky;",
+     "sistemas tridiagonais."
+    ],
+    "f": {
+     "Pré-requisitos": "13.10; CN 1.1.",
+     "Âncora sugerida": "“Por que trocar duas linhas de lugar salva uma conta do desastre?”",
+     "Base bibliográfica": "T1: Burden e Faires 6.1–6.2 · T2: Burden e Faires 6.5 · T3: Burden e Faires 6.6"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "CN 1.5",
+    "name": "Normas, condicionamento e métodos iterativos",
+    "novo": true,
+    "topics": [
+     "normas de vetores e matrizes;",
+     "número de condição e refinamento iterativo;",
+     "métodos de Jacobi e Gauss–Seidel;",
+     "sobrerrelaxação (SOR);",
+     "método do gradiente conjugado."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.4.",
+     "Âncora sugerida": "“Por que uma matriz quase singular amplifica qualquer erro?”",
+     "Base bibliográfica": "T1: Burden e Faires 7.1, 7.5 · T2: Burden e Faires 7.3 · T3: Burden e Faires 7.4, 7.6"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "CN 1.6",
+    "name": "Interpolação e splines",
+    "novo": true,
+    "topics": [
+     "polinômio interpolador de Lagrange;",
+     "método de Neville e diferenças divididas;",
+     "erro de interpolação e fenômeno de Runge;",
+     "interpolação de Hermite;",
+     "splines cúbicas;",
+     "curvas paramétricas e Bézier."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.1.",
+     "Âncora sugerida": "“Por que passar um polinômio por mais pontos pode piorar tudo?”",
+     "Base bibliográfica": "T1: Burden e Faires 3.1–3.3 · T2: Burden e Faires 3.1, 3.4 · T3: Burden e Faires 3.5–3.6"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "CN 1.7",
+    "name": "Teoria da aproximação: mínimos quadrados, Chebyshev e FFT",
+    "novo": true,
+    "topics": [
+     "mínimos quadrados discretos;",
+     "polinômios ortogonais;",
+     "polinômios de Chebyshev;",
+     "aproximação racional de Padé;",
+     "polinômios trigonométricos;",
+     "transformada rápida de Fourier (FFT)."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.6; 13.6.",
+     "Âncora sugerida": "“Como o celular calcula o espectro de um som num instante?”",
+     "Base bibliográfica": "T1: Burden e Faires 8.1–8.2 · T2: Burden e Faires 8.3–8.4 · T3: Burden e Faires 8.5–8.6"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "CN 1.8",
+    "name": "Derivação e integração numérica",
+    "novo": true,
+    "topics": [
+     "derivação numérica;",
+     "extrapolação de Richardson;",
+     "regras do trapézio e de Simpson;",
+     "integração composta;",
+     "integração de Romberg;",
+     "quadratura adaptativa;",
+     "quadratura gaussiana;",
+     "integrais múltiplas;",
+     "integrais impróprias."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.6; 8.11.",
+     "Âncora sugerida": "“Como calcular uma integral que nenhuma primitiva resolve?”",
+     "Base bibliográfica": "T1: Burden e Faires 4.1–4.2 · T2: Burden e Faires 4.3–4.4 · T3: Burden e Faires 4.5–4.7 · T4: Burden e Faires 4.8–4.9"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "CN 1.9",
+    "name": "EDO numéricas: Euler e Runge–Kutta",
+    "novo": true,
+    "topics": [
+     "teoria elementar do problema de valor inicial;",
+     "método de Euler;",
+     "métodos de Taylor de ordem superior;",
+     "métodos de Runge–Kutta;",
+     "controle de erro e Runge–Kutta–Fehlberg;",
+     "métodos de passo múltiplo;",
+     "equações de ordem superior e sistemas."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.8; 14.2.",
+     "Âncora sugerida": "“Como o computador prevê a trajetória de uma sonda?”",
+     "Base bibliográfica": "T1: Burden e Faires 5.1–5.2 · T2: Burden e Faires 5.3–5.4 · T3: Burden e Faires 5.5 · T4: Burden e Faires 5.6, 5.9"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "CN 1.10",
+    "name": "Estabilidade, equações rígidas e integradores simpléticos",
+    "novo": true,
+    "topics": [
+     "estabilidade de métodos numéricos;",
+     "equações diferenciais rígidas;",
+     "integradores simpléticos (Verlet e salto de rã)."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.9.",
+     "Âncora sugerida": "“Por que a órbita simulada da Terra foge do Sol?”",
+     "Base bibliográfica": "T1: Burden e Faires 5.10 · T2: Burden e Faires 5.11 · T3: FC 1.5; Newman (extensão)"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "CN 1.11",
+    "name": "Autovalores numéricos",
+    "novo": true,
+    "topics": [
+     "círculos de Gerschgorin;",
+     "método da potência;",
+     "matrizes ortogonais e transformações de semelhança;",
+     "método de Householder;",
+     "algoritmo QR;",
+     "decomposição em valores singulares numérica."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.5; 13.5.",
+     "Âncora sugerida": "“Como se calculam os autovalores de uma matriz com um milhão de linhas?”",
+     "Base bibliográfica": "T1: Burden e Faires 9.1, 9.3 · T2: Burden e Faires 9.2, 9.4–9.5 · T3: Burden e Faires 9.6"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "CN 1.12",
+    "name": "Sistemas não lineares e problemas de contorno",
+    "novo": true,
+    "topics": [
+     "pontos fixos em várias variáveis;",
+     "método de Newton multivariado;",
+     "quase-Newton (Broyden);",
+     "máxima descida;",
+     "homotopia e continuação;",
+     "método do tiro linear e não linear;",
+     "diferenças finitas para problemas de contorno;",
+     "método de Rayleigh–Ritz."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.3; CN 1.9.",
+     "Âncora sugerida": "“Como acertar um alvo ajustando o ângulo do tiro?”",
+     "Base bibliográfica": "T1: Burden e Faires 10.1–10.3 · T2: Burden e Faires 10.4–10.5 · T3: Burden e Faires 11.1–11.2 · T4: Burden e Faires 11.3–11.5"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "CN 1.13",
+    "name": "EDP numéricas e elementos finitos",
+    "novo": true,
+    "topics": [
+     "diferenças finitas para equações elípticas;",
+     "equações parabólicas: explícito, implícito e Crank–Nicolson;",
+     "estabilidade e condição CFL;",
+     "equações hiperbólicas;",
+     "introdução ao método dos elementos finitos."
+    ],
+    "f": {
+     "Pré-requisitos": "CN 1.12; 15.4.",
+     "Âncora sugerida": "“Como um engenheiro calcula o calor dentro de uma peça de formato qualquer?”",
+     "Base bibliográfica": "T1: Burden e Faires 12.1 · T2: Burden e Faires 12.2 · T3: Burden e Faires 12.3 · T4: Burden e Faires 12.4"
+    },
+    "disp": "1.13"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Como o computador guarda um número",
+     "d": [
+      "Representação em ponto flutuante",
+      "Erros de arredondamento"
+     ],
+     "a": "CN-1.1-T1"
+    },
+    {
+     "t": "Cancelamento catastrófico e algoritmos estáveis",
+     "d": [
+      "Cancelamento catastrófico",
+      "Algoritmos, estabilidade e taxa de convergência"
+     ],
+     "a": "CN-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Representação em ponto flutuante",
+     "Erros de arredondamento",
+     "Cancelamento catastrófico",
+     "Algoritmos, estabilidade e taxa de convergência"
+    ]
+   ],
+   "ea": [
+    "CN-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "O método da bissecção",
+     "d": [
+      "Método da bissecção"
+     ],
+     "a": "CN-1.2-T1"
+    },
+    {
+     "t": "Iteração de ponto fixo",
+     "d": [
+      "Iteração de ponto fixo e condição de convergência"
+     ],
+     "a": "CN-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método da bissecção",
+     "Iteração de ponto fixo e condição de convergência"
+    ]
+   ],
+   "ea": [
+    "CN-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "O método de Newton e a secante",
+     "d": [
+      "Método de Newton",
+      "Secante e falsa posição"
+     ],
+     "a": "CN-1.3-T1"
+    },
+    {
+     "t": "Ordem de convergência e aceleração",
+     "d": [
+      "Análise de erro de métodos iterativos",
+      "Aceleração de Aitken e Steffensen"
+     ],
+     "a": "CN-1.3-T2"
+    },
+    {
+     "t": "Zeros de polinômios e as bacias de Newton",
+     "d": [
+      "Zeros de polinômios e método de Müller",
+      "Bacias de atração de Newton no plano complexo"
+     ],
+     "a": "CN-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método de Newton",
+     "Secante e falsa posição",
+     "Análise de erro de métodos iterativos",
+     "Aceleração de Aitken e Steffensen",
+     "Zeros de polinômios e método de Müller",
+     "Bacias de atração de Newton no plano complexo"
+    ]
+   ],
+   "ea": [
+    "CN-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Eliminação de Gauss e pivotamento",
+     "d": [
+      "Eliminação de Gauss no computador",
+      "Estratégias de pivotamento"
+     ],
+     "a": "CN-1.4-T1"
+    },
+    {
+     "t": "Fatoração LU",
+     "d": [
+      "Fatoração LU"
+     ],
+     "a": "CN-1.4-T2"
+    },
+    {
+     "t": "Matrizes especiais: Cholesky e tridiagonais",
+     "d": [
+      "Matrizes simétricas positivas definidas e Cholesky",
+      "Sistemas tridiagonais"
+     ],
+     "a": "CN-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Eliminação de Gauss no computador",
+     "Estratégias de pivotamento",
+     "Fatoração LU",
+     "Matrizes simétricas positivas definidas e Cholesky",
+     "Sistemas tridiagonais"
+    ]
+   ],
+   "ea": [
+    "CN-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Normas de vetores e matrizes; número de condição",
+     "d": [
+      "Normas de vetores e matrizes",
+      "Número de condição e refinamento iterativo"
+     ],
+     "a": "CN-1.5-T1"
+    },
+    {
+     "t": "Jacobi e Gauss–Seidel",
+     "d": [
+      "Métodos de Jacobi e Gauss–Seidel"
+     ],
+     "a": "CN-1.5-T2"
+    },
+    {
+     "t": "Relaxação (SOR) e gradiente conjugado",
+     "d": [
+      "Sobrerrelaxação (SOR)",
+      "Método do gradiente conjugado"
+     ],
+     "a": "CN-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Normas de vetores e matrizes",
+     "Número de condição e refinamento iterativo",
+     "Métodos de Jacobi e Gauss–Seidel",
+     "Sobrerrelaxação (SOR)",
+     "Método do gradiente conjugado"
+    ]
+   ],
+   "ea": [
+    "CN-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Polinômio de Lagrange e diferenças divididas",
+     "d": [
+      "Polinômio interpolador de Lagrange",
+      "Método de Neville e diferenças divididas"
+     ],
+     "a": "CN-1.6-T1"
+    },
+    {
+     "t": "O fenômeno de Runge e a interpolação de Hermite",
+     "d": [
+      "Erro de interpolação e fenômeno de Runge",
+      "Interpolação de Hermite"
+     ],
+     "a": "CN-1.6-T2"
+    },
+    {
+     "t": "Splines cúbicas e curvas de Bézier",
+     "d": [
+      "Splines cúbicas",
+      "Curvas paramétricas e Bézier"
+     ],
+     "a": "CN-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Polinômio interpolador de Lagrange",
+     "Método de Neville e diferenças divididas",
+     "Erro de interpolação e fenômeno de Runge",
+     "Interpolação de Hermite",
+     "Splines cúbicas",
+     "Curvas paramétricas e Bézier"
+    ]
+   ],
+   "ea": [
+    "CN-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Mínimos quadrados discretos e polinômios ortogonais",
+     "d": [
+      "Mínimos quadrados discretos",
+      "Polinômios ortogonais"
+     ],
+     "a": "CN-1.7-T1"
+    },
+    {
+     "t": "Polinômios de Chebyshev e aproximação racional",
+     "d": [
+      "Polinômios de Chebyshev",
+      "Aproximação racional de Padé"
+     ],
+     "a": "CN-1.7-T2"
+    },
+    {
+     "t": "Polinômios trigonométricos e a transformada rápida de Fourier",
+     "d": [
+      "Polinômios trigonométricos",
+      "Transformada rápida de Fourier (FFT)"
+     ],
+     "a": "CN-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Mínimos quadrados discretos",
+     "Polinômios ortogonais",
+     "Polinômios de Chebyshev",
+     "Aproximação racional de Padé",
+     "Polinômios trigonométricos",
+     "Transformada rápida de Fourier (FFT)"
+    ]
+   ],
+   "ea": [
+    "CN-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Derivação numérica e extrapolação de Richardson",
+     "d": [
+      "Derivação numérica",
+      "Extrapolação de Richardson"
+     ],
+     "a": "CN-1.8-T1"
+    },
+    {
+     "t": "Trapézio, Simpson e regras compostas",
+     "d": [
+      "Regras do trapézio e de Simpson",
+      "Integração composta"
+     ],
+     "a": "CN-1.8-T2"
+    },
+    {
+     "t": "Romberg, quadratura adaptativa e gaussiana",
+     "d": [
+      "Integração de Romberg",
+      "Quadratura adaptativa",
+      "Quadratura gaussiana"
+     ],
+     "a": "CN-1.8-T3"
+    },
+    {
+     "t": "Integrais múltiplas e impróprias",
+     "d": [
+      "Integrais múltiplas",
+      "Integrais impróprias"
+     ],
+     "a": "CN-1.8-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Derivação numérica",
+     "Extrapolação de Richardson",
+     "Regras do trapézio e de Simpson",
+     "Integração composta",
+     "Integração de Romberg",
+     "Quadratura adaptativa",
+     "Quadratura gaussiana",
+     "Integrais múltiplas",
+     "Integrais impróprias"
+    ]
+   ],
+   "ea": [
+    "CN-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Problema de valor inicial e o método de Euler",
+     "d": [
+      "Teoria elementar do problema de valor inicial",
+      "Método de Euler"
+     ],
+     "a": "CN-1.9-T1"
+    },
+    {
+     "t": "Taylor de ordem alta e Runge–Kutta",
+     "d": [
+      "Métodos de Taylor de ordem superior",
+      "Métodos de Runge–Kutta"
+     ],
+     "a": "CN-1.9-T2"
+    },
+    {
+     "t": "Controle de erro e passo adaptativo",
+     "d": [
+      "Controle de erro e Runge–Kutta–Fehlberg"
+     ],
+     "a": "CN-1.9-T3"
+    },
+    {
+     "t": "Métodos de passo múltiplo e sistemas",
+     "d": [
+      "Métodos de passo múltiplo",
+      "Equações de ordem superior e sistemas"
+     ],
+     "a": "CN-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teoria elementar do problema de valor inicial",
+     "Método de Euler",
+     "Métodos de Taylor de ordem superior",
+     "Métodos de Runge–Kutta",
+     "Controle de erro e Runge–Kutta–Fehlberg",
+     "Métodos de passo múltiplo",
+     "Equações de ordem superior e sistemas"
+    ]
+   ],
+   "ea": [
+    "CN-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Estabilidade dos métodos numéricos",
+     "d": [
+      "Estabilidade de métodos numéricos"
+     ],
+     "a": "CN-1.10-T1"
+    },
+    {
+     "t": "Equações rígidas",
+     "d": [
+      "Equações diferenciais rígidas"
+     ],
+     "a": "CN-1.10-T2"
+    },
+    {
+     "t": "Integradores simpléticos: órbitas que não fogem",
+     "d": [
+      "Integradores simpléticos (Verlet e salto de rã)"
+     ],
+     "a": "CN-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estabilidade de métodos numéricos",
+     "Equações diferenciais rígidas",
+     "Integradores simpléticos (Verlet e salto de rã)"
+    ]
+   ],
+   "ea": [
+    "CN-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Gerschgorin e o método da potência",
+     "d": [
+      "Círculos de Gerschgorin",
+      "Método da potência"
+     ],
+     "a": "CN-1.11-T1"
+    },
+    {
+     "t": "Householder e o algoritmo QR",
+     "d": [
+      "Matrizes ortogonais e transformações de semelhança",
+      "Método de Householder",
+      "Algoritmo QR"
+     ],
+     "a": "CN-1.11-T2"
+    },
+    {
+     "t": "A SVD no computador",
+     "d": [
+      "Decomposição em valores singulares numérica"
+     ],
+     "a": "CN-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Círculos de Gerschgorin",
+     "Método da potência",
+     "Matrizes ortogonais e transformações de semelhança",
+     "Método de Householder",
+     "Algoritmo QR",
+     "Decomposição em valores singulares numérica"
+    ]
+   ],
+   "ea": [
+    "CN-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Newton em várias variáveis e quase-Newton",
+     "d": [
+      "Pontos fixos em várias variáveis",
+      "Método de Newton multivariado",
+      "Quase-Newton (Broyden)"
+     ],
+     "a": "CN-1.12-T1"
+    },
+    {
+     "t": "Máxima descida e continuação",
+     "d": [
+      "Máxima descida",
+      "Homotopia e continuação"
+     ],
+     "a": "CN-1.12-T2"
+    },
+    {
+     "t": "O método do tiro",
+     "d": [
+      "Método do tiro linear e não linear"
+     ],
+     "a": "CN-1.12-T3"
+    },
+    {
+     "t": "Diferenças finitas e Rayleigh–Ritz",
+     "d": [
+      "Diferenças finitas para problemas de contorno",
+      "Método de Rayleigh–Ritz"
+     ],
+     "a": "CN-1.12-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Pontos fixos em várias variáveis",
+     "Método de Newton multivariado",
+     "Quase-Newton (Broyden)",
+     "Máxima descida",
+     "Homotopia e continuação",
+     "Método do tiro linear e não linear",
+     "Diferenças finitas para problemas de contorno",
+     "Método de Rayleigh–Ritz"
+    ]
+   ],
+   "ea": [
+    "CN-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Equações elípticas: Laplace e Poisson na malha",
+     "d": [
+      "Diferenças finitas para equações elípticas"
+     ],
+     "a": "CN-1.13-T1"
+    },
+    {
+     "t": "A equação do calor: explícito, implícito e Crank–Nicolson",
+     "d": [
+      "Equações parabólicas: explícito, implícito e Crank–Nicolson",
+      "Estabilidade e condição CFL"
+     ],
+     "a": "CN-1.13-T2"
+    },
+    {
+     "t": "A equação da onda na malha",
+     "d": [
+      "Equações hiperbólicas"
+     ],
+     "a": "CN-1.13-T3"
+    },
+    {
+     "t": "Introdução aos elementos finitos",
+     "d": [
+      "Introdução ao método dos elementos finitos"
+     ],
+     "a": "CN-1.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diferenças finitas para equações elípticas",
+     "Equações parabólicas: explícito, implícito e Crank–Nicolson",
+     "Estabilidade e condição CFL",
+     "Equações hiperbólicas",
+     "Introdução ao método dos elementos finitos"
+    ]
+   ],
+   "ea": [
+    "CN-1.13-E1"
+   ]
+  }
+ }
+}

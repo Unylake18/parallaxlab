@@ -5,7 +5,7 @@
   "name": "Física Matemática",
   "intro": [],
   "ordem": "",
-  "livros": "Boas, Mathematical Methods in the Physical Sciences · Arfken & Weber · Butkov · Churchill & Brown, Variáveis Complexas",
+  "livros": "Boas, Mathematical Methods in the Physical Sciences · Arfken & Weber · Butkov · Churchill & Brown, Variáveis Complexas · Tinkham, Group Theory and Quantum Mechanics",
   "tag": "As ferramentas matemáticas que a física usa o tempo todo, com aplicações.",
   "blocks": [
    {
@@ -36,8 +36,18 @@
      "FM 1.10",
      "FM 1.11",
      "FM 1.12",
-     "FM 1.13",
-     "FM 1.14"
+     "FM 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Teoria de grupos",
+    "ids": [
+     "FM 1.14",
+     "FM 1.15",
+     "FM 1.16",
+     "FM 1.17",
+     "FM 1.18"
     ]
    }
   ],
@@ -55,7 +65,7 @@
     "f": {
      "Pré-requisitos": "8.7; 8.16.",
      "Âncora sugerida": "“Por que uma ‘raiz de menos um’ resolve problemas de campo elétrico no plano?”",
-     "Pontes": "EM 3.1."
+     "Pontes": "EM 3."
     },
     "disp": "1.1"
    },
@@ -156,7 +166,7 @@
     "f": {
      "Pré-requisitos": "FM 1.6; 14.11.",
      "Âncora sugerida": "“Como a forma de um orbital ou de um campo vem dos mesmos polinômios?”",
-     "Pontes": "EM 3.4; MQ 1.8."
+     "Pontes": "EM 3; MQ 1.8."
     },
     "disp": "1.7"
    },
@@ -205,9 +215,9 @@
      "aplicações em fontes pontuais."
     ],
     "f": {
-     "Pré-requisitos": "8.11; EM 1.5.",
+     "Pré-requisitos": "8.11; EM 1.",
      "Âncora sugerida": "“Como uma carga pontual ‘cabe’ dentro de uma densidade?”",
-     "Pontes": "EM 1.5."
+     "Pontes": "EM 1."
     },
     "disp": "1.10"
    },
@@ -224,7 +234,7 @@
     "f": {
      "Pré-requisitos": "FM 1.10; 15.3.",
      "Âncora sugerida": "“Como resolver uma equação para qualquer fonte resolvendo só para uma fonte pontual?”",
-     "Pontes": "EM 10.2."
+     "Pontes": "EM 10."
     },
     "disp": "1.11"
    },
@@ -258,26 +268,108 @@
     "f": {
      "Pré-requisitos": "13.3; 9.13.",
      "Âncora sugerida": "“O que faz de um conjunto de números um tensor?”",
-     "Pontes": "MA 1.7; EM 12.3."
+     "Pontes": "MA 1.7; EM 12."
     },
     "disp": "1.13"
    },
    {
     "id": "FM 1.14",
-    "name": "Teoria de grupos: introdução",
+    "name": "Grupos abstratos",
     "novo": false,
     "topics": [
-     "grupos, representações e geradores;",
-     "rotações `SO(3)` e `SU(2)`;",
-     "simetrias e multipletos;",
-     "ponte com o momento angular e o spin."
+     "definição de grupo e exemplos;",
+     "teorema do rearranjo e grupos cíclicos;",
+     "subgrupos e classes laterais;",
+     "elementos conjugados e estrutura de classes;",
+     "subgrupos normais e grupos quocientes."
     ],
     "f": {
-     "Pré-requisitos": "13.3; 13.5.",
-     "Âncora sugerida": "“Por que o momento angular é, no fundo, um fato sobre rotações?”",
-     "Pontes": "MQ 1.8; MQ 1.10."
+     "Pré-requisitos": "13.3; GA 1.6.",
+     "Âncora sugerida": "“O que as simetrias de um triângulo têm a ver com a física?”",
+     "Base bibliográfica": "T1: Tinkham 2-1–2-4 · T2: Tinkham 2-5–2-9"
     },
     "disp": "1.14"
+   },
+   {
+    "id": "FM 1.15",
+    "name": "Representações e caracteres",
+    "novo": true,
+    "topics": [
+     "representações de grupos;",
+     "teorema da ortogonalidade;",
+     "caracteres e tabelas de caracteres;",
+     "decomposição de representações redutíveis;",
+     "aplicação em mecânica quântica e grupos abelianos;",
+     "funções de base;",
+     "grupos e representações produto direto."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.14; 13.5.",
+     "Âncora sugerida": "“Como uma tabela de números resume todas as simetrias de uma molécula?”",
+     "Base bibliográfica": "T1: Tinkham 3-1–3-2 · T2: Tinkham 3-3–3-5 · T3: Tinkham 3-6–3-10"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "FM 1.16",
+    "name": "Grupos pontuais: simetria de cristais e moléculas",
+    "novo": true,
+    "topics": [
+     "operadores de simetria cristalina;",
+     "os 32 grupos pontuais cristalográficos e suas representações;",
+     "representações elementares do grupo de rotações;",
+     "desdobramento por campo cristalino;",
+     "grupos duplos e efeitos de spin;",
+     "teoremas de elementos de matriz;",
+     "regras de seleção e paridade;",
+     "valência dirigida e hibridização."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.15.",
+     "Âncora sugerida": "“Por que o metano é um tetraedro perfeito?”",
+     "Base bibliográfica": "T1: Tinkham 4-1–4-3 · T2: Tinkham 4-4–4-8 · T3: Tinkham 4-9–4-10 · T4: Tinkham 4-11–4-12"
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "FM 1.17",
+    "name": "O grupo das rotações: SO(3) e SU(2)",
+    "novo": true,
+    "topics": [
+     "transformações de rotação e momento angular;",
+     "grupos contínuos;",
+     "ângulos de Euler;",
+     "homomorfismo com o grupo unitário;",
+     "representações do grupo unitário e do grupo de rotações;",
+     "matrizes de representação de rotações;",
+     "modelo vetorial;",
+     "coeficientes de Wigner e de Clebsch–Gordan."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.15; MQ 1.8.",
+     "Âncora sugerida": "“Por que existe spin meio-inteiro?”",
+     "Base bibliográfica": "T1: Tinkham 5-1–5-3; Sakurai 3.3 · T2: Tinkham 5-4–5-7 · T3: Tinkham 5-8–5-10"
+    },
+    "disp": "1.17"
+   },
+   {
+    "id": "FM 1.18",
+    "name": "Simetria em mecânica quântica: Wigner–Eckart e reversão temporal",
+    "novo": true,
+    "topics": [
+     "operadores tensoriais;",
+     "teorema de Wigner–Eckart;",
+     "coeficientes de Racah e aplicações;",
+     "grupo de rotação–inversão;",
+     "simetria de reversão temporal;",
+     "invariâncias mais gerais."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.17; MQ 1.11.",
+     "Âncora sugerida": "“Como a simetria decide quais transições atômicas acontecem?”",
+     "Base bibliográfica": "T1: Tinkham 5-11–5-14 · T2: Tinkham 5-15–5-17"
+    },
+    "disp": "1.18"
    }
   ]
  },
@@ -589,10 +681,10 @@
    "t": [
     {
      "t": "Delta de Dirac em 1D e 3D",
-     "r": "1.5-T2",
-     "u": "EM 1.5",
+     "r": "1-T14",
+     "u": "EM 1",
      "d": [
-      "Mesmo vídeo de Eletromagnetismo 1.5 (A função delta de Dirac)"
+      "Mesmo vídeo de Eletromagnetismo 1 (Análise vetorial)"
      ]
     },
     {
@@ -734,18 +826,19 @@
   "1.14": {
    "t": [
     {
-     "t": "Grupos, representações e geradores",
+     "t": "Grupos: definições, exemplos e o teorema do rearranjo",
      "d": [
-      "Grupos, representações e geradores"
+      "Definição de grupo e exemplos",
+      "Teorema do rearranjo e grupos cíclicos"
      ],
      "a": "FM-1.14-T1"
     },
     {
-     "t": "SO(3), SU(2) e a ponte com o spin",
+     "t": "Subgrupos, classes e grupos quocientes",
      "d": [
-      "Rotações `SO(3)` e `SU(2)`",
-      "Simetrias e multipletos",
-      "Ponte com o momento angular e o spin"
+      "Subgrupos e classes laterais",
+      "Elementos conjugados e estrutura de classes",
+      "Subgrupos normais e grupos quocientes"
      ],
      "a": "FM-1.14-T2"
     }
@@ -754,14 +847,197 @@
    "n": "",
    "ed": [
     [
-     "Grupos, representações e geradores",
-     "Rotações `SO(3)` e `SU(2)`",
-     "Simetrias e multipletos",
-     "Ponte com o momento angular e o spin"
+     "Definição de grupo e exemplos",
+     "Teorema do rearranjo e grupos cíclicos",
+     "Subgrupos e classes laterais",
+     "Elementos conjugados e estrutura de classes",
+     "Subgrupos normais e grupos quocientes"
     ]
    ],
    "ea": [
     "FM-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Representações e o teorema da ortogonalidade",
+     "d": [
+      "Representações de grupos",
+      "Teorema da ortogonalidade"
+     ],
+     "a": "FM-1.15-T1"
+    },
+    {
+     "t": "Caracteres e tabelas de caracteres",
+     "d": [
+      "Caracteres e tabelas de caracteres",
+      "Decomposição de representações redutíveis"
+     ],
+     "a": "FM-1.15-T2"
+    },
+    {
+     "t": "Grupos em mecânica quântica: funções de base e produtos diretos",
+     "d": [
+      "Aplicação em mecânica quântica e grupos abelianos",
+      "Funções de base",
+      "Grupos e representações produto direto"
+     ],
+     "a": "FM-1.15-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Representações de grupos",
+     "Teorema da ortogonalidade",
+     "Caracteres e tabelas de caracteres",
+     "Decomposição de representações redutíveis",
+     "Aplicação em mecânica quântica e grupos abelianos",
+     "Funções de base",
+     "Grupos e representações produto direto"
+    ]
+   ],
+   "ea": [
+    "FM-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Operadores de simetria e os 32 grupos pontuais",
+     "d": [
+      "Operadores de simetria cristalina",
+      "Os 32 grupos pontuais cristalográficos e suas representações"
+     ],
+     "a": "FM-1.16-T1"
+    },
+    {
+     "t": "Desdobramento de níveis por campo cristalino",
+     "d": [
+      "Representações elementares do grupo de rotações",
+      "Desdobramento por campo cristalino",
+      "Grupos duplos e efeitos de spin"
+     ],
+     "a": "FM-1.16-T2"
+    },
+    {
+     "t": "Elementos de matriz, regras de seleção e paridade",
+     "d": [
+      "Teoremas de elementos de matriz",
+      "Regras de seleção e paridade"
+     ],
+     "a": "FM-1.16-T3"
+    },
+    {
+     "t": "Valência dirigida: a hibridização vista por grupos",
+     "d": [
+      "Valência dirigida e hibridização"
+     ],
+     "a": "FM-1.16-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores de simetria cristalina",
+     "Os 32 grupos pontuais cristalográficos e suas representações",
+     "Representações elementares do grupo de rotações",
+     "Desdobramento por campo cristalino",
+     "Grupos duplos e efeitos de spin",
+     "Teoremas de elementos de matriz",
+     "Regras de seleção e paridade",
+     "Valência dirigida e hibridização"
+    ]
+   ],
+   "ea": [
+    "FM-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Rotações, grupos contínuos e ângulos de Euler",
+     "d": [
+      "Transformações de rotação e momento angular",
+      "Grupos contínuos",
+      "Ângulos de Euler"
+     ],
+     "a": "FM-1.17-T1"
+    },
+    {
+     "t": "O homomorfismo SU(2)→SO(3) e o spin",
+     "d": [
+      "Homomorfismo com o grupo unitário",
+      "Representações do grupo unitário e do grupo de rotações",
+      "Matrizes de representação de rotações"
+     ],
+     "a": "FM-1.17-T2"
+    },
+    {
+     "t": "Modelo vetorial e coeficientes de Clebsch–Gordan",
+     "d": [
+      "Modelo vetorial",
+      "Coeficientes de Wigner e de Clebsch–Gordan"
+     ],
+     "a": "FM-1.17-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformações de rotação e momento angular",
+     "Grupos contínuos",
+     "Ângulos de Euler",
+     "Homomorfismo com o grupo unitário",
+     "Representações do grupo unitário e do grupo de rotações",
+     "Matrizes de representação de rotações",
+     "Modelo vetorial",
+     "Coeficientes de Wigner e de Clebsch–Gordan"
+    ]
+   ],
+   "ea": [
+    "FM-1.17-E1"
+   ]
+  },
+  "1.18": {
+   "t": [
+    {
+     "t": "Operadores tensoriais, Wigner–Eckart e Racah",
+     "d": [
+      "Operadores tensoriais",
+      "Teorema de Wigner–Eckart",
+      "Coeficientes de Racah e aplicações"
+     ],
+     "a": "FM-1.18-T1"
+    },
+    {
+     "t": "Rotação–inversão e reversão temporal",
+     "d": [
+      "Grupo de rotação–inversão",
+      "Simetria de reversão temporal",
+      "Invariâncias mais gerais"
+     ],
+     "a": "FM-1.18-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores tensoriais",
+     "Teorema de Wigner–Eckart",
+     "Coeficientes de Racah e aplicações",
+     "Grupo de rotação–inversão",
+     "Simetria de reversão temporal",
+     "Invariâncias mais gerais"
+    ]
+   ],
+   "ea": [
+    "FM-1.18-E1"
    ]
   }
  }

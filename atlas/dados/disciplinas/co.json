@@ -1,0 +1,725 @@
+{
+ "disciplina": {
+  "key": "co",
+  "num": 0,
+  "name": "Cosmologia",
+  "intro": [],
+  "ordem": "",
+  "livros": "Ryden, Introduction to Cosmology · Hartle, Gravity (caps. 17–19) · Carroll, Spacetime and Geometry (cap. 8) · Schutz (cap. 12)",
+  "tag": "O universo em expansão: de Olbers e Hubble à inflação e à formação das galáxias.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "O universo em expansão",
+    "ids": [
+     "CO 1.1",
+     "CO 1.2",
+     "CO 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Modelos de universo",
+    "ids": [
+     "CO 1.4",
+     "CO 1.5",
+     "CO 1.6"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Componentes e história térmica",
+    "ids": [
+     "CO 1.7",
+     "CO 1.8",
+     "CO 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Origem e estrutura",
+    "ids": [
+     "CO 1.10",
+     "CO 1.11"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "CO 1.1",
+    "name": "Observações fundamentais",
+    "novo": true,
+    "topics": [
+     "paradoxo de Olbers;",
+     "isotropia e homogeneidade;",
+     "princípio cosmológico;",
+     "desvio para o vermelho proporcional à distância;",
+     "o universo em expansão;",
+     "tipos de partículas;",
+     "radiação cósmica de fundo em micro-ondas."
+    ],
+    "f": {
+     "Pré-requisitos": "7.6; 4.13.",
+     "Âncora sugerida": "“Se o universo é infinito e cheio de estrelas, por que a noite é escura?”",
+     "Base bibliográfica": "T1: Ryden 2.1 · T2: Ryden 2.2; Hartle 17.1 · T3: Ryden 2.3; Hartle 17.2 · T4: Ryden 2.4–2.5; Hartle 17.3"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "CO 1.2",
+    "name": "Curvatura e a métrica de Robertson–Walker",
+    "novo": true,
+    "topics": [
+     "princípio da equivalência;",
+     "descrevendo a curvatura;",
+     "espaços-tempos homogêneos e isotrópicos;",
+     "métrica de Robertson–Walker;",
+     "distância própria;",
+     "desvio para o vermelho cosmológico."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.1; RG 1.5.",
+     "Âncora sugerida": "“Como saber se o espaço é curvo medindo triângulos?”",
+     "Base bibliográfica": "T1: Ryden 3.1–3.2 · T2: Ryden 3.3; Hartle 18.1, 18.6; Carroll 8.1–8.2 · T3: Ryden 3.4; Hartle 18.2"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "CO 1.3",
+    "name": "Dinâmica cósmica: a equação de Friedmann",
+    "novo": true,
+    "topics": [
+     "equação de Friedmann;",
+     "equação do fluido;",
+     "equação da aceleração;",
+     "equações de estado;",
+     "a constante cosmológica."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.2; RG 1.14.",
+     "Âncora sugerida": "“O universo vai se expandir para sempre?”",
+     "Base bibliográfica": "T1: Ryden 4.1 · T2: Ryden 4.2; Carroll 8.3 · T3: Ryden 4.3–4.4; Hartle 18.3"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "CO 1.4",
+    "name": "Universos de um componente",
+    "novo": true,
+    "topics": [
+     "evolução da densidade de energia;",
+     "universos espacialmente planos;",
+     "universo só de matéria e só de radiação;",
+     "universo só de curvatura;",
+     "universo só de Λ."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.3; 14.2.",
+     "Âncora sugerida": "“Como cresce um universo feito só de luz?”",
+     "Base bibliográfica": "T1: Ryden 5.1 · T2: Ryden 5.3–5.5; Hartle 18.4 · T3: Ryden 5.2, 5.6"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "CO 1.5",
+    "name": "Universos de vários componentes e o modelo de referência",
+    "novo": true,
+    "topics": [
+     "matéria e curvatura;",
+     "matéria e Λ;",
+     "matéria, curvatura e Λ;",
+     "radiação e matéria;",
+     "o modelo de referência;",
+     "idade e tamanho do universo."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.4.",
+     "Âncora sugerida": "“Quantos anos tem o universo?”",
+     "Base bibliográfica": "T1: Ryden 6.1 · T2: Ryden 6.2–6.3 · T3: Ryden 6.4–6.5; Hartle 18.5, 18.7; Carroll 8.4"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "CO 1.6",
+    "name": "Medindo os parâmetros cosmológicos",
+    "novo": true,
+    "topics": [
+     "a busca por dois números;",
+     "distância de luminosidade;",
+     "distância de diâmetro angular;",
+     "velas-padrão e a constante de Hubble;",
+     "velas-padrão e a aceleração."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.5.",
+     "Âncora sugerida": "“Como se descobriu que a expansão está acelerando?”",
+     "Base bibliográfica": "T1: Ryden 7.1–7.3; Carroll 8.5 · T2: Ryden 7.4; Hartle 19.1 · T3: Ryden 7.5"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "CO 1.7",
+    "name": "Matéria escura",
+    "novo": true,
+    "topics": [
+     "matéria visível;",
+     "matéria escura nas galáxias;",
+     "matéria escura em aglomerados;",
+     "lentes gravitacionais;",
+     "candidatos: WIMPs e MACHOs."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.6; RG 1.8.",
+     "Âncora sugerida": "“Como pesar algo que não emite luz?”",
+     "Base bibliográfica": "T1: Ryden 8.1–8.2 · T2: Ryden 8.3 · T3: Ryden 8.4; Carroll 8.6 · T4: Ryden 8.5"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "CO 1.8",
+    "name": "A radiação cósmica de fundo",
+    "novo": true,
+    "topics": [
+     "observando a radiação cósmica de fundo;",
+     "recombinação e desacoplamento;",
+     "física da recombinação;",
+     "flutuações de temperatura;",
+     "o que causa as flutuações."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.5; FE 1.8.",
+     "Âncora sugerida": "“Qual é a foto mais antiga do universo?”",
+     "Base bibliográfica": "T1: Ryden 9.1 · T2: Ryden 9.2–9.3 · T3: Ryden 9.4–9.5"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "CO 1.9",
+    "name": "Nucleossíntese primordial",
+    "novo": true,
+    "topics": [
+     "física nuclear e cosmologia;",
+     "nêutrons e prótons;",
+     "síntese do deutério;",
+     "além do deutério;",
+     "assimetria bárion–antibárion."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.8; 7.12.",
+     "Âncora sugerida": "“De onde vem o hélio do universo?”",
+     "Base bibliográfica": "T1: Ryden 10.1–10.2 · T2: Ryden 10.3 · T3: Ryden 10.4–10.5"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "CO 1.10",
+    "name": "Inflação",
+    "novo": true,
+    "topics": [
+     "problema da planura;",
+     "problema do horizonte;",
+     "problema dos monopolos;",
+     "a solução inflacionária;",
+     "a física da inflação."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.5; CO 1.8.",
+     "Âncora sugerida": "“Por que regiões que nunca se tocaram têm a mesma temperatura?”",
+     "Base bibliográfica": "T1: Ryden 11.1–11.3 · T2: Ryden 11.4; Hartle 19.2; Carroll 8.8 · T3: Ryden 11.5"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "CO 1.11",
+    "name": "Formação de estrutura",
+    "novo": true,
+    "topics": [
+     "instabilidade gravitacional;",
+     "comprimento de Jeans;",
+     "instabilidade num universo em expansão;",
+     "espectro de potência;",
+     "matéria escura quente e fria."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.7; CO 1.10.",
+     "Âncora sugerida": "“Como de uma sopa quase lisa nasceram as galáxias?”",
+     "Base bibliográfica": "T1: Ryden 12.1–12.2 · T2: Ryden 12.3 · T3: Ryden 12.4–12.5; Schutz 12.4"
+    },
+    "disp": "1.11"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Por que o céu noturno é escuro",
+     "d": [
+      "Paradoxo de Olbers"
+     ],
+     "a": "CO-1.1-T1"
+    },
+    {
+     "t": "Isotropia, homogeneidade e o princípio cosmológico",
+     "d": [
+      "Isotropia e homogeneidade",
+      "Princípio cosmológico"
+     ],
+     "a": "CO-1.1-T2"
+    },
+    {
+     "t": "A lei de Hubble",
+     "d": [
+      "Desvio para o vermelho proporcional à distância",
+      "O universo em expansão"
+     ],
+     "a": "CO-1.1-T3"
+    },
+    {
+     "t": "O inventário do universo e a radiação de fundo",
+     "d": [
+      "Tipos de partículas",
+      "Radiação cósmica de fundo em micro-ondas"
+     ],
+     "a": "CO-1.1-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Paradoxo de Olbers",
+     "Isotropia e homogeneidade",
+     "Princípio cosmológico",
+     "Desvio para o vermelho proporcional à distância",
+     "O universo em expansão",
+     "Tipos de partículas",
+     "Radiação cósmica de fundo em micro-ondas"
+    ]
+   ],
+   "ea": [
+    "CO-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Equivalência e curvatura: triângulos na esfera e na sela",
+     "d": [
+      "Princípio da equivalência",
+      "Descrevendo a curvatura"
+     ],
+     "a": "CO-1.2-T1"
+    },
+    {
+     "t": "A métrica de Robertson–Walker",
+     "d": [
+      "Espaços-tempos homogêneos e isotrópicos",
+      "Métrica de Robertson–Walker"
+     ],
+     "a": "CO-1.2-T2"
+    },
+    {
+     "t": "Distância própria e redshift cosmológico",
+     "d": [
+      "Distância própria",
+      "Desvio para o vermelho cosmológico"
+     ],
+     "a": "CO-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio da equivalência",
+     "Descrevendo a curvatura",
+     "Espaços-tempos homogêneos e isotrópicos",
+     "Métrica de Robertson–Walker",
+     "Distância própria",
+     "Desvio para o vermelho cosmológico"
+    ]
+   ],
+   "ea": [
+    "CO-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "A equação de Friedmann pela esfera newtoniana",
+     "d": [
+      "Equação de Friedmann"
+     ],
+     "a": "CO-1.3-T1"
+    },
+    {
+     "t": "Equações do fluido e da aceleração",
+     "d": [
+      "Equação do fluido",
+      "Equação da aceleração"
+     ],
+     "a": "CO-1.3-T2"
+    },
+    {
+     "t": "Equações de estado e aprendendo a amar o Λ",
+     "d": [
+      "Equações de estado",
+      "A constante cosmológica"
+     ],
+     "a": "CO-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de Friedmann",
+     "Equação do fluido",
+     "Equação da aceleração",
+     "Equações de estado",
+     "A constante cosmológica"
+    ]
+   ],
+   "ea": [
+    "CO-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Como cada componente se dilui",
+     "d": [
+      "Evolução da densidade de energia"
+     ],
+     "a": "CO-1.4-T1"
+    },
+    {
+     "t": "Universos planos de matéria e de radiação",
+     "d": [
+      "Universos espacialmente planos",
+      "Universo só de matéria e só de radiação"
+     ],
+     "a": "CO-1.4-T2"
+    },
+    {
+     "t": "Universo só de curvatura e só de Λ",
+     "d": [
+      "Universo só de curvatura",
+      "Universo só de Λ"
+     ],
+     "a": "CO-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Evolução da densidade de energia",
+     "Universos espacialmente planos",
+     "Universo só de matéria e só de radiação",
+     "Universo só de curvatura",
+     "Universo só de Λ"
+    ]
+   ],
+   "ea": [
+    "CO-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Matéria e curvatura: Big Crunch ou expansão eterna",
+     "d": [
+      "Matéria e curvatura"
+     ],
+     "a": "CO-1.5-T1"
+    },
+    {
+     "t": "Matéria, curvatura e Λ: Big Bounce e Big Chill",
+     "d": [
+      "Matéria e Λ",
+      "Matéria, curvatura e Λ"
+     ],
+     "a": "CO-1.5-T2"
+    },
+    {
+     "t": "Radiação e matéria; idade e tamanho no modelo de referência",
+     "d": [
+      "Radiação e matéria",
+      "O modelo de referência",
+      "Idade e tamanho do universo"
+     ],
+     "a": "CO-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Matéria e curvatura",
+     "Matéria e Λ",
+     "Matéria, curvatura e Λ",
+     "Radiação e matéria",
+     "O modelo de referência",
+     "Idade e tamanho do universo"
+    ]
+   ],
+   "ea": [
+    "CO-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Distância de luminosidade e de diâmetro angular",
+     "d": [
+      "A busca por dois números",
+      "Distância de luminosidade",
+      "Distância de diâmetro angular"
+     ],
+     "a": "CO-1.6-T1"
+    },
+    {
+     "t": "Cefeidas, velas-padrão e H₀",
+     "d": [
+      "Velas-padrão e a constante de Hubble"
+     ],
+     "a": "CO-1.6-T2"
+    },
+    {
+     "t": "Supernovas Ia e o universo acelerado",
+     "d": [
+      "Velas-padrão e a aceleração"
+     ],
+     "a": "CO-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "A busca por dois números",
+     "Distância de luminosidade",
+     "Distância de diâmetro angular",
+     "Velas-padrão e a constante de Hubble",
+     "Velas-padrão e a aceleração"
+    ]
+   ],
+   "ea": [
+    "CO-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Matéria visível e curvas de rotação",
+     "d": [
+      "Matéria visível",
+      "Matéria escura nas galáxias"
+     ],
+     "a": "CO-1.7-T1"
+    },
+    {
+     "t": "Aglomerados: de Zwicky ao gás em raios X",
+     "d": [
+      "Matéria escura em aglomerados"
+     ],
+     "a": "CO-1.7-T2"
+    },
+    {
+     "t": "Lentes gravitacionais pesam o invisível",
+     "d": [
+      "Lentes gravitacionais"
+     ],
+     "a": "CO-1.7-T3"
+    },
+    {
+     "t": "Do que é feita a matéria escura?",
+     "d": [
+      "Candidatos: WIMPs e MACHOs"
+     ],
+     "a": "CO-1.7-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Matéria visível",
+     "Matéria escura nas galáxias",
+     "Matéria escura em aglomerados",
+     "Lentes gravitacionais",
+     "Candidatos: WIMPs e MACHOs"
+    ]
+   ],
+   "ea": [
+    "CO-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Observando a radiação de fundo: COBE e WMAP",
+     "d": [
+      "Observando a radiação cósmica de fundo"
+     ],
+     "a": "CO-1.8-T1"
+    },
+    {
+     "t": "Recombinação e desacoplamento: a equação de Saha",
+     "d": [
+      "Recombinação e desacoplamento",
+      "Física da recombinação"
+     ],
+     "a": "CO-1.8-T2"
+    },
+    {
+     "t": "Flutuações de temperatura e oscilações acústicas",
+     "d": [
+      "Flutuações de temperatura",
+      "O que causa as flutuações"
+     ],
+     "a": "CO-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Observando a radiação cósmica de fundo",
+     "Recombinação e desacoplamento",
+     "Física da recombinação",
+     "Flutuações de temperatura",
+     "O que causa as flutuações"
+    ]
+   ],
+   "ea": [
+    "CO-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Física nuclear no universo primordial e a razão nêutron–próton",
+     "d": [
+      "Física nuclear e cosmologia",
+      "Nêutrons e prótons"
+     ],
+     "a": "CO-1.9-T1"
+    },
+    {
+     "t": "O gargalo do deutério",
+     "d": [
+      "Síntese do deutério"
+     ],
+     "a": "CO-1.9-T2"
+    },
+    {
+     "t": "Hélio, lítio e a assimetria bárion–antibárion",
+     "d": [
+      "Além do deutério",
+      "Assimetria bárion–antibárion"
+     ],
+     "a": "CO-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Física nuclear e cosmologia",
+     "Nêutrons e prótons",
+     "Síntese do deutério",
+     "Além do deutério",
+     "Assimetria bárion–antibárion"
+    ]
+   ],
+   "ea": [
+    "CO-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Problemas da planura, do horizonte e dos monopolos",
+     "d": [
+      "Problema da planura",
+      "Problema do horizonte",
+      "Problema dos monopolos"
+     ],
+     "a": "CO-1.10-T1"
+    },
+    {
+     "t": "A solução inflacionária",
+     "d": [
+      "A solução inflacionária"
+     ],
+     "a": "CO-1.10-T2"
+    },
+    {
+     "t": "A física do inflaton",
+     "d": [
+      "A física da inflação"
+     ],
+     "a": "CO-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Problema da planura",
+     "Problema do horizonte",
+     "Problema dos monopolos",
+     "A solução inflacionária",
+     "A física da inflação"
+    ]
+   ],
+   "ea": [
+    "CO-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Instabilidade gravitacional e comprimento de Jeans",
+     "d": [
+      "Instabilidade gravitacional",
+      "Comprimento de Jeans"
+     ],
+     "a": "CO-1.11-T1"
+    },
+    {
+     "t": "Instabilidade num universo em expansão",
+     "d": [
+      "Instabilidade num universo em expansão"
+     ],
+     "a": "CO-1.11-T2"
+    },
+    {
+     "t": "Espectro de potência e matéria escura quente ou fria",
+     "d": [
+      "Espectro de potência",
+      "Matéria escura quente e fria"
+     ],
+     "a": "CO-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Instabilidade gravitacional",
+     "Comprimento de Jeans",
+     "Instabilidade num universo em expansão",
+     "Espectro de potência",
+     "Matéria escura quente e fria"
+    ]
+   ],
+   "ea": [
+    "CO-1.11-E1"
+   ]
+  }
+ }
+}

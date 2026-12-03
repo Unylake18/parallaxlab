@@ -39,11 +39,13 @@ SAIDA_PADRAO = RAIZ.parent / "docs" / "mapa_interativo" / "mapa_parallax_lab.htm
 STATUS_VIDEO = {"entregue", "producao"}
 FORMATOS = {"longo", "curto"}
 # IDs internos de módulo: "4.10", "EM 7.2", "MA 1.1"...
-RE_ID = re.compile(r"\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) )?\d+\.\d+\b")
+# o Eletromagnetismo usa um módulo por capítulo do Griffiths: "EM 2"
+RE_ID = re.compile(r"\bEM \d+\b(?!\.\d)|\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN) )?\d+\.\d+\b")
 # Prefixo do atlas_id por disciplina interna.
 PREFIXO = {"d4": "F1", "d5": "F2", "d6": "F3", "d7": "F4", "em": "EM", "d8": "C1", "d9": "C2", "d10": "C3",
            "d11": "C4", "d13": "AL", "d14": "EDO", "d15": "EDP", "ma": "MA", "mq": "MQ", "fe": "FE",
-           "fm": "FM", "fc": "FC", "ms": "MS", "ga": "GA", "pe": "PE"}
+           "fm": "FM", "fc": "FC", "ms": "MS", "ga": "GA", "pe": "PE", "tm": "TM", "rg": "RG", "co": "CO",
+           "fl": "FL", "pa": "PA", "nu": "NU", "es": "ES", "a2": "A2", "vc": "VC", "cn": "CN"}
 RE_AID = re.compile(r"^([A-Z0-9]+)-([A-Z]?[0-9.]+|[A-C])-([TE])(\d+)$")
 NOME_SERIE = {"d4": "Física I", "d5": "Física II", "d6": "Física III", "d7": "Física IV", "em": "Eletromagnetismo",
               "d8": "Cálculo I", "d9": "Cálculo II", "d10": "Cálculo III", "d11": "Cálculo IV",
@@ -157,12 +159,26 @@ def _nk(x) -> str:
     return _norm(re.sub(r"[;.\s]+$", "", re.sub(r"[`*]", "", str(x))).strip())
 
 
+def _melhor_topico(tt: list[str], z: str) -> int:
+    """Índice do tópico que melhor casa com a descrição z (ambos normalizados): igual > z começa com o tópico
+    (ou com uma de suas cláusulas separadas por ';') > o tópico começa com z. Empate: o mais específico, depois o primeiro."""
+    best, bi = None, -1
+    for i, t in enumerate(tt):
+        for c in [t] + [x.strip() for x in t.split(";") if x.strip()]:
+            if c == z: k = (3, len(c))
+            elif z.startswith(c): k = (2, len(c))
+            elif c.startswith(z): k = (1, len(z))
+            else: continue
+            if best is None or k > best:
+                best, bi = k, i
+    return bi
+
+
 def _topic_idx(mod: dict, dl: list) -> list[str]:
     tt = [_nk(t) for t in mod["topics"]]
     out = []
     for d in dl:
-        z = _nk(d)
-        i = next((i for i, t in enumerate(tt) if t == z or t.startswith(z) or z.startswith(t)), -1)
+        i = _melhor_topico(tt, _nk(d))
         if i >= 0 and f"#{i}" not in out:
             out.append(f"#{i}")
     return out
@@ -508,7 +524,8 @@ def gerar(data: dict, plans: dict) -> str:
     js = js.replace("__DATA__", _json(data), 1).replace("__PLANS__", _json(plans), 1)
     html = (PAGINA / "estrutura.html").read_text(encoding="utf-8")
     css = (PAGINA / "estilo.css").read_text(encoding="utf-8")
-    return html.replace("__CSS__", css, 1).replace("__JS__", js, 1)
+    logo = (PAGINA / "logo.b64").read_text(encoding="utf-8").strip()
+    return html.replace("__CSS__", css, 1).replace("__JS__", js, 1).replace("__LOGO__", logo, 1)
 
 
 def main() -> None:

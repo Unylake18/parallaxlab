@@ -1,0 +1,1448 @@
+{
+ "disciplina": {
+  "key": "es",
+  "num": 0,
+  "name": "Física do Estado Sólido",
+  "intro": [],
+  "ordem": "",
+  "livros": "Ashcroft e Mermin, Solid State Physics (1976)",
+  "tag": "Do gás de elétrons de Drude à supercondutividade, na ordem do Ashcroft e Mermin.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Elétrons livres",
+    "ids": [
+     "ES 1.1",
+     "ES 1.2"
+    ]
+   },
+   {
+    "area": "",
+    "name": "O cristal",
+    "ids": [
+     "ES 1.3",
+     "ES 1.4",
+     "ES 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Bandas",
+    "ids": [
+     "ES 1.6",
+     "ES 1.7",
+     "ES 1.8",
+     "ES 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Elétrons em metais",
+    "ids": [
+     "ES 1.10",
+     "ES 1.11",
+     "ES 1.12"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Coesão e vibrações",
+    "ids": [
+     "ES 1.13",
+     "ES 1.14",
+     "ES 1.15",
+     "ES 1.16",
+     "ES 1.17"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Dielétricos e semicondutores",
+    "ids": [
+     "ES 1.18",
+     "ES 1.19",
+     "ES 1.20",
+     "ES 1.21"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Magnetismo e supercondutividade",
+    "ids": [
+     "ES 1.22",
+     "ES 1.23",
+     "ES 1.24"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "ES 1.1",
+    "name": "Drude: o metal como gás de elétrons",
+    "novo": true,
+    "topics": [
+     "hipóteses do modelo de Drude;",
+     "condutividade DC e tempo de relaxação;",
+     "efeito Hall e magnetorresistência;",
+     "condutividade AC e a transparência no ultravioleta;",
+     "condutividade térmica e lei de Wiedemann–Franz."
+    ],
+    "f": {
+     "Pré-requisitos": "6.7; FE 1.2.",
+     "Âncora sugerida": "“Por que os metais alcalinos ficam transparentes no ultravioleta?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 1 · T2: Ashcroft e Mermin cap. 1 · T3: Ashcroft e Mermin cap. 1"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "ES 1.2",
+    "name": "Sommerfeld: o gás de Fermi",
+    "novo": true,
+    "topics": [
+     "estado fundamental do gás de elétrons;",
+     "energia, temperatura e velocidade de Fermi;",
+     "distribuição de Fermi–Dirac;",
+     "calor específico eletrônico linear em T;",
+     "condução em Sommerfeld;",
+     "falhas do modelo do elétron livre: sinal de Hall e isolantes."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.1; FE 1.10.",
+     "Âncora sugerida": "“Por que os elétrons de um metal quase não contribuem para o calor específico?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 2 · T2: Ashcroft e Mermin cap. 2 · T3: Ashcroft e Mermin caps. 2–3"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "ES 1.3",
+    "name": "Redes cristalinas",
+    "novo": true,
+    "topics": [
+     "rede de Bravais;",
+     "redes cúbicas fcc e bcc;",
+     "células primitiva, convencional e de Wigner–Seitz;",
+     "redes com base: diamante, hcp, NaCl, CsCl e blenda;",
+     "sete sistemas cristalinos e 14 redes de Bravais;",
+     "grupos pontuais e espaciais."
+    ],
+    "f": {
+     "Pré-requisitos": "13.11; GA 1.4.",
+     "Âncora sugerida": "“Quantas maneiras existem de empilhar laranjas sem deixar buraco?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 4 · T2: Ashcroft e Mermin cap. 4 · T3: Ashcroft e Mermin cap. 4 · T4: Ashcroft e Mermin cap. 7; FM 1.16"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "ES 1.4",
+    "name": "Rede recíproca e zonas de Brillouin",
+    "novo": true,
+    "topics": [
+     "definição de rede recíproca;",
+     "primeira zona de Brillouin;",
+     "planos da rede e índices de Miller."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.3; 15.6.",
+     "Âncora sugerida": "“Por que um cristal tem um gêmeo no espaço das frequências?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 5 · T2: Ashcroft e Mermin cap. 5"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "ES 1.5",
+    "name": "Difração de raios X",
+    "novo": true,
+    "topics": [
+     "formulações de Bragg e de von Laue;",
+     "construção de Ewald;",
+     "métodos de Laue, do cristal girante e do pó;",
+     "fator de estrutura geométrico;",
+     "fator de forma atômico."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.4; 7.3.",
+     "Âncora sugerida": "“Como uma foto de pontinhos revelou a dupla hélice?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 6 · T2: Ashcroft e Mermin cap. 6 · T3: Ashcroft e Mermin cap. 6"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "ES 1.6",
+    "name": "Teorema de Bloch e superfície de Fermi",
+    "novo": true,
+    "topics": [
+     "teorema de Bloch;",
+     "condição de contorno de Born–von Karman;",
+     "bandas de energia e superfície de Fermi;",
+     "densidade de níveis e singularidades de van Hove."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.4; MQ 1.20.",
+     "Âncora sugerida": "“Por que o elétron atravessa um cristal perfeito sem bater em nada?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 8 · T2: Ashcroft e Mermin cap. 8"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "ES 1.7",
+    "name": "Elétron quase livre: o gap nasce no plano de Bragg",
+    "novo": true,
+    "topics": [
+     "níveis de energia perto de um plano de Bragg;",
+     "o gap de energia;",
+     "bandas em uma dimensão;",
+     "zonas de Brillouin superiores."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.6.",
+     "Âncora sugerida": "“De onde vem o gap que separa um metal de um isolante?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 9 · T2: Ashcroft e Mermin cap. 9"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "ES 1.8",
+    "name": "Tight-binding e métodos de cálculo de bandas",
+    "novo": true,
+    "topics": [
+     "método tight-binding;",
+     "banda s de um orbital atômico;",
+     "funções de Wannier;",
+     "métodos celular, APW, KKR e OPW;",
+     "pseudopotencial."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.6; MQ 1.19.",
+     "Âncora sugerida": "“Como os níveis de dois átomos viram uma banda quando juntamos um trilhão deles?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 10 · T2: Ashcroft e Mermin cap. 10 · T3: Ashcroft e Mermin cap. 11"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "ES 1.9",
+    "name": "Dinâmica semiclássica: massa efetiva e buracos",
+    "novo": true,
+    "topics": [
+     "modelo semiclássico de Bloch;",
+     "equações de movimento semiclássicas;",
+     "banda cheia é inerte;",
+     "buracos e massa efetiva;",
+     "órbitas em campo magnético;",
+     "efeito Hall com buracos."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.7; 4.6.",
+     "Âncora sugerida": "“Por que o efeito Hall de alguns metais tem o sinal trocado?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 12 · T2: Ashcroft e Mermin cap. 12 · T3: Ashcroft e Mermin cap. 12"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "ES 1.10",
+    "name": "Transporte em metais e a equação de Boltzmann",
+    "novo": true,
+    "topics": [
+     "tempo de relaxação e distribuição fora do equilíbrio;",
+     "condutividade DC, AC, térmica e termoelétrica;",
+     "equação de Boltzmann;",
+     "espalhamento por impurezas e regra de Matthiessen."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.9; FE 1.14.",
+     "Âncora sugerida": "“Por que a resistência de um metal sobe com a temperatura?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 13 · T2: Ashcroft e Mermin cap. 16"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "ES 1.11",
+    "name": "Medindo a superfície de Fermi e as bandas dos metais",
+    "novo": true,
+    "topics": [
+     "efeito de Haas–van Alphen;",
+     "níveis de Landau;",
+     "metais alcalinos e nobres (o pescoço do cobre);",
+     "metais de transição, semimetais e terras raras."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.9.",
+     "Âncora sugerida": "“Como se fotografa uma superfície que só existe no espaço dos momentos?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 14 · T2: Ashcroft e Mermin cap. 15"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "ES 1.12",
+    "name": "Além dos elétrons independentes; superfícies",
+    "novo": true,
+    "topics": [
+     "Hartree–Fock;",
+     "blindagem de Thomas–Fermi e de Lindhard;",
+     "teoria do líquido de Fermi e quasipartículas;",
+     "função trabalho e potencial de contato;",
+     "emissão termiônica, LEED e estados de superfície."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.2; MQ 1.17.",
+     "Âncora sugerida": "“Por que um metal blinda uma carga em menos de um ângstrom?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 17 · T2: Ashcroft e Mermin cap. 17 · T3: Ashcroft e Mermin cap. 18"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "ES 1.13",
+    "name": "Classificação dos sólidos e energia de coesão",
+    "novo": true,
+    "topics": [
+     "classificação dos sólidos e raios iônicos;",
+     "ligação de hidrogênio;",
+     "gases nobres com Lennard-Jones;",
+     "constante de Madelung e cristais iônicos;",
+     "coesão em covalentes e metais."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.3; FC 1.8.",
+     "Âncora sugerida": "“O que segura um cristal de sal de pé?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 19 · T2: Ashcroft e Mermin cap. 20"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "ES 1.14",
+    "name": "Vibrações da rede: o cristal harmônico clássico",
+    "novo": true,
+    "topics": [
+     "falhas do modelo de rede estática;",
+     "aproximação harmônica e lei de Dulong–Petit;",
+     "cadeia monoatômica;",
+     "cadeia com base: ramos acústico e óptico;",
+     "rede 3D e elasticidade."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.3; 5.10.",
+     "Âncora sugerida": "“Por que o som num cristal tem velocidade máxima?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 21 · T2: Ashcroft e Mermin cap. 22 · T3: Ashcroft e Mermin cap. 22"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "ES 1.15",
+    "name": "Fônons e calor específico: Einstein e Debye",
+    "novo": true,
+    "topics": [
+     "quantização das vibrações: fônons;",
+     "calor específico em alta e baixa temperatura;",
+     "modelos de Einstein e de Debye;",
+     "densidade de modos e analogia com o corpo negro."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.14; FE 1.11.",
+     "Âncora sugerida": "“Por que o calor específico do diamante despenca no frio?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 23 · T2: Ashcroft e Mermin cap. 23"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "ES 1.16",
+    "name": "Medindo fônons e efeitos anarmônicos",
+    "novo": true,
+    "topics": [
+     "espalhamento de nêutrons;",
+     "espalhamento Raman e Brillouin;",
+     "expansão térmica e parâmetro de Grüneisen;",
+     "condutividade térmica da rede e processos umklapp;",
+     "segundo som."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.15.",
+     "Âncora sugerida": "“Por que os sólidos dilatam quando esquentam?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 24 · T2: Ashcroft e Mermin cap. 25 · T3: Ashcroft e Mermin cap. 25"
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "ES 1.17",
+    "name": "Fônons em metais",
+    "novo": true,
+    "topics": [
+     "anomalias de Kohn;",
+     "interação elétron–elétron mediada por fônons;",
+     "resistividade em T⁵ (Bloch–Grüneisen)."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.15; ES 1.10.",
+     "Âncora sugerida": "“Por que a resistência de um metal cai como T⁵ no frio?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 26 · T2: Ashcroft e Mermin cap. 26"
+    },
+    "disp": "1.17"
+   },
+   {
+    "id": "ES 1.18",
+    "name": "Isolantes dielétricos e ferroeletricidade",
+    "novo": true,
+    "topics": [
+     "campo local e relação de Clausius–Mossotti;",
+     "polarizabilidade;",
+     "vibrações ópticas em cristais iônicos;",
+     "relação de Lyddane–Sachs–Teller;",
+     "ferroeletricidade."
+    ],
+    "f": {
+     "Pré-requisitos": "6.6; ES 1.14.",
+     "Âncora sugerida": "“Como um cristal pode ter polarização sem nenhum campo aplicado?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 27 · T2: Ashcroft e Mermin cap. 27 · T3: Ashcroft e Mermin cap. 27"
+    },
+    "disp": "1.18"
+   },
+   {
+    "id": "ES 1.19",
+    "name": "Semicondutores homogêneos",
+    "novo": true,
+    "topics": [
+     "exemplos de semicondutores e gaps;",
+     "estrutura de bandas típica e ressonância de cíclotron;",
+     "estatística de portadores no equilíbrio;",
+     "impurezas doadoras e aceitadoras."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.9; FE 1.10.",
+     "Âncora sugerida": "“Por que um pouco de fósforo transforma o silício?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 28 · T2: Ashcroft e Mermin cap. 28 · T3: Ashcroft e Mermin cap. 28"
+    },
+    "disp": "1.19"
+   },
+   {
+    "id": "ES 1.20",
+    "name": "A junção p-n e o diodo",
+    "novo": true,
+    "topics": [
+     "junção p-n em equilíbrio e camada de depleção;",
+     "retificação e característica do diodo;",
+     "regiões de difusão."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.19.",
+     "Âncora sugerida": "“Como uma junção de dois pedaços de silício deixa a corrente passar num sentido só?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 29 · T2: Ashcroft e Mermin cap. 29"
+    },
+    "disp": "1.20"
+   },
+   {
+    "id": "ES 1.21",
+    "name": "Defeitos em cristais",
+    "novo": true,
+    "topics": [
+     "defeitos pontuais;",
+     "centros de cor;",
+     "discordâncias;",
+     "resistência mecânica e encruamento;",
+     "falhas de empilhamento e contornos de grão."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.3; ES 1.13.",
+     "Âncora sugerida": "“Por que dobrar um clipe várias vezes o deixa mais duro?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 30 · T2: Ashcroft e Mermin cap. 30 · T3: Ashcroft e Mermin cap. 30"
+    },
+    "disp": "1.21"
+   },
+   {
+    "id": "ES 1.22",
+    "name": "Diamagnetismo e paramagnetismo",
+    "novo": true,
+    "topics": [
+     "diamagnetismo de Larmor;",
+     "regras de Hund;",
+     "paramagnetismo de Curie;",
+     "desmagnetização adiabática;",
+     "paramagnetismo de Pauli;",
+     "ressonância magnética nuclear e deslocamento de Knight."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.13; FE 1.8.",
+     "Âncora sugerida": "“Como se levita um sapo num ímã?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 31 · T2: Ashcroft e Mermin cap. 31 · T3: Ashcroft e Mermin cap. 31"
+    },
+    "disp": "1.22"
+   },
+   {
+    "id": "ES 1.23",
+    "name": "Interações e ordem magnética",
+    "novo": true,
+    "topics": [
+     "singleto, tripleto e interação de troca;",
+     "modelo de Heisenberg, supertroca e Hubbard;",
+     "efeito Kondo;",
+     "ferromagnetismo, antiferromagnetismo e ferrimagnetismo;",
+     "ondas de spin;",
+     "teoria de campo médio e ponto crítico;",
+     "domínios magnéticos e desmagnetização."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.22; FE 1.15.",
+     "Âncora sugerida": "“Por que um ímã perde o magnetismo quando você o aquece?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 32 · T2: Ashcroft e Mermin cap. 33 · T3: Ashcroft e Mermin cap. 33"
+    },
+    "disp": "1.23"
+   },
+   {
+    "id": "ES 1.24",
+    "name": "Supercondutividade",
+    "novo": true,
+    "topics": [
+     "temperatura crítica e correntes persistentes;",
+     "efeito Meissner e campo crítico;",
+     "calor específico e gap;",
+     "equação de London;",
+     "teoria BCS (qualitativa);",
+     "teoria de Ginzburg–Landau;",
+     "quantização do fluxo;",
+     "efeitos Josephson."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.17; ES 1.23.",
+     "Âncora sugerida": "“Como um ímã flutua parado sobre um supercondutor?”",
+     "Base bibliográfica": "T1: Ashcroft e Mermin cap. 34 · T2: Ashcroft e Mermin cap. 34 · T3: Ashcroft e Mermin cap. 34 · T4: Ashcroft e Mermin cap. 34"
+    },
+    "disp": "1.24"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "As hipóteses de Drude e a condutividade DC",
+     "d": [
+      "Hipóteses do modelo de Drude",
+      "Condutividade DC e tempo de relaxação"
+     ],
+     "a": "ES-1.1-T1"
+    },
+    {
+     "t": "Efeito Hall, magnetorresistência e condutividade AC",
+     "d": [
+      "Efeito Hall e magnetorresistência",
+      "Condutividade AC e a transparência no ultravioleta"
+     ],
+     "a": "ES-1.1-T2"
+    },
+    {
+     "t": "Condução de calor e a lei de Wiedemann–Franz",
+     "d": [
+      "Condutividade térmica e lei de Wiedemann–Franz"
+     ],
+     "a": "ES-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Hipóteses do modelo de Drude",
+     "Condutividade DC e tempo de relaxação",
+     "Efeito Hall e magnetorresistência",
+     "Condutividade AC e a transparência no ultravioleta",
+     "Condutividade térmica e lei de Wiedemann–Franz"
+    ]
+   ],
+   "ea": [
+    "ES-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "O estado fundamental: energia, temperatura e velocidade de Fermi",
+     "d": [
+      "Estado fundamental do gás de elétrons",
+      "Energia, temperatura e velocidade de Fermi"
+     ],
+     "a": "ES-1.2-T1"
+    },
+    {
+     "t": "Fermi–Dirac e o calor específico linear em T",
+     "d": [
+      "Distribuição de Fermi–Dirac",
+      "Calor específico eletrônico linear em T"
+     ],
+     "a": "ES-1.2-T2"
+    },
+    {
+     "t": "Onde o elétron livre falha",
+     "d": [
+      "Condução em Sommerfeld",
+      "Falhas do modelo do elétron livre: sinal de Hall e isolantes"
+     ],
+     "a": "ES-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estado fundamental do gás de elétrons",
+     "Energia, temperatura e velocidade de Fermi",
+     "Distribuição de Fermi–Dirac",
+     "Calor específico eletrônico linear em T",
+     "Condução em Sommerfeld",
+     "Falhas do modelo do elétron livre: sinal de Hall e isolantes"
+    ]
+   ],
+   "ea": [
+    "ES-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Rede de Bravais, fcc e bcc",
+     "d": [
+      "Rede de Bravais",
+      "Redes cúbicas fcc e bcc"
+     ],
+     "a": "ES-1.3-T1"
+    },
+    {
+     "t": "Células primitiva, convencional e de Wigner–Seitz",
+     "d": [
+      "Células primitiva, convencional e de Wigner–Seitz"
+     ],
+     "a": "ES-1.3-T2"
+    },
+    {
+     "t": "Rede com base: diamante, hcp, NaCl e CsCl",
+     "d": [
+      "Redes com base: diamante, hcp, NaCl, CsCl e blenda"
+     ],
+     "a": "ES-1.3-T3"
+    },
+    {
+     "t": "Os 7 sistemas, as 14 redes e os 230 grupos",
+     "d": [
+      "Sete sistemas cristalinos e 14 redes de Bravais",
+      "Grupos pontuais e espaciais"
+     ],
+     "a": "ES-1.3-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Rede de Bravais",
+     "Redes cúbicas fcc e bcc",
+     "Células primitiva, convencional e de Wigner–Seitz",
+     "Redes com base: diamante, hcp, NaCl, CsCl e blenda",
+     "Sete sistemas cristalinos e 14 redes de Bravais",
+     "Grupos pontuais e espaciais"
+    ]
+   ],
+   "ea": [
+    "ES-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "A rede recíproca",
+     "d": [
+      "Definição de rede recíproca"
+     ],
+     "a": "ES-1.4-T1"
+    },
+    {
+     "t": "A primeira zona de Brillouin e os índices de Miller",
+     "d": [
+      "Primeira zona de Brillouin",
+      "Planos da rede e índices de Miller"
+     ],
+     "a": "ES-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de rede recíproca",
+     "Primeira zona de Brillouin",
+     "Planos da rede e índices de Miller"
+    ]
+   ],
+   "ea": [
+    "ES-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Bragg e von Laue: duas visões, uma condição",
+     "d": [
+      "Formulações de Bragg e de von Laue",
+      "Construção de Ewald"
+     ],
+     "a": "ES-1.5-T1"
+    },
+    {
+     "t": "Laue, cristal girante e pó",
+     "d": [
+      "Métodos de Laue, do cristal girante e do pó"
+     ],
+     "a": "ES-1.5-T2"
+    },
+    {
+     "t": "Fator de estrutura: por que a fcc apaga picos",
+     "d": [
+      "Fator de estrutura geométrico",
+      "Fator de forma atômico"
+     ],
+     "a": "ES-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Formulações de Bragg e de von Laue",
+     "Construção de Ewald",
+     "Métodos de Laue, do cristal girante e do pó",
+     "Fator de estrutura geométrico",
+     "Fator de forma atômico"
+    ]
+   ],
+   "ea": [
+    "ES-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "O teorema de Bloch",
+     "d": [
+      "Teorema de Bloch",
+      "Condição de contorno de Born–von Karman"
+     ],
+     "a": "ES-1.6-T1"
+    },
+    {
+     "t": "Bandas, superfície de Fermi e densidade de níveis",
+     "d": [
+      "Bandas de energia e superfície de Fermi",
+      "Densidade de níveis e singularidades de van Hove"
+     ],
+     "a": "ES-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema de Bloch",
+     "Condição de contorno de Born–von Karman",
+     "Bandas de energia e superfície de Fermi",
+     "Densidade de níveis e singularidades de van Hove"
+    ]
+   ],
+   "ea": [
+    "ES-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Níveis perto de um plano de Bragg",
+     "d": [
+      "Níveis de energia perto de um plano de Bragg",
+      "O gap de energia"
+     ],
+     "a": "ES-1.7-T1"
+    },
+    {
+     "t": "Bandas em 1D e zonas de Brillouin superiores",
+     "d": [
+      "Bandas em uma dimensão",
+      "Zonas de Brillouin superiores"
+     ],
+     "a": "ES-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Níveis de energia perto de um plano de Bragg",
+     "O gap de energia",
+     "Bandas em uma dimensão",
+     "Zonas de Brillouin superiores"
+    ]
+   ],
+   "ea": [
+    "ES-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "A banda s a partir de um orbital atômico",
+     "d": [
+      "Método tight-binding",
+      "Banda s de um orbital atômico"
+     ],
+     "a": "ES-1.8-T1"
+    },
+    {
+     "t": "Funções de Wannier",
+     "d": [
+      "Funções de Wannier"
+     ],
+     "a": "ES-1.8-T2"
+    },
+    {
+     "t": "Celular, APW, OPW e pseudopotencial",
+     "d": [
+      "Métodos celular, APW, KKR e OPW",
+      "Pseudopotencial"
+     ],
+     "a": "ES-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Método tight-binding",
+     "Banda s de um orbital atômico",
+     "Funções de Wannier",
+     "Métodos celular, APW, KKR e OPW",
+     "Pseudopotencial"
+    ]
+   ],
+   "ea": [
+    "ES-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "As equações semiclássicas",
+     "d": [
+      "Modelo semiclássico de Bloch",
+      "Equações de movimento semiclássicas"
+     ],
+     "a": "ES-1.9-T1"
+    },
+    {
+     "t": "Banda cheia não conduz; buracos e massa efetiva",
+     "d": [
+      "Banda cheia é inerte",
+      "Buracos e massa efetiva"
+     ],
+     "a": "ES-1.9-T2"
+    },
+    {
+     "t": "Órbitas em campo magnético e o Hall resolvido",
+     "d": [
+      "Órbitas em campo magnético",
+      "Efeito Hall com buracos"
+     ],
+     "a": "ES-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Modelo semiclássico de Bloch",
+     "Equações de movimento semiclássicas",
+     "Banda cheia é inerte",
+     "Buracos e massa efetiva",
+     "Órbitas em campo magnético",
+     "Efeito Hall com buracos"
+    ]
+   ],
+   "ea": [
+    "ES-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Teoria semiclássica da condução",
+     "d": [
+      "Tempo de relaxação e distribuição fora do equilíbrio",
+      "Condutividade DC, AC, térmica e termoelétrica"
+     ],
+     "a": "ES-1.10-T1"
+    },
+    {
+     "t": "A equação de Boltzmann e a regra de Matthiessen",
+     "d": [
+      "Equação de Boltzmann",
+      "Espalhamento por impurezas e regra de Matthiessen"
+     ],
+     "a": "ES-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tempo de relaxação e distribuição fora do equilíbrio",
+     "Condutividade DC, AC, térmica e termoelétrica",
+     "Equação de Boltzmann",
+     "Espalhamento por impurezas e regra de Matthiessen"
+    ]
+   ],
+   "ea": [
+    "ES-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "O efeito de Haas–van Alphen e os níveis de Landau",
+     "d": [
+      "Efeito de Haas–van Alphen",
+      "Níveis de Landau"
+     ],
+     "a": "ES-1.11-T1"
+    },
+    {
+     "t": "Bandas de metais reais: alcalinos, nobres e transição",
+     "d": [
+      "Metais alcalinos e nobres (o pescoço do cobre)",
+      "Metais de transição, semimetais e terras raras"
+     ],
+     "a": "ES-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Efeito de Haas–van Alphen",
+     "Níveis de Landau",
+     "Metais alcalinos e nobres (o pescoço do cobre)",
+     "Metais de transição, semimetais e terras raras"
+    ]
+   ],
+   "ea": [
+    "ES-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Hartree–Fock e blindagem",
+     "d": [
+      "Hartree–Fock",
+      "Blindagem de Thomas–Fermi e de Lindhard"
+     ],
+     "a": "ES-1.12-T1"
+    },
+    {
+     "t": "Líquido de Fermi e quasipartículas",
+     "d": [
+      "Teoria do líquido de Fermi e quasipartículas"
+     ],
+     "a": "ES-1.12-T2"
+    },
+    {
+     "t": "Efeitos de superfície: função trabalho e emissão termiônica",
+     "d": [
+      "Função trabalho e potencial de contato",
+      "Emissão termiônica, LEED e estados de superfície"
+     ],
+     "a": "ES-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Hartree–Fock",
+     "Blindagem de Thomas–Fermi e de Lindhard",
+     "Teoria do líquido de Fermi e quasipartículas",
+     "Função trabalho e potencial de contato",
+     "Emissão termiônica, LEED e estados de superfície"
+    ]
+   ],
+   "ea": [
+    "ES-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Sólidos iônicos, covalentes, moleculares e metálicos",
+     "d": [
+      "Classificação dos sólidos e raios iônicos",
+      "Ligação de hidrogênio"
+     ],
+     "a": "ES-1.13-T1"
+    },
+    {
+     "t": "Coesão: Lennard-Jones e a constante de Madelung",
+     "d": [
+      "Gases nobres com Lennard-Jones",
+      "Constante de Madelung e cristais iônicos",
+      "Coesão em covalentes e metais"
+     ],
+     "a": "ES-1.13-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Classificação dos sólidos e raios iônicos",
+     "Ligação de hidrogênio",
+     "Gases nobres com Lennard-Jones",
+     "Constante de Madelung e cristais iônicos",
+     "Coesão em covalentes e metais"
+    ]
+   ],
+   "ea": [
+    "ES-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Por que a rede não pode ficar parada",
+     "d": [
+      "Falhas do modelo de rede estática"
+     ],
+     "a": "ES-1.14-T1"
+    },
+    {
+     "t": "Cadeia monoatômica e Dulong–Petit",
+     "d": [
+      "Aproximação harmônica e lei de Dulong–Petit",
+      "Cadeia monoatômica"
+     ],
+     "a": "ES-1.14-T2"
+    },
+    {
+     "t": "Cadeia com base: ramos acústico e óptico",
+     "d": [
+      "Cadeia com base: ramos acústico e óptico",
+      "Rede 3D e elasticidade"
+     ],
+     "a": "ES-1.14-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Falhas do modelo de rede estática",
+     "Aproximação harmônica e lei de Dulong–Petit",
+     "Cadeia monoatômica",
+     "Cadeia com base: ramos acústico e óptico",
+     "Rede 3D e elasticidade"
+    ]
+   ],
+   "ea": [
+    "ES-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Fônons e o calor específico em alta e baixa temperatura",
+     "d": [
+      "Quantização das vibrações: fônons",
+      "Calor específico em alta e baixa temperatura"
+     ],
+     "a": "ES-1.15-T1"
+    },
+    {
+     "t": "Os modelos de Einstein e de Debye",
+     "d": [
+      "Modelos de Einstein e de Debye",
+      "Densidade de modos e analogia com o corpo negro"
+     ],
+     "a": "ES-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Quantização das vibrações: fônons",
+     "Calor específico em alta e baixa temperatura",
+     "Modelos de Einstein e de Debye",
+     "Densidade de modos e analogia com o corpo negro"
+    ]
+   ],
+   "ea": [
+    "ES-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Espalhamento de nêutrons, Raman e Brillouin",
+     "d": [
+      "Espalhamento de nêutrons",
+      "Espalhamento Raman e Brillouin"
+     ],
+     "a": "ES-1.16-T1"
+    },
+    {
+     "t": "Expansão térmica e o parâmetro de Grüneisen",
+     "d": [
+      "Expansão térmica e parâmetro de Grüneisen"
+     ],
+     "a": "ES-1.16-T2"
+    },
+    {
+     "t": "Condução de calor pela rede e processos umklapp",
+     "d": [
+      "Condutividade térmica da rede e processos umklapp",
+      "Segundo som"
+     ],
+     "a": "ES-1.16-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Espalhamento de nêutrons",
+     "Espalhamento Raman e Brillouin",
+     "Expansão térmica e parâmetro de Grüneisen",
+     "Condutividade térmica da rede e processos umklapp",
+     "Segundo som"
+    ]
+   ],
+   "ea": [
+    "ES-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Anomalias de Kohn e a interação mediada por fônons",
+     "d": [
+      "Anomalias de Kohn",
+      "Interação elétron–elétron mediada por fônons"
+     ],
+     "a": "ES-1.17-T1"
+    },
+    {
+     "t": "Resistividade de Bloch–Grüneisen",
+     "d": [
+      "Resistividade em T⁵ (Bloch–Grüneisen)"
+     ],
+     "a": "ES-1.17-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Anomalias de Kohn",
+     "Interação elétron–elétron mediada por fônons",
+     "Resistividade em T⁵ (Bloch–Grüneisen)"
+    ]
+   ],
+   "ea": [
+    "ES-1.17-E1"
+   ]
+  },
+  "1.18": {
+   "t": [
+    {
+     "t": "Campo local e Clausius–Mossotti",
+     "d": [
+      "Campo local e relação de Clausius–Mossotti",
+      "Polarizabilidade"
+     ],
+     "a": "ES-1.18-T1"
+    },
+    {
+     "t": "Cristais iônicos e a relação de Lyddane–Sachs–Teller",
+     "d": [
+      "Vibrações ópticas em cristais iônicos",
+      "Relação de Lyddane–Sachs–Teller"
+     ],
+     "a": "ES-1.18-T2"
+    },
+    {
+     "t": "Ferroeletricidade e piezoeletricidade",
+     "d": [
+      "Ferroeletricidade"
+     ],
+     "a": "ES-1.18-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Campo local e relação de Clausius–Mossotti",
+     "Polarizabilidade",
+     "Vibrações ópticas em cristais iônicos",
+     "Relação de Lyddane–Sachs–Teller",
+     "Ferroeletricidade"
+    ]
+   ],
+   "ea": [
+    "ES-1.18-E1"
+   ]
+  },
+  "1.19": {
+   "t": [
+    {
+     "t": "Gaps, bandas típicas e ressonância de cíclotron",
+     "d": [
+      "Exemplos de semicondutores e gaps",
+      "Estrutura de bandas típica e ressonância de cíclotron"
+     ],
+     "a": "ES-1.19-T1"
+    },
+    {
+     "t": "Portadores no equilíbrio",
+     "d": [
+      "Estatística de portadores no equilíbrio"
+     ],
+     "a": "ES-1.19-T2"
+    },
+    {
+     "t": "Dopagem: doadores e aceitadores",
+     "d": [
+      "Impurezas doadoras e aceitadoras"
+     ],
+     "a": "ES-1.19-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Exemplos de semicondutores e gaps",
+     "Estrutura de bandas típica e ressonância de cíclotron",
+     "Estatística de portadores no equilíbrio",
+     "Impurezas doadoras e aceitadoras"
+    ]
+   ],
+   "ea": [
+    "ES-1.19-E1"
+   ]
+  },
+  "1.20": {
+   "t": [
+    {
+     "t": "A junção p-n em equilíbrio",
+     "d": [
+      "Junção p-n em equilíbrio e camada de depleção"
+     ],
+     "a": "ES-1.20-T1"
+    },
+    {
+     "t": "Retificação: o diodo",
+     "d": [
+      "Retificação e característica do diodo",
+      "Regiões de difusão"
+     ],
+     "a": "ES-1.20-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Junção p-n em equilíbrio e camada de depleção",
+     "Retificação e característica do diodo",
+     "Regiões de difusão"
+    ]
+   ],
+   "ea": [
+    "ES-1.20-E1"
+   ]
+  },
+  "1.21": {
+   "t": [
+    {
+     "t": "Defeitos pontuais e centros de cor",
+     "d": [
+      "Defeitos pontuais",
+      "Centros de cor"
+     ],
+     "a": "ES-1.21-T1"
+    },
+    {
+     "t": "Discordâncias, resistência e encruamento",
+     "d": [
+      "Discordâncias",
+      "Resistência mecânica e encruamento"
+     ],
+     "a": "ES-1.21-T2"
+    },
+    {
+     "t": "Falhas de empilhamento e contornos de grão",
+     "d": [
+      "Falhas de empilhamento e contornos de grão"
+     ],
+     "a": "ES-1.21-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Defeitos pontuais",
+     "Centros de cor",
+     "Discordâncias",
+     "Resistência mecânica e encruamento",
+     "Falhas de empilhamento e contornos de grão"
+    ]
+   ],
+   "ea": [
+    "ES-1.21-E1"
+   ]
+  },
+  "1.22": {
+   "t": [
+    {
+     "t": "Diamagnetismo de Larmor e regras de Hund",
+     "d": [
+      "Diamagnetismo de Larmor",
+      "Regras de Hund"
+     ],
+     "a": "ES-1.22-T1"
+    },
+    {
+     "t": "Paramagnetismo de Curie e desmagnetização adiabática",
+     "d": [
+      "Paramagnetismo de Curie",
+      "Desmagnetização adiabática"
+     ],
+     "a": "ES-1.22-T2"
+    },
+    {
+     "t": "Paramagnetismo de Pauli e RMN",
+     "d": [
+      "Paramagnetismo de Pauli",
+      "Ressonância magnética nuclear e deslocamento de Knight"
+     ],
+     "a": "ES-1.22-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diamagnetismo de Larmor",
+     "Regras de Hund",
+     "Paramagnetismo de Curie",
+     "Desmagnetização adiabática",
+     "Paramagnetismo de Pauli",
+     "Ressonância magnética nuclear e deslocamento de Knight"
+    ]
+   ],
+   "ea": [
+    "ES-1.22-E1"
+   ]
+  },
+  "1.23": {
+   "t": [
+    {
+     "t": "Troca e o modelo de Heisenberg",
+     "d": [
+      "Singleto, tripleto e interação de troca",
+      "Modelo de Heisenberg, supertroca e Hubbard",
+      "Efeito Kondo"
+     ],
+     "a": "ES-1.23-T1"
+    },
+    {
+     "t": "Ferro, antiferro e ferrimagnetismo; ondas de spin",
+     "d": [
+      "Ferromagnetismo, antiferromagnetismo e ferrimagnetismo",
+      "Ondas de spin"
+     ],
+     "a": "ES-1.23-T2"
+    },
+    {
+     "t": "Campo médio, ponto crítico e domínios",
+     "d": [
+      "Teoria de campo médio e ponto crítico",
+      "Domínios magnéticos e desmagnetização"
+     ],
+     "a": "ES-1.23-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Singleto, tripleto e interação de troca",
+     "Modelo de Heisenberg, supertroca e Hubbard",
+     "Efeito Kondo",
+     "Ferromagnetismo, antiferromagnetismo e ferrimagnetismo",
+     "Ondas de spin",
+     "Teoria de campo médio e ponto crítico",
+     "Domínios magnéticos e desmagnetização"
+    ]
+   ],
+   "ea": [
+    "ES-1.23-E1"
+   ]
+  },
+  "1.24": {
+   "t": [
+    {
+     "t": "Resistência zero e o efeito Meissner",
+     "d": [
+      "Temperatura crítica e correntes persistentes",
+      "Efeito Meissner e campo crítico"
+     ],
+     "a": "ES-1.24-T1"
+    },
+    {
+     "t": "Calor específico, gap e a equação de London",
+     "d": [
+      "Calor específico e gap",
+      "Equação de London"
+     ],
+     "a": "ES-1.24-T2"
+    },
+    {
+     "t": "BCS qualitativo e Ginzburg–Landau",
+     "d": [
+      "Teoria BCS (qualitativa)",
+      "Teoria de Ginzburg–Landau"
+     ],
+     "a": "ES-1.24-T3"
+    },
+    {
+     "t": "Quantização do fluxo e efeitos Josephson",
+     "d": [
+      "Quantização do fluxo",
+      "Efeitos Josephson"
+     ],
+     "a": "ES-1.24-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Temperatura crítica e correntes persistentes",
+     "Efeito Meissner e campo crítico",
+     "Calor específico e gap",
+     "Equação de London",
+     "Teoria BCS (qualitativa)",
+     "Teoria de Ginzburg–Landau",
+     "Quantização do fluxo",
+     "Efeitos Josephson"
+    ]
+   ],
+   "ea": [
+    "ES-1.24-E1"
+   ]
+  }
+ }
+}

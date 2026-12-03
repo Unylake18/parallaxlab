@@ -1,0 +1,1334 @@
+{
+ "disciplina": {
+  "key": "tm",
+  "num": 0,
+  "name": "Termodinâmica",
+  "intro": [],
+  "ordem": "",
+  "livros": "Zemansky e Dittman, Heat and Thermodynamics (7ª ed.) · Callen, Thermodynamics and an Introduction to Thermostatistics (2ª ed.)",
+  "tag": "Do termômetro aos potenciais: o Zemansky dá a física e os experimentos, o Callen dá a estrutura.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fundamentos operacionais",
+    "ids": [
+     "TM 1.1",
+     "TM 1.2",
+     "TM 1.3",
+     "TM 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Segunda lei e entropia",
+    "ids": [
+     "TM 1.5",
+     "TM 1.6",
+     "TM 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "A estrutura de Callen",
+    "ids": [
+     "TM 1.8",
+     "TM 1.9",
+     "TM 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Potenciais e aplicações",
+    "ids": [
+     "TM 1.11",
+     "TM 1.12",
+     "TM 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Estabilidade e transições",
+    "ids": [
+     "TM 1.14",
+     "TM 1.15",
+     "TM 1.16",
+     "TM 1.17"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Misturas e equilíbrio químico",
+    "ids": [
+     "TM 1.18",
+     "TM 1.19"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fora do equilíbrio",
+    "ids": [
+     "TM 1.20"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "TM 1.1",
+    "name": "Temperatura, lei zero e termometria",
+    "novo": true,
+    "topics": [
+     "visão macroscópica e microscópica;",
+     "equilíbrio térmico e lei zero;",
+     "o conceito de temperatura;",
+     "termômetro a gás e temperatura do gás ideal;",
+     "resistência de platina, termopar, pressão de vapor e radiação;",
+     "a escala internacional ITS-90."
+    ],
+    "f": {
+     "Pré-requisitos": "5.8.",
+     "Âncora sugerida": "“Como saber que dois corpos estão à mesma temperatura sem colocá-los em contato?”",
+     "Base bibliográfica": "T1: Zemansky 1.1–1.6 · T2: Zemansky 1.7–1.17"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "TM 1.2",
+    "name": "Sistemas simples e equações de estado",
+    "novo": true,
+    "topics": [
+     "equilíbrio termodinâmico e equação de estado;",
+     "teoremas das derivadas parciais;",
+     "expansividade volumétrica e compressibilidade;",
+     "fio esticado e superfície;",
+     "pilha eletroquímica, dielétrico e barra paramagnética;",
+     "coordenadas intensivas e extensivas."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.1; 9.10; 9.11.",
+     "Âncora sugerida": "“O que um fio esticado, uma pilha e um ímã têm em comum com um gás?”",
+     "Base bibliográfica": "T1: Zemansky 2.1–2.4, 9.6–9.7 · T2: Zemansky 2.5–2.10"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "TM 1.3",
+    "name": "Trabalho termodinâmico",
+    "novo": true,
+    "topics": [
+     "processo quase estático;",
+     "trabalho na variação de volume e diagrama PV;",
+     "o trabalho depende do caminho;",
+     "trabalho em fios, películas e pilhas;",
+     "trabalho de polarização e de magnetização;",
+     "trabalho generalizado e sistemas compostos."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.2; 9.7.",
+     "Âncora sugerida": "“Por que o trabalho de um gás depende do caminho e não só do começo e do fim?”",
+     "Base bibliográfica": "T1: Zemansky 3.1–3.6 · T2: Zemansky 3.7–3.13"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "TM 1.4",
+    "name": "Primeira lei, calor e o gás ideal",
+    "novo": true,
+    "topics": [
+     "trabalho adiabático e função energia interna;",
+     "primeira lei e definição de calor;",
+     "forma diferencial;",
+     "capacidade calorífica e calor específico da água;",
+     "fluxo quase estático e reservatório;",
+     "condução, convecção e radiação térmica;",
+     "energia interna de um gás real (Joule);",
+     "capacidades caloríficas do gás ideal;",
+     "processo adiabático quase estático;",
+     "método de Rüchhardt;",
+     "velocidade de uma onda longitudinal;",
+     "visão cinética do gás ideal."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.3; 5.9; 5.10.",
+     "Âncora sugerida": "“Se calor não é uma substância, o que exatamente a primeira lei conserva?”",
+     "Base bibliográfica": "T1: Zemansky 4.1–4.6; Callen 1.7–1.8 · T2: Zemansky 4.7–4.16 · T3: Zemansky 5.1–5.5 · T4: Zemansky 5.6–5.9"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "TM 1.5",
+    "name": "Segunda lei e máquinas reais",
+    "novo": true,
+    "topics": [
+     "conversão de trabalho em calor e de calor em trabalho;",
+     "motor a gasolina e motor Diesel;",
+     "máquina a vapor e motor Stirling;",
+     "enunciado de Kelvin–Planck;",
+     "refrigerador e enunciado de Clausius;",
+     "equivalência dos enunciados;",
+     "reversibilidade e irreversibilidade;",
+     "irreversibilidades mecânica, térmica e química;",
+     "condições de reversibilidade."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.4; 5.11.",
+     "Âncora sugerida": "“Por que nenhum motor transforma todo o calor em trabalho?”",
+     "Base bibliográfica": "T1: Zemansky 6.1–6.5; Callen 4.10 · T2: Zemansky 6.6–6.8 · T3: Zemansky 6.9–6.14"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "TM 1.6",
+    "name": "Ciclo de Carnot e a escala termodinâmica",
+    "novo": true,
+    "topics": [
+     "ciclo de Carnot e exemplos;",
+     "refrigerador de Carnot;",
+     "teorema de Carnot;",
+     "escala termodinâmica de temperatura;",
+     "zero absoluto e eficiência de Carnot;",
+     "igualdade entre a temperatura do gás ideal e a termodinâmica."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.5.",
+     "Âncora sugerida": "“Dá para definir temperatura sem nenhum termômetro?”",
+     "Base bibliográfica": "T1: Zemansky 7.1–7.4 · T2: Zemansky 7.5–7.7; Callen 4.8"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "TM 1.7",
+    "name": "Entropia",
+    "novo": true,
+    "topics": [
+     "parte reversível da segunda lei;",
+     "entropia como função de estado;",
+     "o caminho de Carathéodory;",
+     "entropia do gás ideal;",
+     "diagrama TS;",
+     "entropia e irreversibilidade;",
+     "estados fora do equilíbrio;",
+     "princípio do aumento da entropia e aplicações;",
+     "entropia e desordem."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.6; 9.11.",
+     "Âncora sugerida": "“Por que o café esfria e nunca esquenta sozinho?”",
+     "Base bibliográfica": "T1: Zemansky 8.1–8.3, 8.14 · T2: Zemansky 8.4–8.5 · T3: Zemansky 8.6–8.13"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "TM 1.8",
+    "name": "Postulados e o princípio da entropia máxima",
+    "novo": true,
+    "topics": [
+     "natureza temporal e espacial das medidas macroscópicas;",
+     "paredes, vínculos e equilíbrio;",
+     "o problema básico da termodinâmica;",
+     "postulados da entropia máxima;",
+     "parâmetros intensivos e equações de estado;",
+     "equilíbrio térmico e temperatura;",
+     "equilíbrio mecânico e equilíbrio quanto ao fluxo de matéria;",
+     "equilíbrio químico."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.7.",
+     "Âncora sugerida": "“E se a termodinâmica inteira coubesse em quatro postulados?”",
+     "Base bibliográfica": "T1: Callen 1.1–1.10 · T2: Callen 2.1–2.9"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "TM 1.9",
+    "name": "Equação de Euler, Gibbs–Duhem e equações fundamentais",
+    "novo": true,
+    "topics": [
+     "equação de Euler;",
+     "relação de Gibbs–Duhem;",
+     "resumo da estrutura formal;",
+     "gás ideal simples e misturas;",
+     "fluido de van der Waals ideal;",
+     "termodinâmica da radiação eletromagnética;",
+     "o elástico de borracha;",
+     "sistemas magnéticos e capacidades caloríficas."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.8.",
+     "Âncora sugerida": "“Por que um elástico esquenta quando você o estica de repente?”",
+     "Base bibliográfica": "T1: Callen 3.1–3.3 · T2: Callen 3.4–3.5 · T3: Callen 3.6–3.9"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "TM 1.10",
+    "name": "Processos reversíveis e o teorema do trabalho máximo",
+    "novo": true,
+    "topics": [
+     "processos possíveis e impossíveis;",
+     "processos quase estáticos e reversíveis; tempos de relaxação;",
+     "teorema do trabalho máximo;",
+     "coeficientes de máquina, refrigerador e bomba de calor;",
+     "potência e máquinas endorreversíveis;",
+     "outros ciclos: Otto, Brayton e Diesel."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.9.",
+     "Âncora sugerida": "“Quanto trabalho, no máximo, dá para tirar de um sistema que relaxa?”",
+     "Base bibliográfica": "T1: Callen 4.1–4.5 · T2: Callen 4.6–4.10"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "TM 1.11",
+    "name": "Transformadas de Legendre e potenciais termodinâmicos",
+    "novo": true,
+    "topics": [
+     "princípio da energia mínima;",
+     "transformada de Legendre;",
+     "potenciais termodinâmicos e funções de Massieu;",
+     "princípios de mínimo dos potenciais;",
+     "funções características."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.10; MA 1.8.",
+     "Âncora sugerida": "“Que grandeza minimizar quando só a temperatura é controlada?”",
+     "Base bibliográfica": "T1: Callen 5.1–5.2 · T2: Callen 5.3–5.4, 6.1–6.7; Zemansky 10.1–10.4"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "TM 1.12",
+    "name": "Relações de Maxwell",
+    "novo": true,
+    "topics": [
+     "relações de Maxwell;",
+     "diagrama mnemônico;",
+     "procedimento de redução de derivadas;",
+     "equações TdS e da energia interna;",
+     "equações das capacidades caloríficas;",
+     "relações de Maxwell em sistemas magnéticos;",
+     "desmagnetização adiabática."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.11; 9.14.",
+     "Âncora sugerida": "“Como medir a entropia de um gás usando só régua, termômetro e manômetro?”",
+     "Base bibliográfica": "T1: Callen 7.1–7.2; Zemansky 10.5 · T2: Callen 7.3–7.4; Zemansky 10.6–10.8 · T3: Callen 7.5"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "TM 1.13",
+    "name": "Sistemas abertos: Joule–Thomson e liquefação",
+    "novo": true,
+    "topics": [
+     "expansão de Joule–Thomson e entalpia;",
+     "curva de inversão;",
+     "ciclos de liquefação de gases;",
+     "nitrogênio e hélio líquidos."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.12.",
+     "Âncora sugerida": "“Como se transforma ar em líquido?”",
+     "Base bibliográfica": "T1: Callen 6.3; Zemansky 11.1 · T2: Zemansky 11.2"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "TM 1.14",
+    "name": "Estabilidade e o princípio de Le Chatelier",
+    "novo": true,
+    "topics": [
+     "estabilidade intrínseca;",
+     "condições de estabilidade dos potenciais;",
+     "consequências físicas;",
+     "princípio de Le Chatelier;",
+     "princípio de Le Chatelier–Braun."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.11.",
+     "Âncora sugerida": "“Por que nenhuma substância tem capacidade calorífica negativa?”",
+     "Base bibliográfica": "T1: Callen 8.1–8.3 · T2: Callen 8.4–8.5"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "TM 1.15",
+    "name": "Substâncias puras e transições de primeira ordem",
+    "novo": true,
+    "topics": [
+     "diagramas PV e PT;",
+     "superfície PVT;",
+     "diagramas TS e capacidades caloríficas de substâncias puras;",
+     "descontinuidade da entropia e calor latente;",
+     "equação de Clausius–Clapeyron;",
+     "Clausius–Clapeyron e o ciclo de Carnot;",
+     "isotermas instáveis;",
+     "construção de Maxwell;",
+     "atributos gerais das transições de primeira ordem."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.14.",
+     "Âncora sugerida": "“Por que o gelo derrete sob a lâmina do patins?”",
+     "Base bibliográfica": "T1: Zemansky 9.1–9.9 · T2: Callen 9.1–9.3; Zemansky 11.3–11.5 · T3: Callen 9.4–9.5"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "TM 1.16",
+    "name": "Fenômenos críticos",
+    "novo": true,
+    "topics": [
+     "termodinâmica perto do ponto crítico;",
+     "divergências e estabilidade;",
+     "parâmetros de ordem e expoentes críticos;",
+     "teoria clássica e teoria de Landau;",
+     "raízes do problema do ponto crítico;",
+     "escala e universalidade;",
+     "transições de ordem superior;",
+     "transição lambda do hélio-4;",
+     "hélio líquido e sólido."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.15.",
+     "Âncora sugerida": "“O que água no ponto crítico e um ímã perto da temperatura de Curie têm em comum?”",
+     "Base bibliográfica": "T1: Callen 10.1–10.3; Zemansky 14.1–14.3 · T2: Callen 10.4 · T3: Callen 10.5–10.6 · T4: Zemansky 14.4–14.6"
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "TM 1.17",
+    "name": "Terceira lei",
+    "novo": true,
+    "topics": [
+     "postulado de Nernst;",
+     "capacidades caloríficas a baixas temperaturas;",
+     "propriedades térmicas de sólidos;",
+     "inatingibilidade do zero absoluto."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.12.",
+     "Âncora sugerida": "“Por que é impossível chegar ao zero absoluto?”",
+     "Base bibliográfica": "T1: Callen 11.1–11.2; Zemansky 13.1–13.4 · T2: Callen 11.3"
+    },
+    "disp": "1.17"
+   },
+   {
+    "id": "TM 1.18",
+    "name": "Potencial químico, misturas e regra das fases",
+    "novo": true,
+    "topics": [
+     "potencial químico e sistemas abertos;",
+     "lei de Dalton e membrana semipermeável;",
+     "teorema de Gibbs e entropia de mistura;",
+     "regra das fases de Gibbs;",
+     "diagramas de fase de sistemas binários;",
+     "sistemas heterogêneos;",
+     "pressão osmótica;",
+     "abaixamento da pressão de vapor;",
+     "expansão do virial e estados correspondentes."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.15.",
+     "Âncora sugerida": "“Por que o sal derrete o gelo da calçada?”",
+     "Base bibliográfica": "T1: Zemansky 11.6–11.7, 15.1–15.5 · T2: Callen 9.6–9.7; Zemansky 17.1–17.6 · T3: Callen 13.3–13.5"
+    },
+    "disp": "1.18"
+   },
+   {
+    "id": "TM 1.19",
+    "name": "Equilíbrio químico",
+    "novo": true,
+    "topics": [
+     "grau de reação;",
+     "condição de equilíbrio químico;",
+     "estabilidade e potenciais químicos;",
+     "lei de ação das massas;",
+     "constantes de equilíbrio e calor de reação;",
+     "reações em gases ideais;",
+     "afinidade;",
+     "deslocamento do equilíbrio;",
+     "equação de Nernst."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.18.",
+     "Âncora sugerida": "“Como saber até onde uma reação química vai?”",
+     "Base bibliográfica": "T1: Zemansky 15.6–15.13; Callen 6.4 · T2: Zemansky 16.1–16.3; Callen 13.2 · T3: Zemansky 16.4–16.7"
+    },
+    "disp": "1.19"
+   },
+   {
+    "id": "TM 1.20",
+    "name": "Termodinâmica irreversível",
+    "novo": true,
+    "topics": [
+     "afinidades e fluxos;",
+     "sistemas puramente resistivos e lineares;",
+     "fundamento da reciprocidade de Onsager;",
+     "efeitos termoelétricos;",
+     "efeito Seebeck e potência termoelétrica;",
+     "efeito Peltier;",
+     "efeito Thomson."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.11; FE 1.13.",
+     "Âncora sugerida": "“Como um cooler esfria sem nenhuma peça se mexendo?”",
+     "Base bibliográfica": "T1: Callen 14.1–14.4, 14.6 · T2: Callen 14.5, 14.7 · T3: Callen 14.8–14.9"
+    },
+    "disp": "1.20"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Equilíbrio térmico e lei zero: por que a temperatura existe",
+     "d": [
+      "Visão macroscópica e microscópica",
+      "Equilíbrio térmico e lei zero",
+      "O conceito de temperatura"
+     ],
+     "a": "TM-1.1-T1"
+    },
+    {
+     "t": "Como se mede temperatura de verdade",
+     "d": [
+      "Termômetro a gás e temperatura do gás ideal",
+      "Resistência de platina, termopar, pressão de vapor e radiação",
+      "A escala internacional ITS-90"
+     ],
+     "a": "TM-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Visão macroscópica e microscópica",
+     "Equilíbrio térmico e lei zero",
+     "O conceito de temperatura",
+     "Termômetro a gás e temperatura do gás ideal",
+     "Resistência de platina, termopar, pressão de vapor e radiação",
+     "A escala internacional ITS-90"
+    ]
+   ],
+   "ea": [
+    "TM-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Equação de estado e as derivadas que medimos",
+     "d": [
+      "Equilíbrio termodinâmico e equação de estado",
+      "Teoremas das derivadas parciais",
+      "Expansividade volumétrica e compressibilidade"
+     ],
+     "a": "TM-1.2-T1"
+    },
+    {
+     "t": "Além do gás: fio, película, pilha, dielétrico e paramagnético",
+     "d": [
+      "Fio esticado e superfície",
+      "Pilha eletroquímica, dielétrico e barra paramagnética",
+      "Coordenadas intensivas e extensivas"
+     ],
+     "a": "TM-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equilíbrio termodinâmico e equação de estado",
+     "Teoremas das derivadas parciais",
+     "Expansividade volumétrica e compressibilidade",
+     "Fio esticado e superfície",
+     "Pilha eletroquímica, dielétrico e barra paramagnética",
+     "Coordenadas intensivas e extensivas"
+    ]
+   ],
+   "ea": [
+    "TM-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Trabalho quase estático e o diagrama PV",
+     "d": [
+      "Processo quase estático",
+      "Trabalho na variação de volume e diagrama PV",
+      "O trabalho depende do caminho"
+     ],
+     "a": "TM-1.3-T1"
+    },
+    {
+     "t": "Trabalho generalizado: fios, superfícies, pilhas, dielétricos e ímãs",
+     "d": [
+      "Trabalho em fios, películas e pilhas",
+      "Trabalho de polarização e de magnetização",
+      "Trabalho generalizado e sistemas compostos"
+     ],
+     "a": "TM-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Processo quase estático",
+     "Trabalho na variação de volume e diagrama PV",
+     "O trabalho depende do caminho",
+     "Trabalho em fios, películas e pilhas",
+     "Trabalho de polarização e de magnetização",
+     "Trabalho generalizado e sistemas compostos"
+    ]
+   ],
+   "ea": [
+    "TM-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Trabalho adiabático define a energia interna",
+     "d": [
+      "Trabalho adiabático e função energia interna",
+      "Primeira lei e definição de calor",
+      "Forma diferencial"
+     ],
+     "a": "TM-1.4-T1"
+    },
+    {
+     "t": "Capacidades caloríficas, reservatórios e transporte de calor",
+     "d": [
+      "Capacidade calorífica e calor específico da água",
+      "Fluxo quase estático e reservatório",
+      "Condução, convecção e radiação térmica"
+     ],
+     "a": "TM-1.4-T2"
+    },
+    {
+     "t": "O gás ideal de verdade: experimento de Joule e adiabáticas",
+     "d": [
+      "Energia interna de um gás real (Joule)",
+      "Capacidades caloríficas do gás ideal",
+      "Processo adiabático quase estático"
+     ],
+     "a": "TM-1.4-T3"
+    },
+    {
+     "t": "Medindo γ: a bolinha de Rüchhardt e a velocidade do som",
+     "d": [
+      "Método de Rüchhardt",
+      "Velocidade de uma onda longitudinal",
+      "Visão cinética do gás ideal"
+     ],
+     "a": "TM-1.4-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Trabalho adiabático e função energia interna",
+     "Primeira lei e definição de calor",
+     "Forma diferencial",
+     "Capacidade calorífica e calor específico da água",
+     "Fluxo quase estático e reservatório",
+     "Condução, convecção e radiação térmica",
+     "Energia interna de um gás real (Joule)",
+     "Capacidades caloríficas do gás ideal",
+     "Processo adiabático quase estático",
+     "Método de Rüchhardt",
+     "Velocidade de uma onda longitudinal",
+     "Visão cinética do gás ideal"
+    ]
+   ],
+   "ea": [
+    "TM-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Motores reais: Otto, Diesel, vapor e Stirling",
+     "d": [
+      "Conversão de trabalho em calor e de calor em trabalho",
+      "Motor a gasolina e motor Diesel",
+      "Máquina a vapor e motor Stirling"
+     ],
+     "a": "TM-1.5-T1"
+    },
+    {
+     "t": "Kelvin–Planck e Clausius são a mesma lei",
+     "d": [
+      "Enunciado de Kelvin–Planck",
+      "Refrigerador e enunciado de Clausius",
+      "Equivalência dos enunciados"
+     ],
+     "a": "TM-1.5-T2"
+    },
+    {
+     "t": "De onde vem a irreversibilidade",
+     "d": [
+      "Reversibilidade e irreversibilidade",
+      "Irreversibilidades mecânica, térmica e química",
+      "Condições de reversibilidade"
+     ],
+     "a": "TM-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Conversão de trabalho em calor e de calor em trabalho",
+     "Motor a gasolina e motor Diesel",
+     "Máquina a vapor e motor Stirling",
+     "Enunciado de Kelvin–Planck",
+     "Refrigerador e enunciado de Clausius",
+     "Equivalência dos enunciados",
+     "Reversibilidade e irreversibilidade",
+     "Irreversibilidades mecânica, térmica e química",
+     "Condições de reversibilidade"
+    ]
+   ],
+   "ea": [
+    "TM-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Ciclo de Carnot e o teorema de Carnot",
+     "d": [
+      "Ciclo de Carnot e exemplos",
+      "Refrigerador de Carnot",
+      "Teorema de Carnot"
+     ],
+     "a": "TM-1.6-T1"
+    },
+    {
+     "t": "A escala Kelvin sem termômetro e o zero absoluto",
+     "d": [
+      "Escala termodinâmica de temperatura",
+      "Zero absoluto e eficiência de Carnot",
+      "Igualdade entre a temperatura do gás ideal e a termodinâmica"
+     ],
+     "a": "TM-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ciclo de Carnot e exemplos",
+     "Refrigerador de Carnot",
+     "Teorema de Carnot",
+     "Escala termodinâmica de temperatura",
+     "Zero absoluto e eficiência de Carnot",
+     "Igualdade entre a temperatura do gás ideal e a termodinâmica"
+    ]
+   ],
+   "ea": [
+    "TM-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Da desigualdade de Clausius à entropia",
+     "d": [
+      "Parte reversível da segunda lei",
+      "Entropia como função de estado",
+      "O caminho de Carathéodory"
+     ],
+     "a": "TM-1.7-T1"
+    },
+    {
+     "t": "Diagramas TS e a entropia do gás ideal",
+     "d": [
+      "Entropia do gás ideal",
+      "Diagrama TS"
+     ],
+     "a": "TM-1.7-T2"
+    },
+    {
+     "t": "O princípio do aumento da entropia",
+     "d": [
+      "Entropia e irreversibilidade",
+      "Estados fora do equilíbrio",
+      "Princípio do aumento da entropia e aplicações",
+      "Entropia e desordem"
+     ],
+     "a": "TM-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Parte reversível da segunda lei",
+     "Entropia como função de estado",
+     "O caminho de Carathéodory",
+     "Entropia do gás ideal",
+     "Diagrama TS",
+     "Entropia e irreversibilidade",
+     "Estados fora do equilíbrio",
+     "Princípio do aumento da entropia e aplicações",
+     "Entropia e desordem"
+    ]
+   ],
+   "ea": [
+    "TM-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "O problema básico: paredes, vínculos e entropia máxima",
+     "d": [
+      "Natureza temporal e espacial das medidas macroscópicas",
+      "Paredes, vínculos e equilíbrio",
+      "O problema básico da termodinâmica",
+      "Postulados da entropia máxima"
+     ],
+     "a": "TM-1.8-T1"
+    },
+    {
+     "t": "Parâmetros intensivos e condições de equilíbrio",
+     "d": [
+      "Parâmetros intensivos e equações de estado",
+      "Equilíbrio térmico e temperatura",
+      "Equilíbrio mecânico e equilíbrio quanto ao fluxo de matéria",
+      "Equilíbrio químico"
+     ],
+     "a": "TM-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Natureza temporal e espacial das medidas macroscópicas",
+     "Paredes, vínculos e equilíbrio",
+     "O problema básico da termodinâmica",
+     "Postulados da entropia máxima",
+     "Parâmetros intensivos e equações de estado",
+     "Equilíbrio térmico e temperatura",
+     "Equilíbrio mecânico e equilíbrio quanto ao fluxo de matéria",
+     "Equilíbrio químico"
+    ]
+   ],
+   "ea": [
+    "TM-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Equação de Euler e relação de Gibbs–Duhem",
+     "d": [
+      "Equação de Euler",
+      "Relação de Gibbs–Duhem",
+      "Resumo da estrutura formal"
+     ],
+     "a": "TM-1.9-T1"
+    },
+    {
+     "t": "Equações fundamentais: gás ideal e fluido de van der Waals",
+     "d": [
+      "Gás ideal simples e misturas",
+      "Fluido de van der Waals ideal"
+     ],
+     "a": "TM-1.9-T2"
+    },
+    {
+     "t": "Radiação de corpo negro, o elástico e os ímãs",
+     "d": [
+      "Termodinâmica da radiação eletromagnética",
+      "O elástico de borracha",
+      "Sistemas magnéticos e capacidades caloríficas"
+     ],
+     "a": "TM-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de Euler",
+     "Relação de Gibbs–Duhem",
+     "Resumo da estrutura formal",
+     "Gás ideal simples e misturas",
+     "Fluido de van der Waals ideal",
+     "Termodinâmica da radiação eletromagnética",
+     "O elástico de borracha",
+     "Sistemas magnéticos e capacidades caloríficas"
+    ]
+   ],
+   "ea": [
+    "TM-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Processos possíveis, reversíveis e o trabalho máximo",
+     "d": [
+      "Processos possíveis e impossíveis",
+      "Processos quase estáticos e reversíveis; tempos de relaxação",
+      "Teorema do trabalho máximo"
+     ],
+     "a": "TM-1.10-T1"
+    },
+    {
+     "t": "Desempenho de máquinas e a eficiência de Curzon–Ahlborn",
+     "d": [
+      "Coeficientes de máquina, refrigerador e bomba de calor",
+      "Potência e máquinas endorreversíveis",
+      "Outros ciclos: Otto, Brayton e Diesel"
+     ],
+     "a": "TM-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Processos possíveis e impossíveis",
+     "Processos quase estáticos e reversíveis; tempos de relaxação",
+     "Teorema do trabalho máximo",
+     "Coeficientes de máquina, refrigerador e bomba de calor",
+     "Potência e máquinas endorreversíveis",
+     "Outros ciclos: Otto, Brayton e Diesel"
+    ]
+   ],
+   "ea": [
+    "TM-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Energia mínima e transformada de Legendre",
+     "d": [
+      "Princípio da energia mínima",
+      "Transformada de Legendre"
+     ],
+     "a": "TM-1.11-T1"
+    },
+    {
+     "t": "Helmholtz, entalpia e Gibbs: qual potencial para qual vínculo",
+     "d": [
+      "Potenciais termodinâmicos e funções de Massieu",
+      "Princípios de mínimo dos potenciais",
+      "Funções características"
+     ],
+     "a": "TM-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio da energia mínima",
+     "Transformada de Legendre",
+     "Potenciais termodinâmicos e funções de Massieu",
+     "Princípios de mínimo dos potenciais",
+     "Funções características"
+    ]
+   ],
+   "ea": [
+    "TM-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Relações de Maxwell e o quadrado termodinâmico",
+     "d": [
+      "Relações de Maxwell",
+      "Diagrama mnemônico"
+     ],
+     "a": "TM-1.12-T1"
+    },
+    {
+     "t": "Reduzir derivadas: equações TdS e de capacidade calorífica",
+     "d": [
+      "Procedimento de redução de derivadas",
+      "Equações TdS e da energia interna",
+      "Equações das capacidades caloríficas"
+     ],
+     "a": "TM-1.12-T2"
+    },
+    {
+     "t": "Sistemas magnéticos e resfriamento por desmagnetização",
+     "d": [
+      "Relações de Maxwell em sistemas magnéticos",
+      "Desmagnetização adiabática"
+     ],
+     "a": "TM-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Relações de Maxwell",
+     "Diagrama mnemônico",
+     "Procedimento de redução de derivadas",
+     "Equações TdS e da energia interna",
+     "Equações das capacidades caloríficas",
+     "Relações de Maxwell em sistemas magnéticos",
+     "Desmagnetização adiabática"
+    ]
+   ],
+   "ea": [
+    "TM-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Estrangulamento e o coeficiente de Joule–Thomson",
+     "d": [
+      "Expansão de Joule–Thomson e entalpia",
+      "Curva de inversão"
+     ],
+     "a": "TM-1.13-T1"
+    },
+    {
+     "t": "Liquefazendo nitrogênio e hélio",
+     "d": [
+      "Ciclos de liquefação de gases",
+      "Nitrogênio e hélio líquidos"
+     ],
+     "a": "TM-1.13-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Expansão de Joule–Thomson e entalpia",
+     "Curva de inversão",
+     "Ciclos de liquefação de gases",
+     "Nitrogênio e hélio líquidos"
+    ]
+   ],
+   "ea": [
+    "TM-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Estabilidade intrínseca: por que c_v e a compressibilidade são positivas",
+     "d": [
+      "Estabilidade intrínseca",
+      "Condições de estabilidade dos potenciais",
+      "Consequências físicas"
+     ],
+     "a": "TM-1.14-T1"
+    },
+    {
+     "t": "Le Chatelier e Le Chatelier–Braun",
+     "d": [
+      "Princípio de Le Chatelier",
+      "Princípio de Le Chatelier–Braun"
+     ],
+     "a": "TM-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estabilidade intrínseca",
+     "Condições de estabilidade dos potenciais",
+     "Consequências físicas",
+     "Princípio de Le Chatelier",
+     "Princípio de Le Chatelier–Braun"
+    ]
+   ],
+   "ea": [
+    "TM-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Superfície PVT e o diagrama de fases da água",
+     "d": [
+      "Diagramas PV e PT",
+      "Superfície PVT",
+      "Diagramas TS e capacidades caloríficas de substâncias puras"
+     ],
+     "a": "TM-1.15-T1"
+    },
+    {
+     "t": "Calor latente e a equação de Clausius–Clapeyron",
+     "d": [
+      "Descontinuidade da entropia e calor latente",
+      "Equação de Clausius–Clapeyron",
+      "Clausius–Clapeyron e o ciclo de Carnot"
+     ],
+     "a": "TM-1.15-T2"
+    },
+    {
+     "t": "Isotermas de van der Waals e a construção de Maxwell",
+     "d": [
+      "Isotermas instáveis",
+      "Construção de Maxwell",
+      "Atributos gerais das transições de primeira ordem"
+     ],
+     "a": "TM-1.15-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diagramas PV e PT",
+     "Superfície PVT",
+     "Diagramas TS e capacidades caloríficas de substâncias puras",
+     "Descontinuidade da entropia e calor latente",
+     "Equação de Clausius–Clapeyron",
+     "Clausius–Clapeyron e o ciclo de Carnot",
+     "Isotermas instáveis",
+     "Construção de Maxwell",
+     "Atributos gerais das transições de primeira ordem"
+    ]
+   ],
+   "ea": [
+    "TM-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "O ponto crítico e os expoentes críticos",
+     "d": [
+      "Termodinâmica perto do ponto crítico",
+      "Divergências e estabilidade",
+      "Parâmetros de ordem e expoentes críticos"
+     ],
+     "a": "TM-1.16-T1"
+    },
+    {
+     "t": "A teoria de Landau",
+     "d": [
+      "Teoria clássica e teoria de Landau"
+     ],
+     "a": "TM-1.16-T2"
+    },
+    {
+     "t": "Escala e universalidade",
+     "d": [
+      "Raízes do problema do ponto crítico",
+      "Escala e universalidade"
+     ],
+     "a": "TM-1.16-T3"
+    },
+    {
+     "t": "A transição lambda e o hélio superfluido",
+     "d": [
+      "Transições de ordem superior",
+      "Transição lambda do hélio-4",
+      "Hélio líquido e sólido"
+     ],
+     "a": "TM-1.16-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Termodinâmica perto do ponto crítico",
+     "Divergências e estabilidade",
+     "Parâmetros de ordem e expoentes críticos",
+     "Teoria clássica e teoria de Landau",
+     "Raízes do problema do ponto crítico",
+     "Escala e universalidade",
+     "Transições de ordem superior",
+     "Transição lambda do hélio-4",
+     "Hélio líquido e sólido"
+    ]
+   ],
+   "ea": [
+    "TM-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "O postulado de Nernst e os sólidos a baixa temperatura",
+     "d": [
+      "Postulado de Nernst",
+      "Capacidades caloríficas a baixas temperaturas",
+      "Propriedades térmicas de sólidos"
+     ],
+     "a": "TM-1.17-T1"
+    },
+    {
+     "t": "A inatingibilidade do zero absoluto",
+     "d": [
+      "Inatingibilidade do zero absoluto"
+     ],
+     "a": "TM-1.17-T2"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
+  },
+  "1.18": {
+   "t": [
+    {
+     "t": "Potencial químico e entropia de mistura",
+     "d": [
+      "Potencial químico e sistemas abertos",
+      "Lei de Dalton e membrana semipermeável",
+      "Teorema de Gibbs e entropia de mistura"
+     ],
+     "a": "TM-1.18-T1"
+    },
+    {
+     "t": "Regra das fases de Gibbs e diagramas binários",
+     "d": [
+      "Regra das fases de Gibbs",
+      "Diagramas de fase de sistemas binários",
+      "Sistemas heterogêneos"
+     ],
+     "a": "TM-1.18-T2"
+    },
+    {
+     "t": "Soluções diluídas: osmose e pressão de vapor",
+     "d": [
+      "Pressão osmótica",
+      "Abaixamento da pressão de vapor",
+      "Expansão do virial e estados correspondentes"
+     ],
+     "a": "TM-1.18-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potencial químico e sistemas abertos",
+     "Lei de Dalton e membrana semipermeável",
+     "Teorema de Gibbs e entropia de mistura",
+     "Regra das fases de Gibbs",
+     "Diagramas de fase de sistemas binários",
+     "Sistemas heterogêneos",
+     "Pressão osmótica",
+     "Abaixamento da pressão de vapor",
+     "Expansão do virial e estados correspondentes"
+    ]
+   ],
+   "ea": [
+    "TM-1.18-E1"
+   ]
+  },
+  "1.19": {
+   "t": [
+    {
+     "t": "Grau de reação e a condição de equilíbrio",
+     "d": [
+      "Grau de reação",
+      "Condição de equilíbrio químico",
+      "Estabilidade e potenciais químicos"
+     ],
+     "a": "TM-1.19-T1"
+    },
+    {
+     "t": "Lei de ação das massas e constantes de equilíbrio",
+     "d": [
+      "Lei de ação das massas",
+      "Constantes de equilíbrio e calor de reação",
+      "Reações em gases ideais"
+     ],
+     "a": "TM-1.19-T2"
+    },
+    {
+     "t": "Afinidade e deslocamento do equilíbrio",
+     "d": [
+      "Afinidade",
+      "Deslocamento do equilíbrio",
+      "Equação de Nernst"
+     ],
+     "a": "TM-1.19-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Grau de reação",
+     "Condição de equilíbrio químico",
+     "Estabilidade e potenciais químicos",
+     "Lei de ação das massas",
+     "Constantes de equilíbrio e calor de reação",
+     "Reações em gases ideais",
+     "Afinidade",
+     "Deslocamento do equilíbrio",
+     "Equação de Nernst"
+    ]
+   ],
+   "ea": [
+    "TM-1.19-E1"
+   ]
+  },
+  "1.20": {
+   "t": [
+    {
+     "t": "Afinidades, fluxos e a reciprocidade de Onsager",
+     "d": [
+      "Afinidades e fluxos",
+      "Sistemas puramente resistivos e lineares",
+      "Fundamento da reciprocidade de Onsager"
+     ],
+     "a": "TM-1.20-T1"
+    },
+    {
+     "t": "O termopar e o efeito Seebeck",
+     "d": [
+      "Efeitos termoelétricos",
+      "Efeito Seebeck e potência termoelétrica"
+     ],
+     "a": "TM-1.20-T2"
+    },
+    {
+     "t": "O cooler Peltier e o efeito Thomson",
+     "d": [
+      "Efeito Peltier",
+      "Efeito Thomson"
+     ],
+     "a": "TM-1.20-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Afinidades e fluxos",
+     "Sistemas puramente resistivos e lineares",
+     "Fundamento da reciprocidade de Onsager",
+     "Efeitos termoelétricos",
+     "Efeito Seebeck e potência termoelétrica",
+     "Efeito Peltier",
+     "Efeito Thomson"
+    ]
+   ],
+   "ea": [
+    "TM-1.20-E1"
+   ]
+  }
+ }
+}

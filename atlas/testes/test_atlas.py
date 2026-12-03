@@ -141,3 +141,22 @@ class Marcacoes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Topicos(unittest.TestCase):
+    MOD = {"topics": ["pequenas oscilações;", "pêndulo;", "pequenas oscilações em torno de um mínimo de `U(x)`;",
+                      "superposição de MHS e figuras de Lissajous;", "sons musicais; ultra-som e aplicações."]}
+
+    def idx(self, d):
+        return atlas._topic_idx(self.MOD, [d])
+
+    def test_igual_vence_o_comeco_parecido(self):
+        self.assertEqual(self.idx("Pequenas oscilações"), ["#0"])
+        self.assertEqual(self.idx("Pequenas oscilações em torno de um mínimo de `U(x)`"), ["#2"])
+
+    def test_descricao_mais_longa_que_o_topico_casa_pelo_comeco(self):
+        self.assertEqual(self.idx("Superposição de MHS e figuras de Lissajous: mesma direção e batimentos"), ["#3"])
+
+    def test_clausula_do_topico(self):
+        self.assertEqual(self.idx("Ultra-som e aplicações"), ["#4"])
+        self.assertEqual(self.idx("Sons musicais"), ["#4"])

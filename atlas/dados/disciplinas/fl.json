@@ -1,0 +1,1082 @@
+{
+ "disciplina": {
+  "key": "fl",
+  "num": 0,
+  "name": "Mecânica dos Fluidos",
+  "intro": [],
+  "ordem": "",
+  "livros": "Acheson, Elementary Fluid Dynamics · Landau e Lifshitz, Fluid Mechanics (vol. 6)",
+  "tag": "Do vórtice de partida à turbulência: o Acheson dá os experimentos, o Landau dá o rigor.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fluido ideal",
+    "ids": [
+     "FL 1.1",
+     "FL 1.2",
+     "FL 1.3",
+     "FL 1.4",
+     "FL 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Ondas",
+    "ids": [
+     "FL 1.6",
+     "FL 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fluido viscoso",
+    "ids": [
+     "FL 1.8",
+     "FL 1.9",
+     "FL 1.10",
+     "FL 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Instabilidade e turbulência",
+    "ids": [
+     "FL 1.12",
+     "FL 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Rotação e compressibilidade",
+    "ids": [
+     "FL 1.14",
+     "FL 1.15"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FL 1.1",
+    "name": "Descrição de um fluido e a equação de Euler",
+    "novo": true,
+    "topics": [
+     "o experimento da asa na travessa;",
+     "escoamento estacionário, bidimensional e linhas de corrente;",
+     "descrição euleriana e lagrangiana;",
+     "derivada material;",
+     "equação da continuidade;",
+     "equação de Euler do fluido ideal;",
+     "hidrostática e ausência de convecção;",
+     "fluxos de energia e de momento."
+    ],
+    "f": {
+     "Pré-requisitos": "5.6; 5.7; 9.13; 10.10.",
+     "Âncora sugerida": "“O que uma asa de borracha numa travessa de água revela sobre o voo?”",
+     "Base bibliográfica": "T1: Acheson 1.1–1.2 · T2: Acheson 1.3; Landau §1 · T3: Acheson 1.3; Landau §2–4, §6–7"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FL 1.2",
+    "name": "Vorticidade e escoamento irrotacional",
+    "novo": true,
+    "topics": [
+     "vorticidade como rotacional da velocidade;",
+     "escoamento irrotacional;",
+     "equação da vorticidade;",
+     "vorticidade transportada pelo escoamento;",
+     "escoamento estacionário em torno de uma asa;",
+     "circulação e sustentação (primeira visão)."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.1; 10.11.",
+     "Âncora sugerida": "“Por que a água girando no ralo não é uma rotação de corpo rígido?”",
+     "Base bibliográfica": "T1: Acheson 1.4 · T2: Acheson 1.5 · T3: Acheson 1.6–1.7"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FL 1.3",
+    "name": "Bernoulli e escoamento potencial",
+    "novo": true,
+    "topics": [
+     "teorema de Bernoulli;",
+     "conservação da circulação;",
+     "potencial de velocidade e função de corrente;",
+     "potencial complexo;",
+     "método das imagens;",
+     "escoamento em torno de um cilindro circular;",
+     "força sobre um corpo no escoamento potencial."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2; 10.7; FM 1.1.",
+     "Âncora sugerida": "“Por que um cilindro num escoamento ideal não sente arrasto nenhum?”",
+     "Base bibliográfica": "T1: Landau §5, §8 · T2: Acheson 4.1–4.4; Landau §9–10 · T3: Acheson 4.5; Landau §11"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FL 1.4",
+    "name": "Teoria clássica da asa: sustentação",
+    "novo": true,
+    "topics": [
+     "mapeamento conforme;",
+     "cilindro elíptico e placa plana finita;",
+     "aerofólio simétrico de Joukowski;",
+     "teorema de Blasius;",
+     "teorema de sustentação de Kutta–Joukowski;",
+     "sustentação e o desvio da corrente de ar;",
+     "paradoxo de d'Alembert."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.3; FM 1.2.",
+     "Âncora sugerida": "“De onde vem, de verdade, a sustentação de um avião?”",
+     "Base bibliográfica": "T1: Acheson 4.6–4.9 · T2: Acheson 4.10–4.11 · T3: Acheson 4.12–4.13"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FL 1.5",
+    "name": "Movimento de vórtices",
+    "novo": true,
+    "topics": [
+     "teorema da circulação de Kelvin;",
+     "persistência do escoamento irrotacional;",
+     "teoremas de vórtice de Helmholtz;",
+     "anéis de vórtice e o pula-sela;",
+     "escoamento axissimétrico;",
+     "movimento de um par de vórtices;",
+     "vórtices atrás de um cilindro;",
+     "instabilidade de padrões de vórtices;",
+     "vórtices quânticos no hélio líquido;",
+     "vórtice viscoso com escoamento secundário;",
+     "teorema de Prandtl–Batchelor."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2.",
+     "Âncora sugerida": "“Por que dois anéis de fumaça brincam de pular sela?”",
+     "Base bibliográfica": "T1: Acheson 5.1–5.3; Landau §8 · T2: Acheson 5.4–5.6 · T3: Acheson 5.7–5.8 · T4: Acheson 5.9–5.10"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FL 1.6",
+    "name": "Ondas de superfície",
+    "novo": true,
+    "topics": [
+     "ondas de superfície em águas profundas;",
+     "relação de dispersão;",
+     "dispersão e velocidade de grupo;",
+     "a esteira de um navio;",
+     "ondas capilares e a fórmula de Laplace;",
+     "efeitos de profundidade finita e ondas longas;",
+     "tsunamis;",
+     "ondas internas de gravidade;",
+     "ondas inerciais."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.3; 5.3.",
+     "Âncora sugerida": "“Por que a esteira de um barco sempre abre o mesmo ângulo?”",
+     "Base bibliográfica": "T1: Acheson 3.1–3.2; Landau §12 · T2: Acheson 3.3 · T3: Acheson 3.4–3.5; Landau §13, §60 · T4: Acheson 3.8; Landau §14"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FL 1.7",
+    "name": "Ondas não lineares: ressalto hidráulico e sólitons",
+    "novo": true,
+    "topics": [
+     "ondas de amplitude finita;",
+     "formação de descontinuidades;",
+     "ressalto hidráulico;",
+     "analogia com ondas de choque;",
+     "choques viscosos;",
+     "ondas solitárias e sólitons."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.6.",
+     "Âncora sugerida": "“O que é o anel que se forma quando a torneira bate na pia?”",
+     "Base bibliográfica": "T1: Acheson 3.9 · T2: Acheson 3.10 · T3: Acheson 3.11"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FL 1.8",
+    "name": "Viscosidade e as equações de Navier–Stokes",
+    "novo": true,
+    "topics": [
+     "introdução ao escoamento viscoso;",
+     "condição de não deslizamento;",
+     "tensor de tensões;",
+     "equação de movimento de Cauchy;",
+     "fluido viscoso newtoniano e Navier–Stokes;",
+     "dissipação viscosa de energia."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.1; 13.3.",
+     "Âncora sugerida": "“Por que o mel escorre devagar e a água não?”",
+     "Base bibliográfica": "T1: Acheson 2.1–2.2 · T2: Acheson 6.1–6.3 · T3: Acheson 6.4–6.5; Landau §15–16"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FL 1.9",
+    "name": "Escoamentos viscosos exatos",
+    "novo": true,
+    "topics": [
+     "escoamentos viscosos simples;",
+     "difusão de vorticidade;",
+     "escoamento de Poiseuille num tubo;",
+     "escoamento entre cilindros girantes;",
+     "soluções exatas;",
+     "escoamento com linhas de corrente circulares;",
+     "convecção e difusão de vorticidade;",
+     "movimento oscilatório num fluido viscoso."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.8; 15.2.",
+     "Âncora sugerida": "“Por que a vazão num tubo cai com a quarta potência do raio?”",
+     "Base bibliográfica": "T1: Acheson 2.3 · T2: Landau §17–18, §23 · T3: Acheson 2.4–2.5; Landau §24"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FL 1.10",
+    "name": "Número de Reynolds e o mundo muito viscoso",
+    "novo": true,
+    "topics": [
+     "análise dimensional e lei de semelhança;",
+     "número de Reynolds;",
+     "escoamento lento em torno de uma esfera: lei de Stokes;",
+     "redemoinhos de canto;",
+     "unicidade e reversibilidade dos escoamentos lentos;",
+     "nadar a baixo Reynolds;",
+     "escoamento em filme fino e célula de Hele-Shaw;",
+     "filme descendo uma encosta: a lava;",
+     "teoria da lubrificação."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.9.",
+     "Âncora sugerida": "“Como nada uma bactéria, se para ela a água é como mel?”",
+     "Base bibliográfica": "T1: Landau §19 · T2: Acheson 7.1–7.3; Landau §20 · T3: Acheson 7.4–7.5 · T4: Acheson 7.6–7.10"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "FL 1.11",
+    "name": "Camada-limite e separação",
+    "novo": true,
+    "topics": [
+     "o artigo de Prandtl;",
+     "equações da camada-limite;",
+     "placa plana: a solução de Blasius;",
+     "canal convergente;",
+     "escoamentos rotativos controlados por camada-limite;",
+     "separação da camada-limite;",
+     "a linha de separação e a esteira laminar."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.10.",
+     "Âncora sugerida": "“Por que as folhas de chá se juntam no centro da xícara quando você para de mexer?”",
+     "Base bibliográfica": "T1: Acheson 8.1–8.3; Landau §39 · T2: Acheson 8.4–8.5 · T3: Acheson 8.6; Landau §21, §40"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FL 1.12",
+    "name": "Instabilidades hidrodinâmicas",
+    "novo": true,
+    "topics": [
+     "o experimento de Reynolds;",
+     "instabilidade de Kelvin–Helmholtz;",
+     "convecção térmica e células de Bénard;",
+     "instabilidade centrífuga: Taylor–Couette;",
+     "escoamento paralelo de cisalhamento;",
+     "teorema geral de estabilidade."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.11; 14.16.",
+     "Âncora sugerida": "“Por que a fumaça do incenso sobe lisa e de repente vira redemoinho?”",
+     "Base bibliográfica": "T1: Acheson 9.1–9.2; Landau §26–27, §30 · T2: Acheson 9.3 · T3: Acheson 9.4–9.7; Landau §28–29"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FL 1.13",
+    "name": "Turbulência",
+    "novo": true,
+    "topics": [
+     "da instabilidade ao caos e à turbulência;",
+     "turbulência plenamente desenvolvida;",
+     "turbulência local e a lei de Kolmogorov;",
+     "correlação de velocidades;",
+     "perfil logarítmico de velocidade;",
+     "escoamento turbulento em tubos e camada-limite turbulenta;",
+     "a crise do arrasto;",
+     "corpos aerodinâmicos e arrasto induzido."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.12; PE 1.6.",
+     "Âncora sugerida": "“Por que a bola de golfe tem covinhas?”",
+     "Base bibliográfica": "T1: Acheson 9.8; Landau §31 · T2: Landau §32–33 · T3: Landau §42–44 · T4: Landau §45–47"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "FL 1.14",
+    "name": "Fluidos em rotação",
+    "novo": true,
+    "topics": [
+     "força de Coriolis em fluidos;",
+     "teorema de Taylor–Proudman;",
+     "equilíbrio geostrófico;",
+     "ventos e furacões (qualitativo)."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.11; 4.14.",
+     "Âncora sugerida": "“Por que os furacões giram em sentidos opostos nos dois hemisférios?”",
+     "Base bibliográfica": "T1: Acheson (escoamentos em rotação); Landau §14 · T2: Acheson; Landau §14"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "FL 1.15",
+    "name": "Som e ondas de choque",
+    "novo": true,
+    "topics": [
+     "ondas sonoras;",
+     "energia e momento do som;",
+     "reflexão, refração e acústica geométrica;",
+     "perturbações num gás em movimento e o cone de Mach;",
+     "escoamento supersônico em torno de um aerofólio fino;",
+     "superfícies de descontinuidade e adiabática de choque;",
+     "choques fracos e choques oblíquos;",
+     "escoamento num bocal de Laval;",
+     "formação de descontinuidades numa onda sonora;",
+     "ondas de rarefação."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2; 5.5; TM 1.4.",
+     "Âncora sugerida": "“O que acontece com o ar quando um avião passa a barreira do som?”",
+     "Base bibliográfica": "T1: Acheson 3.6; Landau §63–66 · T2: Acheson 3.7; Landau §79 · T3: Landau §81–86 · T4: Landau §90, §95, §101"
+    },
+    "disp": "1.15"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Um experimento na travessa: o vórtice de partida",
+     "d": [
+      "O experimento da asa na travessa",
+      "Escoamento estacionário, bidimensional e linhas de corrente"
+     ],
+     "a": "FL-1.1-T1"
+    },
+    {
+     "t": "Descrição euleriana, derivada material e continuidade",
+     "d": [
+      "Descrição euleriana e lagrangiana",
+      "Derivada material",
+      "Equação da continuidade"
+     ],
+     "a": "FL-1.1-T2"
+    },
+    {
+     "t": "A equação de Euler e a hidrostática revisitada",
+     "d": [
+      "Equação de Euler do fluido ideal",
+      "Hidrostática e ausência de convecção",
+      "Fluxos de energia e de momento"
+     ],
+     "a": "FL-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O experimento da asa na travessa",
+     "Escoamento estacionário, bidimensional e linhas de corrente",
+     "Descrição euleriana e lagrangiana",
+     "Derivada material",
+     "Equação da continuidade",
+     "Equação de Euler do fluido ideal",
+     "Hidrostática e ausência de convecção",
+     "Fluxos de energia e de momento"
+    ]
+   ],
+   "ea": [
+    "FL-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Vorticidade e escoamento irrotacional",
+     "d": [
+      "Vorticidade como rotacional da velocidade",
+      "Escoamento irrotacional"
+     ],
+     "a": "FL-1.2-T1"
+    },
+    {
+     "t": "A equação da vorticidade",
+     "d": [
+      "Equação da vorticidade",
+      "Vorticidade transportada pelo escoamento"
+     ],
+     "a": "FL-1.2-T2"
+    },
+    {
+     "t": "Escoamento em torno de uma asa: circulação e sustentação",
+     "d": [
+      "Escoamento estacionário em torno de uma asa",
+      "Circulação e sustentação (primeira visão)"
+     ],
+     "a": "FL-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vorticidade como rotacional da velocidade",
+     "Escoamento irrotacional",
+     "Equação da vorticidade",
+     "Vorticidade transportada pelo escoamento",
+     "Escoamento estacionário em torno de uma asa",
+     "Circulação e sustentação (primeira visão)"
+    ]
+   ],
+   "ea": [
+    "FL-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Bernoulli e a conservação da circulação",
+     "d": [
+      "Teorema de Bernoulli",
+      "Conservação da circulação"
+     ],
+     "a": "FL-1.3-T1"
+    },
+    {
+     "t": "Potencial de velocidade, função de corrente e potencial complexo",
+     "d": [
+      "Potencial de velocidade e função de corrente",
+      "Potencial complexo",
+      "Método das imagens"
+     ],
+     "a": "FL-1.3-T2"
+    },
+    {
+     "t": "Escoamento em torno do cilindro, com e sem circulação",
+     "d": [
+      "Escoamento em torno de um cilindro circular",
+      "Força sobre um corpo no escoamento potencial"
+     ],
+     "a": "FL-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema de Bernoulli",
+     "Conservação da circulação",
+     "Potencial de velocidade e função de corrente",
+     "Potencial complexo",
+     "Método das imagens",
+     "Escoamento em torno de um cilindro circular",
+     "Força sobre um corpo no escoamento potencial"
+    ]
+   ],
+   "ea": [
+    "FL-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Mapeamento conforme: do cilindro à placa e ao aerofólio",
+     "d": [
+      "Mapeamento conforme",
+      "Cilindro elíptico e placa plana finita",
+      "Aerofólio simétrico de Joukowski"
+     ],
+     "a": "FL-1.4-T1"
+    },
+    {
+     "t": "Teorema de Blasius e a fórmula de Kutta–Joukowski",
+     "d": [
+      "Teorema de Blasius",
+      "Teorema de sustentação de Kutta–Joukowski"
+     ],
+     "a": "FL-1.4-T2"
+    },
+    {
+     "t": "Sustentação como desvio do ar e o paradoxo de d'Alembert",
+     "d": [
+      "Sustentação e o desvio da corrente de ar",
+      "Paradoxo de d'Alembert"
+     ],
+     "a": "FL-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Mapeamento conforme",
+     "Cilindro elíptico e placa plana finita",
+     "Aerofólio simétrico de Joukowski",
+     "Teorema de Blasius",
+     "Teorema de sustentação de Kutta–Joukowski",
+     "Sustentação e o desvio da corrente de ar",
+     "Paradoxo de d'Alembert"
+    ]
+   ],
+   "ea": [
+    "FL-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Teorema de Kelvin e os teoremas de Helmholtz",
+     "d": [
+      "Teorema da circulação de Kelvin",
+      "Persistência do escoamento irrotacional",
+      "Teoremas de vórtice de Helmholtz"
+     ],
+     "a": "FL-1.5-T1"
+    },
+    {
+     "t": "Anéis de vórtice e pares de vórtices",
+     "d": [
+      "Anéis de vórtice e o pula-sela",
+      "Escoamento axissimétrico",
+      "Movimento de um par de vórtices"
+     ],
+     "a": "FL-1.5-T2"
+    },
+    {
+     "t": "A esteira de von Kármán e a instabilidade de vórtices",
+     "d": [
+      "Vórtices atrás de um cilindro",
+      "Instabilidade de padrões de vórtices",
+      "Vórtices quânticos no hélio líquido"
+     ],
+     "a": "FL-1.5-T3"
+    },
+    {
+     "t": "Vórtices viscosos e o teorema de Prandtl–Batchelor",
+     "d": [
+      "Vórtice viscoso com escoamento secundário",
+      "Teorema de Prandtl–Batchelor"
+     ],
+     "a": "FL-1.5-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema da circulação de Kelvin",
+     "Persistência do escoamento irrotacional",
+     "Teoremas de vórtice de Helmholtz",
+     "Anéis de vórtice e o pula-sela",
+     "Escoamento axissimétrico",
+     "Movimento de um par de vórtices",
+     "Vórtices atrás de um cilindro",
+     "Instabilidade de padrões de vórtices",
+     "Vórtices quânticos no hélio líquido",
+     "Vórtice viscoso com escoamento secundário",
+     "Teorema de Prandtl–Batchelor"
+    ]
+   ],
+   "ea": [
+    "FL-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Ondas em águas profundas",
+     "d": [
+      "Ondas de superfície em águas profundas",
+      "Relação de dispersão"
+     ],
+     "a": "FL-1.6-T1"
+    },
+    {
+     "t": "Dispersão, velocidade de grupo e a esteira de navio",
+     "d": [
+      "Dispersão e velocidade de grupo",
+      "A esteira de um navio"
+     ],
+     "a": "FL-1.6-T2"
+    },
+    {
+     "t": "Ondas capilares e águas rasas",
+     "d": [
+      "Ondas capilares e a fórmula de Laplace",
+      "Efeitos de profundidade finita e ondas longas",
+      "Tsunamis"
+     ],
+     "a": "FL-1.6-T3"
+    },
+    {
+     "t": "Ondas internas de gravidade",
+     "d": [
+      "Ondas internas de gravidade",
+      "Ondas inerciais"
+     ],
+     "a": "FL-1.6-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ondas de superfície em águas profundas",
+     "Relação de dispersão",
+     "Dispersão e velocidade de grupo",
+     "A esteira de um navio",
+     "Ondas capilares e a fórmula de Laplace",
+     "Efeitos de profundidade finita e ondas longas",
+     "Tsunamis",
+     "Ondas internas de gravidade",
+     "Ondas inerciais"
+    ]
+   ],
+   "ea": [
+    "FL-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Ondas de amplitude finita em águas rasas",
+     "d": [
+      "Ondas de amplitude finita",
+      "Formação de descontinuidades"
+     ],
+     "a": "FL-1.7-T1"
+    },
+    {
+     "t": "Ressalto hidráulico: o choque da pia da cozinha",
+     "d": [
+      "Ressalto hidráulico",
+      "Analogia com ondas de choque"
+     ],
+     "a": "FL-1.7-T2"
+    },
+    {
+     "t": "Choques viscosos e ondas solitárias",
+     "d": [
+      "Choques viscosos",
+      "Ondas solitárias e sólitons"
+     ],
+     "a": "FL-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ondas de amplitude finita",
+     "Formação de descontinuidades",
+     "Ressalto hidráulico",
+     "Analogia com ondas de choque",
+     "Choques viscosos",
+     "Ondas solitárias e sólitons"
+    ]
+   ],
+   "ea": [
+    "FL-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Equações do escoamento viscoso: primeira visão",
+     "d": [
+      "Introdução ao escoamento viscoso",
+      "Condição de não deslizamento"
+     ],
+     "a": "FL-1.8-T1"
+    },
+    {
+     "t": "O tensor de tensões e a equação de Cauchy",
+     "d": [
+      "Tensor de tensões",
+      "Equação de movimento de Cauchy"
+     ],
+     "a": "FL-1.8-T2"
+    },
+    {
+     "t": "Navier–Stokes e a dissipação de energia",
+     "d": [
+      "Fluido viscoso newtoniano e Navier–Stokes",
+      "Dissipação viscosa de energia"
+     ],
+     "a": "FL-1.8-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Introdução ao escoamento viscoso",
+     "Condição de não deslizamento",
+     "Tensor de tensões",
+     "Equação de movimento de Cauchy",
+     "Fluido viscoso newtoniano e Navier–Stokes",
+     "Dissipação viscosa de energia"
+    ]
+   ],
+   "ea": [
+    "FL-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Difusão de vorticidade",
+     "d": [
+      "Escoamentos viscosos simples",
+      "Difusão de vorticidade"
+     ],
+     "a": "FL-1.9-T1"
+    },
+    {
+     "t": "Couette, Poiseuille e cilindros girantes",
+     "d": [
+      "Escoamento de Poiseuille num tubo",
+      "Escoamento entre cilindros girantes",
+      "Soluções exatas"
+     ],
+     "a": "FL-1.9-T2"
+    },
+    {
+     "t": "Escoamentos circulares, convecção e difusão de vorticidade",
+     "d": [
+      "Escoamento com linhas de corrente circulares",
+      "Convecção e difusão de vorticidade",
+      "Movimento oscilatório num fluido viscoso"
+     ],
+     "a": "FL-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Escoamentos viscosos simples",
+     "Difusão de vorticidade",
+     "Escoamento de Poiseuille num tubo",
+     "Escoamento entre cilindros girantes",
+     "Soluções exatas",
+     "Escoamento com linhas de corrente circulares",
+     "Convecção e difusão de vorticidade",
+     "Movimento oscilatório num fluido viscoso"
+    ]
+   ],
+   "ea": [
+    "FL-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Lei de semelhança e número de Reynolds",
+     "d": [
+      "Análise dimensional e lei de semelhança",
+      "Número de Reynolds"
+     ],
+     "a": "FL-1.10-T1"
+    },
+    {
+     "t": "Lei de Stokes e os redemoinhos de canto",
+     "d": [
+      "Escoamento lento em torno de uma esfera: lei de Stokes",
+      "Redemoinhos de canto"
+     ],
+     "a": "FL-1.10-T2"
+    },
+    {
+     "t": "A tinta que desmistura e o nado das bactérias",
+     "d": [
+      "Unicidade e reversibilidade dos escoamentos lentos",
+      "Nadar a baixo Reynolds"
+     ],
+     "a": "FL-1.10-T3"
+    },
+    {
+     "t": "Filmes finos, Hele-Shaw e lubrificação",
+     "d": [
+      "Escoamento em filme fino e célula de Hele-Shaw",
+      "Filme descendo uma encosta: a lava",
+      "Teoria da lubrificação"
+     ],
+     "a": "FL-1.10-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise dimensional e lei de semelhança",
+     "Número de Reynolds",
+     "Escoamento lento em torno de uma esfera: lei de Stokes",
+     "Redemoinhos de canto",
+     "Unicidade e reversibilidade dos escoamentos lentos",
+     "Nadar a baixo Reynolds",
+     "Escoamento em filme fino e célula de Hele-Shaw",
+     "Filme descendo uma encosta: a lava",
+     "Teoria da lubrificação"
+    ]
+   ],
+   "ea": [
+    "FL-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "A camada-limite de Prandtl",
+     "d": [
+      "O artigo de Prandtl",
+      "Equações da camada-limite",
+      "Placa plana: a solução de Blasius"
+     ],
+     "a": "FL-1.11-T1"
+    },
+    {
+     "t": "Escoamentos rotativos controlados pela camada-limite: o chá",
+     "d": [
+      "Canal convergente",
+      "Escoamentos rotativos controlados por camada-limite"
+     ],
+     "a": "FL-1.11-T2"
+    },
+    {
+     "t": "Separação e esteira",
+     "d": [
+      "Separação da camada-limite",
+      "A linha de separação e a esteira laminar"
+     ],
+     "a": "FL-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O artigo de Prandtl",
+     "Equações da camada-limite",
+     "Placa plana: a solução de Blasius",
+     "Canal convergente",
+     "Escoamentos rotativos controlados por camada-limite",
+     "Separação da camada-limite",
+     "A linha de separação e a esteira laminar"
+    ]
+   ],
+   "ea": [
+    "FL-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "O experimento de Reynolds e a instabilidade de Kelvin–Helmholtz",
+     "d": [
+      "O experimento de Reynolds",
+      "Instabilidade de Kelvin–Helmholtz"
+     ],
+     "a": "FL-1.12-T1"
+    },
+    {
+     "t": "Convecção de Rayleigh–Bénard",
+     "d": [
+      "Convecção térmica e células de Bénard"
+     ],
+     "a": "FL-1.12-T2"
+    },
+    {
+     "t": "Taylor–Couette e escoamentos de cisalhamento",
+     "d": [
+      "Instabilidade centrífuga: Taylor–Couette",
+      "Escoamento paralelo de cisalhamento",
+      "Teorema geral de estabilidade"
+     ],
+     "a": "FL-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "O experimento de Reynolds",
+     "Instabilidade de Kelvin–Helmholtz",
+     "Convecção térmica e células de Bénard",
+     "Instabilidade centrífuga: Taylor–Couette",
+     "Escoamento paralelo de cisalhamento",
+     "Teorema geral de estabilidade"
+    ]
+   ],
+   "ea": [
+    "FL-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Instabilidade, caos e turbulência",
+     "d": [
+      "Da instabilidade ao caos e à turbulência",
+      "Turbulência plenamente desenvolvida"
+     ],
+     "a": "FL-1.13-T1"
+    },
+    {
+     "t": "A cascata de Kolmogorov",
+     "d": [
+      "Turbulência local e a lei de Kolmogorov",
+      "Correlação de velocidades"
+     ],
+     "a": "FL-1.13-T2"
+    },
+    {
+     "t": "Perfil logarítmico e turbulência em tubos",
+     "d": [
+      "Perfil logarítmico de velocidade",
+      "Escoamento turbulento em tubos e camada-limite turbulenta"
+     ],
+     "a": "FL-1.13-T3"
+    },
+    {
+     "t": "A crise do arrasto e a bola de golfe",
+     "d": [
+      "A crise do arrasto",
+      "Corpos aerodinâmicos e arrasto induzido"
+     ],
+     "a": "FL-1.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Da instabilidade ao caos e à turbulência",
+     "Turbulência plenamente desenvolvida",
+     "Turbulência local e a lei de Kolmogorov",
+     "Correlação de velocidades",
+     "Perfil logarítmico de velocidade",
+     "Escoamento turbulento em tubos e camada-limite turbulenta",
+     "A crise do arrasto",
+     "Corpos aerodinâmicos e arrasto induzido"
+    ]
+   ],
+   "ea": [
+    "FL-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Coriolis e o teorema de Taylor–Proudman",
+     "d": [
+      "Força de Coriolis em fluidos",
+      "Teorema de Taylor–Proudman"
+     ],
+     "a": "FL-1.14-T1"
+    },
+    {
+     "t": "Ventos e furacões",
+     "d": [
+      "Equilíbrio geostrófico",
+      "Ventos e furacões (qualitativo)"
+     ],
+     "a": "FL-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Força de Coriolis em fluidos",
+     "Teorema de Taylor–Proudman",
+     "Equilíbrio geostrófico",
+     "Ventos e furacões (qualitativo)"
+    ]
+   ],
+   "ea": [
+    "FL-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Ondas sonoras: energia, reflexão e acústica geométrica",
+     "d": [
+      "Ondas sonoras",
+      "Energia e momento do som",
+      "Reflexão, refração e acústica geométrica"
+     ],
+     "a": "FL-1.15-T1"
+    },
+    {
+     "t": "Número de Mach e o aerofólio supersônico",
+     "d": [
+      "Perturbações num gás em movimento e o cone de Mach",
+      "Escoamento supersônico em torno de um aerofólio fino"
+     ],
+     "a": "FL-1.15-T2"
+    },
+    {
+     "t": "Ondas de choque",
+     "d": [
+      "Superfícies de descontinuidade e adiabática de choque",
+      "Choques fracos e choques oblíquos"
+     ],
+     "a": "FL-1.15-T3"
+    },
+    {
+     "t": "O bocal de Laval e as ondas de rarefação",
+     "d": [
+      "Escoamento num bocal de Laval",
+      "Formação de descontinuidades numa onda sonora",
+      "Ondas de rarefação"
+     ],
+     "a": "FL-1.15-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ondas sonoras",
+     "Energia e momento do som",
+     "Reflexão, refração e acústica geométrica",
+     "Perturbações num gás em movimento e o cone de Mach",
+     "Escoamento supersônico em torno de um aerofólio fino",
+     "Superfícies de descontinuidade e adiabática de choque",
+     "Choques fracos e choques oblíquos",
+     "Escoamento num bocal de Laval",
+     "Formação de descontinuidades numa onda sonora",
+     "Ondas de rarefação"
+    ]
+   ],
+   "ea": [
+    "FL-1.15-E1"
+   ]
+  }
+ }
+}

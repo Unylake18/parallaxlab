@@ -5,7 +5,7 @@
   "name": "Física Estatística",
   "intro": [],
   "ordem": "",
-  "livros": "Salinas, Introdução à Física Estatística · Schroeder, An Introduction to Thermal Physics · Reif · Pathria & Beale · Callen",
+  "livros": "Salinas, Introdução à Física Estatística · Schroeder, An Introduction to Thermal Physics · Reif · Pathria & Beale · Callen · Reif, Fundamentals of Statistical and Thermal Physics · Tomé e Oliveira, Dinâmica Estocástica e Irreversibilidade",
   "tag": "Do átomo ao gás: como o muito pequeno vira calor, pressão e entropia.",
   "blocks": [
    {
@@ -37,6 +37,14 @@
      "FE 1.11",
      "FE 1.12",
      "FE 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Cinética e estocástica",
+    "ids": [
+     "FE 1.14",
+     "FE 1.15"
     ]
    }
   ],
@@ -254,6 +262,38 @@
      "Pontes": "15.2."
     },
     "disp": "1.13"
+   },
+   {
+    "id": "FE 1.14",
+    "name": "Teoria cinética e equação de Boltzmann",
+    "novo": true,
+    "topics": [
+     "caminho livre médio e seção de choque;",
+     "função de distribuição;",
+     "equação de Boltzmann e teorema H;",
+     "viscosidade e condução térmica de um gás diluído."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.5; FE 1.13.",
+     "Base bibliográfica": "Salinas; Reif"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "FE 1.15",
+    "name": "Processos estocásticos: Markov e Fokker–Planck",
+    "novo": true,
+    "topics": [
+     "equação mestra;",
+     "cadeias de Markov;",
+     "equação de Fokker–Planck;",
+     "ponte com Monte Carlo."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.13; PE 1.12; FC 1.7.",
+     "Base bibliográfica": "Tomé e Oliveira; Salinas"
+    },
+    "disp": "1.15"
    }
   ]
  },
@@ -693,6 +733,72 @@
    ],
    "ea": [
     "FE-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Caminho livre médio e seção de choque e função de distribuição",
+     "d": [
+      "Caminho livre médio e seção de choque",
+      "Função de distribuição"
+     ],
+     "a": "FE-1.14-T1"
+    },
+    {
+     "t": "Equação de Boltzmann e teorema H",
+     "d": [
+      "Equação de Boltzmann e teorema H",
+      "Viscosidade e condução térmica de um gás diluído"
+     ],
+     "a": "FE-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Caminho livre médio e seção de choque",
+     "Função de distribuição",
+     "Equação de Boltzmann e teorema H",
+     "Viscosidade e condução térmica de um gás diluído"
+    ]
+   ],
+   "ea": [
+    "FE-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Equação mestra e cadeias de Markov",
+     "d": [
+      "Equação mestra",
+      "Cadeias de Markov"
+     ],
+     "a": "FE-1.15-T1"
+    },
+    {
+     "t": "Equação de Fokker–Planck e ponte com Monte Carlo",
+     "d": [
+      "Equação de Fokker–Planck",
+      "Ponte com Monte Carlo"
+     ],
+     "a": "FE-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação mestra",
+     "Cadeias de Markov",
+     "Equação de Fokker–Planck",
+     "Ponte com Monte Carlo"
+    ]
+   ],
+   "ea": [
+    "FE-1.15-E1"
    ]
   }
  }

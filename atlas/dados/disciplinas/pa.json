@@ -1,0 +1,600 @@
+{
+ "disciplina": {
+  "key": "pa",
+  "num": 0,
+  "name": "Física de Partículas",
+  "intro": [],
+  "ordem": "",
+  "livros": "Martin e Shaw, Particle Physics (3ª ed.) · Bertulani, Nuclear Physics in a Nutshell (cap. 1 e apêndices) · Griffiths, Introduction to Elementary Particles (referência)",
+  "tag": "Léptons, quarks e as interações: o Modelo Padrão contado pelos experimentos.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fundamentos",
+    "ids": [
+     "PA 1.1",
+     "PA 1.2"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Léptons, quarks e laboratório",
+    "ids": [
+     "PA 1.3",
+     "PA 1.4",
+     "PA 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "As interações",
+    "ids": [
+     "PA 1.6",
+     "PA 1.7",
+     "PA 1.8",
+     "PA 1.9"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "PA 1.1",
+    "name": "Antipartículas, simetrias e diagramas de Feynman",
+    "novo": true,
+    "topics": [
+     "origens da física nuclear;",
+     "o Modelo Padrão e os hádrons;",
+     "equação de Dirac e antipartículas (visão geral);",
+     "a descoberta do pósitron;",
+     "simetrias e leis de conservação;",
+     "paridade;",
+     "conjugação de carga;",
+     "interações fundamentais;",
+     "diagramas de Feynman."
+    ],
+    "f": {
+     "Pré-requisitos": "7.12; 7.6; MQ 1.7.",
+     "Âncora sugerida": "“Por que cada partícula tem uma gêmea de carga oposta?”",
+     "Base bibliográfica": "T1: Martin–Shaw 1.1 · T2: Martin–Shaw 1.2; Bertulani apêndice D · T3: Martin–Shaw 1.3; Bertulani 1.5 · T4: Martin–Shaw 1.4"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "PA 1.2",
+    "name": "Forças como troca de partículas e observáveis",
+    "novo": true,
+    "topics": [
+     "alcance das forças;",
+     "potencial de Yukawa;",
+     "amplitudes;",
+     "seções de choque;",
+     "taxas de decaimento e vida média;",
+     "estados instáveis e ressonâncias de Breit–Wigner;",
+     "unidades naturais."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.1; MQ 1.16; MQ 1.17.",
+     "Âncora sugerida": "“Como a massa de uma partícula define o alcance de uma força?”",
+     "Base bibliográfica": "T1: Martin–Shaw 1.5 · T2: Martin–Shaw 1.6.1–1.6.2 · T3: Martin–Shaw 1.6.3, 1.7"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "PA 1.3",
+    "name": "Léptons e neutrinos",
+    "novo": true,
+    "topics": [
+     "multipletos de léptons;",
+     "números leptônicos;",
+     "neutrinos;",
+     "o número de neutrinos e a largura do Z;",
+     "mistura e oscilação de neutrinos;",
+     "massas dos neutrinos."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.2.",
+     "Âncora sugerida": "“Por que os neutrinos mudam de identidade no caminho do Sol até a Terra?”",
+     "Base bibliográfica": "T1: Martin–Shaw 3.1.1 · T2: Martin–Shaw 3.1.2, 3.1.5 · T3: Martin–Shaw 3.1.3–3.1.4"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "PA 1.4",
+    "name": "Quarks e hádrons",
+    "novo": true,
+    "topics": [
+     "evidências dos quarks;",
+     "gerações e números quânticos dos quarks;",
+     "independência de sabor e multipletos de carga;",
+     "isospin e número bariônico;",
+     "estranheza e hipercarga;",
+     "espectroscopia no modelo de quarks;",
+     "massas e momentos magnéticos dos hádrons."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.3; FM 1.17; MQ 1.11.",
+     "Âncora sugerida": "“Como três quarks explicam centenas de partículas?”",
+     "Base bibliográfica": "T1: Martin–Shaw 3.2 · T2: Martin–Shaw 3.3.1; Bertulani 1.6–1.9 · T3: Martin–Shaw 3.3.2–3.3.3"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "PA 1.5",
+    "name": "Métodos experimentais: aceleradores e detectores",
+    "novo": true,
+    "topics": [
+     "visão geral dos métodos;",
+     "aceleradores DC e AC: cíclotron e síncrotron;",
+     "feixes neutros e instáveis;",
+     "interações nucleares de curto alcance;",
+     "perdas por ionização: Bethe–Bloch;",
+     "perdas por radiação e fótons na matéria;",
+     "detectores a gás, cintiladores e semicondutores;",
+     "identificação de partículas: Cherenkov; calorímetros;",
+     "detectores em camadas."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.2; 6.7.",
+     "Âncora sugerida": "“Como o LHC enxerga partículas que vivem 10⁻²⁵ segundos?”",
+     "Base bibliográfica": "T1: Martin–Shaw 4.1–4.2 · T2: Martin–Shaw 4.3 · T3: Martin–Shaw 4.4–4.5"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "PA 1.6",
+    "name": "Interação forte: cor e QCD",
+    "novo": true,
+    "topics": [
+     "cor;",
+     "cromodinâmica quântica;",
+     "estados ligados de quarks pesados;",
+     "acoplamento forte e liberdade assintótica;",
+     "jatos e glúons;",
+     "contagem de cores: a razão R."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.4.",
+     "Âncora sugerida": "“Por que nunca se viu um quark sozinho?”",
+     "Base bibliográfica": "T1: Martin–Shaw 5.1–5.2; Bertulani 1.10 · T2: Martin–Shaw 5.3–5.4 · T3: Martin–Shaw 5.5–5.6"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "PA 1.7",
+    "name": "Estrutura do próton: espalhamento profundamente inelástico",
+    "novo": true,
+    "topics": [
+     "espalhamento profundamente inelástico;",
+     "estrutura do núcleon e pártons."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.6.",
+     "Âncora sugerida": "“O que se vê ao bombardear um próton com elétrons muito energéticos?”",
+     "Base bibliográfica": "T1: Martin–Shaw 5.7"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "PA 1.8",
+    "name": "Interação fraca",
+    "novo": true,
+    "topics": [
+     "correntes carregadas e neutras;",
+     "simetrias da interação fraca e o experimento de Wu;",
+     "helicidade dos neutrinos e quiralidade;",
+     "bósons W e Z;",
+     "decaimentos semileptônicos e espalhamento de neutrinos;",
+     "decaimentos de mésons neutros;",
+     "violação de CP;",
+     "oscilações de sabor."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.6; PA 1.3.",
+     "Âncora sugerida": "“A natureza distingue a esquerda da direita?”",
+     "Base bibliográfica": "T1: Martin–Shaw 6.1 · T2: Martin–Shaw 6.2–6.3; Bertulani 8.7 · T3: Martin–Shaw 6.4–6.5 · T4: Martin–Shaw 6.6"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "PA 1.9",
+    "name": "Unificação eletrofraca, Higgs e questões em aberto",
+    "novo": true,
+    "topics": [
+     "correntes neutras e a teoria eletrofraca unificada;",
+     "o bóson de Higgs;",
+     "grande unificação;",
+     "supersimetria;",
+     "astrofísica de partículas: matéria escura e neutrinos solares."
+    ],
+    "f": {
+     "Pré-requisitos": "PA 1.8.",
+     "Âncora sugerida": "“Para que serve o bóson de Higgs?”",
+     "Base bibliográfica": "T1: Martin–Shaw 6.7 · T2: Martin–Shaw 9.1.1 · T3: Martin–Shaw 9.1.2–9.1.4"
+    },
+    "disp": "1.9"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Uma breve história: do núcleo ao Modelo Padrão",
+     "d": [
+      "Origens da física nuclear",
+      "O Modelo Padrão e os hádrons"
+     ],
+     "a": "PA-1.1-T1"
+    },
+    {
+     "t": "Relatividade e antipartículas: Dirac e o pósitron",
+     "d": [
+      "Equação de Dirac e antipartículas (visão geral)",
+      "A descoberta do pósitron"
+     ],
+     "a": "PA-1.1-T2"
+    },
+    {
+     "t": "Paridade e conjugação de carga",
+     "d": [
+      "Simetrias e leis de conservação",
+      "Paridade",
+      "Conjugação de carga"
+     ],
+     "a": "PA-1.1-T3"
+    },
+    {
+     "t": "Interações e diagramas de Feynman",
+     "d": [
+      "Interações fundamentais",
+      "Diagramas de Feynman"
+     ],
+     "a": "PA-1.1-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Origens da física nuclear",
+     "O Modelo Padrão e os hádrons",
+     "Equação de Dirac e antipartículas (visão geral)",
+     "A descoberta do pósitron",
+     "Simetrias e leis de conservação",
+     "Paridade",
+     "Conjugação de carga",
+     "Interações fundamentais",
+     "Diagramas de Feynman"
+    ]
+   ],
+   "ea": [
+    "PA-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Alcance das forças e o potencial de Yukawa",
+     "d": [
+      "Alcance das forças",
+      "Potencial de Yukawa"
+     ],
+     "a": "PA-1.2-T1"
+    },
+    {
+     "t": "Amplitudes, seções de choque e taxas de decaimento",
+     "d": [
+      "Amplitudes",
+      "Seções de choque",
+      "Taxas de decaimento e vida média"
+     ],
+     "a": "PA-1.2-T2"
+    },
+    {
+     "t": "Estados instáveis e a fórmula de Breit–Wigner; unidades naturais",
+     "d": [
+      "Estados instáveis e ressonâncias de Breit–Wigner",
+      "Unidades naturais"
+     ],
+     "a": "PA-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Alcance das forças",
+     "Potencial de Yukawa",
+     "Amplitudes",
+     "Seções de choque",
+     "Taxas de decaimento e vida média",
+     "Estados instáveis e ressonâncias de Breit–Wigner",
+     "Unidades naturais"
+    ]
+   ],
+   "ea": [
+    "PA-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Multipletos de léptons e números leptônicos",
+     "d": [
+      "Multipletos de léptons",
+      "Números leptônicos"
+     ],
+     "a": "PA-1.3-T1"
+    },
+    {
+     "t": "Neutrinos e quantas famílias existem",
+     "d": [
+      "Neutrinos",
+      "O número de neutrinos e a largura do Z"
+     ],
+     "a": "PA-1.3-T2"
+    },
+    {
+     "t": "Mistura, oscilações e massas dos neutrinos",
+     "d": [
+      "Mistura e oscilação de neutrinos",
+      "Massas dos neutrinos"
+     ],
+     "a": "PA-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Multipletos de léptons",
+     "Números leptônicos",
+     "Neutrinos",
+     "O número de neutrinos e a largura do Z",
+     "Mistura e oscilação de neutrinos",
+     "Massas dos neutrinos"
+    ]
+   ],
+   "ea": [
+    "PA-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Evidências dos quarks e as gerações",
+     "d": [
+      "Evidências dos quarks",
+      "Gerações e números quânticos dos quarks"
+     ],
+     "a": "PA-1.4-T1"
+    },
+    {
+     "t": "Isospin, estranheza e multipletos de carga",
+     "d": [
+      "Independência de sabor e multipletos de carga",
+      "Isospin e número bariônico",
+      "Estranheza e hipercarga"
+     ],
+     "a": "PA-1.4-T2"
+    },
+    {
+     "t": "Espectroscopia do modelo de quarks: massas e momentos magnéticos",
+     "d": [
+      "Espectroscopia no modelo de quarks",
+      "Massas e momentos magnéticos dos hádrons"
+     ],
+     "a": "PA-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Evidências dos quarks",
+     "Gerações e números quânticos dos quarks",
+     "Independência de sabor e multipletos de carga",
+     "Isospin e número bariônico",
+     "Estranheza e hipercarga",
+     "Espectroscopia no modelo de quarks",
+     "Massas e momentos magnéticos dos hádrons"
+    ]
+   ],
+   "ea": [
+    "PA-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Aceleradores: do cíclotron ao LHC",
+     "d": [
+      "Visão geral dos métodos",
+      "Aceleradores DC e AC: cíclotron e síncrotron",
+      "Feixes neutros e instáveis"
+     ],
+     "a": "PA-1.5-T1"
+    },
+    {
+     "t": "Como partículas perdem energia na matéria",
+     "d": [
+      "Interações nucleares de curto alcance",
+      "Perdas por ionização: Bethe–Bloch",
+      "Perdas por radiação e fótons na matéria"
+     ],
+     "a": "PA-1.5-T2"
+    },
+    {
+     "t": "Detectores e a cebola do ATLAS",
+     "d": [
+      "Detectores a gás, cintiladores e semicondutores",
+      "Identificação de partículas: Cherenkov; calorímetros",
+      "Detectores em camadas"
+     ],
+     "a": "PA-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Visão geral dos métodos",
+     "Aceleradores DC e AC: cíclotron e síncrotron",
+     "Feixes neutros e instáveis",
+     "Interações nucleares de curto alcance",
+     "Perdas por ionização: Bethe–Bloch",
+     "Perdas por radiação e fótons na matéria",
+     "Detectores a gás, cintiladores e semicondutores",
+     "Identificação de partículas: Cherenkov; calorímetros",
+     "Detectores em camadas"
+    ]
+   ],
+   "ea": [
+    "PA-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Cor e a cromodinâmica quântica",
+     "d": [
+      "Cor",
+      "Cromodinâmica quântica"
+     ],
+     "a": "PA-1.6-T1"
+    },
+    {
+     "t": "Charmônio e a liberdade assintótica",
+     "d": [
+      "Estados ligados de quarks pesados",
+      "Acoplamento forte e liberdade assintótica"
+     ],
+     "a": "PA-1.6-T2"
+    },
+    {
+     "t": "Jatos, glúons e a contagem de cores",
+     "d": [
+      "Jatos e glúons",
+      "Contagem de cores: a razão R"
+     ],
+     "a": "PA-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Cor",
+     "Cromodinâmica quântica",
+     "Estados ligados de quarks pesados",
+     "Acoplamento forte e liberdade assintótica",
+     "Jatos e glúons",
+     "Contagem de cores: a razão R"
+    ]
+   ],
+   "ea": [
+    "PA-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Espalhamento profundamente inelástico e o modelo de pártons",
+     "d": [
+      "Espalhamento profundamente inelástico",
+      "Estrutura do núcleon e pártons"
+     ],
+     "a": "PA-1.7-T1"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Correntes carregadas e neutras",
+     "d": [
+      "Correntes carregadas e neutras"
+     ],
+     "a": "PA-1.8-T1"
+    },
+    {
+     "t": "Violação de paridade: o experimento de Wu e a helicidade",
+     "d": [
+      "Simetrias da interação fraca e o experimento de Wu",
+      "Helicidade dos neutrinos e quiralidade"
+     ],
+     "a": "PA-1.8-T2"
+    },
+    {
+     "t": "Os bósons W e Z e a interação fraca dos hádrons",
+     "d": [
+      "Bósons W e Z",
+      "Decaimentos semileptônicos e espalhamento de neutrinos"
+     ],
+     "a": "PA-1.8-T3"
+    },
+    {
+     "t": "Káons, violação de CP e oscilações de sabor",
+     "d": [
+      "Decaimentos de mésons neutros",
+      "Violação de CP",
+      "Oscilações de sabor"
+     ],
+     "a": "PA-1.8-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Correntes carregadas e neutras",
+     "Simetrias da interação fraca e o experimento de Wu",
+     "Helicidade dos neutrinos e quiralidade",
+     "Bósons W e Z",
+     "Decaimentos semileptônicos e espalhamento de neutrinos",
+     "Decaimentos de mésons neutros",
+     "Violação de CP",
+     "Oscilações de sabor"
+    ]
+   ],
+   "ea": [
+    "PA-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Correntes neutras e a teoria unificada",
+     "d": [
+      "Correntes neutras e a teoria eletrofraca unificada"
+     ],
+     "a": "PA-1.9-T1"
+    },
+    {
+     "t": "O bóson de Higgs",
+     "d": [
+      "O bóson de Higgs"
+     ],
+     "a": "PA-1.9-T2"
+    },
+    {
+     "t": "Além do Modelo Padrão: grande unificação, supersimetria e astropartículas",
+     "d": [
+      "Grande unificação",
+      "Supersimetria",
+      "Astrofísica de partículas: matéria escura e neutrinos solares"
+     ],
+     "a": "PA-1.9-T3"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
+  }
+ }
+}

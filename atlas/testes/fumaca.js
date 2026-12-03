@@ -14,7 +14,7 @@ const mock = `(() => {
     metadata: {fromCache: false, hasPendingWrites: false}})), size: store.size, empty: !store.size,
     docChanges: () => [], metadata: {fromCache: false, hasPendingWrites: false}});
   const fire = () => setTimeout(() => subs.forEach(f => f(snap())), 30);
-  const col = {doc: id => ({id, set: async b => { store.set(id, b); fire(); },
+  const col = {doc: id => ({id, onSnapshot: f => { subs.push(() => f({exists: store.has(id), data: () => store.get(id)})); setTimeout(() => f({exists: store.has(id), data: () => store.get(id)}), 30); return () => {}; }, set: async b => { store.set(id, b); fire(); },
     ['delete']: async () => { store['delete'](id); fire(); }}),
     onSnapshot: f => { subs.push(f); fire(); return () => {}; }};
   window.__store = store;
@@ -42,7 +42,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.addStyleTag({content: '[hidden]:not([hidden=until-found i]){display:none!important}'});
     await p.waitForTimeout(1000);
 
-    const st0 = await p.$eval('#stats', e => e.innerText);
+    const st0 = await p.evaluate(() => (() => { const d = document.createElement('div'); d.innerHTML = dadosH(); return d.textContent; })());
     confere(/\d/.test(st0), `${nome}: contadores vazios`);
     await p.mouse.move(400, 300); await p.mouse.click(700, 200); // fundo interativo
 
@@ -52,7 +52,8 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     await p.fill('#palq', 'teorema de stokes no espaco');
     await p.keyboard.press('Enter');
     await p.waitForTimeout(1200);
-    const pilula = await p.$('.m.open .pv > li .stb');
+    await p.evaluate(() => document.querySelector('.m.open .track .stop').click());
+    const pilula = await p.$('.m.open .pv > li.pick .stb');
     confere(pilula, `${nome}: módulo aberto sem pílula de situação`);
     if (pilula) {
       await pilula.click();
@@ -60,9 +61,10 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.fill('#spid', 'yt_teste');
       await p.click('#spsave');
       await p.waitForTimeout(600);
-      const st1 = await p.$eval('#stats', e => e.innerText);
+      const st1 = await p.evaluate(() => (() => { const d = document.createElement('div'); d.innerHTML = dadosH(); return d.textContent; })());
       confere(numeros(st1) !== numeros(st0), `${nome}: contadores não mudaram após marcar em produção`);
-      const ex = await p.$('.m.open .pv > li.ex .stb');
+      await p.evaluate(() => { const s = document.querySelectorAll('.m.open .track .stop'); s[s.length - 1].click(); });
+      const ex = await p.$('.m.open .pv > li.ex.pick .stb');
       if (ex) {
         await ex.click();
         await p.click('#stpop [data-st="entregue"]');
@@ -70,7 +72,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
         await p.waitForTimeout(600);
       }
       // marca como no ar com link do YouTube: aparece o selo "no ar"
-      const pil2 = await p.$('.m.open .pv > li .stb');
+      const pil2 = await p.$('.m.open .pv > li.pick .stb');
       await pil2.click();
       await p.click('#stpop [data-st="entregue"]');
       await p.fill('#spurl', 'https://youtu.be/teste123');
@@ -78,7 +80,7 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       await p.waitForTimeout(600);
       confere(await p.$('.m.open .okv.on a[href="https://youtu.be/teste123"]'), `${nome}: selo "no ar" com link não apareceu`);
       // texto para o YouTube a partir do popover
-      const pil3 = await p.$('.m.open .pv > li .stb');
+      const pil3 = await p.$('.m.open .pv > li.pick .stb');
       await pil3.click();
       await p.click('#spdesc');
       await p.waitForTimeout(200);
@@ -88,13 +90,40 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
       const docs = await p.evaluate(() => window.__store.size);
       confere(docs >= 1, `${nome}: nada gravado no banco simulado`);
     }
+    // prompt completo do vídeo: botão em cada item do plano, com a etapa escolhida
+    const pb = await p.$('.m.open .pv .pbtn');
+    confere(pb, `${nome}: item do plano sem botão de prompt`);
+    if (pb) {
+      await pb.click();
+      const tx = await p.$eval('#pmtx', e => e.value);
+      confere(/Parallax Lab/.test(tx) && /ESTE VÍDEO/.test(tx) && /FLUXO DE TRABALHO/.test(tx) && /ETAPA 1/.test(tx), `${nome}: prompt do vídeo incompleto`);
+      await p.selectOption('#pmet', 'quadros');
+      confere(/ETAPA 2/.test(await p.$eval('#pmtx', e => e.value)), `${nome}: etapa do prompt não mudou`);
+      confere(await p.evaluate(() => { const r = document.querySelector('#pmcopy').getBoundingClientRect(); return r.bottom <= innerHeight && r.top >= 0; }), `${nome}: botão de copiar fora da tela`);
+      await p.click('#pmx');
+    }
+    // modo foco: um módulo por vez e trilha de episódios no plano
+    await p.evaluate(() => document.querySelector('[data-tab="d5"]').click()); await p.waitForTimeout(700);
+    confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: modo foco deveria abrir um módulo só`);
+    confere(await p.$('#main .m.open .track .stop'), `${nome}: trilha de episódios não apareceu`);
+    confere(await p.$$eval('#main .m.open .pv > li.pick', e => e.length) === 1, `${nome}: painel deveria mostrar um episódio só`);
+    await p.evaluate(() => document.querySelector('#main .m.open .track .stop:last-child').click()); await p.waitForTimeout(200);
+    confere(await p.$eval('#main .m.open .track .stop:last-child', e => e.classList.contains('sel')), `${nome}: episódio escolhido não ficou marcado`);
+    await p.evaluate(() => document.querySelector('#main .mrail .rm:nth-child(2)').click()); await p.waitForTimeout(500);
+    confere(await p.$$eval('#main .m.open', e => e.length) === 1, `${nome}: trocar de módulo deveria manter só um aberto`);
+    // constelação: aba Mapa com o canvas, seleção de um módulo mostra pré-requisitos
+    await p.evaluate(() => { document.querySelector('[data-tab="mapa"]').click(); });
+    await p.waitForTimeout(900);
+    confere(await p.$('#cstc'), `${nome}: constelação não apareceu`);
+    await p.evaluate(() => { const r = document.querySelector('#cst').__cst; r.choose(r.ids.indexOf('5.1')); });
+    await p.waitForTimeout(300);
+    confere(await p.$('#cstsel [data-go="5.1"]'), `${nome}: painel do módulo selecionado não abriu`);
+    confere(await p.$$eval('#cstsel [data-pick]', e => e.length) > 0, `${nome}: constelação sem ligações de pré-requisito`);
     await p.click('.trail [data-tab="geral"]');
     await p.waitForTimeout(400);
-    confere((await p.$$('.nextc')).length > 0, `${nome}: seção "Próximo da fila" vazia`);
-    confere(await p.$('.ritmo .rb'), `${nome}: card de ritmo não apareceu`);
-    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height > 200; }), `${nome}: lateral sem a lista de disciplinas`);
+    if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height === 0; }), `${nome}: Início deveria abrir sem a lateral`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
-    confere(await p.evaluate(() => document.querySelector('.eyebrow svg').getBoundingClientRect().width <= 40), `${nome}: emblema do cabeçalho deformado`);
+    confere(await p.evaluate(() => document.querySelector('header .logo').getBoundingClientRect().width <= 400 && document.querySelector('header .logo').naturalWidth > 0), `${nome}: logo do cabeçalho ausente ou deformada`);
     // ementa → cobertura (Claude simulado)
     await p.click('[data-ementa]');
     await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');
