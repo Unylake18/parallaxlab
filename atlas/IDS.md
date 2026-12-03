@@ -110,6 +110,45 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F2-2.12 | 5.11 | Segunda lei e entropia |
 | F2-2.13 | 5.12 | Transporte térmico |
 | F2-2.3 | 5.13 | Oscilações acopladas e modos normais |
+| F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
+| F3-3.2 | 6.2 | Campo elétrico |
+| F3-3.3 | 6.3 | Lei de Gauss |
+| F3-3.4 | 6.4 | Potencial elétrico |
+| F3-3.5 | 6.5 | Condutores e capacitores |
+| F3-3.6 | 6.6 | Corrente, resistência e circuitos DC |
+| F3-3.7 | 6.7 | Força magnética |
+| F3-3.8 | 6.8 | Campo magnético e Biot–Savart |
+| F3-3.9 | 6.9 | Lei de Ampère |
+| F3-3.11 | 6.10 | Indução eletromagnética |
+| F3-3.12 | 6.11 | Indutância e circuitos com indutores |
+| F3-3.14 | 6.12 | Maxwell e ondas eletromagnéticas |
+| F3-3.13 | 6.13 | Circuitos de corrente alternada |
+| F3-3.10 | 6.14 | Magnetismo na matéria (introdutório) |
+| F4-4.1 | 7.1 | Ondas eletromagnéticas e luz |
+| F4-4.2 | 7.2 | Óptica geométrica |
+| F4-4.3 | 7.3 | Interferência óptica |
+| F4-4.4 | 7.4 | Difração |
+| F4-4.5 | 7.5 | Polarização |
+| F4-4.6 | 7.6 | Relatividade especial |
+| F4-4.7 | 7.7 | Radiação térmica e nascimento da física quântica |
+| F4-4.8 | 7.8 | Fótons |
+| F4-4.9 | 7.9 | Ondas de matéria |
+| F4-4.10 | 7.10 | Introdução à equação de Schrödinger |
+| F4-4.11 | 7.11 | Estrutura atômica |
+| F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
+| F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
+| EM-1 | EM 1 | Análise vetorial |
+| EM-2 | EM 2 | Eletrostática |
+| EM-3 | EM 3 | Potenciais |
+| EM-4 | EM 4 | Campos elétricos na matéria |
+| EM-5 | EM 5 | Magnetostática |
+| EM-6 | EM 6 | Campos magnéticos na matéria |
+| EM-7 | EM 7 | Eletrodinâmica |
+| EM-8 | EM 8 | Leis de conservação |
+| EM-9 | EM 9 | Ondas eletromagnéticas |
+| EM-10 | EM 10 | Potenciais e campos |
+| EM-11 | EM 11 | Radiação |
+| EM-12 | EM 12 | Eletrodinâmica e relatividade |
 | ET-1.1 | ET 1.1 | Forças como vetores e o Sistema Internacional |
 | ET-1.2 | ET 1.2 | Vetores cartesianos e forças no espaço |
 | ET-1.3 | ET 1.3 | Equilíbrio de uma partícula |
@@ -151,45 +190,6 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MS-1.12 | MS 1.12 | Flambagem de colunas |
 | MS-1.13 | MS 1.13 | Critérios de falha |
 | MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
-| F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
-| F3-3.2 | 6.2 | Campo elétrico |
-| F3-3.3 | 6.3 | Lei de Gauss |
-| F3-3.4 | 6.4 | Potencial elétrico |
-| F3-3.5 | 6.5 | Condutores e capacitores |
-| F3-3.6 | 6.6 | Corrente, resistência e circuitos DC |
-| F3-3.7 | 6.7 | Força magnética |
-| F3-3.8 | 6.8 | Campo magnético e Biot–Savart |
-| F3-3.9 | 6.9 | Lei de Ampère |
-| F3-3.11 | 6.10 | Indução eletromagnética |
-| F3-3.12 | 6.11 | Indutância e circuitos com indutores |
-| F3-3.14 | 6.12 | Maxwell e ondas eletromagnéticas |
-| F3-3.13 | 6.13 | Circuitos de corrente alternada |
-| F3-3.10 | 6.14 | Magnetismo na matéria (introdutório) |
-| F4-4.1 | 7.1 | Ondas eletromagnéticas e luz |
-| F4-4.2 | 7.2 | Óptica geométrica |
-| F4-4.3 | 7.3 | Interferência óptica |
-| F4-4.4 | 7.4 | Difração |
-| F4-4.5 | 7.5 | Polarização |
-| F4-4.6 | 7.6 | Relatividade especial |
-| F4-4.7 | 7.7 | Radiação térmica e nascimento da física quântica |
-| F4-4.8 | 7.8 | Fótons |
-| F4-4.9 | 7.9 | Ondas de matéria |
-| F4-4.10 | 7.10 | Introdução à equação de Schrödinger |
-| F4-4.11 | 7.11 | Estrutura atômica |
-| F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
-| F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
-| EM-1 | EM 1 | Análise vetorial |
-| EM-2 | EM 2 | Eletrostática |
-| EM-3 | EM 3 | Potenciais |
-| EM-4 | EM 4 | Campos elétricos na matéria |
-| EM-5 | EM 5 | Magnetostática |
-| EM-6 | EM 6 | Campos magnéticos na matéria |
-| EM-7 | EM 7 | Eletrodinâmica |
-| EM-8 | EM 8 | Leis de conservação |
-| EM-9 | EM 9 | Ondas eletromagnéticas |
-| EM-10 | EM 10 | Potenciais e campos |
-| EM-11 | EM 11 | Radiação |
-| EM-12 | EM 12 | Eletrodinâmica e relatividade |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
 | C1-1.3 | 8.3 | Limite e continuidade |
