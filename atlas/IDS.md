@@ -190,6 +190,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | EM-10 | EM 10 | Potenciais e campos |
 | EM-11 | EM 11 | Radiação |
 | EM-12 | EM 12 | Eletrodinâmica e relatividade |
+| E2-1.1 | E2 1.1 | Funções de Green e problemas de contorno |
+| E2-1.2 | E2 1.2 | Multipolos e harmônicos esféricos |
+| E2-1.3 | E2 1.3 | Meios dispersivos e propagação |
+| E2-1.4 | E2 1.4 | Guias de onda e cavidades |
+| E2-1.5 | E2 1.5 | Antenas e radiação multipolar |
+| E2-1.6 | E2 1.6 | Espalhamento e difração |
+| E2-1.7 | E2 1.7 | Relatividade restrita e o tensor do campo |
+| E2-1.8 | E2 1.8 | Partículas relativísticas em campos |
+| E2-1.9 | E2 1.9 | Liénard–Wiechert e a fórmula de Larmor |
+| E2-1.10 | E2 1.10 | Radiação síncrotron, Cherenkov e transição |
+| E2-1.11 | E2 1.11 | Bremsstrahlung e o método dos quanta virtuais |
+| E2-1.12 | E2 1.12 | Reação da radiação e modelos clássicos do elétron |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
 | C1-1.3 | 8.3 | Limite e continuidade |
