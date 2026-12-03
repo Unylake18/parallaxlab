@@ -1,0 +1,398 @@
+{
+ "disciplina": {
+  "key": "nu",
+  "num": 0,
+  "name": "Física Nuclear",
+  "intro": [],
+  "ordem": "",
+  "livros": "Martin e Shaw, Particle Physics (caps. 2, 7 e 8) · Bertulani, Nuclear Physics in a Nutshell · Krane, Introductory Nuclear Physics",
+  "tag": "O núcleo atômico: ligação, decaimentos, reações, fissão e fusão.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "O núcleo",
+    "ids": [
+     "NU 1.1",
+     "NU 1.2",
+     "NU 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Força e modelos",
+    "ids": [
+     "NU 1.4",
+     "NU 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Reações e aplicações",
+    "ids": [
+     "NU 1.6",
+     "NU 1.7",
+     "NU 1.8"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "NU 1.1",
+    "name": "Propriedades do núcleo",
+    "novo": true,
+    "topics": [
+     "carga, massa, tamanho e densidade;",
+     "momentos magnéticos e elétricos."
+    ],
+    "f": {
+     "Pré-requisitos": "7.12; MQ 1.11.",
+     "Base bibliográfica": "Martin–Shaw 2.1–2.2"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "NU 1.2",
+    "name": "Ligação nuclear e a gota líquida",
+    "novo": true,
+    "topics": [
+     "espectroscopia de massa;",
+     "fórmula semiempírica de massa;",
+     "o vale de estabilidade."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.1.",
+     "Base bibliográfica": "Martin–Shaw 2.1, 2.5"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "NU 1.3",
+    "name": "Decaimento radioativo",
+    "novo": true,
+    "topics": [
+     "lei do decaimento;",
+     "decaimento alfa e a teoria de Gamow;",
+     "decaimento beta e o neutrino;",
+     "decaimento gama."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.2; MQ 1.15.",
+     "Base bibliográfica": "Martin–Shaw 2.3–2.4"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "NU 1.4",
+    "name": "A força nuclear",
+    "novo": true,
+    "topics": [
+     "potencial nucleon–nucleon;",
+     "o dêuteron;",
+     "isospin."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.2; PA 1.2.",
+     "Base bibliográfica": "Martin–Shaw 7.1"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "NU 1.5",
+    "name": "Modelos nucleares",
+    "novo": true,
+    "topics": [
+     "gás de Fermi;",
+     "modelo de camadas e números mágicos;",
+     "núcleos deformados."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.4; FE 1.7.",
+     "Base bibliográfica": "Martin–Shaw 7.2–7.4"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "NU 1.6",
+    "name": "Reações nucleares",
+    "novo": true,
+    "topics": [
+     "cinemática e valor Q;",
+     "seção de choque;",
+     "núcleo composto e reações diretas."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.3; PA 1.3.",
+     "Base bibliográfica": "Martin–Shaw 2.9"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "NU 1.7",
+    "name": "Fissão e fusão",
+    "novo": true,
+    "topics": [
+     "reatores de fissão;",
+     "fusão em estrelas e tokamaks;",
+     "nucleossíntese estelar."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.6; NU 1.2.",
+     "Base bibliográfica": "Martin–Shaw 2.7, 8.1–8.2"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "NU 1.8",
+    "name": "Aplicações: medicina nuclear, datação e proteção radiológica",
+    "novo": true,
+    "topics": [
+     "medicina nuclear e radioterapia;",
+     "datação radioativa;",
+     "proteção radiológica."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.3.",
+     "Base bibliográfica": "Martin–Shaw 8.3"
+    },
+    "disp": "1.8"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Propriedades do núcleo",
+     "d": [
+      "Carga, massa, tamanho e densidade",
+      "Momentos magnéticos e elétricos"
+     ],
+     "a": "NU-1.1-T1"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Espectroscopia de massa e fórmula semiempírica de massa",
+     "d": [
+      "Espectroscopia de massa",
+      "Fórmula semiempírica de massa"
+     ],
+     "a": "NU-1.2-T1"
+    },
+    {
+     "t": "O vale de estabilidade",
+     "d": [
+      "O vale de estabilidade"
+     ],
+     "a": "NU-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Espectroscopia de massa",
+     "Fórmula semiempírica de massa",
+     "O vale de estabilidade"
+    ]
+   ],
+   "ea": [
+    "NU-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Lei do decaimento e decaimento alfa e a teoria de Gamow",
+     "d": [
+      "Lei do decaimento",
+      "Decaimento alfa e a teoria de Gamow"
+     ],
+     "a": "NU-1.3-T1"
+    },
+    {
+     "t": "Decaimento beta e o neutrino e decaimento gama",
+     "d": [
+      "Decaimento beta e o neutrino",
+      "Decaimento gama"
+     ],
+     "a": "NU-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Lei do decaimento",
+     "Decaimento alfa e a teoria de Gamow",
+     "Decaimento beta e o neutrino",
+     "Decaimento gama"
+    ]
+   ],
+   "ea": [
+    "NU-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Potencial nucleon–nucleon e o dêuteron",
+     "d": [
+      "Potencial nucleon–nucleon",
+      "O dêuteron"
+     ],
+     "a": "NU-1.4-T1"
+    },
+    {
+     "t": "Isospin",
+     "d": [
+      "Isospin"
+     ],
+     "a": "NU-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potencial nucleon–nucleon",
+     "O dêuteron",
+     "Isospin"
+    ]
+   ],
+   "ea": [
+    "NU-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Gás de Fermi e modelo de camadas e números mágicos",
+     "d": [
+      "Gás de Fermi",
+      "Modelo de camadas e números mágicos"
+     ],
+     "a": "NU-1.5-T1"
+    },
+    {
+     "t": "Núcleos deformados",
+     "d": [
+      "Núcleos deformados"
+     ],
+     "a": "NU-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gás de Fermi",
+     "Modelo de camadas e números mágicos",
+     "Núcleos deformados"
+    ]
+   ],
+   "ea": [
+    "NU-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Cinemática e valor Q e seção de choque",
+     "d": [
+      "Cinemática e valor Q",
+      "Seção de choque"
+     ],
+     "a": "NU-1.6-T1"
+    },
+    {
+     "t": "Núcleo composto e reações diretas",
+     "d": [
+      "Núcleo composto e reações diretas"
+     ],
+     "a": "NU-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Cinemática e valor Q",
+     "Seção de choque",
+     "Núcleo composto e reações diretas"
+    ]
+   ],
+   "ea": [
+    "NU-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Reatores de fissão e fusão em estrelas e tokamaks",
+     "d": [
+      "Reatores de fissão",
+      "Fusão em estrelas e tokamaks"
+     ],
+     "a": "NU-1.7-T1"
+    },
+    {
+     "t": "Nucleossíntese estelar",
+     "d": [
+      "Nucleossíntese estelar"
+     ],
+     "a": "NU-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Reatores de fissão",
+     "Fusão em estrelas e tokamaks",
+     "Nucleossíntese estelar"
+    ]
+   ],
+   "ea": [
+    "NU-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Medicina nuclear e radioterapia e datação radioativa",
+     "d": [
+      "Medicina nuclear e radioterapia",
+      "Datação radioativa"
+     ],
+     "a": "NU-1.8-T1"
+    },
+    {
+     "t": "Proteção radiológica",
+     "d": [
+      "Proteção radiológica"
+     ],
+     "a": "NU-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Medicina nuclear e radioterapia",
+     "Datação radioativa",
+     "Proteção radiológica"
+    ]
+   ],
+   "ea": [
+    "NU-1.8-E1"
+   ]
+  }
+ }
+}

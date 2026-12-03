@@ -1,0 +1,301 @@
+{
+ "disciplina": {
+  "key": "es",
+  "num": 0,
+  "name": "Física do Estado Sólido",
+  "intro": [],
+  "ordem": "",
+  "livros": "Ashcroft e Mermin, Solid State Physics · Kittel, Introduction to Solid State Physics",
+  "tag": "Metais, redes e bandas: dos elétrons de Drude à estrutura de bandas.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Elétrons em metais",
+    "ids": [
+     "ES 1.1",
+     "ES 1.2"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Cristais",
+    "ids": [
+     "ES 1.3",
+     "ES 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Bandas",
+    "ids": [
+     "ES 1.5",
+     "ES 1.6"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "ES 1.1",
+    "name": "O modelo de Drude",
+    "novo": true,
+    "topics": [
+     "condutividade elétrica DC e AC;",
+     "efeito Hall;",
+     "condutividade térmica."
+    ],
+    "f": {
+     "Pré-requisitos": "6.6; FE 1.5.",
+     "Base bibliográfica": "Ashcroft–Mermin cap. 1"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "ES 1.2",
+    "name": "O modelo de Sommerfeld",
+    "novo": true,
+    "topics": [
+     "gás de Fermi de elétrons livres;",
+     "calor específico eletrônico;",
+     "o que o modelo de Drude errou."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.1; FE 1.7.",
+     "Base bibliográfica": "Ashcroft–Mermin cap. 2"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "ES 1.3",
+    "name": "Redes cristalinas",
+    "novo": true,
+    "topics": [
+     "redes de Bravais;",
+     "célula unitária;",
+     "os 7 sistemas e as 14 redes."
+    ],
+    "f": {
+     "Pré-requisitos": "13.5; ES 1.2.",
+     "Base bibliográfica": "Ashcroft–Mermin (redes)"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "ES 1.4",
+    "name": "Rede recíproca e difração",
+    "novo": true,
+    "topics": [
+     "condições de Laue e de Bragg;",
+     "zonas de Brillouin."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.3.",
+     "Base bibliográfica": "Ashcroft–Mermin (rede recíproca)"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "ES 1.5",
+    "name": "Elétrons num potencial periódico",
+    "novo": true,
+    "topics": [
+     "teorema de Bloch;",
+     "bandas de energia;",
+     "elétrons quase livres."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.4; MQ 1.20.",
+     "Base bibliográfica": "Ashcroft–Mermin (Bloch)"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "ES 1.6",
+    "name": "Ligações fortes (tight-binding)",
+    "novo": true,
+    "topics": [
+     "orbitais localizados;",
+     "bandas a partir de átomos;",
+     "grafeno (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "ES 1.5.",
+     "Base bibliográfica": "Ashcroft–Mermin (tight-binding)"
+    },
+    "disp": "1.6"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Condutividade elétrica DC e AC e efeito Hall",
+     "d": [
+      "Condutividade elétrica DC e AC",
+      "Efeito Hall"
+     ],
+     "a": "ES-1.1-T1"
+    },
+    {
+     "t": "Condutividade térmica",
+     "d": [
+      "Condutividade térmica"
+     ],
+     "a": "ES-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condutividade elétrica DC e AC",
+     "Efeito Hall",
+     "Condutividade térmica"
+    ]
+   ],
+   "ea": [
+    "ES-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Gás de Fermi de elétrons livres e calor específico eletrônico",
+     "d": [
+      "Gás de Fermi de elétrons livres",
+      "Calor específico eletrônico"
+     ],
+     "a": "ES-1.2-T1"
+    },
+    {
+     "t": "O que o modelo de Drude errou",
+     "d": [
+      "O que o modelo de Drude errou"
+     ],
+     "a": "ES-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gás de Fermi de elétrons livres",
+     "Calor específico eletrônico",
+     "O que o modelo de Drude errou"
+    ]
+   ],
+   "ea": [
+    "ES-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Redes de Bravais e célula unitária",
+     "d": [
+      "Redes de Bravais",
+      "Célula unitária"
+     ],
+     "a": "ES-1.3-T1"
+    },
+    {
+     "t": "Os 7 sistemas e as 14 redes",
+     "d": [
+      "Os 7 sistemas e as 14 redes"
+     ],
+     "a": "ES-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Redes de Bravais",
+     "Célula unitária",
+     "Os 7 sistemas e as 14 redes"
+    ]
+   ],
+   "ea": [
+    "ES-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Rede recíproca e difração",
+     "d": [
+      "Condições de Laue e de Bragg",
+      "Zonas de Brillouin"
+     ],
+     "a": "ES-1.4-T1"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Teorema de Bloch e bandas de energia",
+     "d": [
+      "Teorema de Bloch",
+      "Bandas de energia"
+     ],
+     "a": "ES-1.5-T1"
+    },
+    {
+     "t": "Elétrons quase livres",
+     "d": [
+      "Elétrons quase livres"
+     ],
+     "a": "ES-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema de Bloch",
+     "Bandas de energia",
+     "Elétrons quase livres"
+    ]
+   ],
+   "ea": [
+    "ES-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Orbitais localizados e bandas a partir de átomos",
+     "d": [
+      "Orbitais localizados",
+      "Bandas a partir de átomos"
+     ],
+     "a": "ES-1.6-T1"
+    },
+    {
+     "t": "Grafeno (extensão)",
+     "d": [
+      "Grafeno (extensão)"
+     ],
+     "a": "ES-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Orbitais localizados",
+     "Bandas a partir de átomos",
+     "Grafeno (extensão)"
+    ]
+   ],
+   "ea": [
+    "ES-1.6-E1"
+   ]
+  }
+ }
+}

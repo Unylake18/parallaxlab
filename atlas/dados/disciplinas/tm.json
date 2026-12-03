@@ -1,0 +1,517 @@
+{
+ "disciplina": {
+  "key": "tm",
+  "num": 0,
+  "name": "Termodinâmica",
+  "intro": [],
+  "ordem": "",
+  "livros": "Callen, Thermodynamics and an Introduction to Thermostatistics · M. J. de Oliveira, Termodinâmica",
+  "tag": "Os postulados, os potenciais e a estabilidade: a termodinâmica do jeito de Callen.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Postulados e equilíbrio",
+    "ids": [
+     "TM 1.1",
+     "TM 1.2",
+     "TM 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Processos e potenciais",
+    "ids": [
+     "TM 1.4",
+     "TM 1.5",
+     "TM 1.6"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Estabilidade e transições",
+    "ids": [
+     "TM 1.7",
+     "TM 1.8",
+     "TM 1.9"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fora do equilíbrio",
+    "ids": [
+     "TM 1.10"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "TM 1.1",
+    "name": "O problema e os postulados",
+    "novo": true,
+    "topics": [
+     "energia interna;",
+     "paredes e vínculos;",
+     "calor como energia;",
+     "postulado da entropia máxima."
+    ],
+    "f": {
+     "Pré-requisitos": "5.8; 5.9; 5.11.",
+     "Base bibliográfica": "Callen cap. 1"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "TM 1.2",
+    "name": "Condições de equilíbrio",
+    "novo": true,
+    "topics": [
+     "parâmetros intensivos e equações de estado;",
+     "equilíbrio térmico;",
+     "equilíbrio mecânico e químico."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.1.",
+     "Base bibliográfica": "Callen cap. 2"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "TM 1.3",
+    "name": "Equação de Euler e Gibbs–Duhem",
+    "novo": true,
+    "topics": [
+     "relações fundamentais;",
+     "gás ideal e fluido de van der Waals;",
+     "radiação, elástico de borracha e sistemas magnéticos."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.2.",
+     "Base bibliográfica": "Callen cap. 3"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "TM 1.4",
+    "name": "Processos reversíveis e teorema do trabalho máximo",
+    "novo": true,
+    "topics": [
+     "processos quase estáticos;",
+     "ciclo de Carnot e eficiência;",
+     "medir temperatura e entropia."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.3.",
+     "Base bibliográfica": "Callen cap. 4"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "TM 1.5",
+    "name": "Transformadas de Legendre e potenciais termodinâmicos",
+    "novo": true,
+    "topics": [
+     "princípio da energia mínima;",
+     "Helmholtz, entalpia e Gibbs;",
+     "efeito Joule–Thomson."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.4; MA 1.8.",
+     "Base bibliográfica": "Callen caps. 5–6"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "TM 1.6",
+    "name": "Relações de Maxwell",
+    "novo": true,
+    "topics": [
+     "diagrama mnemônico;",
+     "redução de derivadas;",
+     "aplicações."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.5; 9.10.",
+     "Base bibliográfica": "Callen cap. 7"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "TM 1.7",
+    "name": "Estabilidade e princípio de Le Chatelier–Braun",
+    "novo": true,
+    "topics": [
+     "estabilidade intrínseca;",
+     "consequências físicas;",
+     "flutuações (primeira visão)."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.6.",
+     "Base bibliográfica": "Callen cap. 8"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "TM 1.8",
+    "name": "Transições de primeira ordem",
+    "novo": true,
+    "topics": [
+     "calor latente e equação de Clapeyron;",
+     "isotermas instáveis e construção de Maxwell;",
+     "diagramas de fase."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.7.",
+     "Base bibliográfica": "Callen cap. 9"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "TM 1.9",
+    "name": "Fenômenos críticos e terceira lei",
+    "novo": true,
+    "topics": [
+     "parâmetro de ordem e expoentes críticos;",
+     "teoria de Landau;",
+     "escala e universalidade;",
+     "postulado de Nernst."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.8; FE 1.11.",
+     "Base bibliográfica": "Callen caps. 10–11"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "TM 1.10",
+    "name": "Termodinâmica irreversível",
+    "novo": true,
+    "topics": [
+     "afinidades e fluxos;",
+     "reciprocidade de Onsager;",
+     "efeitos Seebeck, Peltier e Thomson."
+    ],
+    "f": {
+     "Pré-requisitos": "TM 1.9.",
+     "Base bibliográfica": "Callen cap. 14"
+    },
+    "disp": "1.10"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Energia interna e paredes e vínculos",
+     "d": [
+      "Energia interna",
+      "Paredes e vínculos"
+     ],
+     "a": "TM-1.1-T1"
+    },
+    {
+     "t": "Calor como energia e postulado da entropia máxima",
+     "d": [
+      "Calor como energia",
+      "Postulado da entropia máxima"
+     ],
+     "a": "TM-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia interna",
+     "Paredes e vínculos",
+     "Calor como energia",
+     "Postulado da entropia máxima"
+    ]
+   ],
+   "ea": [
+    "TM-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Parâmetros intensivos e equações de estado e equilíbrio térmico",
+     "d": [
+      "Parâmetros intensivos e equações de estado",
+      "Equilíbrio térmico"
+     ],
+     "a": "TM-1.2-T1"
+    },
+    {
+     "t": "Equilíbrio mecânico e químico",
+     "d": [
+      "Equilíbrio mecânico e químico"
+     ],
+     "a": "TM-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Parâmetros intensivos e equações de estado",
+     "Equilíbrio térmico",
+     "Equilíbrio mecânico e químico"
+    ]
+   ],
+   "ea": [
+    "TM-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Relações fundamentais e gás ideal e fluido de van der Waals",
+     "d": [
+      "Relações fundamentais",
+      "Gás ideal e fluido de van der Waals"
+     ],
+     "a": "TM-1.3-T1"
+    },
+    {
+     "t": "Radiação, elástico de borracha e sistemas magnéticos",
+     "d": [
+      "Radiação, elástico de borracha e sistemas magnéticos"
+     ],
+     "a": "TM-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Relações fundamentais",
+     "Gás ideal e fluido de van der Waals",
+     "Radiação, elástico de borracha e sistemas magnéticos"
+    ]
+   ],
+   "ea": [
+    "TM-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Processos quase estáticos e ciclo de Carnot e eficiência",
+     "d": [
+      "Processos quase estáticos",
+      "Ciclo de Carnot e eficiência"
+     ],
+     "a": "TM-1.4-T1"
+    },
+    {
+     "t": "Medir temperatura e entropia",
+     "d": [
+      "Medir temperatura e entropia"
+     ],
+     "a": "TM-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Processos quase estáticos",
+     "Ciclo de Carnot e eficiência",
+     "Medir temperatura e entropia"
+    ]
+   ],
+   "ea": [
+    "TM-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Princípio da energia mínima e Helmholtz, entalpia e Gibbs",
+     "d": [
+      "Princípio da energia mínima",
+      "Helmholtz, entalpia e Gibbs"
+     ],
+     "a": "TM-1.5-T1"
+    },
+    {
+     "t": "Efeito Joule–Thomson",
+     "d": [
+      "Efeito Joule–Thomson"
+     ],
+     "a": "TM-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Princípio da energia mínima",
+     "Helmholtz, entalpia e Gibbs",
+     "Efeito Joule–Thomson"
+    ]
+   ],
+   "ea": [
+    "TM-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Diagrama mnemônico e redução de derivadas",
+     "d": [
+      "Diagrama mnemônico",
+      "Redução de derivadas"
+     ],
+     "a": "TM-1.6-T1"
+    },
+    {
+     "t": "Aplicações",
+     "d": [
+      "Aplicações"
+     ],
+     "a": "TM-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Diagrama mnemônico",
+     "Redução de derivadas",
+     "Aplicações"
+    ]
+   ],
+   "ea": [
+    "TM-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Estabilidade intrínseca e consequências físicas",
+     "d": [
+      "Estabilidade intrínseca",
+      "Consequências físicas"
+     ],
+     "a": "TM-1.7-T1"
+    },
+    {
+     "t": "Flutuações (primeira visão)",
+     "d": [
+      "Flutuações (primeira visão)"
+     ],
+     "a": "TM-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estabilidade intrínseca",
+     "Consequências físicas",
+     "Flutuações (primeira visão)"
+    ]
+   ],
+   "ea": [
+    "TM-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Calor latente e equação de Clapeyron",
+     "d": [
+      "Calor latente e equação de Clapeyron",
+      "Isotermas instáveis e construção de Maxwell"
+     ],
+     "a": "TM-1.8-T1"
+    },
+    {
+     "t": "Diagramas de fase",
+     "d": [
+      "Diagramas de fase"
+     ],
+     "a": "TM-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Calor latente e equação de Clapeyron",
+     "Isotermas instáveis e construção de Maxwell",
+     "Diagramas de fase"
+    ]
+   ],
+   "ea": [
+    "TM-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Parâmetro de ordem e expoentes críticos e teoria de Landau",
+     "d": [
+      "Parâmetro de ordem e expoentes críticos",
+      "Teoria de Landau"
+     ],
+     "a": "TM-1.9-T1"
+    },
+    {
+     "t": "Escala e universalidade e postulado de Nernst",
+     "d": [
+      "Escala e universalidade",
+      "Postulado de Nernst"
+     ],
+     "a": "TM-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Parâmetro de ordem e expoentes críticos",
+     "Teoria de Landau",
+     "Escala e universalidade",
+     "Postulado de Nernst"
+    ]
+   ],
+   "ea": [
+    "TM-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Afinidades e fluxos e reciprocidade de Onsager",
+     "d": [
+      "Afinidades e fluxos",
+      "Reciprocidade de Onsager"
+     ],
+     "a": "TM-1.10-T1"
+    },
+    {
+     "t": "Efeitos Seebeck, Peltier e Thomson",
+     "d": [
+      "Efeitos Seebeck, Peltier e Thomson"
+     ],
+     "a": "TM-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Afinidades e fluxos",
+     "Reciprocidade de Onsager",
+     "Efeitos Seebeck, Peltier e Thomson"
+    ]
+   ],
+   "ea": [
+    "TM-1.10-E1"
+   ]
+  }
+ }
+}

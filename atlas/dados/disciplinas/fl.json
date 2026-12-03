@@ -1,0 +1,711 @@
+{
+ "disciplina": {
+  "key": "fl",
+  "num": 0,
+  "name": "Mecânica dos Fluidos",
+  "intro": [],
+  "ordem": "",
+  "livros": "Acheson, Elementary Fluid Dynamics · Landau e Lifshitz, Fluid Mechanics (vol. 6)",
+  "tag": "Do fluido ideal à turbulência: vórtices, sustentação, camada-limite e choques.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Fluido ideal",
+    "ids": [
+     "FL 1.1",
+     "FL 1.2",
+     "FL 1.3",
+     "FL 1.4",
+     "FL 1.5",
+     "FL 1.6"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fluido viscoso",
+    "ids": [
+     "FL 1.7",
+     "FL 1.8",
+     "FL 1.9",
+     "FL 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Instabilidade e turbulência",
+    "ids": [
+     "FL 1.11",
+     "FL 1.12"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Outros regimes",
+    "ids": [
+     "FL 1.13",
+     "FL 1.14"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FL 1.1",
+    "name": "Descrição de um fluido",
+    "novo": true,
+    "topics": [
+     "descrição euleriana e lagrangiana;",
+     "derivada material;",
+     "equação da continuidade."
+    ],
+    "f": {
+     "Pré-requisitos": "5.6; 5.7; 9.13.",
+     "Base bibliográfica": "Landau §1"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FL 1.2",
+    "name": "A equação de Euler",
+    "novo": true,
+    "topics": [
+     "fluido ideal;",
+     "hidrostática revisitada;",
+     "fluxo de energia e de momento."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.1.",
+     "Base bibliográfica": "Landau §2–7"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FL 1.3",
+    "name": "Bernoulli e escoamento potencial",
+    "novo": true,
+    "topics": [
+     "linhas de corrente;",
+     "potencial de velocidade;",
+     "escoamento em torno do cilindro."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2; 10.7.",
+     "Base bibliográfica": "Landau §5, §9–10"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FL 1.4",
+    "name": "Vorticidade",
+    "novo": true,
+    "topics": [
+     "rotacional da velocidade;",
+     "teorema de Kelvin;",
+     "vórtices e anéis de fumaça;",
+     "teoremas de Helmholtz."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.3; 10.11.",
+     "Base bibliográfica": "Acheson; Landau §8"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FL 1.5",
+    "name": "Sustentação",
+    "novo": true,
+    "topics": [
+     "circulação;",
+     "fórmula de Kutta–Joukowski;",
+     "paradoxo de d'Alembert e o papel da viscosidade."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.4.",
+     "Base bibliográfica": "Landau §11; Acheson"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FL 1.6",
+    "name": "Ondas de superfície",
+    "novo": true,
+    "topics": [
+     "gravidade em água rasa e funda;",
+     "dispersão e velocidade de grupo;",
+     "capilaridade;",
+     "tsunamis."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.3; 5.3.",
+     "Base bibliográfica": "Landau §12–14"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FL 1.7",
+    "name": "Viscosidade e Navier–Stokes",
+    "novo": true,
+    "topics": [
+     "tensor de tensões;",
+     "equação de Navier–Stokes;",
+     "dissipação."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2.",
+     "Base bibliográfica": "Landau §15–16"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FL 1.8",
+    "name": "Escoamentos viscosos exatos",
+    "novo": true,
+    "topics": [
+     "Couette;",
+     "Poiseuille;",
+     "cilindros girantes."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.7.",
+     "Base bibliográfica": "Landau §17–18, §23"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FL 1.9",
+    "name": "Número de Reynolds e semelhança",
+    "novo": true,
+    "topics": [
+     "análise dimensional;",
+     "escoamento lento e lei de Stokes;",
+     "o mundo de baixo Reynolds."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.7.",
+     "Base bibliográfica": "Landau §19–20"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FL 1.10",
+    "name": "Camada-limite e separação",
+    "novo": true,
+    "topics": [
+     "camada-limite de Prandtl;",
+     "separação e esteira;",
+     "arrasto de forma;",
+     "a bola de golfe."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.9.",
+     "Base bibliográfica": "Landau §39–47"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "FL 1.11",
+    "name": "Instabilidades",
+    "novo": true,
+    "topics": [
+     "Kelvin–Helmholtz;",
+     "Rayleigh–Bénard;",
+     "Taylor–Couette;",
+     "transição para a turbulência."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.9.",
+     "Base bibliográfica": "Landau §26–28"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FL 1.12",
+    "name": "Turbulência",
+    "novo": true,
+    "topics": [
+     "turbulência desenvolvida;",
+     "cascata de energia e Kolmogorov;",
+     "perfil logarítmico."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.11.",
+     "Base bibliográfica": "Landau §31–34, §42"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FL 1.13",
+    "name": "Fluidos em rotação",
+    "novo": true,
+    "topics": [
+     "força de Coriolis;",
+     "teorema de Taylor–Proudman;",
+     "ventos e furacões (qualitativo)."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.4; 4.14.",
+     "Base bibliográfica": "Acheson"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "FL 1.14",
+    "name": "Escoamento compressível e choques",
+    "novo": true,
+    "topics": [
+     "som e número de Mach;",
+     "ondas de choque;",
+     "escoamento supersônico."
+    ],
+    "f": {
+     "Pré-requisitos": "FL 1.2; 5.5.",
+     "Base bibliográfica": "Landau §64–92"
+    },
+    "disp": "1.14"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Descrição euleriana e lagrangiana e derivada material",
+     "d": [
+      "Descrição euleriana e lagrangiana",
+      "Derivada material"
+     ],
+     "a": "FL-1.1-T1"
+    },
+    {
+     "t": "Equação da continuidade",
+     "d": [
+      "Equação da continuidade"
+     ],
+     "a": "FL-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Descrição euleriana e lagrangiana",
+     "Derivada material",
+     "Equação da continuidade"
+    ]
+   ],
+   "ea": [
+    "FL-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Fluido ideal e hidrostática revisitada",
+     "d": [
+      "Fluido ideal",
+      "Hidrostática revisitada"
+     ],
+     "a": "FL-1.2-T1"
+    },
+    {
+     "t": "Fluxo de energia e de momento",
+     "d": [
+      "Fluxo de energia e de momento"
+     ],
+     "a": "FL-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fluido ideal",
+     "Hidrostática revisitada",
+     "Fluxo de energia e de momento"
+    ]
+   ],
+   "ea": [
+    "FL-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Linhas de corrente e potencial de velocidade",
+     "d": [
+      "Linhas de corrente",
+      "Potencial de velocidade"
+     ],
+     "a": "FL-1.3-T1"
+    },
+    {
+     "t": "Escoamento em torno do cilindro",
+     "d": [
+      "Escoamento em torno do cilindro"
+     ],
+     "a": "FL-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Linhas de corrente",
+     "Potencial de velocidade",
+     "Escoamento em torno do cilindro"
+    ]
+   ],
+   "ea": [
+    "FL-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Rotacional da velocidade e teorema de Kelvin",
+     "d": [
+      "Rotacional da velocidade",
+      "Teorema de Kelvin"
+     ],
+     "a": "FL-1.4-T1"
+    },
+    {
+     "t": "Vórtices e anéis de fumaça e teoremas de Helmholtz",
+     "d": [
+      "Vórtices e anéis de fumaça",
+      "Teoremas de Helmholtz"
+     ],
+     "a": "FL-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Rotacional da velocidade",
+     "Teorema de Kelvin",
+     "Vórtices e anéis de fumaça",
+     "Teoremas de Helmholtz"
+    ]
+   ],
+   "ea": [
+    "FL-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Circulação e fórmula de Kutta–Joukowski",
+     "d": [
+      "Circulação",
+      "Fórmula de Kutta–Joukowski"
+     ],
+     "a": "FL-1.5-T1"
+    },
+    {
+     "t": "Paradoxo de d'Alembert e o papel da viscosidade",
+     "d": [
+      "Paradoxo de d'Alembert e o papel da viscosidade"
+     ],
+     "a": "FL-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Circulação",
+     "Fórmula de Kutta–Joukowski",
+     "Paradoxo de d'Alembert e o papel da viscosidade"
+    ]
+   ],
+   "ea": [
+    "FL-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Gravidade em água rasa e funda e dispersão e velocidade de grupo",
+     "d": [
+      "Gravidade em água rasa e funda",
+      "Dispersão e velocidade de grupo"
+     ],
+     "a": "FL-1.6-T1"
+    },
+    {
+     "t": "Capilaridade e tsunamis",
+     "d": [
+      "Capilaridade",
+      "Tsunamis"
+     ],
+     "a": "FL-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Gravidade em água rasa e funda",
+     "Dispersão e velocidade de grupo",
+     "Capilaridade",
+     "Tsunamis"
+    ]
+   ],
+   "ea": [
+    "FL-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Tensor de tensões e equação de Navier–Stokes",
+     "d": [
+      "Tensor de tensões",
+      "Equação de Navier–Stokes"
+     ],
+     "a": "FL-1.7-T1"
+    },
+    {
+     "t": "Dissipação",
+     "d": [
+      "Dissipação"
+     ],
+     "a": "FL-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Tensor de tensões",
+     "Equação de Navier–Stokes",
+     "Dissipação"
+    ]
+   ],
+   "ea": [
+    "FL-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Couette e Poiseuille",
+     "d": [
+      "Couette",
+      "Poiseuille"
+     ],
+     "a": "FL-1.8-T1"
+    },
+    {
+     "t": "Cilindros girantes",
+     "d": [
+      "Cilindros girantes"
+     ],
+     "a": "FL-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Couette",
+     "Poiseuille",
+     "Cilindros girantes"
+    ]
+   ],
+   "ea": [
+    "FL-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Análise dimensional e escoamento lento e lei de Stokes",
+     "d": [
+      "Análise dimensional",
+      "Escoamento lento e lei de Stokes"
+     ],
+     "a": "FL-1.9-T1"
+    },
+    {
+     "t": "O mundo de baixo Reynolds",
+     "d": [
+      "O mundo de baixo Reynolds"
+     ],
+     "a": "FL-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise dimensional",
+     "Escoamento lento e lei de Stokes",
+     "O mundo de baixo Reynolds"
+    ]
+   ],
+   "ea": [
+    "FL-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Camada-limite de Prandtl e separação e esteira",
+     "d": [
+      "Camada-limite de Prandtl",
+      "Separação e esteira"
+     ],
+     "a": "FL-1.10-T1"
+    },
+    {
+     "t": "Arrasto de forma e a bola de golfe",
+     "d": [
+      "Arrasto de forma",
+      "A bola de golfe"
+     ],
+     "a": "FL-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Camada-limite de Prandtl",
+     "Separação e esteira",
+     "Arrasto de forma",
+     "A bola de golfe"
+    ]
+   ],
+   "ea": [
+    "FL-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Kelvin–Helmholtz e Rayleigh–Bénard",
+     "d": [
+      "Kelvin–Helmholtz",
+      "Rayleigh–Bénard"
+     ],
+     "a": "FL-1.11-T1"
+    },
+    {
+     "t": "Taylor–Couette e transição para a turbulência",
+     "d": [
+      "Taylor–Couette",
+      "Transição para a turbulência"
+     ],
+     "a": "FL-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Kelvin–Helmholtz",
+     "Rayleigh–Bénard",
+     "Taylor–Couette",
+     "Transição para a turbulência"
+    ]
+   ],
+   "ea": [
+    "FL-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Turbulência desenvolvida e cascata de energia e Kolmogorov",
+     "d": [
+      "Turbulência desenvolvida",
+      "Cascata de energia e Kolmogorov"
+     ],
+     "a": "FL-1.12-T1"
+    },
+    {
+     "t": "Perfil logarítmico",
+     "d": [
+      "Perfil logarítmico"
+     ],
+     "a": "FL-1.12-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Turbulência desenvolvida",
+     "Cascata de energia e Kolmogorov",
+     "Perfil logarítmico"
+    ]
+   ],
+   "ea": [
+    "FL-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Força de Coriolis e teorema de Taylor–Proudman",
+     "d": [
+      "Força de Coriolis",
+      "Teorema de Taylor–Proudman"
+     ],
+     "a": "FL-1.13-T1"
+    },
+    {
+     "t": "Ventos e furacões (qualitativo)",
+     "d": [
+      "Ventos e furacões (qualitativo)"
+     ],
+     "a": "FL-1.13-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Força de Coriolis",
+     "Teorema de Taylor–Proudman",
+     "Ventos e furacões (qualitativo)"
+    ]
+   ],
+   "ea": [
+    "FL-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Som e número de Mach e ondas de choque",
+     "d": [
+      "Som e número de Mach",
+      "Ondas de choque"
+     ],
+     "a": "FL-1.14-T1"
+    },
+    {
+     "t": "Escoamento supersônico",
+     "d": [
+      "Escoamento supersônico"
+     ],
+     "a": "FL-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Som e número de Mach",
+     "Ondas de choque",
+     "Escoamento supersônico"
+    ]
+   ],
+   "ea": [
+    "FL-1.14-E1"
+   ]
+  }
+ }
+}

@@ -5,7 +5,7 @@
   "name": "Física Matemática",
   "intro": [],
   "ordem": "",
-  "livros": "Boas, Mathematical Methods in the Physical Sciences · Arfken & Weber · Butkov · Churchill & Brown, Variáveis Complexas",
+  "livros": "Boas, Mathematical Methods in the Physical Sciences · Arfken & Weber · Butkov · Churchill & Brown, Variáveis Complexas · Tinkham, Group Theory and Quantum Mechanics",
   "tag": "As ferramentas matemáticas que a física usa o tempo todo, com aplicações.",
   "blocks": [
    {
@@ -36,8 +36,18 @@
      "FM 1.10",
      "FM 1.11",
      "FM 1.12",
-     "FM 1.13",
-     "FM 1.14"
+     "FM 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Teoria de grupos",
+    "ids": [
+     "FM 1.14",
+     "FM 1.15",
+     "FM 1.16",
+     "FM 1.17",
+     "FM 1.18"
     ]
    }
   ],
@@ -278,6 +288,70 @@
      "Pontes": "MQ 1.8; MQ 1.10."
     },
     "disp": "1.14"
+   },
+   {
+    "id": "FM 1.15",
+    "name": "Representações e caracteres",
+    "novo": true,
+    "topics": [
+     "representações redutíveis e irredutíveis;",
+     "teorema da ortogonalidade;",
+     "tabelas de caracteres;",
+     "decomposição de representações."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.14; 13.5.",
+     "Base bibliográfica": "Tinkham cap. 3"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "FM 1.16",
+    "name": "Grupos pontuais: simetria de cristais e moléculas",
+    "novo": true,
+    "topics": [
+     "operações de simetria;",
+     "os 32 grupos pontuais cristalográficos;",
+     "desdobramento por campo cristalino;",
+     "regras de seleção e paridade."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.15.",
+     "Base bibliográfica": "Tinkham cap. 4"
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "FM 1.17",
+    "name": "Grupos contínuos: SO(3) e SU(2)",
+    "novo": true,
+    "topics": [
+     "rotações e geradores;",
+     "ângulos de Euler;",
+     "homomorfismo SU(2)→SO(3) e o spin;",
+     "representações de dimensão 2j+1."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.15; MQ 1.8.",
+     "Base bibliográfica": "Tinkham 5-1 a 5-7"
+    },
+    "disp": "1.17"
+   },
+   {
+    "id": "FM 1.18",
+    "name": "Simetria em mecânica quântica",
+    "novo": true,
+    "topics": [
+     "produto direto e coeficientes de Clebsch–Gordan;",
+     "operadores tensoriais;",
+     "Wigner–Eckart pela teoria de grupos;",
+     "reversão temporal."
+    ],
+    "f": {
+     "Pré-requisitos": "FM 1.17; MQ 1.11.",
+     "Base bibliográfica": "Tinkham 5-8 a 5-16"
+    },
+    "disp": "1.18"
    }
   ]
  },
@@ -762,6 +836,138 @@
    ],
    "ea": [
     "FM-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Representações redutíveis e irredutíveis e teorema da ortogonalidade",
+     "d": [
+      "Representações redutíveis e irredutíveis",
+      "Teorema da ortogonalidade"
+     ],
+     "a": "FM-1.15-T1"
+    },
+    {
+     "t": "Tabelas de caracteres e decomposição de representações",
+     "d": [
+      "Tabelas de caracteres",
+      "Decomposição de representações"
+     ],
+     "a": "FM-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Representações redutíveis e irredutíveis",
+     "Teorema da ortogonalidade",
+     "Tabelas de caracteres",
+     "Decomposição de representações"
+    ]
+   ],
+   "ea": [
+    "FM-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Operações de simetria e os 32 grupos pontuais cristalográficos",
+     "d": [
+      "Operações de simetria",
+      "Os 32 grupos pontuais cristalográficos"
+     ],
+     "a": "FM-1.16-T1"
+    },
+    {
+     "t": "Desdobramento por campo cristalino e regras de seleção e paridade",
+     "d": [
+      "Desdobramento por campo cristalino",
+      "Regras de seleção e paridade"
+     ],
+     "a": "FM-1.16-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operações de simetria",
+     "Os 32 grupos pontuais cristalográficos",
+     "Desdobramento por campo cristalino",
+     "Regras de seleção e paridade"
+    ]
+   ],
+   "ea": [
+    "FM-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Rotações e geradores e ângulos de Euler",
+     "d": [
+      "Rotações e geradores",
+      "Ângulos de Euler"
+     ],
+     "a": "FM-1.17-T1"
+    },
+    {
+     "t": "Homomorfismo SU(2)→SO(3) e o spin e representações de dimensão 2j+1",
+     "d": [
+      "Homomorfismo SU(2)→SO(3) e o spin",
+      "Representações de dimensão 2j+1"
+     ],
+     "a": "FM-1.17-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Rotações e geradores",
+     "Ângulos de Euler",
+     "Homomorfismo SU(2)→SO(3) e o spin",
+     "Representações de dimensão 2j+1"
+    ]
+   ],
+   "ea": [
+    "FM-1.17-E1"
+   ]
+  },
+  "1.18": {
+   "t": [
+    {
+     "t": "Produto direto e coeficientes de Clebsch–Gordan e operadores tensoriais",
+     "d": [
+      "Produto direto e coeficientes de Clebsch–Gordan",
+      "Operadores tensoriais"
+     ],
+     "a": "FM-1.18-T1"
+    },
+    {
+     "t": "Wigner–Eckart pela teoria de grupos e reversão temporal",
+     "d": [
+      "Wigner–Eckart pela teoria de grupos",
+      "Reversão temporal"
+     ],
+     "a": "FM-1.18-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produto direto e coeficientes de Clebsch–Gordan",
+     "Operadores tensoriais",
+     "Wigner–Eckart pela teoria de grupos",
+     "Reversão temporal"
+    ]
+   ],
+   "ea": [
+    "FM-1.18-E1"
    ]
   }
  }

@@ -1,0 +1,511 @@
+{
+ "disciplina": {
+  "key": "co",
+  "num": 0,
+  "name": "Cosmologia",
+  "intro": [],
+  "ordem": "",
+  "livros": "Ryden, Introduction to Cosmology · Schutz, A First Course in General Relativity (cap. 12)",
+  "tag": "O universo em expansão: de Hubble à inflação e à formação de estrutura.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "O universo em expansão",
+    "ids": [
+     "CO 1.1",
+     "CO 1.2",
+     "CO 1.3",
+     "CO 1.4",
+     "CO 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Componentes e história",
+    "ids": [
+     "CO 1.6",
+     "CO 1.7",
+     "CO 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Origem e estrutura",
+    "ids": [
+     "CO 1.9",
+     "CO 1.10"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "CO 1.1",
+    "name": "Observações fundamentais",
+    "novo": true,
+    "topics": [
+     "paradoxo de Olbers;",
+     "isotropia e homogeneidade;",
+     "lei de Hubble."
+    ],
+    "f": {
+     "Pré-requisitos": "RG 1.9.",
+     "Base bibliográfica": "Ryden cap. 2"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "CO 1.2",
+    "name": "A métrica de Robertson–Walker",
+    "novo": true,
+    "topics": [
+     "curvatura espacial;",
+     "distância própria;",
+     "desvio para o vermelho cosmológico."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.1; RG 1.3.",
+     "Base bibliográfica": "Ryden cap. 3"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "CO 1.3",
+    "name": "A equação de Friedmann",
+    "novo": true,
+    "topics": [
+     "da gravidade newtoniana à relatividade;",
+     "equações do fluido e da aceleração;",
+     "equações de estado."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.2; RG 1.9.",
+     "Base bibliográfica": "Ryden cap. 4"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "CO 1.4",
+    "name": "Universos modelo e o ΛCDM",
+    "novo": true,
+    "topics": [
+     "só matéria, só radiação e só Λ;",
+     "universos com múltiplos componentes;",
+     "o modelo de referência ΛCDM."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.3.",
+     "Base bibliográfica": "Ryden cap. 5"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "CO 1.5",
+    "name": "Medindo os parâmetros cosmológicos",
+    "novo": true,
+    "topics": [
+     "distância de luminosidade e de diâmetro angular;",
+     "velas-padrão;",
+     "supernovas e a aceleração do universo."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.4.",
+     "Base bibliográfica": "Ryden cap. 6"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "CO 1.6",
+    "name": "Matéria escura",
+    "novo": true,
+    "topics": [
+     "curvas de rotação;",
+     "aglomerados de galáxias;",
+     "lentes gravitacionais;",
+     "candidatos."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.4; RG 1.10.",
+     "Base bibliográfica": "Ryden cap. 7"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "CO 1.7",
+    "name": "A radiação cósmica de fundo",
+    "novo": true,
+    "topics": [
+     "recombinação e desacoplamento;",
+     "espectro de corpo negro;",
+     "flutuações de temperatura."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.4; FE 1.8.",
+     "Base bibliográfica": "Ryden cap. 8"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "CO 1.8",
+    "name": "Nucleossíntese primordial",
+    "novo": true,
+    "topics": [
+     "razão nêutron–próton;",
+     "síntese do deutério;",
+     "abundâncias de hélio e lítio;",
+     "assimetria bárion–antibárion."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.7; NU 1.7.",
+     "Base bibliográfica": "Ryden cap. 9"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "CO 1.9",
+    "name": "Inflação",
+    "novo": true,
+    "topics": [
+     "problemas da planura, do horizonte e dos monopolos;",
+     "a solução inflacionária;",
+     "a física do inflaton."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.7.",
+     "Base bibliográfica": "Ryden (inflação)"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "CO 1.10",
+    "name": "Formação de estrutura",
+    "novo": true,
+    "topics": [
+     "instabilidade gravitacional e comprimento de Jeans;",
+     "espectro de potência;",
+     "matéria escura fria × quente."
+    ],
+    "f": {
+     "Pré-requisitos": "CO 1.6; CO 1.9.",
+     "Base bibliográfica": "Ryden (formação de estrutura)"
+    },
+    "disp": "1.10"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Paradoxo de Olbers e isotropia e homogeneidade",
+     "d": [
+      "Paradoxo de Olbers",
+      "Isotropia e homogeneidade"
+     ],
+     "a": "CO-1.1-T1"
+    },
+    {
+     "t": "Lei de Hubble",
+     "d": [
+      "Lei de Hubble"
+     ],
+     "a": "CO-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Paradoxo de Olbers",
+     "Isotropia e homogeneidade",
+     "Lei de Hubble"
+    ]
+   ],
+   "ea": [
+    "CO-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Curvatura espacial e distância própria",
+     "d": [
+      "Curvatura espacial",
+      "Distância própria"
+     ],
+     "a": "CO-1.2-T1"
+    },
+    {
+     "t": "Desvio para o vermelho cosmológico",
+     "d": [
+      "Desvio para o vermelho cosmológico"
+     ],
+     "a": "CO-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Curvatura espacial",
+     "Distância própria",
+     "Desvio para o vermelho cosmológico"
+    ]
+   ],
+   "ea": [
+    "CO-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Da gravidade newtoniana à relatividade",
+     "d": [
+      "Da gravidade newtoniana à relatividade",
+      "Equações do fluido e da aceleração"
+     ],
+     "a": "CO-1.3-T1"
+    },
+    {
+     "t": "Equações de estado",
+     "d": [
+      "Equações de estado"
+     ],
+     "a": "CO-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Da gravidade newtoniana à relatividade",
+     "Equações do fluido e da aceleração",
+     "Equações de estado"
+    ]
+   ],
+   "ea": [
+    "CO-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Só matéria, só radiação e só Λ e universos com múltiplos componentes",
+     "d": [
+      "Só matéria, só radiação e só Λ",
+      "Universos com múltiplos componentes"
+     ],
+     "a": "CO-1.4-T1"
+    },
+    {
+     "t": "O modelo de referência ΛCDM",
+     "d": [
+      "O modelo de referência ΛCDM"
+     ],
+     "a": "CO-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Só matéria, só radiação e só Λ",
+     "Universos com múltiplos componentes",
+     "O modelo de referência ΛCDM"
+    ]
+   ],
+   "ea": [
+    "CO-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Distância de luminosidade e de diâmetro angular e velas-padrão",
+     "d": [
+      "Distância de luminosidade e de diâmetro angular",
+      "Velas-padrão"
+     ],
+     "a": "CO-1.5-T1"
+    },
+    {
+     "t": "Supernovas e a aceleração do universo",
+     "d": [
+      "Supernovas e a aceleração do universo"
+     ],
+     "a": "CO-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Distância de luminosidade e de diâmetro angular",
+     "Velas-padrão",
+     "Supernovas e a aceleração do universo"
+    ]
+   ],
+   "ea": [
+    "CO-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Curvas de rotação e aglomerados de galáxias",
+     "d": [
+      "Curvas de rotação",
+      "Aglomerados de galáxias"
+     ],
+     "a": "CO-1.6-T1"
+    },
+    {
+     "t": "Lentes gravitacionais e candidatos",
+     "d": [
+      "Lentes gravitacionais",
+      "Candidatos"
+     ],
+     "a": "CO-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Curvas de rotação",
+     "Aglomerados de galáxias",
+     "Lentes gravitacionais",
+     "Candidatos"
+    ]
+   ],
+   "ea": [
+    "CO-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Recombinação e desacoplamento e espectro de corpo negro",
+     "d": [
+      "Recombinação e desacoplamento",
+      "Espectro de corpo negro"
+     ],
+     "a": "CO-1.7-T1"
+    },
+    {
+     "t": "Flutuações de temperatura",
+     "d": [
+      "Flutuações de temperatura"
+     ],
+     "a": "CO-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Recombinação e desacoplamento",
+     "Espectro de corpo negro",
+     "Flutuações de temperatura"
+    ]
+   ],
+   "ea": [
+    "CO-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Razão nêutron–próton e síntese do deutério",
+     "d": [
+      "Razão nêutron–próton",
+      "Síntese do deutério"
+     ],
+     "a": "CO-1.8-T1"
+    },
+    {
+     "t": "Abundâncias de hélio e lítio e assimetria bárion–antibárion",
+     "d": [
+      "Abundâncias de hélio e lítio",
+      "Assimetria bárion–antibárion"
+     ],
+     "a": "CO-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Razão nêutron–próton",
+     "Síntese do deutério",
+     "Abundâncias de hélio e lítio",
+     "Assimetria bárion–antibárion"
+    ]
+   ],
+   "ea": [
+    "CO-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Problemas da planura, do horizonte e dos monopolos",
+     "d": [
+      "Problemas da planura, do horizonte e dos monopolos",
+      "A solução inflacionária"
+     ],
+     "a": "CO-1.9-T1"
+    },
+    {
+     "t": "A física do inflaton",
+     "d": [
+      "A física do inflaton"
+     ],
+     "a": "CO-1.9-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Problemas da planura, do horizonte e dos monopolos",
+     "A solução inflacionária",
+     "A física do inflaton"
+    ]
+   ],
+   "ea": [
+    "CO-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Instabilidade gravitacional e comprimento de Jeans",
+     "d": [
+      "Instabilidade gravitacional e comprimento de Jeans",
+      "Espectro de potência"
+     ],
+     "a": "CO-1.10-T1"
+    },
+    {
+     "t": "Matéria escura fria × quente",
+     "d": [
+      "Matéria escura fria × quente"
+     ],
+     "a": "CO-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Instabilidade gravitacional e comprimento de Jeans",
+     "Espectro de potência",
+     "Matéria escura fria × quente"
+    ]
+   ],
+   "ea": [
+    "CO-1.10-E1"
+   ]
+  }
+ }
+}

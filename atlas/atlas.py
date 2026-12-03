@@ -40,11 +40,12 @@ STATUS_VIDEO = {"entregue", "producao"}
 FORMATOS = {"longo", "curto"}
 # IDs internos de módulo: "4.10", "EM 7.2", "MA 1.1"...
 # o Eletromagnetismo usa um módulo por capítulo do Griffiths: "EM 2"
-RE_ID = re.compile(r"\bEM \d+\b(?!\.\d)|\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE) )?\d+\.\d+\b")
+RE_ID = re.compile(r"\bEM \d+\b(?!\.\d)|\b(?:(?:EM|MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES) )?\d+\.\d+\b")
 # Prefixo do atlas_id por disciplina interna.
 PREFIXO = {"d4": "F1", "d5": "F2", "d6": "F3", "d7": "F4", "em": "EM", "d8": "C1", "d9": "C2", "d10": "C3",
            "d11": "C4", "d13": "AL", "d14": "EDO", "d15": "EDP", "ma": "MA", "mq": "MQ", "fe": "FE",
-           "fm": "FM", "fc": "FC", "ms": "MS", "ga": "GA", "pe": "PE"}
+           "fm": "FM", "fc": "FC", "ms": "MS", "ga": "GA", "pe": "PE", "tm": "TM", "rg": "RG", "co": "CO",
+           "fl": "FL", "pa": "PA", "nu": "NU", "es": "ES"}
 RE_AID = re.compile(r"^([A-Z0-9]+)-([A-Z]?[0-9.]+|[A-C])-([TE])(\d+)$")
 NOME_SERIE = {"d4": "Física I", "d5": "Física II", "d6": "Física III", "d7": "Física IV", "em": "Eletromagnetismo",
               "d8": "Cálculo I", "d9": "Cálculo II", "d10": "Cálculo III", "d11": "Cálculo IV",

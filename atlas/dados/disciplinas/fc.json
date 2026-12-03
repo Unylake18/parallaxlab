@@ -5,7 +5,7 @@
   "name": "Física Experimental e Computacional",
   "intro": [],
   "ordem": "",
-  "livros": "Taylor, Introdução à Análise de Erros · Bevington & Robinson · Newman, Computational Physics · Giordano & Nakanishi, Computational Physics",
+  "livros": "Taylor, Introdução à Análise de Erros · Bevington & Robinson · Newman, Computational Physics · Giordano & Nakanishi, Computational Physics · Eisberg e Resnick, Física Quântica",
   "tag": "Medir, ajustar e simular: o laboratório e o computador como ferramentas.",
   "blocks": [
    {
@@ -28,6 +28,16 @@
      "FC 1.8",
      "FC 1.9",
      "FC 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Experimentos que fundaram a quântica",
+    "ids": [
+     "FC 1.11",
+     "FC 1.12",
+     "FC 1.13",
+     "FC 1.14"
     ]
    }
   ],
@@ -197,6 +207,66 @@
      "Pontes": "FE 1.13."
     },
     "disp": "1.10"
+   },
+   {
+    "id": "FC 1.11",
+    "name": "A carga e a massa do elétron: Thomson e Millikan",
+    "novo": true,
+    "topics": [
+     "e/m de Thomson;",
+     "gota de óleo de Millikan;",
+     "análise de dados e incertezas dos experimentos."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.1; 6.7.",
+     "Base bibliográfica": "Eisberg caps. 1–2 e apêndices"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "FC 1.12",
+    "name": "Luz em pacotes: fotoelétrico, Balmer e Compton",
+    "novo": true,
+    "topics": [
+     "fotoelétrico medido (Millikan, 1916): h/e;",
+     "espectros de linhas e série de Balmer;",
+     "espalhamento Compton."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.11; 7.8.",
+     "Base bibliográfica": "Eisberg caps. 2 e 4"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "FC 1.13",
+    "name": "Níveis de energia medidos: Franck–Hertz e Moseley",
+    "novo": true,
+    "topics": [
+     "experimento de Franck–Hertz;",
+     "espectros de raios X;",
+     "lei de Moseley."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.12; 7.11.",
+     "Base bibliográfica": "Eisberg caps. 4 e 9"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "FC 1.14",
+    "name": "Spin e ondas de matéria em laboratório",
+    "novo": true,
+    "topics": [
+     "Stern–Gerlach;",
+     "Davisson–Germer;",
+     "dupla fenda com elétrons (Tonomura)."
+    ],
+    "f": {
+     "Pré-requisitos": "FC 1.13; 7.9; MQ 1.10.",
+     "Base bibliográfica": "Eisberg caps. 3 e 8"
+    },
+    "disp": "1.14"
    }
   ]
  },
@@ -551,6 +621,130 @@
    ],
    "ea": [
     "FC-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "E/m de Thomson e gota de óleo de Millikan",
+     "d": [
+      "E/m de Thomson",
+      "Gota de óleo de Millikan"
+     ],
+     "a": "FC-1.11-T1"
+    },
+    {
+     "t": "Análise de dados e incertezas dos experimentos",
+     "d": [
+      "Análise de dados e incertezas dos experimentos"
+     ],
+     "a": "FC-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "E/m de Thomson",
+     "Gota de óleo de Millikan",
+     "Análise de dados e incertezas dos experimentos"
+    ]
+   ],
+   "ea": [
+    "FC-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Fotoelétrico medido (Millikan, 1916): h/e",
+     "d": [
+      "Fotoelétrico medido (Millikan, 1916): h/e",
+      "Espectros de linhas e série de Balmer"
+     ],
+     "a": "FC-1.12-T1"
+    },
+    {
+     "t": "Espalhamento Compton",
+     "d": [
+      "Espalhamento Compton"
+     ],
+     "a": "FC-1.12-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fotoelétrico medido (Millikan, 1916): h/e",
+     "Espectros de linhas e série de Balmer",
+     "Espalhamento Compton"
+    ]
+   ],
+   "ea": [
+    "FC-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Experimento de Franck–Hertz e espectros de raios X",
+     "d": [
+      "Experimento de Franck–Hertz",
+      "Espectros de raios X"
+     ],
+     "a": "FC-1.13-T1"
+    },
+    {
+     "t": "Lei de Moseley",
+     "d": [
+      "Lei de Moseley"
+     ],
+     "a": "FC-1.13-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Experimento de Franck–Hertz",
+     "Espectros de raios X",
+     "Lei de Moseley"
+    ]
+   ],
+   "ea": [
+    "FC-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Stern–Gerlach e Davisson–Germer",
+     "d": [
+      "Stern–Gerlach",
+      "Davisson–Germer"
+     ],
+     "a": "FC-1.14-T1"
+    },
+    {
+     "t": "Dupla fenda com elétrons (Tonomura)",
+     "d": [
+      "Dupla fenda com elétrons (Tonomura)"
+     ],
+     "a": "FC-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Stern–Gerlach",
+     "Davisson–Germer",
+     "Dupla fenda com elétrons (Tonomura)"
+    ]
+   ],
+   "ea": [
+    "FC-1.14-E1"
    ]
   }
  }

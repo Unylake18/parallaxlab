@@ -254,6 +254,10 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MA-1.10 | MA 1.10 | Colchetes de Poisson e transformações canônicas |
 | MA-1.11 | MA 1.11 | Equação de Hamilton–Jacobi |
 | MA-1.12 | MA 1.12 | Sistemas não lineares e caos |
+| MA-1.13 | MA 1.13 | Variáveis ação–ângulo e invariantes adiabáticos |
+| MA-1.14 | MA 1.14 | Teoria de perturbação canônica |
+| MA-1.15 | MA 1.15 | Caos hamiltoniano: Poincaré, KAM e mapas |
+| MA-1.16 | MA 1.16 | Meios contínuos e campos clássicos |
 | MQ-1.1 | MQ 1.1 | Função de onda e interpretação estatística |
 | MQ-1.2 | MQ 1.2 | Equação de Schrödinger independente do tempo |
 | MQ-1.3 | MQ 1.3 | Potenciais unidimensionais |
@@ -272,6 +276,12 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MQ-1.16 | MQ 1.16 | Perturbação dependente do tempo |
 | MQ-1.17 | MQ 1.17 | Espalhamento |
 | MQ-1.18 | MQ 1.18 | Emaranhamento e fundamentos |
+| MQ-1.19 | MQ 1.19 | Sistemas de dois níveis, esfera de Bloch e oscilações de Rabi |
+| MQ-1.20 | MQ 1.20 | Simetrias discretas: paridade e reversão temporal |
+| MQ-1.21 | MQ 1.21 | Operadores tensoriais e teorema de Wigner–Eckart |
+| MQ-1.22 | MQ 1.22 | Estrutura hiperfina e a linha de 21 cm |
+| MQ-1.23 | MQ 1.23 | Aproximação adiabática e fase de Berry |
+| MQ-1.24 | MQ 1.24 | Integrais de trajetória (extensão) |
 | FE-1.1 | FE 1.1 | Termodinâmica revisitada |
 | FE-1.2 | FE 1.2 | Microcanônico e entropia de Boltzmann |
 | FE-1.3 | FE 1.3 | Ensemble canônico |
@@ -285,6 +295,8 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FE-1.11 | FE 1.11 | Transições de fase e modelo de Ising |
 | FE-1.12 | FE 1.12 | Fenômenos críticos |
 | FE-1.13 | FE 1.13 | Flutuações e fora do equilíbrio |
+| FE-1.14 | FE 1.14 | Teoria cinética e equação de Boltzmann |
+| FE-1.15 | FE 1.15 | Processos estocásticos: Markov e Fokker–Planck |
 | FM-1.1 | FM 1.1 | Números complexos e funções analíticas |
 | FM-1.2 | FM 1.2 | Integração complexa |
 | FM-1.3 | FM 1.3 | Séries de Laurent e resíduos |
@@ -299,6 +311,10 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FM-1.12 | FM 1.12 | Transformadas integrais |
 | FM-1.13 | FM 1.13 | Tensores |
 | FM-1.14 | FM 1.14 | Teoria de grupos: introdução |
+| FM-1.15 | FM 1.15 | Representações e caracteres |
+| FM-1.16 | FM 1.16 | Grupos pontuais: simetria de cristais e moléculas |
+| FM-1.17 | FM 1.17 | Grupos contínuos: SO(3) e SU(2) |
+| FM-1.18 | FM 1.18 | Simetria em mecânica quântica |
 | FC-1.1 | FC 1.1 | Medidas e incertezas |
 | FC-1.2 | FC 1.2 | Propagação de erros e ajuste de curvas |
 | FC-1.3 | FC 1.3 | Instrumentação e sinais |
@@ -309,6 +325,10 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FC-1.8 | FC 1.8 | Autovalores e Schrödinger numérico |
 | FC-1.9 | FC 1.9 | EDPs numéricas |
 | FC-1.10 | FC 1.10 | Dinâmica molecular |
+| FC-1.11 | FC 1.11 | A carga e a massa do elétron: Thomson e Millikan |
+| FC-1.12 | FC 1.12 | Luz em pacotes: fotoelétrico, Balmer e Compton |
+| FC-1.13 | FC 1.13 | Níveis de energia medidos: Franck–Hertz e Moseley |
+| FC-1.14 | FC 1.14 | Spin e ondas de matéria em laboratório |
 | MS-1.1 | MS 1.1 | Equilíbrio e reações de apoio |
 | MS-1.2 | MS 1.2 | Treliças e estruturas |
 | MS-1.3 | MS 1.3 | Esforços internos |
@@ -343,3 +363,74 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | PE-1.10 | PE 1.10 | Testes de hipóteses |
 | PE-1.11 | PE 1.11 | Regressão linear |
 | PE-1.12 | PE 1.12 | Passeio aleatório e difusão |
+| TM-1.1 | TM 1.1 | O problema e os postulados |
+| TM-1.2 | TM 1.2 | Condições de equilíbrio |
+| TM-1.3 | TM 1.3 | Equação de Euler e Gibbs–Duhem |
+| TM-1.4 | TM 1.4 | Processos reversíveis e teorema do trabalho máximo |
+| TM-1.5 | TM 1.5 | Transformadas de Legendre e potenciais termodinâmicos |
+| TM-1.6 | TM 1.6 | Relações de Maxwell |
+| TM-1.7 | TM 1.7 | Estabilidade e princípio de Le Chatelier–Braun |
+| TM-1.8 | TM 1.8 | Transições de primeira ordem |
+| TM-1.9 | TM 1.9 | Fenômenos críticos e terceira lei |
+| TM-1.10 | TM 1.10 | Termodinâmica irreversível |
+| RG-1.1 | RG 1.1 | Relatividade especial em diagramas de espaço-tempo |
+| RG-1.2 | RG 1.2 | Vetores na relatividade especial |
+| RG-1.3 | RG 1.3 | Tensores e a métrica |
+| RG-1.4 | RG 1.4 | Fluidos perfeitos e o tensor energia–momento |
+| RG-1.5 | RG 1.5 | Gravidade é geometria |
+| RG-1.6 | RG 1.6 | Coordenadas curvilíneas e símbolos de Christoffel |
+| RG-1.7 | RG 1.7 | Variedades, transporte paralelo e geodésicas |
+| RG-1.8 | RG 1.8 | Curvatura: o tensor de Riemann |
+| RG-1.9 | RG 1.9 | As equações de Einstein |
+| RG-1.10 | RG 1.10 | Schwarzschild e os testes clássicos |
+| RG-1.11 | RG 1.11 | Buracos negros |
+| RG-1.12 | RG 1.12 | Estrelas relativísticas e colapso |
+| RG-1.13 | RG 1.13 | Ondas gravitacionais |
+| RG-1.14 | RG 1.14 | Fronteiras: Hawking e o que a relatividade geral não explica |
+| CO-1.1 | CO 1.1 | Observações fundamentais |
+| CO-1.2 | CO 1.2 | A métrica de Robertson–Walker |
+| CO-1.3 | CO 1.3 | A equação de Friedmann |
+| CO-1.4 | CO 1.4 | Universos modelo e o ΛCDM |
+| CO-1.5 | CO 1.5 | Medindo os parâmetros cosmológicos |
+| CO-1.6 | CO 1.6 | Matéria escura |
+| CO-1.7 | CO 1.7 | A radiação cósmica de fundo |
+| CO-1.8 | CO 1.8 | Nucleossíntese primordial |
+| CO-1.9 | CO 1.9 | Inflação |
+| CO-1.10 | CO 1.10 | Formação de estrutura |
+| FL-1.1 | FL 1.1 | Descrição de um fluido |
+| FL-1.2 | FL 1.2 | A equação de Euler |
+| FL-1.3 | FL 1.3 | Bernoulli e escoamento potencial |
+| FL-1.4 | FL 1.4 | Vorticidade |
+| FL-1.5 | FL 1.5 | Sustentação |
+| FL-1.6 | FL 1.6 | Ondas de superfície |
+| FL-1.7 | FL 1.7 | Viscosidade e Navier–Stokes |
+| FL-1.8 | FL 1.8 | Escoamentos viscosos exatos |
+| FL-1.9 | FL 1.9 | Número de Reynolds e semelhança |
+| FL-1.10 | FL 1.10 | Camada-limite e separação |
+| FL-1.11 | FL 1.11 | Instabilidades |
+| FL-1.12 | FL 1.12 | Turbulência |
+| FL-1.13 | FL 1.13 | Fluidos em rotação |
+| FL-1.14 | FL 1.14 | Escoamento compressível e choques |
+| PA-1.1 | PA 1.1 | Conceitos básicos: partículas, antipartículas e diagramas de Feynman |
+| PA-1.2 | PA 1.2 | Forças como troca de partículas |
+| PA-1.3 | PA 1.3 | Observáveis: seção de choque, decaimento e ressonâncias |
+| PA-1.4 | PA 1.4 | Léptons e neutrinos |
+| PA-1.5 | PA 1.5 | Quarks e hádrons |
+| PA-1.6 | PA 1.6 | Métodos experimentais: aceleradores e detectores |
+| PA-1.7 | PA 1.7 | Interação forte e QCD |
+| PA-1.8 | PA 1.8 | Interação fraca |
+| PA-1.9 | PA 1.9 | Eletrofraca, Higgs e questões em aberto |
+| NU-1.1 | NU 1.1 | Propriedades do núcleo |
+| NU-1.2 | NU 1.2 | Ligação nuclear e a gota líquida |
+| NU-1.3 | NU 1.3 | Decaimento radioativo |
+| NU-1.4 | NU 1.4 | A força nuclear |
+| NU-1.5 | NU 1.5 | Modelos nucleares |
+| NU-1.6 | NU 1.6 | Reações nucleares |
+| NU-1.7 | NU 1.7 | Fissão e fusão |
+| NU-1.8 | NU 1.8 | Aplicações: medicina nuclear, datação e proteção radiológica |
+| ES-1.1 | ES 1.1 | O modelo de Drude |
+| ES-1.2 | ES 1.2 | O modelo de Sommerfeld |
+| ES-1.3 | ES 1.3 | Redes cristalinas |
+| ES-1.4 | ES 1.4 | Rede recíproca e difração |
+| ES-1.5 | ES 1.5 | Elétrons num potencial periódico |
+| ES-1.6 | ES 1.6 | Ligações fortes (tight-binding) |

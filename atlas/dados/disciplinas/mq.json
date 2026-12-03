@@ -5,7 +5,7 @@
   "name": "Mecânica Quântica",
   "intro": [],
   "ordem": "",
-  "livros": "Griffiths, Introduction to Quantum Mechanics · Cohen-Tannoudji, Mecânica Quântica · Sakurai, Modern Quantum Mechanics · Feynman, vol. III · Nussenzveig, vol. 4 (ponte)",
+  "livros": "Griffiths, Introduction to Quantum Mechanics · Cohen-Tannoudji, Mecânica Quântica · Sakurai, Modern Quantum Mechanics · Feynman, vol. III · Nussenzveig, vol. 4 (ponte) · Sakurai e Napolitano, Mecânica Quântica Moderna · Tinkham",
   "tag": "Da função de onda ao átomo: a física do muito pequeno, com contas de verdade.",
   "blocks": [
    {
@@ -34,8 +34,11 @@
      "MQ 1.8",
      "MQ 1.9",
      "MQ 1.10",
+     "MQ 1.19",
      "MQ 1.11",
-     "MQ 1.12"
+     "MQ 1.12",
+     "MQ 1.20",
+     "MQ 1.21"
     ]
    },
    {
@@ -43,10 +46,13 @@
     "name": "Métodos aproximados",
     "ids": [
      "MQ 1.13",
+     "MQ 1.22",
      "MQ 1.14",
      "MQ 1.15",
      "MQ 1.16",
-     "MQ 1.17"
+     "MQ 1.23",
+     "MQ 1.17",
+     "MQ 1.24"
     ]
    },
    {
@@ -357,6 +363,100 @@
      "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
     },
     "disp": "1.18"
+   },
+   {
+    "id": "MQ 1.19",
+    "name": "Sistemas de dois níveis, esfera de Bloch e oscilações de Rabi",
+    "novo": true,
+    "topics": [
+     "molécula de amônia e elétron em dois sítios;",
+     "hamiltoniano 2×2 geral e esfera de Bloch;",
+     "oscilações de Rabi e ressonância;",
+     "RMN e o qubit como sistema físico."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.10; 13.5.",
+     "Base bibliográfica": "Griffiths (1ª ed.) 9.1; Cohen-Tannoudji cap. IV; Sakurai 1.4 e 2.1"
+    },
+    "disp": "1.19"
+   },
+   {
+    "id": "MQ 1.20",
+    "name": "Simetrias discretas: paridade e reversão temporal",
+    "novo": true,
+    "topics": [
+     "paridade e suas consequências;",
+     "translação na rede e teorema de Bloch (primeira visão);",
+     "reversão temporal e degenerescência de Kramers;",
+     "simetria e degenerescência."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.7; MQ 1.8.",
+     "Base bibliográfica": "Sakurai cap. 4"
+    },
+    "disp": "1.20"
+   },
+   {
+    "id": "MQ 1.21",
+    "name": "Operadores tensoriais e teorema de Wigner–Eckart",
+    "novo": true,
+    "topics": [
+     "operadores escalares, vetoriais e tensoriais;",
+     "teorema de Wigner–Eckart;",
+     "regras de seleção a partir da simetria."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.11.",
+     "Base bibliográfica": "Sakurai 3.11; Tinkham 5-11 e 5-12"
+    },
+    "disp": "1.21"
+   },
+   {
+    "id": "MQ 1.22",
+    "name": "Estrutura hiperfina e a linha de 21 cm",
+    "novo": true,
+    "topics": [
+     "spin nuclear e interação dipolo–dipolo;",
+     "desdobramento hiperfino do hidrogênio;",
+     "a linha de 21 cm e o mapa da Via Láctea;",
+     "relógios atômicos."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.13; MQ 1.11.",
+     "Base bibliográfica": "Cohen-Tannoudji cap. XII; Griffiths (1ª ed.) 6.5"
+    },
+    "disp": "1.22"
+   },
+   {
+    "id": "MQ 1.23",
+    "name": "Aproximação adiabática e fase de Berry",
+    "novo": true,
+    "topics": [
+     "aproximação súbita e adiabática;",
+     "teorema adiabático;",
+     "fase geométrica de Berry;",
+     "efeito Aharonov–Bohm como fase geométrica."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.16; MQ 1.19.",
+     "Base bibliográfica": "Sakurai 5.6 e 2.7; Griffiths (1ª ed.) cap. 10"
+    },
+    "disp": "1.23"
+   },
+   {
+    "id": "MQ 1.24",
+    "name": "Integrais de trajetória (extensão)",
+    "novo": true,
+    "topics": [
+     "propagador;",
+     "soma sobre caminhos de Feynman;",
+     "limite clássico e princípio da mínima ação."
+    ],
+    "f": {
+     "Pré-requisitos": "MQ 1.7; MA 1.2.",
+     "Base bibliográfica": "Sakurai 2.6"
+    },
+    "disp": "1.24"
    }
   ]
  },
@@ -1016,6 +1116,200 @@
    "e": 0,
    "n": "tema de fronteira: pode sair como vídeo avulso antes da base",
    "ea": []
+  },
+  "1.19": {
+   "t": [
+    {
+     "t": "Molécula de amônia e elétron em dois sítios",
+     "d": [
+      "Molécula de amônia e elétron em dois sítios",
+      "Hamiltoniano 2×2 geral e esfera de Bloch"
+     ],
+     "a": "MQ-1.19-T1"
+    },
+    {
+     "t": "Oscilações de Rabi e ressonância e RMN e o qubit como sistema físico",
+     "d": [
+      "Oscilações de Rabi e ressonância",
+      "RMN e o qubit como sistema físico"
+     ],
+     "a": "MQ-1.19-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Molécula de amônia e elétron em dois sítios",
+     "Hamiltoniano 2×2 geral e esfera de Bloch",
+     "Oscilações de Rabi e ressonância",
+     "RMN e o qubit como sistema físico"
+    ]
+   ],
+   "ea": [
+    "MQ-1.19-E1"
+   ]
+  },
+  "1.20": {
+   "t": [
+    {
+     "t": "Paridade e suas consequências",
+     "d": [
+      "Paridade e suas consequências",
+      "Translação na rede e teorema de Bloch (primeira visão)"
+     ],
+     "a": "MQ-1.20-T1"
+    },
+    {
+     "t": "Reversão temporal e degenerescência de Kramers",
+     "d": [
+      "Reversão temporal e degenerescência de Kramers",
+      "Simetria e degenerescência"
+     ],
+     "a": "MQ-1.20-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Paridade e suas consequências",
+     "Translação na rede e teorema de Bloch (primeira visão)",
+     "Reversão temporal e degenerescência de Kramers",
+     "Simetria e degenerescência"
+    ]
+   ],
+   "ea": [
+    "MQ-1.20-E1"
+   ]
+  },
+  "1.21": {
+   "t": [
+    {
+     "t": "Operadores escalares, vetoriais e tensoriais e teorema de Wigner–Eckart",
+     "d": [
+      "Operadores escalares, vetoriais e tensoriais",
+      "Teorema de Wigner–Eckart"
+     ],
+     "a": "MQ-1.21-T1"
+    },
+    {
+     "t": "Regras de seleção a partir da simetria",
+     "d": [
+      "Regras de seleção a partir da simetria"
+     ],
+     "a": "MQ-1.21-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores escalares, vetoriais e tensoriais",
+     "Teorema de Wigner–Eckart",
+     "Regras de seleção a partir da simetria"
+    ]
+   ],
+   "ea": [
+    "MQ-1.21-E1"
+   ]
+  },
+  "1.22": {
+   "t": [
+    {
+     "t": "Spin nuclear e interação dipolo–dipolo",
+     "d": [
+      "Spin nuclear e interação dipolo–dipolo",
+      "Desdobramento hiperfino do hidrogênio"
+     ],
+     "a": "MQ-1.22-T1"
+    },
+    {
+     "t": "A linha de 21 cm e o mapa da Via Láctea e relógios atômicos",
+     "d": [
+      "A linha de 21 cm e o mapa da Via Láctea",
+      "Relógios atômicos"
+     ],
+     "a": "MQ-1.22-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Spin nuclear e interação dipolo–dipolo",
+     "Desdobramento hiperfino do hidrogênio",
+     "A linha de 21 cm e o mapa da Via Láctea",
+     "Relógios atômicos"
+    ]
+   ],
+   "ea": [
+    "MQ-1.22-E1"
+   ]
+  },
+  "1.23": {
+   "t": [
+    {
+     "t": "Aproximação súbita e adiabática e teorema adiabático",
+     "d": [
+      "Aproximação súbita e adiabática",
+      "Teorema adiabático"
+     ],
+     "a": "MQ-1.23-T1"
+    },
+    {
+     "t": "Fase geométrica de Berry e efeito Aharonov–Bohm como fase geométrica",
+     "d": [
+      "Fase geométrica de Berry",
+      "Efeito Aharonov–Bohm como fase geométrica"
+     ],
+     "a": "MQ-1.23-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Aproximação súbita e adiabática",
+     "Teorema adiabático",
+     "Fase geométrica de Berry",
+     "Efeito Aharonov–Bohm como fase geométrica"
+    ]
+   ],
+   "ea": [
+    "MQ-1.23-E1"
+   ]
+  },
+  "1.24": {
+   "t": [
+    {
+     "t": "Propagador e soma sobre caminhos de Feynman",
+     "d": [
+      "Propagador",
+      "Soma sobre caminhos de Feynman"
+     ],
+     "a": "MQ-1.24-T1"
+    },
+    {
+     "t": "Limite clássico e princípio da mínima ação",
+     "d": [
+      "Limite clássico e princípio da mínima ação"
+     ],
+     "a": "MQ-1.24-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Propagador",
+     "Soma sobre caminhos de Feynman",
+     "Limite clássico e princípio da mínima ação"
+    ]
+   ],
+   "ea": [
+    "MQ-1.24-E1"
+   ]
   }
  }
 }

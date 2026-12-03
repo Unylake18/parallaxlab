@@ -25,7 +25,7 @@ const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace(
   const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
   return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção' + (v && v.fase ? ' · ' + esc(FASE[v.fase] || v.fase) : '')}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
-  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','mq','fe']],
+  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
   ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','pe','d14','d15','fm','fc']],
   ['Engenharia', 'Aplicações que usam a base das duas trilhas.', ['ms']]];
 { const seq = TRILHAS.flatMap(t => t[2]); DATA.discs.sort((a,b) => seq.indexOf(a.key) - seq.indexOf(b.key)); }
@@ -45,7 +45,7 @@ DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
 const NMOD = Object.keys(MODS).length;
 const KINDS = [['tudo','Tudo'],['longo','Longos'],['curto','Curtos']];
 const FILTERS = [['todos','Todas'],['entregue','Entregue'],['producao','Em produção'],['sem','Sem vídeo']];
-const SHORT = {d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromag.',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP',ga:'Geom. Analítica',pe:'Prob. e Estat.'};
+const SHORT = {d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromag.',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termodinâmica',rg:'Rel. Geral',co:'Cosmologia',fl:'Fluidos',pa:'Partículas',nu:'Nuclear',es:'Est. Sólido'};
 const TAG = {
   d4:'Movimento, forças, energia e colisões: a física que dá para ver acontecendo.',
   d5:'Tudo que oscila, flui ou esquenta: ondas, som, fluidos e termodinâmica.',
@@ -60,17 +60,15 @@ const TAG = {
   d14:'Modelagem, Laplace completo e sistemas dinâmicos: o que vem depois do básico de EDO.',
   d15:'Ondas, calor e potenciais: equações no espaço e no tempo, com Fourier.'
 };
-const NFAM_ = {ma:'Mecânica Analítica',mq:'Mecânica Quântica',fe:'Física Estatística',fm:'Física Matemática',fc:'Física Experimental e Computacional',ms:'Mecânica dos Sólidos',ga:'Geometria Analítica',pe:'Probabilidade e Estatística'};
+const NFAM_ = {ma:'Mecânica Analítica',mq:'Mecânica Quântica',fe:'Física Estatística',fm:'Física Matemática',fc:'Física Experimental e Computacional',ms:'Mecânica dos Sólidos',ga:'Geometria Analítica',pe:'Probabilidade e Estatística',tm:'Termodinâmica',rg:'Relatividade Geral',co:'Cosmologia',fl:'Mecânica dos Fluidos',pa:'Física de Partículas',nu:'Física Nuclear',es:'Física do Estado Sólido'};
 const FAM = {...NFAM_, d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromagnetismo',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álgebra Linear',d14:'EDO',d15:'EDP'};
 const SH0 = {d4:'Fís. I',d5:'Fís. II',d6:'Fís. III',d7:'Fís. IV',em:'Eletromag.',d8:'Cálc. I',d9:'Cálc. II',d10:'Cálc. III',d11:'Cálc. IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP'};
-const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.'});
+const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termo.',rg:'Rel. Geral',co:'Cosmo.',fl:'Fluidos',pa:'Partíc.',nu:'Nuclear',es:'Est. Sól.'});
 const dsp = id => MODS[id].m.disp;
 const lbl = (id, from) => MODS[id].d.key === from ? dsp(id) : SH[MODS[id].d.key] + ' ' + dsp(id);
 const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'mapa',n:'Mapa'}, {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
 const ADV = [
-  ['Física do Estado Sólido','Redes cristalinas, bandas, semicondutores e supercondutividade. Ref.: Kittel, Ashcroft & Mermin.'],
-  ['Física Nuclear e de Partículas','Núcleo, decaimentos, modelo padrão. Ref.: Krane, Griffiths (Particles).'],
-  ['Relatividade Geral e Cosmologia','Geometria do espaço-tempo, buracos negros, universo em expansão. Ref.: Schutz, Carroll.'],
+  ['Física Atômica e Molecular','Átomos de muitos elétrons, acoplamento LS, ligação química e espectroscopia. Ref.: Atkins e Friedman, Karplus e Porter.'],
   ['Relatividade em maior profundidade','Além do módulo de Física IV e do capítulo 12 do Eletromagnetismo.'],
   ['Óptica avançada e Laser','Óptica de Fourier, coerência, lasers. Ref.: Hecht, Saleh & Teich.'],
   ['Astrofísica','Estrelas, galáxias e radiação. Ref.: Carroll & Ostlie.']
@@ -882,7 +880,7 @@ function initConstel(){
 }
 
 // ===== Planos por disciplina: cada disciplina é um plano de vidro em volta de um orbe; arraste/mouse desloca em paralaxe =====
-const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms']);
+const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms', 'tm', 'rg', 'co', 'fl', 'pa', 'nu', 'es']);
 function planosH(){
   return `<div class="pls" id="pls"><canvas id="plsc" tabindex="0" aria-label="Disciplinas como planos em volta de um orbe. Arraste para girar, passe o mouse para ver, toque num plano para abrir a disciplina e num ponto para abrir o módulo."></canvas><div class="plstip" id="plstip"></div><div class="plsleg"><span><i class="mk ok"></i>entregue</span><span><i class="mk prod"></i>em produção</span><span><i class="mk plan"></i>sem vídeo</span></div><p class="plsh">Arraste para girar · toque num plano para abrir</p></div>`;
 }

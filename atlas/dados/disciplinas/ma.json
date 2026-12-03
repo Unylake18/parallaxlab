@@ -5,7 +5,7 @@
   "name": "Mecânica Analítica",
   "intro": [],
   "ordem": "",
-  "livros": "Taylor, Classical Mechanics · Landau & Lifshitz, vol. 1 · Goldstein, Classical Mechanics · Nussenzveig, vol. 1 (ponte)",
+  "livros": "Taylor, Classical Mechanics · Landau & Lifshitz, vol. 1 · Goldstein, Classical Mechanics · Nussenzveig, vol. 1 (ponte) · Goldstein, Poole e Safko, Classical Mechanics · Lemos, Mecânica Analítica",
   "tag": "Lagrange e Hamilton: a mecânica reescrita a partir de princípios.",
   "blocks": [
    {
@@ -34,14 +34,24 @@
      "MA 1.8",
      "MA 1.9",
      "MA 1.10",
-     "MA 1.11"
+     "MA 1.11",
+     "MA 1.13",
+     "MA 1.14"
     ]
    },
    {
     "area": "",
     "name": "Caos",
     "ids": [
-     "MA 1.12"
+     "MA 1.12",
+     "MA 1.15"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Campos clássicos",
+    "ids": [
+     "MA 1.16"
     ]
    }
   ],
@@ -252,6 +262,71 @@
      "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
     },
     "disp": "1.12"
+   },
+   {
+    "id": "MA 1.13",
+    "name": "Variáveis ação–ângulo e invariantes adiabáticos",
+    "novo": true,
+    "topics": [
+     "separação de Hamilton–Jacobi;",
+     "ação–ângulo no oscilador e no problema de Kepler;",
+     "invariante adiabático (o pêndulo que encurta);",
+     "ponte com Bohr–Sommerfeld."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.11.",
+     "Base bibliográfica": "Goldstein cap. 10; Lemos"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "MA 1.14",
+    "name": "Teoria de perturbação canônica",
+    "novo": true,
+    "topics": [
+     "perturbação dependente do tempo;",
+     "perturbação independente do tempo;",
+     "avanço do periélio e precessão;",
+     "ressonâncias."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.13.",
+     "Base bibliográfica": "Goldstein cap. 12"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "MA 1.15",
+    "name": "Caos hamiltoniano: Poincaré, KAM e mapas",
+    "novo": true,
+    "topics": [
+     "seções de Poincaré em sistemas conservativos;",
+     "teorema KAM;",
+     "mapas conservativos (padrão, Hénon);",
+     "emaranhados homoclínicos (qualitativo)."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.12; MA 1.14.",
+     "Base bibliográfica": "Goldstein cap. 11; Lemos"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "MA 1.16",
+    "name": "Meios contínuos e campos clássicos",
+    "novo": true,
+    "topics": [
+     "da cadeia de massas à corda contínua;",
+     "densidade lagrangiana e equações de Euler–Lagrange para campos;",
+     "densidade hamiltoniana e tensor de tensão;",
+     "Noether para campos;",
+     "ponte com eletromagnetismo e teoria quântica de campos."
+    ],
+    "f": {
+     "Pré-requisitos": "MA 1.6; MA 1.4; 15.1.",
+     "Base bibliográfica": "Goldstein cap. 13; Lemos"
+    },
+    "disp": "1.16"
    }
   ]
  },
@@ -744,6 +819,141 @@
    "e": 0,
    "n": "tema de fronteira: pode sair como vídeo avulso antes da base",
    "ea": []
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Separação de Hamilton–Jacobi",
+     "d": [
+      "Separação de Hamilton–Jacobi",
+      "Ação–ângulo no oscilador e no problema de Kepler"
+     ],
+     "a": "MA-1.13-T1"
+    },
+    {
+     "t": "Invariante adiabático (o pêndulo que encurta)",
+     "d": [
+      "Invariante adiabático (o pêndulo que encurta)",
+      "Ponte com Bohr–Sommerfeld"
+     ],
+     "a": "MA-1.13-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Separação de Hamilton–Jacobi",
+     "Ação–ângulo no oscilador e no problema de Kepler",
+     "Invariante adiabático (o pêndulo que encurta)",
+     "Ponte com Bohr–Sommerfeld"
+    ]
+   ],
+   "ea": [
+    "MA-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Perturbação dependente do tempo e perturbação independente do tempo",
+     "d": [
+      "Perturbação dependente do tempo",
+      "Perturbação independente do tempo"
+     ],
+     "a": "MA-1.14-T1"
+    },
+    {
+     "t": "Avanço do periélio e precessão e ressonâncias",
+     "d": [
+      "Avanço do periélio e precessão",
+      "Ressonâncias"
+     ],
+     "a": "MA-1.14-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Perturbação dependente do tempo",
+     "Perturbação independente do tempo",
+     "Avanço do periélio e precessão",
+     "Ressonâncias"
+    ]
+   ],
+   "ea": [
+    "MA-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Seções de Poincaré em sistemas conservativos e teorema KAM",
+     "d": [
+      "Seções de Poincaré em sistemas conservativos",
+      "Teorema KAM"
+     ],
+     "a": "MA-1.15-T1"
+    },
+    {
+     "t": "Mapas conservativos (padrão, Hénon)",
+     "d": [
+      "Mapas conservativos (padrão, Hénon)",
+      "Emaranhados homoclínicos (qualitativo)"
+     ],
+     "a": "MA-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Seções de Poincaré em sistemas conservativos",
+     "Teorema KAM",
+     "Mapas conservativos (padrão, Hénon)",
+     "Emaranhados homoclínicos (qualitativo)"
+    ]
+   ],
+   "ea": [
+    "MA-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Densidade hamiltoniana e tensor de tensão e Noether para campos",
+     "d": [
+      "Densidade hamiltoniana e tensor de tensão",
+      "Noether para campos",
+      "Ponte com eletromagnetismo e teoria quântica de campos"
+     ],
+     "a": "MA-1.16-T1"
+    },
+    {
+     "t": "Densidade hamiltoniana e tensor de tensão e Noether para campos",
+     "d": [
+      "Densidade hamiltoniana e tensor de tensão",
+      "Noether para campos",
+      "Ponte com eletromagnetismo e teoria quântica de campos"
+     ],
+     "a": "MA-1.16-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Da cadeia de massas à corda contínua",
+     "Densidade lagrangiana e equações de Euler–Lagrange para campos",
+     "Densidade hamiltoniana e tensor de tensão",
+     "Noether para campos",
+     "Ponte com eletromagnetismo e teoria quântica de campos"
+    ]
+   ],
+   "ea": [
+    "MA-1.16-E1"
+   ]
   }
  }
 }
