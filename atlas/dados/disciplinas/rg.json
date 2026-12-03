@@ -5,263 +5,393 @@
   "name": "Relatividade Geral",
   "intro": [],
   "ordem": "",
-  "livros": "Schutz, A First Course in General Relativity · Carroll, Spacetime and Geometry · Hartle, Gravity · Zee, Einstein Gravity in a Nutshell",
-  "tag": "Da geometria do espaço-tempo aos buracos negros e às ondas gravitacionais.",
+  "livros": "Hartle, Gravity · Schutz, A First Course in General Relativity · Carroll, Spacetime and Geometry · Zee, Einstein Gravity in a Nutshell",
+  "tag": "Física primeiro, como no Hartle: das órbitas e buracos negros até a equação de Einstein.",
   "blocks": [
    {
     "area": "",
-    "name": "Ferramentas da relatividade",
+    "name": "Espaço-tempo plano",
     "ids": [
      "RG 1.1",
      "RG 1.2",
-     "RG 1.3",
-     "RG 1.4"
+     "RG 1.3"
     ]
    },
    {
     "area": "",
     "name": "Gravidade é geometria",
     "ids": [
+     "RG 1.4",
      "RG 1.5",
-     "RG 1.6",
-     "RG 1.7",
-     "RG 1.8",
-     "RG 1.9"
+     "RG 1.6"
     ]
    },
    {
     "area": "",
-    "name": "Aplicações",
+    "name": "Testes e astrofísica",
     "ids": [
+     "RG 1.7",
+     "RG 1.8",
+     "RG 1.9",
      "RG 1.10",
-     "RG 1.11",
+     "RG 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "A equação de Einstein",
+    "ids": [
      "RG 1.12",
      "RG 1.13",
-     "RG 1.14"
+     "RG 1.14",
+     "RG 1.15"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fronteiras",
+    "ids": [
+     "RG 1.16"
     ]
    }
   ],
   "mods": [
    {
     "id": "RG 1.1",
-    "name": "Relatividade especial em diagramas de espaço-tempo",
+    "name": "Geometria como física e a gravidade de Newton",
     "novo": true,
     "topics": [
-     "diagramas de espaço-tempo;",
-     "invariância do intervalo;",
-     "hipérboles invariantes;",
-     "paradoxo dos gêmeos dissecado."
+     "a física gravitacional e suas escalas;",
+     "gravidade é geometria;",
+     "experimentos em geometria e geometrias diferentes;",
+     "como se especifica uma geometria;",
+     "coordenadas e elemento de linha;",
+     "coordenadas e invariância;",
+     "referenciais inerciais e princípio da relatividade;",
+     "gravidade newtoniana; massa inercial e gravitacional;",
+     "princípio variacional da mecânica newtoniana."
     ],
     "f": {
-     "Pré-requisitos": "7.6; 13.1.",
-     "Base bibliográfica": "Schutz cap. 1"
+     "Pré-requisitos": "4.13; 4.14; MA 1.2.",
+     "Âncora sugerida": "“E se a gravidade não fosse uma força, e sim a forma do espaço-tempo?”",
+     "Base bibliográfica": "T1: Hartle 1, 2.1–2.3 · T2: Hartle 2.4–2.6 · T3: Hartle 3"
     },
     "disp": "1.1"
    },
    {
     "id": "RG 1.2",
-    "name": "Vetores na relatividade especial",
+    "name": "Relatividade especial em diagramas de espaço-tempo",
     "novo": true,
     "topics": [
-     "quadrivetores;",
-     "quadrivelocidade e quadrimomento;",
-     "fótons;",
-     "colisões."
+     "princípios fundamentais e observador inercial;",
+     "diagramas de espaço-tempo e coordenadas de outro observador;",
+     "invariância do intervalo e hipérboles invariantes;",
+     "dilatação do tempo e contração do comprimento;",
+     "o paradoxo dos gêmeos dissecado;",
+     "transformação de Lorentz;",
+     "lei de composição de velocidades;",
+     "paradoxos e intuição física."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.1.",
-     "Base bibliográfica": "Schutz cap. 2"
+     "Pré-requisitos": "7.6; RG 1.1.",
+     "Âncora sugerida": "“Por que a vara de 20 m cabe e não cabe no celeiro de 10 m?”",
+     "Base bibliográfica": "T1: Schutz 1.1–1.7; Hartle 4.1–4.3 · T2: Schutz 1.8, 1.13; Hartle 4.4 · T3: Schutz 1.9–1.11; Hartle 4.5–4.6"
     },
     "disp": "1.2"
    },
    {
     "id": "RG 1.3",
-    "name": "Tensores e a métrica",
+    "name": "Mecânica relativística com quadrivetores",
     "novo": true,
     "topics": [
-     "formas um;",
-     "tensor métrico;",
-     "subir e baixar índices;",
-     "derivada de tensores."
+     "definição de vetor no espaço-tempo e álgebra vetorial;",
+     "quadrivelocidade;",
+     "produto escalar;",
+     "quadrimomento;",
+     "dinâmica relativística e colisões;",
+     "fótons e raios de luz;",
+     "efeito Doppler e espalhamento Compton;",
+     "observadores e observações;",
+     "princípio variacional para a partícula livre."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.2; FM 1.13.",
-     "Base bibliográfica": "Schutz cap. 3 · Carroll 1.4–1.7"
+     "Pré-requisitos": "RG 1.2; GA 1.2.",
+     "Âncora sugerida": "“O que exatamente é conservado numa colisão a quase a velocidade da luz?”",
+     "Base bibliográfica": "T1: Schutz 2.1–2.3, 2.5; Hartle 5.1–5.2 · T2: Schutz 2.4, 2.6; Hartle 5.3 · T3: Schutz 2.7; Hartle 5.5–5.6 · T4: Hartle 5.4"
     },
     "disp": "1.3"
    },
    {
     "id": "RG 1.4",
-    "name": "Fluidos perfeitos e o tensor energia–momento",
+    "name": "Gravidade como geometria: equivalência, relógios e GPS",
     "novo": true,
     "topics": [
-     "poeira e vetor fluxo;",
-     "tensor energia–momento;",
-     "conservação."
+     "igualdade entre massa gravitacional e inercial;",
+     "princípio da equivalência;",
+     "relógios num campo gravitacional;",
+     "desvio para o vermelho gravitacional;",
+     "o sistema de posicionamento global;",
+     "o espaço-tempo é curvo;",
+     "gravidade newtoniana em termos de espaço-tempo."
     ],
     "f": {
      "Pré-requisitos": "RG 1.3.",
-     "Base bibliográfica": "Schutz cap. 4"
+     "Âncora sugerida": "“Por que o GPS erraria quilômetros por dia sem a relatividade geral?”",
+     "Base bibliográfica": "T1: Hartle 6.1–6.2 · T2: Hartle 6.3; Schutz 5.1 · T3: Hartle 6.4 · T4: Hartle 6.5–6.6"
     },
     "disp": "1.4"
    },
    {
     "id": "RG 1.5",
-    "name": "Gravidade é geometria",
+    "name": "Descrevendo o espaço-tempo curvo",
     "novo": true,
     "topics": [
-     "princípio da equivalência;",
-     "desvio para o vermelho gravitacional;",
-     "por que a gravidade exige curvatura."
+     "coordenadas e métrica;",
+     "convenção de soma;",
+     "referenciais localmente inerciais;",
+     "cones de luz e linhas de universo;",
+     "comprimento, área, volume e quadrivolume;",
+     "diagramas de imersão;",
+     "buracos de minhoca;",
+     "vetores no espaço-tempo curvo;",
+     "superfícies tridimensionais no espaço-tempo."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.4; 4.13.",
-     "Base bibliográfica": "Schutz cap. 5.1"
+     "Pré-requisitos": "RG 1.4; 9.7; 10.12.",
+     "Âncora sugerida": "“Como desenhar um buraco de minhoca?”",
+     "Base bibliográfica": "T1: Hartle 7.1–7.4 · T2: Hartle 7.5–7.6 · T3: Hartle 7.7 · T4: Hartle 7.8–7.9"
     },
     "disp": "1.5"
    },
    {
     "id": "RG 1.6",
-    "name": "Coordenadas curvilíneas e símbolos de Christoffel",
+    "name": "Geodésicas",
     "novo": true,
     "topics": [
-     "tensores em coordenadas polares;",
-     "símbolos de Christoffel a partir da métrica;",
-     "bases não coordenadas."
+     "equação da geodésica;",
+     "propriedades das geodésicas;",
+     "simetrias e leis de conservação;",
+     "energia e momento angular conservados;",
+     "geodésicas nulas;",
+     "referenciais localmente inerciais e em queda livre."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.5; 10.12.",
-     "Base bibliográfica": "Schutz 5.2–5.5 · Carroll 2 e 3.2"
+     "Pré-requisitos": "RG 1.5; MA 1.2; MA 1.4.",
+     "Âncora sugerida": "“Se nada empurra a Terra, por que ela dá voltas no Sol?”",
+     "Base bibliográfica": "T1: Hartle 8.1; Carroll 3.3–3.4 · T2: Hartle 8.2; Schutz 7.4 · T3: Hartle 8.3–8.4"
     },
     "disp": "1.6"
    },
    {
     "id": "RG 1.7",
-    "name": "Variedades, transporte paralelo e geodésicas",
+    "name": "A geometria fora de uma estrela: Schwarzschild e os testes clássicos",
     "novo": true,
     "topics": [
-     "variedades e derivada covariante;",
-     "transporte paralelo;",
-     "equação da geodésica."
+     "geometria de Schwarzschild;",
+     "teorema de Birkhoff;",
+     "desvio para o vermelho gravitacional;",
+     "potencial efetivo e órbitas de partículas;",
+     "precessão do periélio;",
+     "órbitas de raios de luz;",
+     "deflexão da luz e atraso temporal;",
+     "parâmetros pós-newtonianos;",
+     "medidas de γ e de β."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.6.",
-     "Base bibliográfica": "Schutz 6.1–6.4 · Carroll 3.3–3.4"
+     "Pré-requisitos": "RG 1.6; MA 1.5.",
+     "Âncora sugerida": "“Por que a órbita de Mercúrio não fecha?”",
+     "Base bibliográfica": "T1: Hartle 9.1–9.2; Carroll 5.1–5.2 · T2: Hartle 9.3; Schutz 11.1 · T3: Hartle 9.4 · T4: Hartle 10; Carroll 5.5"
     },
     "disp": "1.7"
    },
    {
     "id": "RG 1.8",
-    "name": "Curvatura: o tensor de Riemann",
+    "name": "Relatividade geral em ação: lentes, discos e pulsares",
     "novo": true,
     "topics": [
-     "tensor de Riemann e identidades de Bianchi;",
-     "Ricci e tensor de Einstein;",
-     "desvio geodésico e marés;",
-     "simetrias e vetores de Killing."
+     "lentes gravitacionais;",
+     "anel de Einstein e imagens múltiplas;",
+     "órbita circular estável mais interna;",
+     "eficiência dos discos de acreção;",
+     "pulsares binários;",
+     "precessão do periastro."
     ],
     "f": {
      "Pré-requisitos": "RG 1.7.",
-     "Base bibliográfica": "Schutz 6.5–6.7 · Carroll 3.6–3.10"
+     "Âncora sugerida": "“Como uma galáxia pode virar um anel de luz?”",
+     "Base bibliográfica": "T1: Hartle 11.1; Carroll 8.6 · T2: Hartle 11.2 · T3: Hartle 11.3"
     },
     "disp": "1.8"
    },
    {
     "id": "RG 1.9",
-    "name": "As equações de Einstein",
+    "name": "Colapso gravitacional e buracos negros",
     "novo": true,
     "topics": [
-     "justificativa das equações;",
-     "campo fraco e limite newtoniano;",
-     "constante cosmológica;",
-     "ação de Einstein–Hilbert e condições de energia."
+     "a superfície r = 2M;",
+     "o buraco negro de Schwarzschild;",
+     "colapso a um buraco negro;",
+     "coordenadas de Kruskal–Szekeres;",
+     "diagramas conformes;",
+     "buracos negros em binárias de raios X;",
+     "buracos negros no centro das galáxias;",
+     "evaporação quântica: radiação de Hawking (qualitativo)."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.8; RG 1.4.",
-     "Base bibliográfica": "Schutz caps. 7–8 · Carroll 4.1–4.6"
+     "Pré-requisitos": "RG 1.7.",
+     "Âncora sugerida": "“O que acontece com quem cai num buraco negro?”",
+     "Base bibliográfica": "T1: Hartle 12.1; Schutz 11.2; Carroll 5.6 · T2: Hartle 12.2–12.4; Carroll 5.7 e apêndice H · T3: Hartle 13.1–13.2; Schutz 11.4 · T4: Hartle 13.3"
     },
     "disp": "1.9"
    },
    {
     "id": "RG 1.10",
-    "name": "Schwarzschild e os testes clássicos",
+    "name": "Rotação: arrasto de referenciais e buracos negros de Kerr",
     "novo": true,
     "topics": [
-     "solução exterior de Schwarzschild;",
-     "órbitas e potencial efetivo;",
-     "periélio de Mercúrio;",
-     "deflexão da luz e lentes gravitacionais;",
-     "GPS."
+     "arrasto rotacional de referenciais inerciais;",
+     "giroscópios no espaço-tempo curvo e precessão geodética;",
+     "Gravity Probe B;",
+     "censura cósmica;",
+     "geometria de Kerr;",
+     "o horizonte de um buraco negro girante;",
+     "órbitas equatoriais;",
+     "ergosfera e processo de Penrose;",
+     "horizontes de eventos e de Killing;",
+     "Reissner–Nordström;",
+     "leis da termodinâmica de buracos negros."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.9; MA 1.5.",
-     "Base bibliográfica": "Schutz 11.1; Hartle · Carroll 5.1–5.5"
+     "Pré-requisitos": "RG 1.9.",
+     "Âncora sugerida": "“Um planeta girando arrasta o espaço-tempo junto?”",
+     "Base bibliográfica": "T1: Hartle 14 · T2: Hartle 15.1–15.3; Carroll 6.6 · T3: Hartle 15.4–15.5; Carroll 6.7 · T4: Carroll 6.1–6.5, 6.7"
     },
     "disp": "1.10"
    },
    {
     "id": "RG 1.11",
-    "name": "Buracos negros",
+    "name": "Ondas gravitacionais: propagação e detecção",
     "novo": true,
     "topics": [
-     "a superfície r = 2M;",
-     "coordenadas de Kruskal (qualitativo);",
-     "Kerr e ergosfera;",
-     "buracos negros reais (Sgr A*, M87*);",
-     "buracos negros carregados (Reissner–Nordström), processo de Penrose e termodinâmica de buracos negros."
+     "onda gravitacional linearizada;",
+     "polarizações + e ×;",
+     "graus de liberdade e calibre;",
+     "detecção de ondas gravitacionais;",
+     "interferômetros;",
+     "energia em ondas gravitacionais."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.10.",
-     "Base bibliográfica": "Schutz 11.2–11.4 · Carroll 5.6–5.7 e cap. 6"
+     "Pré-requisitos": "RG 1.6; 15.1.",
+     "Âncora sugerida": "“Como o LIGO mede uma variação menor que um próton em 4 km?”",
+     "Base bibliográfica": "T1: Hartle 16.1, 16.3; Schutz 9.1; Carroll 7.1–7.4 · T2: Hartle 16.2, 16.4; Schutz 9.2; Carroll 7.7 · T3: Hartle 16.5; Schutz 9.4"
     },
     "disp": "1.11"
    },
    {
     "id": "RG 1.12",
-    "name": "Estrelas relativísticas e colapso",
+    "name": "Tensores e derivada covariante",
     "novo": true,
     "topics": [
-     "equilíbrio de fluido perfeito (TOV);",
-     "limite de massa;",
-     "colapso gravitacional."
+     "vetores e vetores duais (formas um);",
+     "tensores e operações com tensores;",
+     "subir e baixar índices;",
+     "álgebra e cálculo tensorial em coordenadas polares;",
+     "símbolos de Christoffel e a métrica;",
+     "bases não coordenadas;",
+     "variedades diferenciáveis;",
+     "derivada covariante e transporte paralelo;",
+     "referenciais em queda livre outra vez."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.10; RG 1.4.",
-     "Base bibliográfica": "Schutz cap. 10"
+     "Pré-requisitos": "RG 1.5; FM 1.13; 10.12.",
+     "Âncora sugerida": "“Por que derivar um vetor em coordenadas curvas exige um termo a mais?”",
+     "Base bibliográfica": "T1: Hartle 20.1–20.3; Schutz 3; Carroll 1.4–1.7 · T2: Schutz 5.2–5.5 · T3: Hartle 20.4–20.5; Schutz 6.1–6.3; Carroll 2, 3.2"
     },
     "disp": "1.12"
    },
    {
     "id": "RG 1.13",
-    "name": "Ondas gravitacionais",
+    "name": "Curvatura",
     "novo": true,
     "topics": [
-     "propagação e polarizações;",
-     "detecção: LIGO e Virgo;",
-     "fórmula do quadrupolo;",
-     "energia emitida e pulsar binário."
+     "forças de maré;",
+     "desvio geodésico;",
+     "tensor de curvatura de Riemann e suas propriedades;",
+     "identidades de Bianchi; tensores de Ricci e de Einstein;",
+     "simetrias e vetores de Killing;",
+     "espaços maximamente simétricos."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.9; 6.12.",
-     "Base bibliográfica": "Schutz cap. 9 · Carroll cap. 7"
+     "Pré-requisitos": "RG 1.12.",
+     "Âncora sugerida": "“O que é a espaguetificação?”",
+     "Base bibliográfica": "T1: Hartle 21.1 · T2: Hartle 21.2–21.3; Schutz 6.4–6.5; Carroll 3.6–3.7, 3.10 · T3: Schutz 6.6; Carroll 3.8–3.9"
     },
     "disp": "1.13"
    },
    {
     "id": "RG 1.14",
-    "name": "Fronteiras: Hawking e o que a relatividade geral não explica",
+    "name": "A equação de Einstein",
     "novo": true,
     "topics": [
-     "efeito Unruh;",
-     "radiação de Hawking (qualitativo);",
-     "o que a relatividade geral não explica;",
-     "ponte com a cosmologia;"
+     "poeira e vetor fluxo;",
+     "tensor energia–momento de fluidos perfeitos;",
+     "conservação de energia e momento;",
+     "física no espaço-tempo curvo;",
+     "equação de Einstein no vácuo;",
+     "equação de Einstein com fontes;",
+     "campos gravitacionais fracos;",
+     "limite newtoniano;",
+     "formulação lagrangiana: ação de Einstein–Hilbert;",
+     "constante cosmológica;",
+     "condições de energia."
     ],
     "f": {
-     "Pré-requisitos": "RG 1.11; RG 1.13.",
-     "Base bibliográfica": "Zee; Hartle · Carroll 9.5–9.6"
+     "Pré-requisitos": "RG 1.13; MA 1.16.",
+     "Âncora sugerida": "“Como a matéria diz ao espaço-tempo como se curvar?”",
+     "Base bibliográfica": "T1: Schutz 4; Hartle 22.1–22.2 · T2: Hartle 21.4, 22.3; Schutz 7, 8.1–8.2; Carroll 4.1–4.2 · T3: Hartle 22.4; Schutz 8.3–8.4 · T4: Carroll 4.3–4.6"
     },
     "disp": "1.14"
+   },
+   {
+    "id": "RG 1.15",
+    "name": "Emissão de ondas gravitacionais e estrelas relativísticas",
+    "novo": true,
+    "topics": [
+     "equação linearizada com fontes;",
+     "produção de ondas fracas e fórmula do quadrupolo;",
+     "efeitos detectados no pulsar binário;",
+     "fontes fortes e coalescência de buracos negros;",
+     "espaço-tempo estático com simetria esférica;",
+     "equilíbrio hidrostático relativístico (TOV);",
+     "soluções interiores exatas;",
+     "o poder do princípio de Pauli;",
+     "estabilidade e massa máxima das estrelas de nêutrons;",
+     "colapso gravitacional realista."
+    ],
+    "f": {
+     "Pré-requisitos": "RG 1.14; RG 1.11.",
+     "Âncora sugerida": "“Qual a maior massa que uma estrela de nêutrons aguenta?”",
+     "Base bibliográfica": "T1: Hartle 23.1–23.6; Schutz 9.3; Carroll 7.5–7.6 · T2: Hartle 23.7–23.8; Schutz 9.5 · T3: Hartle 24.1–24.3; Schutz 10.1–10.6 · T4: Hartle 24.4–24.6; Schutz 10.7"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "RG 1.16",
+    "name": "Fronteiras: Unruh, Hawking e o que falta",
+    "novo": true,
+    "topics": [
+     "teoria quântica de campos no espaço-tempo plano e curvo (visão geral);",
+     "efeito Unruh;",
+     "efeito Hawking e evaporação;",
+     "teorias alternativas;",
+     "gravitação quântica: o problema em aberto."
+    ],
+    "f": {
+     "Pré-requisitos": "RG 1.9; MQ 1.4.",
+     "Âncora sugerida": "“Um buraco negro pode desaparecer?”",
+     "Base bibliográfica": "T1: Carroll 9.1–9.5 · T2: Carroll 9.6 · T3: Carroll 4.8; Zee"
+    },
+    "disp": "1.16"
    }
   ]
  },
@@ -269,30 +399,46 @@
   "1.1": {
    "t": [
     {
-     "t": "Diagramas de espaço-tempo e invariância do intervalo",
+     "t": "Gravidade é geometria: a ideia de Einstein",
      "d": [
-      "Diagramas de espaço-tempo",
-      "Invariância do intervalo"
+      "A física gravitacional e suas escalas",
+      "Gravidade é geometria",
+      "Experimentos em geometria e geometrias diferentes"
      ],
      "a": "RG-1.1-T1"
     },
     {
-     "t": "Hipérboles invariantes e paradoxo dos gêmeos dissecado",
+     "t": "Elemento de linha e coordenadas",
      "d": [
-      "Hipérboles invariantes",
-      "Paradoxo dos gêmeos dissecado"
+      "Como se especifica uma geometria",
+      "Coordenadas e elemento de linha",
+      "Coordenadas e invariância"
      ],
      "a": "RG-1.1-T2"
+    },
+    {
+     "t": "Newton revisitado: referenciais, massas e princípio variacional",
+     "d": [
+      "Referenciais inerciais e princípio da relatividade",
+      "Gravidade newtoniana; massa inercial e gravitacional",
+      "Princípio variacional da mecânica newtoniana"
+     ],
+     "a": "RG-1.1-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Diagramas de espaço-tempo",
-     "Invariância do intervalo",
-     "Hipérboles invariantes",
-     "Paradoxo dos gêmeos dissecado"
+     "A física gravitacional e suas escalas",
+     "Gravidade é geometria",
+     "Experimentos em geometria e geometrias diferentes",
+     "Como se especifica uma geometria",
+     "Coordenadas e elemento de linha",
+     "Coordenadas e invariância",
+     "Referenciais inerciais e princípio da relatividade",
+     "Gravidade newtoniana; massa inercial e gravitacional",
+     "Princípio variacional da mecânica newtoniana"
     ]
    ],
    "ea": [
@@ -302,30 +448,44 @@
   "1.2": {
    "t": [
     {
-     "t": "Quadrivetores e quadrivelocidade e quadrimomento",
+     "t": "Diagramas de espaço-tempo e a invariância do intervalo",
      "d": [
-      "Quadrivetores",
-      "Quadrivelocidade e quadrimomento"
+      "Princípios fundamentais e observador inercial",
+      "Diagramas de espaço-tempo e coordenadas de outro observador",
+      "Invariância do intervalo e hipérboles invariantes"
      ],
      "a": "RG-1.2-T1"
     },
     {
-     "t": "Fótons e colisões",
+     "t": "Dilatação, contração e o paradoxo dos gêmeos dissecado",
      "d": [
-      "Fótons",
-      "Colisões"
+      "Dilatação do tempo e contração do comprimento",
+      "O paradoxo dos gêmeos dissecado"
      ],
      "a": "RG-1.2-T2"
+    },
+    {
+     "t": "Lorentz, composição de velocidades e a vara no celeiro",
+     "d": [
+      "Transformação de Lorentz",
+      "Lei de composição de velocidades",
+      "Paradoxos e intuição física"
+     ],
+     "a": "RG-1.2-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Quadrivetores",
-     "Quadrivelocidade e quadrimomento",
-     "Fótons",
-     "Colisões"
+     "Princípios fundamentais e observador inercial",
+     "Diagramas de espaço-tempo e coordenadas de outro observador",
+     "Invariância do intervalo e hipérboles invariantes",
+     "Dilatação do tempo e contração do comprimento",
+     "O paradoxo dos gêmeos dissecado",
+     "Transformação de Lorentz",
+     "Lei de composição de velocidades",
+     "Paradoxos e intuição física"
     ]
    ],
    "ea": [
@@ -335,30 +495,52 @@
   "1.3": {
    "t": [
     {
-     "t": "Formas um e tensor métrico",
+     "t": "Quadrivetores e quadrivelocidade",
      "d": [
-      "Formas um",
-      "Tensor métrico"
+      "Definição de vetor no espaço-tempo e álgebra vetorial",
+      "Quadrivelocidade",
+      "Produto escalar"
      ],
      "a": "RG-1.3-T1"
     },
     {
-     "t": "Subir e baixar índices e derivada de tensores",
+     "t": "Quadrimomento e colisões",
      "d": [
-      "Subir e baixar índices",
-      "Derivada de tensores"
+      "Quadrimomento",
+      "Dinâmica relativística e colisões"
      ],
      "a": "RG-1.3-T2"
+    },
+    {
+     "t": "Fótons, Doppler e o que cada observador mede",
+     "d": [
+      "Fótons e raios de luz",
+      "Efeito Doppler e espalhamento Compton",
+      "Observadores e observações"
+     ],
+     "a": "RG-1.3-T3"
+    },
+    {
+     "t": "A partícula livre maximiza o tempo próprio",
+     "d": [
+      "Princípio variacional para a partícula livre"
+     ],
+     "a": "RG-1.3-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Formas um",
-     "Tensor métrico",
-     "Subir e baixar índices",
-     "Derivada de tensores"
+     "Definição de vetor no espaço-tempo e álgebra vetorial",
+     "Quadrivelocidade",
+     "Produto escalar",
+     "Quadrimomento",
+     "Dinâmica relativística e colisões",
+     "Fótons e raios de luz",
+     "Efeito Doppler e espalhamento Compton",
+     "Observadores e observações",
+     "Princípio variacional para a partícula livre"
     ]
    ],
    "ea": [
@@ -368,28 +550,48 @@
   "1.4": {
    "t": [
     {
-     "t": "Poeira e vetor fluxo e tensor energia–momento",
+     "t": "De Eötvös ao princípio da equivalência",
      "d": [
-      "Poeira e vetor fluxo",
-      "Tensor energia–momento"
+      "Igualdade entre massa gravitacional e inercial",
+      "Princípio da equivalência"
      ],
      "a": "RG-1.4-T1"
     },
     {
-     "t": "Conservação",
+     "t": "Relógios em campo gravitacional e o redshift de Pound–Rebka",
      "d": [
-      "Conservação"
+      "Relógios num campo gravitacional",
+      "Desvio para o vermelho gravitacional"
      ],
      "a": "RG-1.4-T2"
+    },
+    {
+     "t": "O GPS precisa da relatividade geral",
+     "d": [
+      "O sistema de posicionamento global"
+     ],
+     "a": "RG-1.4-T3"
+    },
+    {
+     "t": "Por que o espaço-tempo tem de ser curvo",
+     "d": [
+      "O espaço-tempo é curvo",
+      "Gravidade newtoniana em termos de espaço-tempo"
+     ],
+     "a": "RG-1.4-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Poeira e vetor fluxo",
-     "Tensor energia–momento",
-     "Conservação"
+     "Igualdade entre massa gravitacional e inercial",
+     "Princípio da equivalência",
+     "Relógios num campo gravitacional",
+     "Desvio para o vermelho gravitacional",
+     "O sistema de posicionamento global",
+     "O espaço-tempo é curvo",
+     "Gravidade newtoniana em termos de espaço-tempo"
     ]
    ],
    "ea": [
@@ -399,28 +601,52 @@
   "1.5": {
    "t": [
     {
-     "t": "Princípio da equivalência e desvio para o vermelho gravitacional",
+     "t": "Métrica, coordenadas e referenciais localmente inerciais",
      "d": [
-      "Princípio da equivalência",
-      "Desvio para o vermelho gravitacional"
+      "Coordenadas e métrica",
+      "Convenção de soma",
+      "Referenciais localmente inerciais"
      ],
      "a": "RG-1.5-T1"
     },
     {
-     "t": "Por que a gravidade exige curvatura",
+     "t": "Cones de luz, comprimentos, áreas e volumes",
      "d": [
-      "Por que a gravidade exige curvatura"
+      "Cones de luz e linhas de universo",
+      "Comprimento, área, volume e quadrivolume"
      ],
      "a": "RG-1.5-T2"
+    },
+    {
+     "t": "Diagramas de imersão e buracos de minhoca",
+     "d": [
+      "Diagramas de imersão",
+      "Buracos de minhoca"
+     ],
+     "a": "RG-1.5-T3"
+    },
+    {
+     "t": "Vetores no espaço-tempo curvo",
+     "d": [
+      "Vetores no espaço-tempo curvo",
+      "Superfícies tridimensionais no espaço-tempo"
+     ],
+     "a": "RG-1.5-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Princípio da equivalência",
-     "Desvio para o vermelho gravitacional",
-     "Por que a gravidade exige curvatura"
+     "Coordenadas e métrica",
+     "Convenção de soma",
+     "Referenciais localmente inerciais",
+     "Cones de luz e linhas de universo",
+     "Comprimento, área, volume e quadrivolume",
+     "Diagramas de imersão",
+     "Buracos de minhoca",
+     "Vetores no espaço-tempo curvo",
+     "Superfícies tridimensionais no espaço-tempo"
     ]
    ],
    "ea": [
@@ -430,28 +656,40 @@
   "1.6": {
    "t": [
     {
-     "t": "Tensores em coordenadas polares",
+     "t": "A equação da geodésica",
      "d": [
-      "Tensores em coordenadas polares",
-      "Símbolos de Christoffel a partir da métrica"
+      "Equação da geodésica",
+      "Propriedades das geodésicas"
      ],
      "a": "RG-1.6-T1"
     },
     {
-     "t": "Bases não coordenadas",
+     "t": "Simetrias e quantidades conservadas",
      "d": [
-      "Bases não coordenadas"
+      "Simetrias e leis de conservação",
+      "Energia e momento angular conservados"
      ],
      "a": "RG-1.6-T2"
+    },
+    {
+     "t": "Geodésicas nulas e queda livre",
+     "d": [
+      "Geodésicas nulas",
+      "Referenciais localmente inerciais e em queda livre"
+     ],
+     "a": "RG-1.6-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Tensores em coordenadas polares",
-     "Símbolos de Christoffel a partir da métrica",
-     "Bases não coordenadas"
+     "Equação da geodésica",
+     "Propriedades das geodésicas",
+     "Simetrias e leis de conservação",
+     "Energia e momento angular conservados",
+     "Geodésicas nulas",
+     "Referenciais localmente inerciais e em queda livre"
     ]
    ],
    "ea": [
@@ -461,28 +699,52 @@
   "1.7": {
    "t": [
     {
-     "t": "Variedades e derivada covariante e transporte paralelo",
+     "t": "A métrica de Schwarzschild e o redshift gravitacional",
      "d": [
-      "Variedades e derivada covariante",
-      "Transporte paralelo"
+      "Geometria de Schwarzschild",
+      "Teorema de Birkhoff",
+      "Desvio para o vermelho gravitacional"
      ],
      "a": "RG-1.7-T1"
     },
     {
-     "t": "Equação da geodésica",
+     "t": "Órbitas e a precessão do periélio de Mercúrio",
      "d": [
-      "Equação da geodésica"
+      "Potencial efetivo e órbitas de partículas",
+      "Precessão do periélio"
      ],
      "a": "RG-1.7-T2"
+    },
+    {
+     "t": "Deflexão da luz e o atraso de Shapiro",
+     "d": [
+      "Órbitas de raios de luz",
+      "Deflexão da luz e atraso temporal"
+     ],
+     "a": "RG-1.7-T3"
+    },
+    {
+     "t": "Testes no sistema solar e parâmetros PPN",
+     "d": [
+      "Parâmetros pós-newtonianos",
+      "Medidas de γ e de β"
+     ],
+     "a": "RG-1.7-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Variedades e derivada covariante",
-     "Transporte paralelo",
-     "Equação da geodésica"
+     "Geometria de Schwarzschild",
+     "Teorema de Birkhoff",
+     "Desvio para o vermelho gravitacional",
+     "Potencial efetivo e órbitas de partículas",
+     "Precessão do periélio",
+     "Órbitas de raios de luz",
+     "Deflexão da luz e atraso temporal",
+     "Parâmetros pós-newtonianos",
+     "Medidas de γ e de β"
     ]
    ],
    "ea": [
@@ -492,24 +754,26 @@
   "1.8": {
    "t": [
     {
-     "t": "Tensor de Riemann e identidades de Bianchi e Ricci e tensor de Einstein",
+     "t": "Lentes gravitacionais e o anel de Einstein",
      "d": [
-      "Tensor de Riemann e identidades de Bianchi",
-      "Ricci e tensor de Einstein"
+      "Lentes gravitacionais",
+      "Anel de Einstein e imagens múltiplas"
      ],
      "a": "RG-1.8-T1"
     },
     {
-     "t": "Desvio geodésico e marés",
+     "t": "Discos de acreção em torno de objetos compactos",
      "d": [
-      "Desvio geodésico e marés"
+      "Órbita circular estável mais interna",
+      "Eficiência dos discos de acreção"
      ],
      "a": "RG-1.8-T2"
     },
     {
-     "t": "Simetrias e vetores de Killing",
+     "t": "Pulsares binários: o relógio de Hulse–Taylor",
      "d": [
-      "Simetrias e vetores de Killing"
+      "Pulsares binários",
+      "Precessão do periastro"
      ],
      "a": "RG-1.8-T3"
     }
@@ -518,10 +782,12 @@
    "n": "",
    "ed": [
     [
-     "Tensor de Riemann e identidades de Bianchi",
-     "Ricci e tensor de Einstein",
-     "Desvio geodésico e marés",
-     "Simetrias e vetores de Killing"
+     "Lentes gravitacionais",
+     "Anel de Einstein e imagens múltiplas",
+     "Órbita circular estável mais interna",
+     "Eficiência dos discos de acreção",
+     "Pulsares binários",
+     "Precessão do periastro"
     ]
    ],
    "ea": [
@@ -531,36 +797,50 @@
   "1.9": {
    "t": [
     {
-     "t": "Justificativa das equações e campo fraco e limite newtoniano",
+     "t": "O buraco negro de Schwarzschild e o horizonte",
      "d": [
-      "Justificativa das equações",
-      "Campo fraco e limite newtoniano"
+      "A superfície r = 2M",
+      "O buraco negro de Schwarzschild"
      ],
      "a": "RG-1.9-T1"
     },
     {
-     "t": "Constante cosmológica",
+     "t": "Colapso e coordenadas de Kruskal–Szekeres",
      "d": [
-      "Constante cosmológica"
+      "Colapso a um buraco negro",
+      "Coordenadas de Kruskal–Szekeres",
+      "Diagramas conformes"
      ],
      "a": "RG-1.9-T2"
     },
     {
-     "t": "Formulação lagrangiana: ação de Einstein–Hilbert",
+     "t": "Buracos negros reais: Cygnus X-1 e Sgr A*",
      "d": [
-      "Ação de Einstein–Hilbert e condições de energia"
+      "Buracos negros em binárias de raios X",
+      "Buracos negros no centro das galáxias"
      ],
      "a": "RG-1.9-T3"
+    },
+    {
+     "t": "Buracos negros evaporam? Primeira visão de Hawking",
+     "d": [
+      "Evaporação quântica: radiação de Hawking (qualitativo)"
+     ],
+     "a": "RG-1.9-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Justificativa das equações",
-     "Campo fraco e limite newtoniano",
-     "Constante cosmológica",
-     "Ação de Einstein–Hilbert e condições de energia"
+     "A superfície r = 2M",
+     "O buraco negro de Schwarzschild",
+     "Colapso a um buraco negro",
+     "Coordenadas de Kruskal–Szekeres",
+     "Diagramas conformes",
+     "Buracos negros em binárias de raios X",
+     "Buracos negros no centro das galáxias",
+     "Evaporação quântica: radiação de Hawking (qualitativo)"
     ]
    ],
    "ea": [
@@ -570,33 +850,56 @@
   "1.10": {
    "t": [
     {
-     "t": "Periélio de Mercúrio e deflexão da luz e lentes gravitacionais",
+     "t": "Arrasto de referenciais e giroscópios: Gravity Probe B",
      "d": [
-      "Periélio de Mercúrio",
-      "Deflexão da luz e lentes gravitacionais",
-      "GPS"
+      "Arrasto rotacional de referenciais inerciais",
+      "Giroscópios no espaço-tempo curvo e precessão geodética",
+      "Gravity Probe B"
      ],
      "a": "RG-1.10-T1"
     },
     {
-     "t": "Periélio de Mercúrio e deflexão da luz e lentes gravitacionais",
+     "t": "A geometria de Kerr e o horizonte",
      "d": [
-      "Periélio de Mercúrio",
-      "Deflexão da luz e lentes gravitacionais",
-      "GPS"
+      "Censura cósmica",
+      "Geometria de Kerr",
+      "O horizonte de um buraco negro girante"
      ],
      "a": "RG-1.10-T2"
+    },
+    {
+     "t": "Órbitas, ergosfera e processo de Penrose",
+     "d": [
+      "Órbitas equatoriais",
+      "Ergosfera e processo de Penrose"
+     ],
+     "a": "RG-1.10-T3"
+    },
+    {
+     "t": "Massa, carga, spin e termodinâmica de buracos negros",
+     "d": [
+      "Horizontes de eventos e de Killing",
+      "Reissner–Nordström",
+      "Leis da termodinâmica de buracos negros"
+     ],
+     "a": "RG-1.10-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Solução exterior de Schwarzschild",
-     "Órbitas e potencial efetivo",
-     "Periélio de Mercúrio",
-     "Deflexão da luz e lentes gravitacionais",
-     "GPS"
+     "Arrasto rotacional de referenciais inerciais",
+     "Giroscópios no espaço-tempo curvo e precessão geodética",
+     "Gravity Probe B",
+     "Censura cósmica",
+     "Geometria de Kerr",
+     "O horizonte de um buraco negro girante",
+     "Órbitas equatoriais",
+     "Ergosfera e processo de Penrose",
+     "Horizontes de eventos e de Killing",
+     "Reissner–Nordström",
+     "Leis da termodinâmica de buracos negros"
     ]
    ],
    "ea": [
@@ -606,25 +909,26 @@
   "1.11": {
    "t": [
     {
-     "t": "A superfície r = 2M e coordenadas de Kruskal (qualitativo)",
+     "t": "A onda linearizada e suas polarizações",
      "d": [
-      "A superfície r = 2M",
-      "Coordenadas de Kruskal (qualitativo)"
+      "Onda gravitacional linearizada",
+      "Polarizações + e ×",
+      "Graus de liberdade e calibre"
      ],
      "a": "RG-1.11-T1"
     },
     {
-     "t": "Kerr e ergosfera e buracos negros reais (Sgr A*, M87*)",
+     "t": "Interferômetros: como o LIGO funciona",
      "d": [
-      "Kerr e ergosfera",
-      "Buracos negros reais (Sgr A*, M87*)"
+      "Detecção de ondas gravitacionais",
+      "Interferômetros"
      ],
      "a": "RG-1.11-T2"
     },
     {
-     "t": "Reissner–Nordström, processo de Penrose e termodinâmica",
+     "t": "Energia carregada pelas ondas",
      "d": [
-      "Buracos negros carregados (Reissner–Nordström), processo de Penrose e termodinâmica de buracos negros"
+      "Energia em ondas gravitacionais"
      ],
      "a": "RG-1.11-T3"
     }
@@ -633,11 +937,12 @@
    "n": "",
    "ed": [
     [
-     "A superfície r = 2M",
-     "Coordenadas de Kruskal (qualitativo)",
-     "Kerr e ergosfera",
-     "Buracos negros reais (Sgr A*, M87*)",
-     "Buracos negros carregados (Reissner–Nordström), processo de Penrose e termodinâmica de buracos negros"
+     "Onda gravitacional linearizada",
+     "Polarizações + e ×",
+     "Graus de liberdade e calibre",
+     "Detecção de ondas gravitacionais",
+     "Interferômetros",
+     "Energia em ondas gravitacionais"
     ]
    ],
    "ea": [
@@ -647,28 +952,46 @@
   "1.12": {
    "t": [
     {
-     "t": "Equilíbrio de fluido perfeito (TOV) e limite de massa",
+     "t": "Vetores, formas e tensores",
      "d": [
-      "Equilíbrio de fluido perfeito (TOV)",
-      "Limite de massa"
+      "Vetores e vetores duais (formas um)",
+      "Tensores e operações com tensores",
+      "Subir e baixar índices"
      ],
      "a": "RG-1.12-T1"
     },
     {
-     "t": "Colapso gravitacional",
+     "t": "Coordenadas polares e símbolos de Christoffel",
      "d": [
-      "Colapso gravitacional"
+      "Álgebra e cálculo tensorial em coordenadas polares",
+      "Símbolos de Christoffel e a métrica",
+      "Bases não coordenadas"
      ],
      "a": "RG-1.12-T2"
+    },
+    {
+     "t": "Variedades e a derivada covariante",
+     "d": [
+      "Variedades diferenciáveis",
+      "Derivada covariante e transporte paralelo",
+      "Referenciais em queda livre outra vez"
+     ],
+     "a": "RG-1.12-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Equilíbrio de fluido perfeito (TOV)",
-     "Limite de massa",
-     "Colapso gravitacional"
+     "Vetores e vetores duais (formas um)",
+     "Tensores e operações com tensores",
+     "Subir e baixar índices",
+     "Álgebra e cálculo tensorial em coordenadas polares",
+     "Símbolos de Christoffel e a métrica",
+     "Bases não coordenadas",
+     "Variedades diferenciáveis",
+     "Derivada covariante e transporte paralelo",
+     "Referenciais em queda livre outra vez"
     ]
    ],
    "ea": [
@@ -678,30 +1001,40 @@
   "1.13": {
    "t": [
     {
-     "t": "Propagação e polarizações e detecção: LIGO e Virgo",
+     "t": "Forças de maré e espaguetificação",
      "d": [
-      "Propagação e polarizações",
-      "Detecção: LIGO e Virgo"
+      "Forças de maré"
      ],
      "a": "RG-1.13-T1"
     },
     {
-     "t": "Fórmula do quadrupolo e energia emitida e pulsar binário",
+     "t": "Desvio geodésico e o tensor de Riemann",
      "d": [
-      "Fórmula do quadrupolo",
-      "Energia emitida e pulsar binário"
+      "Desvio geodésico",
+      "Tensor de curvatura de Riemann e suas propriedades"
      ],
      "a": "RG-1.13-T2"
+    },
+    {
+     "t": "Bianchi, Ricci, Einstein e vetores de Killing",
+     "d": [
+      "Identidades de Bianchi; tensores de Ricci e de Einstein",
+      "Simetrias e vetores de Killing",
+      "Espaços maximamente simétricos"
+     ],
+     "a": "RG-1.13-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Propagação e polarizações",
-     "Detecção: LIGO e Virgo",
-     "Fórmula do quadrupolo",
-     "Energia emitida e pulsar binário"
+     "Forças de maré",
+     "Desvio geodésico",
+     "Tensor de curvatura de Riemann e suas propriedades",
+     "Identidades de Bianchi; tensores de Ricci e de Einstein",
+     "Simetrias e vetores de Killing",
+     "Espaços maximamente simétricos"
     ]
    ],
    "ea": [
@@ -711,33 +1044,149 @@
   "1.14": {
    "t": [
     {
-     "t": "Radiação de Hawking (qualitativo)",
+     "t": "Fluidos perfeitos e o tensor energia–momento",
      "d": [
-      "Radiação de Hawking (qualitativo)",
-      "O que a relatividade geral não explica"
+      "Poeira e vetor fluxo",
+      "Tensor energia–momento de fluidos perfeitos",
+      "Conservação de energia e momento"
      ],
      "a": "RG-1.14-T1"
     },
     {
-     "t": "Ponte com a cosmologia",
+     "t": "A equação de Einstein no vácuo e com fontes",
      "d": [
-      "Ponte com a cosmologia"
+      "Física no espaço-tempo curvo",
+      "Equação de Einstein no vácuo",
+      "Equação de Einstein com fontes"
      ],
      "a": "RG-1.14-T2"
+    },
+    {
+     "t": "Campo fraco e o limite newtoniano",
+     "d": [
+      "Campos gravitacionais fracos",
+      "Limite newtoniano"
+     ],
+     "a": "RG-1.14-T3"
+    },
+    {
+     "t": "Ação de Einstein–Hilbert, constante cosmológica e condições de energia",
+     "d": [
+      "Formulação lagrangiana: ação de Einstein–Hilbert",
+      "Constante cosmológica",
+      "Condições de energia"
+     ],
+     "a": "RG-1.14-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Radiação de Hawking (qualitativo)",
-     "O que a relatividade geral não explica",
-     "Ponte com a cosmologia"
+     "Poeira e vetor fluxo",
+     "Tensor energia–momento de fluidos perfeitos",
+     "Conservação de energia e momento",
+     "Física no espaço-tempo curvo",
+     "Equação de Einstein no vácuo",
+     "Equação de Einstein com fontes",
+     "Campos gravitacionais fracos",
+     "Limite newtoniano",
+     "Formulação lagrangiana: ação de Einstein–Hilbert",
+     "Constante cosmológica",
+     "Condições de energia"
     ]
    ],
    "ea": [
     "RG-1.14-E1"
    ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "A fórmula do quadrupolo",
+     "d": [
+      "Equação linearizada com fontes",
+      "Produção de ondas fracas e fórmula do quadrupolo"
+     ],
+     "a": "RG-1.15-T1"
+    },
+    {
+     "t": "O pulsar binário e as fontes astrofísicas",
+     "d": [
+      "Efeitos detectados no pulsar binário",
+      "Fontes fortes e coalescência de buracos negros"
+     ],
+     "a": "RG-1.15-T2"
+    },
+    {
+     "t": "Equilíbrio relativístico: a equação TOV",
+     "d": [
+      "Espaço-tempo estático com simetria esférica",
+      "Equilíbrio hidrostático relativístico (TOV)",
+      "Soluções interiores exatas"
+     ],
+     "a": "RG-1.15-T3"
+    },
+    {
+     "t": "Anãs brancas, estrelas de nêutrons e a massa máxima",
+     "d": [
+      "O poder do princípio de Pauli",
+      "Estabilidade e massa máxima das estrelas de nêutrons",
+      "Colapso gravitacional realista"
+     ],
+     "a": "RG-1.15-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação linearizada com fontes",
+     "Produção de ondas fracas e fórmula do quadrupolo",
+     "Efeitos detectados no pulsar binário",
+     "Fontes fortes e coalescência de buracos negros",
+     "Espaço-tempo estático com simetria esférica",
+     "Equilíbrio hidrostático relativístico (TOV)",
+     "Soluções interiores exatas",
+     "O poder do princípio de Pauli",
+     "Estabilidade e massa máxima das estrelas de nêutrons",
+     "Colapso gravitacional realista"
+    ]
+   ],
+   "ea": [
+    "RG-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "O efeito Unruh",
+     "d": [
+      "Teoria quântica de campos no espaço-tempo plano e curvo (visão geral)",
+      "Efeito Unruh"
+     ],
+     "a": "RG-1.16-T1"
+    },
+    {
+     "t": "A evaporação dos buracos negros",
+     "d": [
+      "Efeito Hawking e evaporação"
+     ],
+     "a": "RG-1.16-T2"
+    },
+    {
+     "t": "O que a relatividade geral não explica",
+     "d": [
+      "Teorias alternativas",
+      "Gravitação quântica: o problema em aberto"
+     ],
+     "a": "RG-1.16-T3"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
   }
  }
 }

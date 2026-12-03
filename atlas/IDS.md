@@ -363,71 +363,89 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | PE-1.10 | PE 1.10 | Testes de hipóteses |
 | PE-1.11 | PE 1.11 | Regressão linear |
 | PE-1.12 | PE 1.12 | Passeio aleatório e difusão |
-| TM-1.1 | TM 1.1 | O problema e os postulados |
-| TM-1.2 | TM 1.2 | Condições de equilíbrio |
-| TM-1.3 | TM 1.3 | Equação de Euler e Gibbs–Duhem |
-| TM-1.4 | TM 1.4 | Processos reversíveis e teorema do trabalho máximo |
-| TM-1.5 | TM 1.5 | Transformadas de Legendre e potenciais termodinâmicos |
-| TM-1.6 | TM 1.6 | Relações de Maxwell |
-| TM-1.7 | TM 1.7 | Estabilidade e princípio de Le Chatelier–Braun |
-| TM-1.8 | TM 1.8 | Transições de primeira ordem |
-| TM-1.9 | TM 1.9 | Fenômenos críticos e terceira lei |
-| TM-1.10 | TM 1.10 | Termodinâmica irreversível |
-| RG-1.1 | RG 1.1 | Relatividade especial em diagramas de espaço-tempo |
-| RG-1.2 | RG 1.2 | Vetores na relatividade especial |
-| RG-1.3 | RG 1.3 | Tensores e a métrica |
-| RG-1.4 | RG 1.4 | Fluidos perfeitos e o tensor energia–momento |
-| RG-1.5 | RG 1.5 | Gravidade é geometria |
-| RG-1.6 | RG 1.6 | Coordenadas curvilíneas e símbolos de Christoffel |
-| RG-1.7 | RG 1.7 | Variedades, transporte paralelo e geodésicas |
-| RG-1.8 | RG 1.8 | Curvatura: o tensor de Riemann |
-| RG-1.9 | RG 1.9 | As equações de Einstein |
-| RG-1.10 | RG 1.10 | Schwarzschild e os testes clássicos |
-| RG-1.11 | RG 1.11 | Buracos negros |
-| RG-1.12 | RG 1.12 | Estrelas relativísticas e colapso |
-| RG-1.13 | RG 1.13 | Ondas gravitacionais |
-| RG-1.14 | RG 1.14 | Fronteiras: Hawking e o que a relatividade geral não explica |
+| TM-1.1 | TM 1.1 | Temperatura, lei zero e termometria |
+| TM-1.2 | TM 1.2 | Sistemas simples e equações de estado |
+| TM-1.3 | TM 1.3 | Trabalho termodinâmico |
+| TM-1.4 | TM 1.4 | Primeira lei, calor e o gás ideal |
+| TM-1.5 | TM 1.5 | Segunda lei e máquinas reais |
+| TM-1.6 | TM 1.6 | Ciclo de Carnot e a escala termodinâmica |
+| TM-1.7 | TM 1.7 | Entropia |
+| TM-1.8 | TM 1.8 | Postulados e o princípio da entropia máxima |
+| TM-1.9 | TM 1.9 | Equação de Euler, Gibbs–Duhem e equações fundamentais |
+| TM-1.10 | TM 1.10 | Processos reversíveis e o teorema do trabalho máximo |
+| TM-1.11 | TM 1.11 | Transformadas de Legendre e potenciais termodinâmicos |
+| TM-1.12 | TM 1.12 | Relações de Maxwell |
+| TM-1.13 | TM 1.13 | Sistemas abertos: Joule–Thomson e liquefação |
+| TM-1.14 | TM 1.14 | Estabilidade e o princípio de Le Chatelier |
+| TM-1.15 | TM 1.15 | Substâncias puras e transições de primeira ordem |
+| TM-1.16 | TM 1.16 | Fenômenos críticos |
+| TM-1.17 | TM 1.17 | Terceira lei |
+| TM-1.18 | TM 1.18 | Potencial químico, misturas e regra das fases |
+| TM-1.19 | TM 1.19 | Equilíbrio químico |
+| TM-1.20 | TM 1.20 | Termodinâmica irreversível |
+| RG-1.1 | RG 1.1 | Geometria como física e a gravidade de Newton |
+| RG-1.2 | RG 1.2 | Relatividade especial em diagramas de espaço-tempo |
+| RG-1.3 | RG 1.3 | Mecânica relativística com quadrivetores |
+| RG-1.4 | RG 1.4 | Gravidade como geometria: equivalência, relógios e GPS |
+| RG-1.5 | RG 1.5 | Descrevendo o espaço-tempo curvo |
+| RG-1.6 | RG 1.6 | Geodésicas |
+| RG-1.7 | RG 1.7 | A geometria fora de uma estrela: Schwarzschild e os testes clássicos |
+| RG-1.8 | RG 1.8 | Relatividade geral em ação: lentes, discos e pulsares |
+| RG-1.9 | RG 1.9 | Colapso gravitacional e buracos negros |
+| RG-1.10 | RG 1.10 | Rotação: arrasto de referenciais e buracos negros de Kerr |
+| RG-1.11 | RG 1.11 | Ondas gravitacionais: propagação e detecção |
+| RG-1.12 | RG 1.12 | Tensores e derivada covariante |
+| RG-1.13 | RG 1.13 | Curvatura |
+| RG-1.14 | RG 1.14 | A equação de Einstein |
+| RG-1.15 | RG 1.15 | Emissão de ondas gravitacionais e estrelas relativísticas |
+| RG-1.16 | RG 1.16 | Fronteiras: Unruh, Hawking e o que falta |
 | CO-1.1 | CO 1.1 | Observações fundamentais |
-| CO-1.2 | CO 1.2 | A métrica de Robertson–Walker |
-| CO-1.3 | CO 1.3 | A equação de Friedmann |
-| CO-1.4 | CO 1.4 | Universos modelo e o ΛCDM |
-| CO-1.5 | CO 1.5 | Medindo os parâmetros cosmológicos |
-| CO-1.6 | CO 1.6 | Matéria escura |
-| CO-1.7 | CO 1.7 | A radiação cósmica de fundo |
-| CO-1.8 | CO 1.8 | Nucleossíntese primordial |
-| CO-1.9 | CO 1.9 | Inflação |
-| CO-1.10 | CO 1.10 | Formação de estrutura |
-| FL-1.1 | FL 1.1 | Descrição de um fluido |
-| FL-1.2 | FL 1.2 | A equação de Euler |
+| CO-1.2 | CO 1.2 | Curvatura e a métrica de Robertson–Walker |
+| CO-1.3 | CO 1.3 | Dinâmica cósmica: a equação de Friedmann |
+| CO-1.4 | CO 1.4 | Universos de um componente |
+| CO-1.5 | CO 1.5 | Universos de vários componentes e o modelo de referência |
+| CO-1.6 | CO 1.6 | Medindo os parâmetros cosmológicos |
+| CO-1.7 | CO 1.7 | Matéria escura |
+| CO-1.8 | CO 1.8 | A radiação cósmica de fundo |
+| CO-1.9 | CO 1.9 | Nucleossíntese primordial |
+| CO-1.10 | CO 1.10 | Inflação |
+| CO-1.11 | CO 1.11 | Formação de estrutura |
+| FL-1.1 | FL 1.1 | Descrição de um fluido e a equação de Euler |
+| FL-1.2 | FL 1.2 | Vorticidade e escoamento irrotacional |
 | FL-1.3 | FL 1.3 | Bernoulli e escoamento potencial |
-| FL-1.4 | FL 1.4 | Vorticidade |
-| FL-1.5 | FL 1.5 | Sustentação |
+| FL-1.4 | FL 1.4 | Teoria clássica da asa: sustentação |
+| FL-1.5 | FL 1.5 | Movimento de vórtices |
 | FL-1.6 | FL 1.6 | Ondas de superfície |
-| FL-1.7 | FL 1.7 | Viscosidade e Navier–Stokes |
-| FL-1.8 | FL 1.8 | Escoamentos viscosos exatos |
-| FL-1.9 | FL 1.9 | Número de Reynolds e semelhança |
-| FL-1.10 | FL 1.10 | Camada-limite e separação |
-| FL-1.11 | FL 1.11 | Instabilidades |
-| FL-1.12 | FL 1.12 | Turbulência |
-| FL-1.13 | FL 1.13 | Fluidos em rotação |
-| FL-1.14 | FL 1.14 | Escoamento compressível e choques |
-| PA-1.1 | PA 1.1 | Conceitos básicos: partículas, antipartículas e diagramas de Feynman |
-| PA-1.2 | PA 1.2 | Forças como troca de partículas |
-| PA-1.3 | PA 1.3 | Observáveis: seção de choque, decaimento e ressonâncias |
-| PA-1.4 | PA 1.4 | Léptons e neutrinos |
-| PA-1.5 | PA 1.5 | Quarks e hádrons |
-| PA-1.6 | PA 1.6 | Métodos experimentais: aceleradores e detectores |
-| PA-1.7 | PA 1.7 | Interação forte e QCD |
+| FL-1.7 | FL 1.7 | Ondas não lineares: ressalto hidráulico e sólitons |
+| FL-1.8 | FL 1.8 | Viscosidade e as equações de Navier–Stokes |
+| FL-1.9 | FL 1.9 | Escoamentos viscosos exatos |
+| FL-1.10 | FL 1.10 | Número de Reynolds e o mundo muito viscoso |
+| FL-1.11 | FL 1.11 | Camada-limite e separação |
+| FL-1.12 | FL 1.12 | Instabilidades hidrodinâmicas |
+| FL-1.13 | FL 1.13 | Turbulência |
+| FL-1.14 | FL 1.14 | Fluidos em rotação |
+| FL-1.15 | FL 1.15 | Som e ondas de choque |
+| PA-1.1 | PA 1.1 | Antipartículas, simetrias e diagramas de Feynman |
+| PA-1.2 | PA 1.2 | Forças como troca de partículas e observáveis |
+| PA-1.3 | PA 1.3 | Léptons e neutrinos |
+| PA-1.4 | PA 1.4 | Quarks e hádrons |
+| PA-1.5 | PA 1.5 | Métodos experimentais: aceleradores e detectores |
+| PA-1.6 | PA 1.6 | Interação forte: cor e QCD |
+| PA-1.7 | PA 1.7 | Estrutura do próton: espalhamento profundamente inelástico |
 | PA-1.8 | PA 1.8 | Interação fraca |
-| PA-1.9 | PA 1.9 | Eletrofraca, Higgs e questões em aberto |
-| NU-1.1 | NU 1.1 | Propriedades do núcleo |
-| NU-1.2 | NU 1.2 | Ligação nuclear e a gota líquida |
-| NU-1.3 | NU 1.3 | Decaimento radioativo |
-| NU-1.4 | NU 1.4 | A força nuclear |
-| NU-1.5 | NU 1.5 | Modelos nucleares |
-| NU-1.6 | NU 1.6 | Reações nucleares |
-| NU-1.7 | NU 1.7 | Fissão e fusão |
-| NU-1.8 | NU 1.8 | Aplicações: medicina nuclear, datação e proteção radiológica |
+| PA-1.9 | PA 1.9 | Unificação eletrofraca, Higgs e questões em aberto |
+| NU-1.1 | NU 1.1 | Propriedades gerais dos núcleos |
+| NU-1.2 | NU 1.2 | Gota líquida e o vale de estabilidade |
+| NU-1.3 | NU 1.3 | O dêuteron e a força nuclear |
+| NU-1.4 | NU 1.4 | Modelos nucleares |
+| NU-1.5 | NU 1.5 | Radioatividade e datação |
+| NU-1.6 | NU 1.6 | Decaimento alfa |
+| NU-1.7 | NU 1.7 | Decaimento beta |
+| NU-1.8 | NU 1.8 | Decaimento gama e o efeito Mössbauer |
+| NU-1.9 | NU 1.9 | Reações nucleares |
+| NU-1.10 | NU 1.10 | Fissão e reatores |
+| NU-1.11 | NU 1.11 | Fusão e astrofísica nuclear |
+| NU-1.12 | NU 1.12 | Aplicações e fronteiras da física nuclear |
 | ES-1.1 | ES 1.1 | O modelo de Drude |
 | ES-1.2 | ES 1.2 | O modelo de Sommerfeld |
 | ES-1.3 | ES 1.3 | Redes cristalinas |

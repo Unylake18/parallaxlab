@@ -5,156 +5,289 @@
   "name": "Física Nuclear",
   "intro": [],
   "ordem": "",
-  "livros": "Martin e Shaw, Particle Physics (caps. 2, 7 e 8) · Bertulani, Nuclear Physics in a Nutshell · Krane, Introductory Nuclear Physics",
-  "tag": "O núcleo atômico: ligação, decaimentos, reações, fissão e fusão.",
+  "livros": "Bertulani, Nuclear Physics in a Nutshell · Martin e Shaw, Particle Physics (caps. 2, 7 e 8) · Krane, Introductory Nuclear Physics",
+  "tag": "O núcleo atômico: força nuclear, modelos, decaimentos, reações, fissão e fusão.",
   "blocks": [
    {
     "area": "",
     "name": "O núcleo",
     "ids": [
      "NU 1.1",
-     "NU 1.2",
-     "NU 1.3"
+     "NU 1.2"
     ]
    },
    {
     "area": "",
     "name": "Força e modelos",
     "ids": [
-     "NU 1.4",
-     "NU 1.5"
+     "NU 1.3",
+     "NU 1.4"
     ]
    },
    {
     "area": "",
-    "name": "Reações e aplicações",
+    "name": "Decaimentos",
     "ids": [
+     "NU 1.5",
      "NU 1.6",
      "NU 1.7",
      "NU 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Reações e energia",
+    "ids": [
+     "NU 1.9",
+     "NU 1.10",
+     "NU 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Aplicações",
+    "ids": [
+     "NU 1.12"
     ]
    }
   ],
   "mods": [
    {
     "id": "NU 1.1",
-    "name": "Propriedades do núcleo",
+    "name": "Propriedades gerais dos núcleos",
     "novo": true,
     "topics": [
-     "carga, massa, tamanho e densidade;",
-     "momentos magnéticos e elétricos."
+     "espectroscopia de massa;",
+     "energias de ligação;",
+     "distribuição de carga e raio nuclear;",
+     "distribuição de matéria;",
+     "momento angular total;",
+     "momentos de dipolo magnético e de quadrupolo elétrico;",
+     "estados excitados."
     ],
     "f": {
      "Pré-requisitos": "7.12; MQ 1.11.",
-     "Base bibliográfica": "Martin–Shaw 2.1–2.2"
+     "Âncora sugerida": "“Qual o tamanho de um núcleo, e como se mede?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.1; Bertulani 4.3 · T2: Martin–Shaw 2.2; Bertulani 4.2 · T3: Bertulani 4.4–4.8"
     },
     "disp": "1.1"
    },
    {
     "id": "NU 1.2",
-    "name": "Ligação nuclear e a gota líquida",
+    "name": "Gota líquida e o vale de estabilidade",
     "novo": true,
     "topics": [
-     "espectroscopia de massa;",
+     "modelo da gota líquida;",
      "fórmula semiempírica de massa;",
+     "instabilidade nuclear;",
      "o vale de estabilidade."
     ],
     "f": {
      "Pré-requisitos": "NU 1.1.",
-     "Base bibliográfica": "Martin–Shaw 2.1, 2.5"
+     "Âncora sugerida": "“Por que o ferro é o núcleo mais estável?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.5; Bertulani 5.2 · T2: Martin–Shaw 2.3; Bertulani 4.9"
     },
     "disp": "1.2"
    },
    {
     "id": "NU 1.3",
-    "name": "Decaimento radioativo",
+    "name": "O dêuteron e a força nuclear",
     "novo": true,
     "topics": [
-     "lei do decaimento;",
-     "decaimento alfa e a teoria de Gamow;",
-     "decaimento beta e o neutrino;",
-     "decaimento gama."
+     "multipolos e momento magnético do dêuteron;",
+     "dados experimentais e modelo de poço quadrado;",
+     "função de onda do dêuteron;",
+     "espalhamento e ondas parciais;",
+     "espalhamento a baixa energia e teoria do alcance efetivo;",
+     "espalhamento p–p e n–n;",
+     "potenciais fenomenológicos;",
+     "troca de mésons e potencial de Yukawa;",
+     "teorias efetivas de campo."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.2; MQ 1.15.",
-     "Base bibliográfica": "Martin–Shaw 2.3–2.4"
+     "Pré-requisitos": "NU 1.1; MQ 1.3; MQ 1.17.",
+     "Âncora sugerida": "“Por que o dêuteron quase não se segura?”",
+     "Base bibliográfica": "T1: Bertulani 2.1–2.6 · T2: Bertulani 2.7–2.14 · T3: Bertulani 3; Martin–Shaw 7.1"
     },
     "disp": "1.3"
    },
    {
     "id": "NU 1.4",
-    "name": "A força nuclear",
+    "name": "Modelos nucleares",
     "novo": true,
     "topics": [
-     "potencial nucleon–nucleon;",
-     "o dêuteron;",
-     "isospin."
+     "modelo do gás de Fermi;",
+     "estrutura de camadas e números mágicos;",
+     "spins, paridades e momentos magnéticos;",
+     "estados excitados e interação residual;",
+     "vibrações nucleares;",
+     "deformação, modelo coletivo e modelo de Nilsson;",
+     "modelo rotacional."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.2; PA 1.2.",
-     "Base bibliográfica": "Martin–Shaw 7.1"
+     "Pré-requisitos": "NU 1.3; FE 1.7; MQ 1.12.",
+     "Âncora sugerida": "“Por que alguns números de prótons e nêutrons são mágicos?”",
+     "Base bibliográfica": "T1: Martin–Shaw 7.2; Bertulani 5.3 · T2: Martin–Shaw 7.3; Bertulani 5.4–5.5 · T3: Martin–Shaw 7.4–7.5; Bertulani 5.6–5.10"
     },
     "disp": "1.4"
    },
    {
     "id": "NU 1.5",
-    "name": "Modelos nucleares",
+    "name": "Radioatividade e datação",
     "novo": true,
     "topics": [
-     "gás de Fermi;",
-     "modelo de camadas e números mágicos;",
-     "núcleos deformados."
+     "decaimento radioativo;",
+     "cadeias de decaimento e equilíbrio secular;",
+     "séries radioativas naturais;",
+     "unidades de radiação;",
+     "datação radioativa;",
+     "largura de nível;",
+     "regra de ouro."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.4; FE 1.7.",
-     "Base bibliográfica": "Martin–Shaw 7.2–7.4"
+     "Pré-requisitos": "NU 1.2; 14.2.",
+     "Âncora sugerida": "“Como o carbono-14 data um fóssil?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.4; Bertulani 6.1–6.5 · T2: Bertulani 6.6–6.7 · T3: Bertulani 6.8–6.9"
     },
     "disp": "1.5"
    },
    {
     "id": "NU 1.6",
-    "name": "Reações nucleares",
+    "name": "Decaimento alfa",
     "novo": true,
     "topics": [
-     "cinemática e valor Q;",
-     "seção de choque;",
-     "núcleo composto e reações diretas."
+     "teoria do decaimento alfa;",
+     "tunelamento de Gamow e a lei de Geiger–Nuttall;",
+     "momento angular e paridade."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.3; PA 1.3.",
-     "Base bibliográfica": "Martin–Shaw 2.9"
+     "Pré-requisitos": "NU 1.5; MQ 1.15.",
+     "Âncora sugerida": "“Como uma partícula alfa escapa de um núcleo sem ter energia para isso?”",
+     "Base bibliográfica": "T1: Martin–Shaw 7.6; Bertulani 7.1–7.2 · T2: Bertulani 7.3"
     },
     "disp": "1.6"
    },
    {
     "id": "NU 1.7",
-    "name": "Fissão e fusão",
+    "name": "Decaimento beta",
     "novo": true,
     "topics": [
-     "reatores de fissão;",
-     "fusão em estrelas e tokamaks;",
-     "nucleossíntese estelar."
+     "fenomenologia do decaimento beta;",
+     "energia liberada e captura eletrônica;",
+     "teoria de Fermi;",
+     "distribuição de momento do elétron;",
+     "gráfico de Kurie e massa do neutrino;",
+     "log ft e transições de Gamow–Teller;",
+     "regras de seleção;",
+     "não conservação da paridade e duplo beta."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.6; NU 1.2.",
-     "Base bibliográfica": "Martin–Shaw 2.7, 8.1–8.2"
+     "Pré-requisitos": "NU 1.5; MQ 1.16.",
+     "Âncora sugerida": "“Como o neutrino foi inventado antes de ser visto?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.6; Bertulani 8.1–8.2, 8.8 · T2: Martin–Shaw 7.7; Bertulani 8.3 · T3: Bertulani 8.4–8.7"
     },
     "disp": "1.7"
    },
    {
     "id": "NU 1.8",
-    "name": "Aplicações: medicina nuclear, datação e proteção radiológica",
+    "name": "Decaimento gama e o efeito Mössbauer",
     "novo": true,
     "topics": [
-     "medicina nuclear e radioterapia;",
-     "datação radioativa;",
-     "proteção radiológica."
+     "decaimento gama;",
+     "regras de seleção e taxas de transição;",
+     "estados isoméricos;",
+     "conversão interna;",
+     "efeito Mössbauer."
     ],
     "f": {
-     "Pré-requisitos": "NU 1.3.",
-     "Base bibliográfica": "Martin–Shaw 8.3"
+     "Pré-requisitos": "NU 1.4; MQ 1.16.",
+     "Âncora sugerida": "“Como um núcleo pode medir a gravidade numa torre de 22 metros?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.8, 7.8; Bertulani 9.1–9.6 · T2: Bertulani 9.7–9.8 · T3: Bertulani 9.9"
     },
     "disp": "1.8"
+   },
+   {
+    "id": "NU 1.9",
+    "name": "Reações nucleares",
+    "novo": true,
+    "topics": [
+     "leis de conservação;",
+     "cinemática e valor Q;",
+     "seções de choque;",
+     "ressonâncias;",
+     "núcleo composto: formação e decaimento;",
+     "caminho livre médio e potencial óptico;",
+     "reações diretas e validação do modelo de camadas;",
+     "reações fotonucleares e ressonâncias gigantes;",
+     "excitação coulombiana."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.4; PA 1.2.",
+     "Âncora sugerida": "“O que acontece quando um nêutron entra num núcleo?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.9; Bertulani 10.1–10.4 · T2: Bertulani 10.5–10.10 · T3: Bertulani 11.1–11.4"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "NU 1.10",
+    "name": "Fissão e reatores",
+    "novo": true,
+    "topics": [
+     "fissão;",
+     "distribuição de massa dos fragmentos e nêutrons da fissão;",
+     "seções de choque de fissão;",
+     "fissão induzida e materiais físseis;",
+     "reação em cadeia;",
+     "reatores de potência e rejeitos."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.2; NU 1.9.",
+     "Âncora sugerida": "“Como um reator nuclear não explode?”",
+     "Base bibliográfica": "T1: Martin–Shaw 2.7; Bertulani 11.5–11.10 · T2: Martin–Shaw 8.1, 9.2.5"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "NU 1.11",
+    "name": "Fusão e astrofísica nuclear",
+    "novo": true,
+    "topics": [
+     "barreira de Coulomb;",
+     "taxas de reação e o pico de Gamow;",
+     "fusão estelar;",
+     "o Sol e a cadeia próton–próton;",
+     "o ciclo CNO;",
+     "queima de hélio e estágios avançados;",
+     "elementos mais pesados;",
+     "anãs brancas, estrelas de nêutrons e supernovas;",
+     "reatores de fusão."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.6; NU 1.9.",
+     "Âncora sugerida": "“Como o Sol brilha há 4,6 bilhões de anos?”",
+     "Base bibliográfica": "T1: Martin–Shaw 8.2.1, 8.2.3; Bertulani 12.4 · T2: Martin–Shaw 8.2.2; Bertulani 12.5–12.6 · T3: Bertulani 12.7–12.12 · T4: Martin–Shaw 8.2.4"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "NU 1.12",
+    "name": "Aplicações e fronteiras da física nuclear",
+    "novo": true,
+    "topics": [
+     "efeitos da radiação;",
+     "radioterapia;",
+     "imagens médicas;",
+     "ressonância magnética;",
+     "núcleos exóticos com halo;",
+     "elementos superpesados;",
+     "plasma de quarks e glúons."
+    ],
+    "f": {
+     "Pré-requisitos": "NU 1.5.",
+     "Âncora sugerida": "“Como a física nuclear enxerga dentro do corpo?”",
+     "Base bibliográfica": "T1: Martin–Shaw 8.3.1 · T2: Martin–Shaw 8.3.2–8.3.3 · T3: Bertulani 13; Martin–Shaw 9.2"
+    },
+    "disp": "1.12"
    }
   ]
  },
@@ -162,32 +295,62 @@
   "1.1": {
    "t": [
     {
-     "t": "Propriedades do núcleo",
+     "t": "Espectroscopia de massa e energias de ligação",
      "d": [
-      "Carga, massa, tamanho e densidade",
-      "Momentos magnéticos e elétricos"
+      "Espectroscopia de massa",
+      "Energias de ligação"
      ],
      "a": "NU-1.1-T1"
+    },
+    {
+     "t": "Raios nucleares: espalhamento de elétrons",
+     "d": [
+      "Distribuição de carga e raio nuclear",
+      "Distribuição de matéria"
+     ],
+     "a": "NU-1.1-T2"
+    },
+    {
+     "t": "Spin, momentos de multipolo e estados excitados",
+     "d": [
+      "Momento angular total",
+      "Momentos de dipolo magnético e de quadrupolo elétrico",
+      "Estados excitados"
+     ],
+     "a": "NU-1.1-T3"
     }
    ],
-   "e": 0,
+   "e": 1,
    "n": "",
-   "ed": [],
-   "ea": []
+   "ed": [
+    [
+     "Espectroscopia de massa",
+     "Energias de ligação",
+     "Distribuição de carga e raio nuclear",
+     "Distribuição de matéria",
+     "Momento angular total",
+     "Momentos de dipolo magnético e de quadrupolo elétrico",
+     "Estados excitados"
+    ]
+   ],
+   "ea": [
+    "NU-1.1-E1"
+   ]
   },
   "1.2": {
    "t": [
     {
-     "t": "Espectroscopia de massa e fórmula semiempírica de massa",
+     "t": "A fórmula semiempírica de massa",
      "d": [
-      "Espectroscopia de massa",
+      "Modelo da gota líquida",
       "Fórmula semiempírica de massa"
      ],
      "a": "NU-1.2-T1"
     },
     {
-     "t": "O vale de estabilidade",
+     "t": "Instabilidade nuclear e o vale de estabilidade",
      "d": [
+      "Instabilidade nuclear",
       "O vale de estabilidade"
      ],
      "a": "NU-1.2-T2"
@@ -197,8 +360,9 @@
    "n": "",
    "ed": [
     [
-     "Espectroscopia de massa",
+     "Modelo da gota líquida",
      "Fórmula semiempírica de massa",
+     "Instabilidade nuclear",
      "O vale de estabilidade"
     ]
    ],
@@ -209,30 +373,46 @@
   "1.3": {
    "t": [
     {
-     "t": "Lei do decaimento e decaimento alfa e a teoria de Gamow",
+     "t": "O dêuteron: dados e o modelo do poço quadrado",
      "d": [
-      "Lei do decaimento",
-      "Decaimento alfa e a teoria de Gamow"
+      "Multipolos e momento magnético do dêuteron",
+      "Dados experimentais e modelo de poço quadrado",
+      "Função de onda do dêuteron"
      ],
      "a": "NU-1.3-T1"
     },
     {
-     "t": "Decaimento beta e o neutrino e decaimento gama",
+     "t": "Espalhamento núcleon–núcleon e alcance efetivo",
      "d": [
-      "Decaimento beta e o neutrino",
-      "Decaimento gama"
+      "Espalhamento e ondas parciais",
+      "Espalhamento a baixa energia e teoria do alcance efetivo",
+      "Espalhamento p–p e n–n"
      ],
      "a": "NU-1.3-T2"
+    },
+    {
+     "t": "O potencial núcleon–núcleon e a troca de mésons",
+     "d": [
+      "Potenciais fenomenológicos",
+      "Troca de mésons e potencial de Yukawa",
+      "Teorias efetivas de campo"
+     ],
+     "a": "NU-1.3-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Lei do decaimento",
-     "Decaimento alfa e a teoria de Gamow",
-     "Decaimento beta e o neutrino",
-     "Decaimento gama"
+     "Multipolos e momento magnético do dêuteron",
+     "Dados experimentais e modelo de poço quadrado",
+     "Função de onda do dêuteron",
+     "Espalhamento e ondas parciais",
+     "Espalhamento a baixa energia e teoria do alcance efetivo",
+     "Espalhamento p–p e n–n",
+     "Potenciais fenomenológicos",
+     "Troca de mésons e potencial de Yukawa",
+     "Teorias efetivas de campo"
     ]
    ],
    "ea": [
@@ -242,28 +422,42 @@
   "1.4": {
    "t": [
     {
-     "t": "Potencial nucleon–nucleon e o dêuteron",
+     "t": "Gás de Fermi nuclear",
      "d": [
-      "Potencial nucleon–nucleon",
-      "O dêuteron"
+      "Modelo do gás de Fermi"
      ],
      "a": "NU-1.4-T1"
     },
     {
-     "t": "Isospin",
+     "t": "O modelo de camadas e os números mágicos",
      "d": [
-      "Isospin"
+      "Estrutura de camadas e números mágicos",
+      "Spins, paridades e momentos magnéticos",
+      "Estados excitados e interação residual"
      ],
      "a": "NU-1.4-T2"
+    },
+    {
+     "t": "Núcleos deformados: vibrações, rotações e Nilsson",
+     "d": [
+      "Vibrações nucleares",
+      "Deformação, modelo coletivo e modelo de Nilsson",
+      "Modelo rotacional"
+     ],
+     "a": "NU-1.4-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Potencial nucleon–nucleon",
-     "O dêuteron",
-     "Isospin"
+     "Modelo do gás de Fermi",
+     "Estrutura de camadas e números mágicos",
+     "Spins, paridades e momentos magnéticos",
+     "Estados excitados e interação residual",
+     "Vibrações nucleares",
+     "Deformação, modelo coletivo e modelo de Nilsson",
+     "Modelo rotacional"
     ]
    ],
    "ea": [
@@ -273,28 +467,42 @@
   "1.5": {
    "t": [
     {
-     "t": "Gás de Fermi e modelo de camadas e números mágicos",
+     "t": "A lei do decaimento e as cadeias radioativas",
      "d": [
-      "Gás de Fermi",
-      "Modelo de camadas e números mágicos"
+      "Decaimento radioativo",
+      "Cadeias de decaimento e equilíbrio secular",
+      "Séries radioativas naturais"
      ],
      "a": "NU-1.5-T1"
     },
     {
-     "t": "Núcleos deformados",
+     "t": "Unidades de radiação e datação radioativa",
      "d": [
-      "Núcleos deformados"
+      "Unidades de radiação",
+      "Datação radioativa"
      ],
      "a": "NU-1.5-T2"
+    },
+    {
+     "t": "Largura de nível e regra de ouro",
+     "d": [
+      "Largura de nível",
+      "Regra de ouro"
+     ],
+     "a": "NU-1.5-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Gás de Fermi",
-     "Modelo de camadas e números mágicos",
-     "Núcleos deformados"
+     "Decaimento radioativo",
+     "Cadeias de decaimento e equilíbrio secular",
+     "Séries radioativas naturais",
+     "Unidades de radiação",
+     "Datação radioativa",
+     "Largura de nível",
+     "Regra de ouro"
     ]
    ],
    "ea": [
@@ -304,17 +512,17 @@
   "1.6": {
    "t": [
     {
-     "t": "Cinemática e valor Q e seção de choque",
+     "t": "A teoria de Gamow: tunelamento para fora do núcleo",
      "d": [
-      "Cinemática e valor Q",
-      "Seção de choque"
+      "Teoria do decaimento alfa",
+      "Tunelamento de Gamow e a lei de Geiger–Nuttall"
      ],
      "a": "NU-1.6-T1"
     },
     {
-     "t": "Núcleo composto e reações diretas",
+     "t": "Momento angular e paridade no decaimento alfa",
      "d": [
-      "Núcleo composto e reações diretas"
+      "Momento angular e paridade"
      ],
      "a": "NU-1.6-T2"
     }
@@ -323,9 +531,9 @@
    "n": "",
    "ed": [
     [
-     "Cinemática e valor Q",
-     "Seção de choque",
-     "Núcleo composto e reações diretas"
+     "Teoria do decaimento alfa",
+     "Tunelamento de Gamow e a lei de Geiger–Nuttall",
+     "Momento angular e paridade"
     ]
    ],
    "ea": [
@@ -335,28 +543,44 @@
   "1.7": {
    "t": [
     {
-     "t": "Reatores de fissão e fusão em estrelas e tokamaks",
+     "t": "Energia liberada e a fenomenologia do beta",
      "d": [
-      "Reatores de fissão",
-      "Fusão em estrelas e tokamaks"
+      "Fenomenologia do decaimento beta",
+      "Energia liberada e captura eletrônica"
      ],
      "a": "NU-1.7-T1"
     },
     {
-     "t": "Nucleossíntese estelar",
+     "t": "A teoria de Fermi e o gráfico de Kurie",
      "d": [
-      "Nucleossíntese estelar"
+      "Teoria de Fermi",
+      "Distribuição de momento do elétron",
+      "Gráfico de Kurie e massa do neutrino"
      ],
      "a": "NU-1.7-T2"
+    },
+    {
+     "t": "Log ft, Gamow–Teller e regras de seleção; paridade violada",
+     "d": [
+      "Log ft e transições de Gamow–Teller",
+      "Regras de seleção",
+      "Não conservação da paridade e duplo beta"
+     ],
+     "a": "NU-1.7-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Reatores de fissão",
-     "Fusão em estrelas e tokamaks",
-     "Nucleossíntese estelar"
+     "Fenomenologia do decaimento beta",
+     "Energia liberada e captura eletrônica",
+     "Teoria de Fermi",
+     "Distribuição de momento do elétron",
+     "Gráfico de Kurie e massa do neutrino",
+     "Log ft e transições de Gamow–Teller",
+     "Regras de seleção",
+     "Não conservação da paridade e duplo beta"
     ]
    ],
    "ea": [
@@ -366,33 +590,217 @@
   "1.8": {
    "t": [
     {
-     "t": "Medicina nuclear e radioterapia e datação radioativa",
+     "t": "Emissão gama, regras de seleção e taxas",
      "d": [
-      "Medicina nuclear e radioterapia",
-      "Datação radioativa"
+      "Decaimento gama",
+      "Regras de seleção e taxas de transição"
      ],
      "a": "NU-1.8-T1"
     },
     {
-     "t": "Proteção radiológica",
+     "t": "Estados isoméricos e conversão interna",
      "d": [
-      "Proteção radiológica"
+      "Estados isoméricos",
+      "Conversão interna"
      ],
      "a": "NU-1.8-T2"
+    },
+    {
+     "t": "O efeito Mössbauer e o redshift de Pound–Rebka",
+     "d": [
+      "Efeito Mössbauer"
+     ],
+     "a": "NU-1.8-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Medicina nuclear e radioterapia",
-     "Datação radioativa",
-     "Proteção radiológica"
+     "Decaimento gama",
+     "Regras de seleção e taxas de transição",
+     "Estados isoméricos",
+     "Conversão interna",
+     "Efeito Mössbauer"
     ]
    ],
    "ea": [
     "NU-1.8-E1"
    ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Leis de conservação, cinemática e valor Q",
+     "d": [
+      "Leis de conservação",
+      "Cinemática e valor Q",
+      "Seções de choque"
+     ],
+     "a": "NU-1.9-T1"
+    },
+    {
+     "t": "Ressonâncias e o núcleo composto",
+     "d": [
+      "Ressonâncias",
+      "Núcleo composto: formação e decaimento",
+      "Caminho livre médio e potencial óptico"
+     ],
+     "a": "NU-1.9-T2"
+    },
+    {
+     "t": "Reações diretas, fotonucleares e excitação coulombiana",
+     "d": [
+      "Reações diretas e validação do modelo de camadas",
+      "Reações fotonucleares e ressonâncias gigantes",
+      "Excitação coulombiana"
+     ],
+     "a": "NU-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Leis de conservação",
+     "Cinemática e valor Q",
+     "Seções de choque",
+     "Ressonâncias",
+     "Núcleo composto: formação e decaimento",
+     "Caminho livre médio e potencial óptico",
+     "Reações diretas e validação do modelo de camadas",
+     "Reações fotonucleares e ressonâncias gigantes",
+     "Excitação coulombiana"
+    ]
+   ],
+   "ea": [
+    "NU-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "A fissão nuclear",
+     "d": [
+      "Fissão",
+      "Distribuição de massa dos fragmentos e nêutrons da fissão",
+      "Seções de choque de fissão"
+     ],
+     "a": "NU-1.10-T1"
+    },
+    {
+     "t": "Reação em cadeia e reatores de potência",
+     "d": [
+      "Fissão induzida e materiais físseis",
+      "Reação em cadeia",
+      "Reatores de potência e rejeitos"
+     ],
+     "a": "NU-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fissão",
+     "Distribuição de massa dos fragmentos e nêutrons da fissão",
+     "Seções de choque de fissão",
+     "Fissão induzida e materiais físseis",
+     "Reação em cadeia",
+     "Reatores de potência e rejeitos"
+    ]
+   ],
+   "ea": [
+    "NU-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "A barreira de Coulomb e as taxas de fusão",
+     "d": [
+      "Barreira de Coulomb",
+      "Taxas de reação e o pico de Gamow"
+     ],
+     "a": "NU-1.11-T1"
+    },
+    {
+     "t": "O Sol: cadeia pp e ciclo CNO",
+     "d": [
+      "Fusão estelar",
+      "O Sol e a cadeia próton–próton",
+      "O ciclo CNO"
+     ],
+     "a": "NU-1.11-T2"
+    },
+    {
+     "t": "Gigantes vermelhas, supernovas e a origem dos elementos pesados",
+     "d": [
+      "Queima de hélio e estágios avançados",
+      "Elementos mais pesados",
+      "Anãs brancas, estrelas de nêutrons e supernovas"
+     ],
+     "a": "NU-1.11-T3"
+    },
+    {
+     "t": "Reatores de fusão: tokamaks e o ITER",
+     "d": [
+      "Reatores de fusão"
+     ],
+     "a": "NU-1.11-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Barreira de Coulomb",
+     "Taxas de reação e o pico de Gamow",
+     "Fusão estelar",
+     "O Sol e a cadeia próton–próton",
+     "O ciclo CNO",
+     "Queima de hélio e estágios avançados",
+     "Elementos mais pesados",
+     "Anãs brancas, estrelas de nêutrons e supernovas",
+     "Reatores de fusão"
+    ]
+   ],
+   "ea": [
+    "NU-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Efeitos biológicos da radiação e radioterapia",
+     "d": [
+      "Efeitos da radiação",
+      "Radioterapia"
+     ],
+     "a": "NU-1.12-T1"
+    },
+    {
+     "t": "Imagens médicas: PET, tomografia e ressonância magnética",
+     "d": [
+      "Imagens médicas",
+      "Ressonância magnética"
+     ],
+     "a": "NU-1.12-T2"
+    },
+    {
+     "t": "Núcleos exóticos, superpesados e o plasma de quarks e glúons",
+     "d": [
+      "Núcleos exóticos com halo",
+      "Elementos superpesados",
+      "Plasma de quarks e glúons"
+     ],
+     "a": "NU-1.12-T3"
+    }
+   ],
+   "e": 0,
+   "n": "",
+   "ed": [],
+   "ea": []
   }
  }
 }
