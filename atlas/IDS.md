@@ -137,18 +137,6 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F4-4.11 | 7.11 | Estrutura atômica |
 | F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
 | F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
-| EM-1 | EM 1 | Análise vetorial |
-| EM-2 | EM 2 | Eletrostática |
-| EM-3 | EM 3 | Potenciais |
-| EM-4 | EM 4 | Campos elétricos na matéria |
-| EM-5 | EM 5 | Magnetostática |
-| EM-6 | EM 6 | Campos magnéticos na matéria |
-| EM-7 | EM 7 | Eletrodinâmica |
-| EM-8 | EM 8 | Leis de conservação |
-| EM-9 | EM 9 | Ondas eletromagnéticas |
-| EM-10 | EM 10 | Potenciais e campos |
-| EM-11 | EM 11 | Radiação |
-| EM-12 | EM 12 | Eletrodinâmica e relatividade |
 | ET-1.1 | ET 1.1 | Forças como vetores e o Sistema Internacional |
 | ET-1.2 | ET 1.2 | Vetores cartesianos e forças no espaço |
 | ET-1.3 | ET 1.3 | Equilíbrio de uma partícula |
@@ -190,6 +178,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | MS-1.12 | MS 1.12 | Flambagem de colunas |
 | MS-1.13 | MS 1.13 | Critérios de falha |
 | MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
+| EM-1 | EM 1 | Análise vetorial |
+| EM-2 | EM 2 | Eletrostática |
+| EM-3 | EM 3 | Potenciais |
+| EM-4 | EM 4 | Campos elétricos na matéria |
+| EM-5 | EM 5 | Magnetostática |
+| EM-6 | EM 6 | Campos magnéticos na matéria |
+| EM-7 | EM 7 | Eletrodinâmica |
+| EM-8 | EM 8 | Leis de conservação |
+| EM-9 | EM 9 | Ondas eletromagnéticas |
+| EM-10 | EM 10 | Potenciais e campos |
+| EM-11 | EM 11 | Radiação |
+| EM-12 | EM 12 | Eletrodinâmica e relatividade |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
 | C1-1.3 | 8.3 | Limite e continuidade |

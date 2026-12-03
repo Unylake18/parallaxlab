@@ -27,7 +27,7 @@ const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace(
   const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
   return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção' + (v && v.fase ? ' · ' + esc(FASE[v.fase] || v.fase) : '')}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
-  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói. Em coral, as disciplinas de engenharia que os cursos de física e matemática não trazem.', ['d4','d5','d6','d7','em','et','dn','ms','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
+  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói. Em coral, as disciplinas de engenharia que os cursos de física e matemática não trazem.', ['d4','d5','d6','d7','et','dn','ms','em','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
   ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','a2','pe','d14','vc','d15','cn','fm','fc']],];
 { const seq = TRILHAS.flatMap(t => t[2]); DATA.discs.sort((a,b) => seq.indexOf(a.key) - seq.indexOf(b.key)); }
 const ST = {entregue:['ok','Entregue'], producao:['prod','Em produção']};
