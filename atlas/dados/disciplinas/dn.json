@@ -1,0 +1,813 @@
+{
+ "disciplina": {
+  "key": "dn",
+  "num": 0,
+  "name": "Dinâmica",
+  "intro": [],
+  "ordem": "",
+  "livros": "Hibbeler, Dinâmica: Mecânica para Engenharia (14ª ed.)",
+  "tag": "Máquinas em movimento: mecanismos, rotações, giroscópios e vibrações.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "A partícula: o que a engenharia acrescenta",
+    "ids": [
+     "DN 1.1",
+     "DN 1.2",
+     "DN 1.3",
+     "DN 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Movimento plano do corpo rígido",
+    "ids": [
+     "DN 1.5",
+     "DN 1.6",
+     "DN 1.7",
+     "DN 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Cinética do corpo rígido",
+    "ids": [
+     "DN 1.9",
+     "DN 1.10",
+     "DN 1.11"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Três dimensões e vibrações",
+    "ids": [
+     "DN 1.12",
+     "DN 1.13",
+     "DN 1.14"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "DN 1.1",
+    "name": "Movimento curvilíneo: componentes normal–tangencial e cilíndricas",
+    "novo": true,
+    "topics": [
+     "movimento curvilíneo geral;",
+     "componentes normal e tangencial da aceleração;",
+     "componentes cilíndricas de velocidade e aceleração."
+    ],
+    "f": {
+     "Pré-requisitos": "4.2; 4.6; GA 1.1.",
+     "Âncora sugerida": "“Por que o piloto de caça aguenta 9 g numa curva fechada?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 12.4, 12.7 · T2: Hibbeler, Dinâmica 12.8",
+     "Observação editorial": "A Dinâmica do Hibbeler repete em parte a Física I. Movimento retilíneo e projétil (12.1–12.6), Newton em componentes retangulares (13.1–13.4), força central (13.7), trabalho e energia (14.1–14.3, 14.5–14.6) e impulso, impacto e momento angular da partícula (15.1–15.7) ficam em Física I (4.1–4.10, 4.13) e na Mecânica Analítica. Aqui entram as seções que a engenharia acrescenta."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "DN 1.2",
+    "name": "Movimento dependente e movimento relativo",
+    "novo": true,
+    "topics": [
+     "análise de movimento absoluto dependente de duas partículas;",
+     "movimento relativo de duas partículas usando eixos de translação."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.1; 4.14.",
+     "Âncora sugerida": "“Quando você puxa a corda de um sistema de polias, quanto a carga sobe?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 12.9 · T2: Hibbeler, Dinâmica 12.10"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "DN 1.3",
+    "name": "Cinética da partícula em componentes normal–tangencial e cilíndricas",
+    "novo": true,
+    "topics": [
+     "segunda lei de Newton;",
+     "a equação do movimento e o sistema de partículas;",
+     "equações de movimento em coordenadas normais e tangenciais;",
+     "equações de movimento em coordenadas cilíndricas."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.1; 4.4; 4.6.",
+     "Âncora sugerida": "“Qual a maior velocidade de uma curva inclinada sem contar com o atrito?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 13.1–13.3 · T2: Hibbeler, Dinâmica 13.5 · T3: Hibbeler, Dinâmica 13.6"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "DN 1.4",
+    "name": "Potência, eficiência e massa variável",
+    "novo": true,
+    "topics": [
+     "potência;",
+     "eficiência mecânica;",
+     "escoamento estacionário de um fluido;",
+     "propulsão com massa variável."
+    ],
+    "f": {
+     "Pré-requisitos": "4.7; 4.9.",
+     "Âncora sugerida": "“Como um foguete acelera se no espaço não há nada para empurrar?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 14.4 · T2: Hibbeler, Dinâmica 15.8 · T3: Hibbeler, Dinâmica 15.9"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "DN 1.5",
+    "name": "Cinemática plana do corpo rígido: translação, rotação e movimento absoluto",
+    "novo": true,
+    "topics": [
+     "movimento plano de um corpo rígido;",
+     "translação;",
+     "rotação em torno de um eixo fixo;",
+     "análise do movimento absoluto: biela e manivela."
+    ],
+    "f": {
+     "Pré-requisitos": "4.11; DN 1.2.",
+     "Âncora sugerida": "“Como o pistão do motor vira a rotação do virabrequim?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 16.1–16.3 · T2: Hibbeler, Dinâmica 16.4"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "DN 1.6",
+    "name": "Velocidade relativa e centro instantâneo de velocidade nula",
+    "novo": true,
+    "topics": [
+     "análise do movimento relativo: velocidade;",
+     "centro instantâneo de velocidade nula."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.5.",
+     "Âncora sugerida": "“Onde está o ponto da roda que rola e que nunca se move?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 16.5 · T2: Hibbeler, Dinâmica 16.6"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "DN 1.7",
+    "name": "Aceleração relativa e mecanismos de barras",
+    "novo": true,
+    "topics": [
+     "análise do movimento relativo: aceleração;",
+     "mecanismos de barras: velocidade e aceleração de cada elo."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.6.",
+     "Âncora sugerida": "“Qual a aceleração da cabeça da biela num motor a 6 000 rpm?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 16.7 · T2: Hibbeler, Dinâmica 16.7"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "DN 1.8",
+    "name": "Eixos em rotação e a aceleração de Coriolis",
+    "novo": true,
+    "topics": [
+     "análise do movimento relativo usando um sistema de eixos em rotação;",
+     "aceleração de Coriolis;",
+     "exemplos em mecanismos."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.7; 4.14.",
+     "Âncora sugerida": "“Por que uma bolinha solta num carrossel segue uma curva?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 16.8 · T2: Hibbeler, Dinâmica 16.8"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "DN 1.9",
+    "name": "Cinética plana do corpo rígido: força e aceleração",
+    "novo": true,
+    "topics": [
+     "momento de inércia de massa;",
+     "equações da cinética do movimento plano;",
+     "equações de movimento: translação;",
+     "equações de movimento: rotação em torno de um eixo fixo;",
+     "equações de movimento: movimento plano geral."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.5; ET 1.15; 4.11.",
+     "Âncora sugerida": "“Por que a moto empina se você acelera demais no arranque?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 17.1 · T2: Hibbeler, Dinâmica 17.2–17.3 · T3: Hibbeler, Dinâmica 17.4 · T4: Hibbeler, Dinâmica 17.5"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "DN 1.10",
+    "name": "Trabalho e energia do corpo rígido",
+    "novo": true,
+    "topics": [
+     "energia cinética de translação, rotação e movimento plano geral;",
+     "o trabalho de uma força;",
+     "trabalho de um binário;",
+     "princípio do trabalho e energia;",
+     "conservação da energia do corpo rígido."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.9; 4.7.",
+     "Âncora sugerida": "“Com que velocidade o ioiô chega depois de cair meio metro?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 18.1 · T2: Hibbeler, Dinâmica 18.2–18.4 · T3: Hibbeler, Dinâmica 18.5"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "DN 1.11",
+    "name": "Impulso e quantidade de movimento do corpo rígido",
+    "novo": true,
+    "topics": [
+     "quantidade de movimento linear e angular de um corpo rígido;",
+     "princípio do impulso e quantidade de movimento;",
+     "conservação da quantidade de movimento;",
+     "impacto excêntrico."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.9; 4.9.",
+     "Âncora sugerida": "“Onde bater com o taco para a mão não sentir a pancada?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 19.1 · T2: Hibbeler, Dinâmica 19.2–19.3 · T3: Hibbeler, Dinâmica 19.4"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "DN 1.12",
+    "name": "Cinemática tridimensional do corpo rígido",
+    "novo": true,
+    "topics": [
+     "rotação em torno de um ponto fixo;",
+     "movimento geral;",
+     "a derivada temporal de um vetor;",
+     "análise do movimento relativo usando eixos transladando e rotacionando."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.8; GA 1.3.",
+     "Âncora sugerida": "“Como o rotor de um helicóptero gira e inclina ao mesmo tempo?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 20.1, 20.3 · T2: Hibbeler, Dinâmica 20.2, 20.4"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "DN 1.13",
+    "name": "Cinética tridimensional e giroscópios",
+    "novo": true,
+    "topics": [
+     "momentos e produtos de inércia;",
+     "quantidade de movimento angular e energia cinética;",
+     "equações de movimento de Euler;",
+     "movimento giroscópico;",
+     "movimento livre de torque."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.12; ET 1.15.",
+     "Âncora sugerida": "“Por que o pião não cai enquanto gira?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 21.1–21.3 · T2: Hibbeler, Dinâmica 21.4 · T3: Hibbeler, Dinâmica 21.5 · T4: Hibbeler, Dinâmica 21.6"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "DN 1.14",
+    "name": "Vibrações mecânicas",
+    "novo": true,
+    "topics": [
+     "vibração livre não amortecida;",
+     "métodos de energia para vibrações;",
+     "vibração forçada não amortecida;",
+     "vibração livre amortecida viscosa;",
+     "vibração forçada amortecida viscosa;",
+     "analogias de circuitos elétricos."
+    ],
+    "f": {
+     "Pré-requisitos": "DN 1.9; 5.1; 14.7.",
+     "Âncora sugerida": "“Por que o carro balança na estrada de costelas até uma certa velocidade?”",
+     "Base bibliográfica": "T1: Hibbeler, Dinâmica 22.1 · T2: Hibbeler, Dinâmica 22.2 · T3: Hibbeler, Dinâmica 22.3 · T4: Hibbeler, Dinâmica 22.4–22.5 · T5: Hibbeler, Dinâmica 22.6"
+    },
+    "disp": "1.14"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Componentes normal e tangencial: o raio de curvatura",
+     "d": [
+      "Movimento curvilíneo geral",
+      "Componentes normal e tangencial da aceleração"
+     ],
+     "a": "DN-1.1-T1"
+    },
+    {
+     "t": "Componentes cilíndricas: radar, hastes e braços robóticos",
+     "d": [
+      "Componentes cilíndricas de velocidade e aceleração"
+     ],
+     "a": "DN-1.1-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Movimento curvilíneo geral",
+     "Componentes normal e tangencial da aceleração",
+     "Componentes cilíndricas de velocidade e aceleração"
+    ]
+   ],
+   "ea": [
+    "DN-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Movimento dependente de duas partículas: polias e cabos",
+     "d": [
+      "Análise de movimento absoluto dependente de duas partículas"
+     ],
+     "a": "DN-1.2-T1"
+    },
+    {
+     "t": "Movimento relativo com eixos em translação",
+     "d": [
+      "Movimento relativo de duas partículas usando eixos de translação"
+     ],
+     "a": "DN-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise de movimento absoluto dependente de duas partículas",
+     "Movimento relativo de duas partículas usando eixos de translação"
+    ]
+   ],
+   "ea": [
+    "DN-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "A equação do movimento e o sistema de partículas",
+     "d": [
+      "Segunda lei de Newton",
+      "A equação do movimento e o sistema de partículas"
+     ],
+     "a": "DN-1.3-T1"
+    },
+    {
+     "t": "Equações do movimento em componentes normal e tangencial",
+     "d": [
+      "Equações de movimento em coordenadas normais e tangenciais"
+     ],
+     "a": "DN-1.3-T2"
+    },
+    {
+     "t": "Equações do movimento em coordenadas cilíndricas",
+     "d": [
+      "Equações de movimento em coordenadas cilíndricas"
+     ],
+     "a": "DN-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Segunda lei de Newton",
+     "A equação do movimento e o sistema de partículas",
+     "Equações de movimento em coordenadas normais e tangenciais",
+     "Equações de movimento em coordenadas cilíndricas"
+    ]
+   ],
+   "ea": [
+    "DN-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Potência e eficiência",
+     "d": [
+      "Potência",
+      "Eficiência mecânica"
+     ],
+     "a": "DN-1.4-T1"
+    },
+    {
+     "t": "Escoamento estacionário de um fluido: jatos, pás e bocais",
+     "d": [
+      "Escoamento estacionário de um fluido"
+     ],
+     "a": "DN-1.4-T2"
+    },
+    {
+     "t": "Propulsão com massa variável: o foguete",
+     "d": [
+      "Propulsão com massa variável"
+     ],
+     "a": "DN-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Potência",
+     "Eficiência mecânica",
+     "Escoamento estacionário de um fluido",
+     "Propulsão com massa variável"
+    ]
+   ],
+   "ea": [
+    "DN-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Movimento plano: translação e rotação em torno de um eixo fixo",
+     "d": [
+      "Movimento plano de um corpo rígido",
+      "Translação",
+      "Rotação em torno de um eixo fixo"
+     ],
+     "a": "DN-1.5-T1"
+    },
+    {
+     "t": "Análise do movimento absoluto",
+     "d": [
+      "Análise do movimento absoluto: biela e manivela"
+     ],
+     "a": "DN-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Movimento plano de um corpo rígido",
+     "Translação",
+     "Rotação em torno de um eixo fixo",
+     "Análise do movimento absoluto: biela e manivela"
+    ]
+   ],
+   "ea": [
+    "DN-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Análise do movimento relativo: velocidade",
+     "d": [
+      "Análise do movimento relativo: velocidade"
+     ],
+     "a": "DN-1.6-T1"
+    },
+    {
+     "t": "O centro instantâneo de velocidade nula",
+     "d": [
+      "Centro instantâneo de velocidade nula"
+     ],
+     "a": "DN-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise do movimento relativo: velocidade",
+     "Centro instantâneo de velocidade nula"
+    ]
+   ],
+   "ea": [
+    "DN-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Análise do movimento relativo: aceleração",
+     "d": [
+      "Análise do movimento relativo: aceleração"
+     ],
+     "a": "DN-1.7-T1"
+    },
+    {
+     "t": "Mecanismos de barras articuladas",
+     "d": [
+      "Mecanismos de barras: velocidade e aceleração de cada elo"
+     ],
+     "a": "DN-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise do movimento relativo: aceleração",
+     "Mecanismos de barras: velocidade e aceleração de cada elo"
+    ]
+   ],
+   "ea": [
+    "DN-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Eixos que giram: a derivada de um vetor",
+     "d": [
+      "Análise do movimento relativo usando um sistema de eixos em rotação"
+     ],
+     "a": "DN-1.8-T1"
+    },
+    {
+     "t": "A aceleração de Coriolis em mecanismos",
+     "d": [
+      "Aceleração de Coriolis",
+      "Exemplos em mecanismos"
+     ],
+     "a": "DN-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Análise do movimento relativo usando um sistema de eixos em rotação",
+     "Aceleração de Coriolis",
+     "Exemplos em mecanismos"
+    ]
+   ],
+   "ea": [
+    "DN-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Momento de inércia de massa",
+     "d": [
+      "Momento de inércia de massa"
+     ],
+     "a": "DN-1.9-T1"
+    },
+    {
+     "t": "Equações da cinética do movimento plano e translação",
+     "d": [
+      "Equações da cinética do movimento plano",
+      "Equações de movimento: translação"
+     ],
+     "a": "DN-1.9-T2"
+    },
+    {
+     "t": "Rotação em torno de um eixo fixo",
+     "d": [
+      "Equações de movimento: rotação em torno de um eixo fixo"
+     ],
+     "a": "DN-1.9-T3"
+    },
+    {
+     "t": "Movimento plano geral: rolar e escorregar",
+     "d": [
+      "Equações de movimento: movimento plano geral"
+     ],
+     "a": "DN-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Momento de inércia de massa",
+     "Equações da cinética do movimento plano",
+     "Equações de movimento: translação",
+     "Equações de movimento: rotação em torno de um eixo fixo",
+     "Equações de movimento: movimento plano geral"
+    ]
+   ],
+   "ea": [
+    "DN-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Energia cinética de um corpo rígido",
+     "d": [
+      "Energia cinética de translação, rotação e movimento plano geral"
+     ],
+     "a": "DN-1.10-T1"
+    },
+    {
+     "t": "Trabalho de uma força e de um binário; o princípio do trabalho e energia",
+     "d": [
+      "O trabalho de uma força",
+      "Trabalho de um binário",
+      "Princípio do trabalho e energia"
+     ],
+     "a": "DN-1.10-T2"
+    },
+    {
+     "t": "Conservação da energia",
+     "d": [
+      "Conservação da energia do corpo rígido"
+     ],
+     "a": "DN-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia cinética de translação, rotação e movimento plano geral",
+     "O trabalho de uma força",
+     "Trabalho de um binário",
+     "Princípio do trabalho e energia",
+     "Conservação da energia do corpo rígido"
+    ]
+   ],
+   "ea": [
+    "DN-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Quantidade de movimento linear e angular",
+     "d": [
+      "Quantidade de movimento linear e angular de um corpo rígido"
+     ],
+     "a": "DN-1.11-T1"
+    },
+    {
+     "t": "Princípio do impulso e quantidade de movimento; conservação",
+     "d": [
+      "Princípio do impulso e quantidade de movimento",
+      "Conservação da quantidade de movimento"
+     ],
+     "a": "DN-1.11-T2"
+    },
+    {
+     "t": "Impacto excêntrico: o centro de percussão",
+     "d": [
+      "Impacto excêntrico"
+     ],
+     "a": "DN-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Quantidade de movimento linear e angular de um corpo rígido",
+     "Princípio do impulso e quantidade de movimento",
+     "Conservação da quantidade de movimento",
+     "Impacto excêntrico"
+    ]
+   ],
+   "ea": [
+    "DN-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Rotação em torno de um ponto fixo e movimento geral",
+     "d": [
+      "Rotação em torno de um ponto fixo",
+      "Movimento geral"
+     ],
+     "a": "DN-1.12-T1"
+    },
+    {
+     "t": "Derivada de um vetor em eixos que transladam e giram",
+     "d": [
+      "A derivada temporal de um vetor",
+      "Análise do movimento relativo usando eixos transladando e rotacionando"
+     ],
+     "a": "DN-1.12-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Rotação em torno de um ponto fixo",
+     "Movimento geral",
+     "A derivada temporal de um vetor",
+     "Análise do movimento relativo usando eixos transladando e rotacionando"
+    ]
+   ],
+   "ea": [
+    "DN-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Momentos e produtos de inércia, momento angular e energia cinética",
+     "d": [
+      "Momentos e produtos de inércia",
+      "Quantidade de movimento angular e energia cinética"
+     ],
+     "a": "DN-1.13-T1"
+    },
+    {
+     "t": "As equações de movimento em três dimensões",
+     "d": [
+      "Equações de movimento de Euler"
+     ],
+     "a": "DN-1.13-T2"
+    },
+    {
+     "t": "Movimento giroscópico: a precessão",
+     "d": [
+      "Movimento giroscópico"
+     ],
+     "a": "DN-1.13-T3"
+    },
+    {
+     "t": "Movimento livre de torque",
+     "d": [
+      "Movimento livre de torque"
+     ],
+     "a": "DN-1.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Momentos e produtos de inércia",
+     "Quantidade de movimento angular e energia cinética",
+     "Equações de movimento de Euler",
+     "Movimento giroscópico",
+     "Movimento livre de torque"
+    ]
+   ],
+   "ea": [
+    "DN-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Vibração livre não amortecida",
+     "d": [
+      "Vibração livre não amortecida"
+     ],
+     "a": "DN-1.14-T1"
+    },
+    {
+     "t": "Métodos de energia",
+     "d": [
+      "Métodos de energia para vibrações"
+     ],
+     "a": "DN-1.14-T2"
+    },
+    {
+     "t": "Vibração forçada não amortecida e a ressonância",
+     "d": [
+      "Vibração forçada não amortecida"
+     ],
+     "a": "DN-1.14-T3"
+    },
+    {
+     "t": "Vibração viscosa amortecida, livre e forçada",
+     "d": [
+      "Vibração livre amortecida viscosa",
+      "Vibração forçada amortecida viscosa"
+     ],
+     "a": "DN-1.14-T4"
+    },
+    {
+     "t": "Analogias com circuitos elétricos",
+     "d": [
+      "Analogias de circuitos elétricos"
+     ],
+     "a": "DN-1.14-T5"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vibração livre não amortecida",
+     "Métodos de energia para vibrações",
+     "Vibração forçada não amortecida",
+     "Vibração livre amortecida viscosa",
+     "Vibração forçada amortecida viscosa",
+     "Analogias de circuitos elétricos"
+    ]
+   ],
+   "ea": [
+    "DN-1.14-E1"
+   ]
+  }
+ }
+}

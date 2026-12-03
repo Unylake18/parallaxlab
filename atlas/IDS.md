@@ -110,6 +110,47 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F2-2.12 | 5.11 | Segunda lei e entropia |
 | F2-2.13 | 5.12 | Transporte térmico |
 | F2-2.3 | 5.13 | Oscilações acopladas e modos normais |
+| ET-1.1 | ET 1.1 | Forças como vetores e o Sistema Internacional |
+| ET-1.2 | ET 1.2 | Vetores cartesianos e forças no espaço |
+| ET-1.3 | ET 1.3 | Equilíbrio de uma partícula |
+| ET-1.4 | ET 1.4 | O momento de uma força |
+| ET-1.5 | ET 1.5 | Binários e sistemas equivalentes |
+| ET-1.6 | ET 1.6 | Centro de gravidade e centroides |
+| ET-1.7 | ET 1.7 | Cargas distribuídas e pressão de fluidos |
+| ET-1.8 | ET 1.8 | Equilíbrio de um corpo rígido |
+| ET-1.9 | ET 1.9 | Treliças |
+| ET-1.10 | ET 1.10 | Estruturas e máquinas |
+| ET-1.11 | ET 1.11 | Forças internas em vigas |
+| ET-1.12 | ET 1.12 | Cabos |
+| ET-1.13 | ET 1.13 | Atrito seco |
+| ET-1.14 | ET 1.14 | Atrito em máquinas |
+| ET-1.15 | ET 1.15 | Momentos de inércia |
+| ET-1.16 | ET 1.16 | Trabalho virtual e energia potencial |
+| DN-1.1 | DN 1.1 | Movimento curvilíneo: componentes normal–tangencial e cilíndricas |
+| DN-1.2 | DN 1.2 | Movimento dependente e movimento relativo |
+| DN-1.3 | DN 1.3 | Cinética da partícula em componentes normal–tangencial e cilíndricas |
+| DN-1.4 | DN 1.4 | Potência, eficiência e massa variável |
+| DN-1.5 | DN 1.5 | Cinemática plana do corpo rígido: translação, rotação e movimento absoluto |
+| DN-1.6 | DN 1.6 | Velocidade relativa e centro instantâneo de velocidade nula |
+| DN-1.7 | DN 1.7 | Aceleração relativa e mecanismos de barras |
+| DN-1.8 | DN 1.8 | Eixos em rotação e a aceleração de Coriolis |
+| DN-1.9 | DN 1.9 | Cinética plana do corpo rígido: força e aceleração |
+| DN-1.10 | DN 1.10 | Trabalho e energia do corpo rígido |
+| DN-1.11 | DN 1.11 | Impulso e quantidade de movimento do corpo rígido |
+| DN-1.12 | DN 1.12 | Cinemática tridimensional do corpo rígido |
+| DN-1.13 | DN 1.13 | Cinética tridimensional e giroscópios |
+| DN-1.14 | DN 1.14 | Vibrações mecânicas |
+| MS-1.4 | MS 1.4 | Tensão e deformação |
+| MS-1.5 | MS 1.5 | Carga axial |
+| MS-1.6 | MS 1.6 | Energia de deformação |
+| MS-1.7 | MS 1.7 | Torção |
+| MS-1.8 | MS 1.8 | Flexão |
+| MS-1.9 | MS 1.9 | Cisalhamento em vigas |
+| MS-1.10 | MS 1.10 | Estado plano de tensões e círculo de Mohr |
+| MS-1.11 | MS 1.11 | Deflexão de vigas |
+| MS-1.12 | MS 1.12 | Flambagem de colunas |
+| MS-1.13 | MS 1.13 | Critérios de falha |
+| MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
 | F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
 | F3-3.2 | 6.2 | Campo elétrico |
 | F3-3.3 | 6.3 | Lei de Gauss |
@@ -381,20 +422,6 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FC-1.12 | FC 1.12 | Luz em pacotes: corpo negro, fotoelétrico e Compton medidos |
 | FC-1.13 | FC 1.13 | O átomo medido: Rutherford, Balmer, Franck–Hertz e Moseley |
 | FC-1.14 | FC 1.14 | Spin e ondas de matéria no laboratório |
-| MS-1.1 | MS 1.1 | Equilíbrio e reações de apoio |
-| MS-1.2 | MS 1.2 | Treliças e estruturas |
-| MS-1.3 | MS 1.3 | Esforços internos |
-| MS-1.4 | MS 1.4 | Tensão e deformação |
-| MS-1.5 | MS 1.5 | Carga axial |
-| MS-1.6 | MS 1.6 | Energia de deformação |
-| MS-1.7 | MS 1.7 | Torção |
-| MS-1.8 | MS 1.8 | Flexão |
-| MS-1.9 | MS 1.9 | Cisalhamento em vigas |
-| MS-1.10 | MS 1.10 | Estado plano de tensões e círculo de Mohr |
-| MS-1.11 | MS 1.11 | Deflexão de vigas |
-| MS-1.12 | MS 1.12 | Flambagem de colunas |
-| MS-1.13 | MS 1.13 | Critérios de falha |
-| MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
 | GA-1.1 | GA 1.1 | Vetores no plano e no espaço |
 | GA-1.2 | GA 1.2 | Produto escalar |
 | GA-1.3 | GA 1.3 | Produto vetorial e produto misto |
