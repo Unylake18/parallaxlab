@@ -347,7 +347,8 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FE-1.12 | FE 1.12 | Fenômenos críticos |
 | FE-1.13 | FE 1.13 | Flutuações e fora do equilíbrio |
 | FE-1.14 | FE 1.14 | Teoria cinética e equação de Boltzmann |
-| FE-1.15 | FE 1.15 | Processos estocásticos: Markov e Fokker–Planck |
+| FE-1.15 | FE 1.15 | Processos estocásticos: Langevin, Fokker–Planck e Monte Carlo |
+| FE-1.16 | FE 1.16 | Escala e grupo de renormalização |
 | FM-1.1 | FM 1.1 | Números complexos e funções analíticas |
 | FM-1.2 | FM 1.2 | Integração complexa |
 | FM-1.3 | FM 1.3 | Séries de Laurent e resíduos |

@@ -36,6 +36,7 @@
      "FE 1.10",
      "FE 1.11",
      "FE 1.12",
+     "FE 1.16",
      "FE 1.13"
     ]
    },
@@ -61,7 +62,8 @@
     ],
     "f": {
      "Pré-requisitos": "5.9; 5.10; 5.11; 9.10.",
-     "Âncora sugerida": "“Que potencial termodinâmico usar quando só a temperatura é controlada?”"
+     "Âncora sugerida": "“Que potencial termodinâmico usar quando só a temperatura é controlada?”",
+     "Base bibliográfica": "Salinas cap. 3"
     },
     "disp": "1.1"
    },
@@ -78,7 +80,8 @@
     "f": {
      "Pré-requisitos": "FE 1.1; MA 1.9; PE 1.2.",
      "Âncora sugerida": "“Por que o calor flui do quente para o frio, só contando estados?”",
-     "Pontes": "5.11."
+     "Pontes": "5.11.",
+     "Base bibliográfica": "Salinas caps. 1–2, 4"
     },
     "disp": "1.2"
    },
@@ -94,7 +97,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.2.",
-     "Âncora sugerida": "“Como uma única soma, a função de partição, guarda toda a termodinâmica?”"
+     "Âncora sugerida": "“Como uma única soma, a função de partição, guarda toda a termodinâmica?”",
+     "Base bibliográfica": "Salinas cap. 5"
     },
     "disp": "1.3"
    },
@@ -110,7 +114,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.3.",
-     "Âncora sugerida": "“O que é o potencial químico, de verdade?”"
+     "Âncora sugerida": "“O que é o potencial químico, de verdade?”",
+     "Base bibliográfica": "Salinas cap. 7"
     },
     "disp": "1.4"
    },
@@ -126,7 +131,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.3; 5.8.",
-     "Âncora sugerida": "“Por que misturar dois gases iguais não aumenta a entropia?”"
+     "Âncora sugerida": "“Por que misturar dois gases iguais não aumenta a entropia?”",
+     "Base bibliográfica": "Salinas cap. 6"
     },
     "disp": "1.5"
    },
@@ -143,7 +149,8 @@
     "f": {
      "Pré-requisitos": "FE 1.4; MQ 1.12.",
      "Âncora sugerida": "“Por que os mesmos átomos se comportam tão diferente a baixas temperaturas?”",
-     "Pontes": "MQ 1.12."
+     "Pontes": "MQ 1.12.",
+     "Base bibliográfica": "Salinas cap. 8"
     },
     "disp": "1.6"
    },
@@ -159,7 +166,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.6.",
-     "Âncora sugerida": "“O que segura uma anã branca de colapsar?”"
+     "Âncora sugerida": "“O que segura uma anã branca de colapsar?”",
+     "Base bibliográfica": "Salinas cap. 9"
     },
     "disp": "1.7"
    },
@@ -176,7 +184,8 @@
     "f": {
      "Pré-requisitos": "FE 1.6; 7.7.",
      "Âncora sugerida": "“Como a estatística de bósons resolve a catástrofe do ultravioleta?”",
-     "Pontes": "7.7."
+     "Pontes": "7.7.",
+     "Base bibliográfica": "Salinas 10.2, 11.1–11.2"
     },
     "disp": "1.8"
    },
@@ -193,7 +202,8 @@
     "f": {
      "Pré-requisitos": "FE 1.6; MQ 1.12.",
      "Âncora sugerida": "“Como milhões de átomos acabam num único estado?”",
-     "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público."
+     "Observação editorial": "Tema de fronteira: pode sair como vídeo avulso antes da base, para trazer público.",
+     "Base bibliográfica": "Salinas 10.1, 11.3"
     },
     "disp": "1.9"
    },
@@ -209,7 +219,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.5.",
-     "Âncora sugerida": "“Por que a equação de van der Waals prevê o líquido?”"
+     "Âncora sugerida": "“Por que a equação de van der Waals prevê o líquido?”",
+     "Base bibliográfica": "Salinas 6.4, 12.1"
     },
     "disp": "1.10"
    },
@@ -226,7 +237,8 @@
     "f": {
      "Pré-requisitos": "FE 1.3; FE 1.10.",
      "Âncora sugerida": "“Como interações locais produzem um ímã de repente?”",
-     "Pontes": "FC 1.7."
+     "Pontes": "FC 1.7.",
+     "Base bibliográfica": "Salinas 12.2, 13"
     },
     "disp": "1.11"
    },
@@ -242,7 +254,8 @@
     ],
     "f": {
      "Pré-requisitos": "FE 1.11.",
-     "Âncora sugerida": "“Por que sistemas totalmente diferentes se comportam igual perto do ponto crítico?”"
+     "Âncora sugerida": "“Por que sistemas totalmente diferentes se comportam igual perto do ponto crítico?”",
+     "Base bibliográfica": "Salinas 12.3, 14.1"
     },
     "disp": "1.12"
    },
@@ -259,7 +272,8 @@
     "f": {
      "Pré-requisitos": "FE 1.3; 14.5; PE 1.12.",
      "Âncora sugerida": "“Por que o grão de pólen treme na água, e o que isso diz sobre os átomos?”",
-     "Pontes": "15.2."
+     "Pontes": "15.2.",
+     "Base bibliográfica": "Salinas cap. 5 (flutuações), 16.1"
     },
     "disp": "1.13"
    },
@@ -268,32 +282,55 @@
     "name": "Teoria cinética e equação de Boltzmann",
     "novo": true,
     "topics": [
-     "caminho livre médio e seção de choque;",
-     "função de distribuição;",
-     "equação de Boltzmann e teorema H;",
-     "viscosidade e condução térmica de um gás diluído."
+     "equação de transporte de Boltzmann;",
+     "teorema H;",
+     "objeções de Loschmidt e Zermelo;",
+     "o modelo da urna de Ehrenfest;",
+     "equação de Liouville e hierarquia BBGKY;",
+     "a equação de Boltzmann a partir da BBGKY e a equação de Vlasov."
     ],
     "f": {
      "Pré-requisitos": "FE 1.5; FE 1.13.",
-     "Base bibliográfica": "Salinas; Reif"
+     "Âncora sugerida": "“Se as leis da mecânica são reversíveis, por que o café nunca desmistura?”",
+     "Base bibliográfica": "T1: Salinas 15.1 · T2: Salinas 15.1 · T3: Salinas 15.2"
     },
     "disp": "1.14"
    },
    {
     "id": "FE 1.15",
-    "name": "Processos estocásticos: Markov e Fokker–Planck",
+    "name": "Processos estocásticos: Langevin, Fokker–Planck e Monte Carlo",
     "novo": true,
     "topics": [
-     "equação mestra;",
-     "cadeias de Markov;",
+     "movimento browniano e equação de Langevin;",
      "equação de Fokker–Planck;",
-     "ponte com Monte Carlo."
+     "equação mestra e cinética química;",
+     "dinâmica de Glauber;",
+     "simulação de Monte Carlo do modelo de Ising."
     ],
     "f": {
-     "Pré-requisitos": "FE 1.13; PE 1.12; FC 1.7.",
-     "Base bibliográfica": "Tomé e Oliveira; Salinas"
+     "Pré-requisitos": "FE 1.13; PE 1.12.",
+     "Âncora sugerida": "“Como Einstein provou que os átomos existem olhando grãos de pólen tremendo?”",
+     "Base bibliográfica": "T1: Salinas 16.1 · T2: Salinas 16.2 · T3: Salinas 16.3; Tomé e Oliveira · T4: Salinas 16.4–16.5"
     },
     "disp": "1.15"
+   },
+   {
+    "id": "FE 1.16",
+    "name": "Escala e grupo de renormalização",
+    "novo": true,
+    "topics": [
+     "hipótese de escala dos potenciais e das correlações;",
+     "construção de Kadanoff com blocos de spins;",
+     "grupo de renormalização no Ising 1D;",
+     "rede quadrada e rede triangular;",
+     "esquema geral e universalidade."
+    ],
+    "f": {
+     "Pré-requisitos": "FE 1.12.",
+     "Âncora sugerida": "“Por que a água e um ímã têm o mesmo comportamento no ponto crítico?”",
+     "Base bibliográfica": "T1: Salinas 14.1 · T2: Salinas 14.2 · T3: Salinas 14.3–14.6"
+    },
+    "disp": "1.16"
    }
   ]
  },
@@ -738,30 +775,40 @@
   "1.14": {
    "t": [
     {
-     "t": "Caminho livre médio e seção de choque e função de distribuição",
+     "t": "A equação de Boltzmann",
      "d": [
-      "Caminho livre médio e seção de choque",
-      "Função de distribuição"
+      "Equação de transporte de Boltzmann"
      ],
      "a": "FE-1.14-T1"
     },
     {
-     "t": "Equação de Boltzmann e teorema H",
+     "t": "O teorema H e a seta do tempo",
      "d": [
-      "Equação de Boltzmann e teorema H",
-      "Viscosidade e condução térmica de um gás diluído"
+      "Teorema H",
+      "Objeções de Loschmidt e Zermelo",
+      "O modelo da urna de Ehrenfest"
      ],
      "a": "FE-1.14-T2"
+    },
+    {
+     "t": "Liouville, BBGKY e Vlasov",
+     "d": [
+      "Equação de Liouville e hierarquia BBGKY",
+      "A equação de Boltzmann a partir da BBGKY e a equação de Vlasov"
+     ],
+     "a": "FE-1.14-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Caminho livre médio e seção de choque",
-     "Função de distribuição",
-     "Equação de Boltzmann e teorema H",
-     "Viscosidade e condução térmica de um gás diluído"
+     "Equação de transporte de Boltzmann",
+     "Teorema H",
+     "Objeções de Loschmidt e Zermelo",
+     "O modelo da urna de Ehrenfest",
+     "Equação de Liouville e hierarquia BBGKY",
+     "A equação de Boltzmann a partir da BBGKY e a equação de Vlasov"
     ]
    ],
    "ea": [
@@ -771,34 +818,89 @@
   "1.15": {
    "t": [
     {
-     "t": "Equação mestra e cadeias de Markov",
+     "t": "Movimento browniano e a equação de Langevin",
      "d": [
-      "Equação mestra",
-      "Cadeias de Markov"
+      "Movimento browniano e equação de Langevin"
      ],
      "a": "FE-1.15-T1"
     },
     {
-     "t": "Equação de Fokker–Planck e ponte com Monte Carlo",
+     "t": "A equação de Fokker–Planck",
      "d": [
-      "Equação de Fokker–Planck",
-      "Ponte com Monte Carlo"
+      "Equação de Fokker–Planck"
      ],
      "a": "FE-1.15-T2"
+    },
+    {
+     "t": "A equação mestra e a cinética química",
+     "d": [
+      "Equação mestra e cinética química"
+     ],
+     "a": "FE-1.15-T3"
+    },
+    {
+     "t": "Ising cinético e o método de Monte Carlo",
+     "d": [
+      "Dinâmica de Glauber",
+      "Simulação de Monte Carlo do modelo de Ising"
+     ],
+     "a": "FE-1.15-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Equação mestra",
-     "Cadeias de Markov",
+     "Movimento browniano e equação de Langevin",
      "Equação de Fokker–Planck",
-     "Ponte com Monte Carlo"
+     "Equação mestra e cinética química",
+     "Dinâmica de Glauber",
+     "Simulação de Monte Carlo do modelo de Ising"
     ]
    ],
    "ea": [
     "FE-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Leis de escala e expoentes críticos",
+     "d": [
+      "Hipótese de escala dos potenciais e das correlações"
+     ],
+     "a": "FE-1.16-T1"
+    },
+    {
+     "t": "Os blocos de Kadanoff: a rede que desfoca",
+     "d": [
+      "Construção de Kadanoff com blocos de spins"
+     ],
+     "a": "FE-1.16-T2"
+    },
+    {
+     "t": "O grupo de renormalização do Ising",
+     "d": [
+      "Grupo de renormalização no Ising 1D",
+      "Rede quadrada e rede triangular",
+      "Esquema geral e universalidade"
+     ],
+     "a": "FE-1.16-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Hipótese de escala dos potenciais e das correlações",
+     "Construção de Kadanoff com blocos de spins",
+     "Grupo de renormalização no Ising 1D",
+     "Rede quadrada e rede triangular",
+     "Esquema geral e universalidade"
+    ]
+   ],
+   "ea": [
+    "FE-1.16-E1"
    ]
   }
  }
