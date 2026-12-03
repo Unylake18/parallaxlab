@@ -137,6 +137,47 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F4-4.11 | 7.11 | Estrutura atômica |
 | F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
 | F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
+| ET-1.1 | ET 1.1 | Forças como vetores e o Sistema Internacional |
+| ET-1.2 | ET 1.2 | Vetores cartesianos e forças no espaço |
+| ET-1.3 | ET 1.3 | Equilíbrio de uma partícula |
+| ET-1.4 | ET 1.4 | O momento de uma força |
+| ET-1.5 | ET 1.5 | Binários e sistemas equivalentes |
+| ET-1.6 | ET 1.6 | Centro de gravidade e centroides |
+| ET-1.7 | ET 1.7 | Cargas distribuídas e pressão de fluidos |
+| ET-1.8 | ET 1.8 | Equilíbrio de um corpo rígido |
+| ET-1.9 | ET 1.9 | Treliças |
+| ET-1.10 | ET 1.10 | Estruturas e máquinas |
+| ET-1.11 | ET 1.11 | Forças internas em vigas |
+| ET-1.12 | ET 1.12 | Cabos |
+| ET-1.13 | ET 1.13 | Atrito seco |
+| ET-1.14 | ET 1.14 | Atrito em máquinas |
+| ET-1.15 | ET 1.15 | Momentos de inércia |
+| ET-1.16 | ET 1.16 | Trabalho virtual e energia potencial |
+| DN-1.1 | DN 1.1 | Movimento curvilíneo: componentes normal–tangencial e cilíndricas |
+| DN-1.2 | DN 1.2 | Movimento dependente e movimento relativo |
+| DN-1.3 | DN 1.3 | Cinética da partícula em componentes normal–tangencial e cilíndricas |
+| DN-1.4 | DN 1.4 | Potência, eficiência e massa variável |
+| DN-1.5 | DN 1.5 | Cinemática plana do corpo rígido: translação, rotação e movimento absoluto |
+| DN-1.6 | DN 1.6 | Velocidade relativa e centro instantâneo de velocidade nula |
+| DN-1.7 | DN 1.7 | Aceleração relativa e mecanismos de barras |
+| DN-1.8 | DN 1.8 | Eixos em rotação e a aceleração de Coriolis |
+| DN-1.9 | DN 1.9 | Cinética plana do corpo rígido: força e aceleração |
+| DN-1.10 | DN 1.10 | Trabalho e energia do corpo rígido |
+| DN-1.11 | DN 1.11 | Impulso e quantidade de movimento do corpo rígido |
+| DN-1.12 | DN 1.12 | Cinemática tridimensional do corpo rígido |
+| DN-1.13 | DN 1.13 | Cinética tridimensional e giroscópios |
+| DN-1.14 | DN 1.14 | Vibrações mecânicas |
+| MS-1.4 | MS 1.4 | Tensão e deformação |
+| MS-1.5 | MS 1.5 | Carga axial |
+| MS-1.6 | MS 1.6 | Energia de deformação |
+| MS-1.7 | MS 1.7 | Torção |
+| MS-1.8 | MS 1.8 | Flexão |
+| MS-1.9 | MS 1.9 | Cisalhamento em vigas |
+| MS-1.10 | MS 1.10 | Estado plano de tensões e círculo de Mohr |
+| MS-1.11 | MS 1.11 | Deflexão de vigas |
+| MS-1.12 | MS 1.12 | Flambagem de colunas |
+| MS-1.13 | MS 1.13 | Critérios de falha |
+| MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
 | EM-1 | EM 1 | Análise vetorial |
 | EM-2 | EM 2 | Eletrostática |
 | EM-3 | EM 3 | Potenciais |
@@ -149,6 +190,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | EM-10 | EM 10 | Potenciais e campos |
 | EM-11 | EM 11 | Radiação |
 | EM-12 | EM 12 | Eletrodinâmica e relatividade |
+| E2-1.1 | E2 1.1 | Funções de Green e problemas de contorno |
+| E2-1.2 | E2 1.2 | Multipolos e harmônicos esféricos |
+| E2-1.3 | E2 1.3 | Meios dispersivos e propagação |
+| E2-1.4 | E2 1.4 | Guias de onda e cavidades |
+| E2-1.5 | E2 1.5 | Antenas e radiação multipolar |
+| E2-1.6 | E2 1.6 | Espalhamento e difração |
+| E2-1.7 | E2 1.7 | Relatividade restrita e o tensor do campo |
+| E2-1.8 | E2 1.8 | Partículas relativísticas em campos |
+| E2-1.9 | E2 1.9 | Liénard–Wiechert e a fórmula de Larmor |
+| E2-1.10 | E2 1.10 | Radiação síncrotron, Cherenkov e transição |
+| E2-1.11 | E2 1.11 | Bremsstrahlung e o método dos quanta virtuais |
+| E2-1.12 | E2 1.12 | Reação da radiação e modelos clássicos do elétron |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
 | C1-1.3 | 8.3 | Limite e continuidade |
@@ -347,7 +400,8 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FE-1.12 | FE 1.12 | Fenômenos críticos |
 | FE-1.13 | FE 1.13 | Flutuações e fora do equilíbrio |
 | FE-1.14 | FE 1.14 | Teoria cinética e equação de Boltzmann |
-| FE-1.15 | FE 1.15 | Processos estocásticos: Markov e Fokker–Planck |
+| FE-1.15 | FE 1.15 | Processos estocásticos: Langevin, Fokker–Planck e Monte Carlo |
+| FE-1.16 | FE 1.16 | Escala e grupo de renormalização |
 | FM-1.1 | FM 1.1 | Números complexos e funções analíticas |
 | FM-1.2 | FM 1.2 | Integração complexa |
 | FM-1.3 | FM 1.3 | Séries de Laurent e resíduos |
@@ -380,20 +434,6 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FC-1.12 | FC 1.12 | Luz em pacotes: corpo negro, fotoelétrico e Compton medidos |
 | FC-1.13 | FC 1.13 | O átomo medido: Rutherford, Balmer, Franck–Hertz e Moseley |
 | FC-1.14 | FC 1.14 | Spin e ondas de matéria no laboratório |
-| MS-1.1 | MS 1.1 | Equilíbrio e reações de apoio |
-| MS-1.2 | MS 1.2 | Treliças e estruturas |
-| MS-1.3 | MS 1.3 | Esforços internos |
-| MS-1.4 | MS 1.4 | Tensão e deformação |
-| MS-1.5 | MS 1.5 | Carga axial |
-| MS-1.6 | MS 1.6 | Energia de deformação |
-| MS-1.7 | MS 1.7 | Torção |
-| MS-1.8 | MS 1.8 | Flexão |
-| MS-1.9 | MS 1.9 | Cisalhamento em vigas |
-| MS-1.10 | MS 1.10 | Estado plano de tensões e círculo de Mohr |
-| MS-1.11 | MS 1.11 | Deflexão de vigas |
-| MS-1.12 | MS 1.12 | Flambagem de colunas |
-| MS-1.13 | MS 1.13 | Critérios de falha |
-| MS-1.14 | MS 1.14 | Cascas, vasos de pressão e extensões |
 | GA-1.1 | GA 1.1 | Vetores no plano e no espaço |
 | GA-1.2 | GA 1.2 | Produto escalar |
 | GA-1.3 | GA 1.3 | Produto vetorial e produto misto |

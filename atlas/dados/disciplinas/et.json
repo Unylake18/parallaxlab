@@ -1,0 +1,1028 @@
+{
+ "disciplina": {
+  "key": "et",
+  "num": 0,
+  "name": "Estática",
+  "intro": [],
+  "ordem": "",
+  "livros": "Hibbeler, Estática: Mecânica para Engenharia (14ª ed.)",
+  "tag": "Como as estruturas ficam paradas: forças, momentos, treliças, vigas e atrito.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Forças e partículas",
+    "ids": [
+     "ET 1.1",
+     "ET 1.2",
+     "ET 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Momentos, centroides e cargas",
+    "ids": [
+     "ET 1.4",
+     "ET 1.5",
+     "ET 1.6",
+     "ET 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Corpos rígidos e estruturas",
+    "ids": [
+     "ET 1.8",
+     "ET 1.9",
+     "ET 1.10",
+     "ET 1.11",
+     "ET 1.12"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Atrito",
+    "ids": [
+     "ET 1.13",
+     "ET 1.14"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Propriedades das seções e energia",
+    "ids": [
+     "ET 1.15",
+     "ET 1.16"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "ET 1.1",
+    "name": "Forças como vetores e o Sistema Internacional",
+    "novo": true,
+    "topics": [
+     "conceitos fundamentais: espaço, tempo, massa e força;",
+     "partículas, corpos rígidos e as leis de Newton;",
+     "o Sistema Internacional de Unidades e os cálculos numéricos;",
+     "escalares e vetores;",
+     "operações vetoriais;",
+     "adição vetorial de forças;",
+     "adição de um sistema de forças coplanares por componentes;",
+     "procedimento geral para resolver problemas de engenharia."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.1; 4.2.",
+     "Âncora sugerida": "“Dois rebocadores puxam o mesmo navio: que força o navio sente?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 1.1–1.4 · T2: Hibbeler, Estática 2.1–2.3 · T3: Hibbeler, Estática 1.5, 2.4"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "ET 1.2",
+    "name": "Vetores cartesianos e forças no espaço",
+    "novo": true,
+    "topics": [
+     "vetores cartesianos;",
+     "adição de vetores cartesianos;",
+     "vetores posição;",
+     "vetor força orientado ao longo de uma reta;",
+     "produto escalar;",
+     "componentes paralela e perpendicular de uma força."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.1; GA 1.2; GA 1.3.",
+     "Âncora sugerida": "“Como se calcula a força em cada cabo que segura uma torre de rádio?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 2.5–2.6 · T2: Hibbeler, Estática 2.7–2.8 · T3: Hibbeler, Estática 2.9"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "ET 1.3",
+    "name": "Equilíbrio de uma partícula",
+    "novo": true,
+    "topics": [
+     "condição de equilíbrio de uma partícula;",
+     "o diagrama de corpo livre: molas, cabos e polias;",
+     "sistemas de forças coplanares;",
+     "sistemas de forças tridimensionais."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.2; 4.4.",
+     "Âncora sugerida": "“Por que um varal esticado nunca fica perfeitamente reto?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 3.1–3.2 · T2: Hibbeler, Estática 3.3 · T3: Hibbeler, Estática 3.4"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "ET 1.4",
+    "name": "O momento de uma força",
+    "novo": true,
+    "topics": [
+     "momento de uma força: formulação escalar;",
+     "produto vetorial;",
+     "momento de uma força: formulação vetorial;",
+     "o princípio dos momentos;",
+     "momento de uma força em relação a um eixo especificado."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.2; GA 1.3.",
+     "Âncora sugerida": "“Por que uma chave de cabo longo solta o parafuso sem esforço?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 4.1 · T2: Hibbeler, Estática 4.2–4.3 · T3: Hibbeler, Estática 4.4 · T4: Hibbeler, Estática 4.5"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "ET 1.5",
+    "name": "Binários e sistemas equivalentes",
+    "novo": true,
+    "topics": [
+     "momento de um binário;",
+     "binários equivalentes;",
+     "simplificação de um sistema de forças e binários;",
+     "simplificações adicionais de um sistema de forças e binários;",
+     "o sistema equivalente mais simples: força e binário colineares."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.4.",
+     "Âncora sugerida": "“Como uma chave de roda em cruz gira o parafuso sem empurrar o carro?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 4.6 · T2: Hibbeler, Estática 4.7 · T3: Hibbeler, Estática 4.8"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "ET 1.6",
+    "name": "Centro de gravidade e centroides",
+    "novo": true,
+    "topics": [
+     "centro de gravidade, centro de massa e centroide de um corpo;",
+     "centroide de corpos compostos;",
+     "teoremas de Pappus e Guldinus: área e volume de superfícies de revolução."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.5; 8.13.",
+     "Âncora sugerida": "“Por que uma carreta carregada alto tomba antes de um carro esportivo?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 9.1 · T2: Hibbeler, Estática 9.2 · T3: Hibbeler, Estática 9.3"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "ET 1.7",
+    "name": "Cargas distribuídas e pressão de fluidos",
+    "novo": true,
+    "topics": [
+     "redução de um carregamento distribuído simples;",
+     "resultante de um carregamento distribuído geral;",
+     "pressão de fluidos;",
+     "a força sobre uma comporta."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.6; ET 1.5.",
+     "Âncora sugerida": "“Como o engenheiro troca o peso da neve num telhado por uma única força?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 4.9 · T2: Hibbeler, Estática 9.4 · T3: Hibbeler, Estática 9.5"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "ET 1.8",
+    "name": "Equilíbrio de um corpo rígido",
+    "novo": true,
+    "topics": [
+     "condições de equilíbrio do corpo rígido;",
+     "diagramas de corpo livre: apoios e reações;",
+     "equações de equilíbrio;",
+     "membros de duas e de três forças;",
+     "equilíbrio de um corpo rígido em três dimensões;",
+     "restrições e determinância estática."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.5; ET 1.7.",
+     "Âncora sugerida": "“Como saber a força em cada apoio de uma ponte quando um caminhão passa?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 5.1–5.2 · T2: Hibbeler, Estática 5.3 · T3: Hibbeler, Estática 5.4 · T4: Hibbeler, Estática 5.5–5.7"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "ET 1.9",
+    "name": "Treliças",
+    "novo": true,
+    "topics": [
+     "treliças simples;",
+     "o método dos nós;",
+     "membros de força zero;",
+     "o método das seções;",
+     "treliças espaciais."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.8.",
+     "Âncora sugerida": "“Por que as pontes de ferro são feitas de triângulos?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 6.1–6.2 · T2: Hibbeler, Estática 6.3 · T3: Hibbeler, Estática 6.4 · T4: Hibbeler, Estática 6.5"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "ET 1.10",
+    "name": "Estruturas e máquinas",
+    "novo": true,
+    "topics": [
+     "estruturas: desmontar e analisar cada membro;",
+     "máquinas e mecanismos."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.9.",
+     "Âncora sugerida": "“Como um alicate multiplica a força da sua mão?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 6.6 · T2: Hibbeler, Estática 6.6"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "ET 1.11",
+    "name": "Forças internas em vigas",
+    "novo": true,
+    "topics": [
+     "cargas internas: força normal, cortante, momento fletor e torque;",
+     "equações e diagramas de força cortante e de momento fletor;",
+     "relações entre carga distribuída, força cortante e momento fletor."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.8; ET 1.9.",
+     "Âncora sugerida": "“Por que uma tábua de pé aguenta muito mais que deitada?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 7.1 · T2: Hibbeler, Estática 7.2 · T3: Hibbeler, Estática 7.3"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "ET 1.12",
+    "name": "Cabos",
+    "novo": true,
+    "topics": [
+     "cabo sujeito a cargas concentradas;",
+     "cabo sujeito a uma carga distribuída uniforme;",
+     "cabo sob o próprio peso."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.7; ET 1.11.",
+     "Âncora sugerida": "“Por que a ponte pênsil desenha uma parábola e o varal, uma catenária?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 7.4 · T2: Hibbeler, Estática 7.4 · T3: Hibbeler, Estática 7.4"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "ET 1.13",
+    "name": "Atrito seco",
+    "novo": true,
+    "topics": [
+     "atrito estático e cinético;",
+     "ângulos de atrito;",
+     "problemas envolvendo atrito seco;",
+     "tombamento e deslizamento;",
+     "calços."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.8; 4.5.",
+     "Âncora sugerida": "“Por que o carro derrapa mais quando você trava a roda no freio?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 8.1 · T2: Hibbeler, Estática 8.2 · T3: Hibbeler, Estática 8.3"
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "ET 1.14",
+    "name": "Atrito em máquinas",
+    "novo": true,
+    "topics": [
+     "forças de atrito em parafusos;",
+     "forças de atrito em correias planas;",
+     "forças de atrito em mancais de escora, apoios axiais e discos;",
+     "mancais radiais de deslizamento;",
+     "resistência ao rolamento."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.13.",
+     "Âncora sugerida": "“Quantas voltas de corda seguram um navio no cais?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 8.4 · T2: Hibbeler, Estática 8.5 · T3: Hibbeler, Estática 8.6–8.7 · T4: Hibbeler, Estática 8.8"
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "ET 1.15",
+    "name": "Momentos de inércia",
+    "novo": true,
+    "topics": [
+     "definição de momentos de inércia para áreas;",
+     "teorema dos eixos paralelos;",
+     "raio de giração de uma área;",
+     "áreas compostas;",
+     "produto de inércia de uma área;",
+     "momentos de inércia em relação a eixos inclinados;",
+     "círculo de Mohr para momentos de inércia;",
+     "momento de inércia de massa."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.6; 8.13.",
+     "Âncora sugerida": "“Por que uma régua dobra fácil deitada e quase nada de pé?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 10.1–10.3 · T2: Hibbeler, Estática 10.4 · T3: Hibbeler, Estática 10.5–10.7 · T4: Hibbeler, Estática 10.8"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "ET 1.16",
+    "name": "Trabalho virtual e energia potencial",
+    "novo": true,
+    "topics": [
+     "definição de trabalho;",
+     "princípio do trabalho virtual;",
+     "princípio do trabalho virtual para um sistema de corpos rígidos conectados;",
+     "forças conservativas;",
+     "energia potencial;",
+     "critério da energia potencial para o equilíbrio;",
+     "estabilidade da configuração de equilíbrio."
+    ],
+    "f": {
+     "Pré-requisitos": "ET 1.8; 4.8.",
+     "Âncora sugerida": "“Como achar o equilíbrio de um mecanismo sem calcular nenhuma reação?”",
+     "Base bibliográfica": "T1: Hibbeler, Estática 11.1–11.2 · T2: Hibbeler, Estática 11.3–11.4 · T3: Hibbeler, Estática 11.5–11.7"
+    },
+    "disp": "1.16"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "O que é a mecânica: conceitos fundamentais e unidades",
+     "d": [
+      "Conceitos fundamentais: espaço, tempo, massa e força",
+      "Partículas, corpos rígidos e as leis de Newton",
+      "O Sistema Internacional de Unidades e os cálculos numéricos"
+     ],
+     "a": "ET-1.1-T1"
+    },
+    {
+     "t": "Escalares, vetores e a lei do paralelogramo",
+     "d": [
+      "Escalares e vetores",
+      "Operações vetoriais",
+      "Adição vetorial de forças"
+     ],
+     "a": "ET-1.1-T2"
+    },
+    {
+     "t": "Forças coplanares: componentes e resultante",
+     "d": [
+      "Adição de um sistema de forças coplanares por componentes",
+      "Procedimento geral para resolver problemas de engenharia"
+     ],
+     "a": "ET-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Conceitos fundamentais: espaço, tempo, massa e força",
+     "Partículas, corpos rígidos e as leis de Newton",
+     "O Sistema Internacional de Unidades e os cálculos numéricos",
+     "Escalares e vetores",
+     "Operações vetoriais",
+     "Adição vetorial de forças",
+     "Adição de um sistema de forças coplanares por componentes",
+     "Procedimento geral para resolver problemas de engenharia"
+    ]
+   ],
+   "ea": [
+    "ET-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Vetores cartesianos e cossenos diretores",
+     "d": [
+      "Vetores cartesianos",
+      "Adição de vetores cartesianos"
+     ],
+     "a": "ET-1.2-T1"
+    },
+    {
+     "t": "Vetores posição e força orientada ao longo de uma reta",
+     "d": [
+      "Vetores posição",
+      "Vetor força orientado ao longo de uma reta"
+     ],
+     "a": "ET-1.2-T2"
+    },
+    {
+     "t": "O produto escalar: ângulos e projeções",
+     "d": [
+      "Produto escalar",
+      "Componentes paralela e perpendicular de uma força"
+     ],
+     "a": "ET-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Vetores cartesianos",
+     "Adição de vetores cartesianos",
+     "Vetores posição",
+     "Vetor força orientado ao longo de uma reta",
+     "Produto escalar",
+     "Componentes paralela e perpendicular de uma força"
+    ]
+   ],
+   "ea": [
+    "ET-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "A condição de equilíbrio e o diagrama de corpo livre",
+     "d": [
+      "Condição de equilíbrio de uma partícula",
+      "O diagrama de corpo livre: molas, cabos e polias"
+     ],
+     "a": "ET-1.3-T1"
+    },
+    {
+     "t": "Equilíbrio no plano: cabos, molas e polias",
+     "d": [
+      "Sistemas de forças coplanares"
+     ],
+     "a": "ET-1.3-T2"
+    },
+    {
+     "t": "Equilíbrio no espaço: o tripé de cabos",
+     "d": [
+      "Sistemas de forças tridimensionais"
+     ],
+     "a": "ET-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condição de equilíbrio de uma partícula",
+     "O diagrama de corpo livre: molas, cabos e polias",
+     "Sistemas de forças coplanares",
+     "Sistemas de forças tridimensionais"
+    ]
+   ],
+   "ea": [
+    "ET-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Momento escalar: força vezes braço",
+     "d": [
+      "Momento de uma força: formulação escalar"
+     ],
+     "a": "ET-1.4-T1"
+    },
+    {
+     "t": "Produto vetorial e momento em forma vetorial",
+     "d": [
+      "Produto vetorial",
+      "Momento de uma força: formulação vetorial"
+     ],
+     "a": "ET-1.4-T2"
+    },
+    {
+     "t": "O princípio dos momentos de Varignon",
+     "d": [
+      "O princípio dos momentos"
+     ],
+     "a": "ET-1.4-T3"
+    },
+    {
+     "t": "Momento em relação a um eixo",
+     "d": [
+      "Momento de uma força em relação a um eixo especificado"
+     ],
+     "a": "ET-1.4-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Momento de uma força: formulação escalar",
+     "Produto vetorial",
+     "Momento de uma força: formulação vetorial",
+     "O princípio dos momentos",
+     "Momento de uma força em relação a um eixo especificado"
+    ]
+   ],
+   "ea": [
+    "ET-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "O momento de um binário",
+     "d": [
+      "Momento de um binário",
+      "Binários equivalentes"
+     ],
+     "a": "ET-1.5-T1"
+    },
+    {
+     "t": "Simplificação de um sistema de forças e binários",
+     "d": [
+      "Simplificação de um sistema de forças e binários"
+     ],
+     "a": "ET-1.5-T2"
+    },
+    {
+     "t": "Do sistema concorrente ao parafuso de torque",
+     "d": [
+      "Simplificações adicionais de um sistema de forças e binários",
+      "O sistema equivalente mais simples: força e binário colineares"
+     ],
+     "a": "ET-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Momento de um binário",
+     "Binários equivalentes",
+     "Simplificação de um sistema de forças e binários",
+     "Simplificações adicionais de um sistema de forças e binários",
+     "O sistema equivalente mais simples: força e binário colineares"
+    ]
+   ],
+   "ea": [
+    "ET-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Centro de gravidade, centro de massa e centroide",
+     "d": [
+      "Centro de gravidade, centro de massa e centroide de um corpo"
+     ],
+     "a": "ET-1.6-T1"
+    },
+    {
+     "t": "Corpos compostos",
+     "d": [
+      "Centroide de corpos compostos"
+     ],
+     "a": "ET-1.6-T2"
+    },
+    {
+     "t": "Os teoremas de Pappus e Guldinus",
+     "d": [
+      "Teoremas de Pappus e Guldinus: área e volume de superfícies de revolução"
+     ],
+     "a": "ET-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Centro de gravidade, centro de massa e centroide de um corpo",
+     "Centroide de corpos compostos",
+     "Teoremas de Pappus e Guldinus: área e volume de superfícies de revolução"
+    ]
+   ],
+   "ea": [
+    "ET-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Redução de um carregamento distribuído simples",
+     "d": [
+      "Redução de um carregamento distribuído simples"
+     ],
+     "a": "ET-1.7-T1"
+    },
+    {
+     "t": "Resultante de um carregamento distribuído geral",
+     "d": [
+      "Resultante de um carregamento distribuído geral"
+     ],
+     "a": "ET-1.7-T2"
+    },
+    {
+     "t": "Pressão de fluidos: comportas e paredes de represa",
+     "d": [
+      "Pressão de fluidos",
+      "A força sobre uma comporta"
+     ],
+     "a": "ET-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Redução de um carregamento distribuído simples",
+     "Resultante de um carregamento distribuído geral",
+     "Pressão de fluidos",
+     "A força sobre uma comporta"
+    ]
+   ],
+   "ea": [
+    "ET-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Apoios, reações e o diagrama de corpo livre",
+     "d": [
+      "Condições de equilíbrio do corpo rígido",
+      "Diagramas de corpo livre: apoios e reações"
+     ],
+     "a": "ET-1.8-T1"
+    },
+    {
+     "t": "Equações de equilíbrio no plano",
+     "d": [
+      "Equações de equilíbrio"
+     ],
+     "a": "ET-1.8-T2"
+    },
+    {
+     "t": "Membros de duas e de três forças",
+     "d": [
+      "Membros de duas e de três forças"
+     ],
+     "a": "ET-1.8-T3"
+    },
+    {
+     "t": "Equilíbrio no espaço, restrições e determinância estática",
+     "d": [
+      "Equilíbrio de um corpo rígido em três dimensões",
+      "Restrições e determinância estática"
+     ],
+     "a": "ET-1.8-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condições de equilíbrio do corpo rígido",
+     "Diagramas de corpo livre: apoios e reações",
+     "Equações de equilíbrio",
+     "Membros de duas e de três forças",
+     "Equilíbrio de um corpo rígido em três dimensões",
+     "Restrições e determinância estática"
+    ]
+   ],
+   "ea": [
+    "ET-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Treliças simples e o método dos nós",
+     "d": [
+      "Treliças simples",
+      "O método dos nós"
+     ],
+     "a": "ET-1.9-T1"
+    },
+    {
+     "t": "Membros de força zero",
+     "d": [
+      "Membros de força zero"
+     ],
+     "a": "ET-1.9-T2"
+    },
+    {
+     "t": "O método das seções",
+     "d": [
+      "O método das seções"
+     ],
+     "a": "ET-1.9-T3"
+    },
+    {
+     "t": "Treliças espaciais",
+     "d": [
+      "Treliças espaciais"
+     ],
+     "a": "ET-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Treliças simples",
+     "O método dos nós",
+     "Membros de força zero",
+     "O método das seções",
+     "Treliças espaciais"
+    ]
+   ],
+   "ea": [
+    "ET-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Estruturas com membros de várias forças",
+     "d": [
+      "Estruturas: desmontar e analisar cada membro"
+     ],
+     "a": "ET-1.10-T1"
+    },
+    {
+     "t": "Máquinas: alicates, guindastes e mecanismos",
+     "d": [
+      "Máquinas e mecanismos"
+     ],
+     "a": "ET-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Estruturas: desmontar e analisar cada membro",
+     "Máquinas e mecanismos"
+    ]
+   ],
+   "ea": [
+    "ET-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Cargas internas em membros estruturais",
+     "d": [
+      "Cargas internas: força normal, cortante, momento fletor e torque"
+     ],
+     "a": "ET-1.11-T1"
+    },
+    {
+     "t": "Diagramas de força cortante e de momento fletor",
+     "d": [
+      "Equações e diagramas de força cortante e de momento fletor"
+     ],
+     "a": "ET-1.11-T2"
+    },
+    {
+     "t": "Carga distribuída, cortante e momento fletor",
+     "d": [
+      "Relações entre carga distribuída, força cortante e momento fletor"
+     ],
+     "a": "ET-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Cargas internas: força normal, cortante, momento fletor e torque",
+     "Equações e diagramas de força cortante e de momento fletor",
+     "Relações entre carga distribuída, força cortante e momento fletor"
+    ]
+   ],
+   "ea": [
+    "ET-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Cabo sob cargas concentradas",
+     "d": [
+      "Cabo sujeito a cargas concentradas"
+     ],
+     "a": "ET-1.12-T1"
+    },
+    {
+     "t": "Cabo sob carga uniforme: a parábola da ponte pênsil",
+     "d": [
+      "Cabo sujeito a uma carga distribuída uniforme"
+     ],
+     "a": "ET-1.12-T2"
+    },
+    {
+     "t": "Cabo sob o próprio peso: a catenária",
+     "d": [
+      "Cabo sob o próprio peso"
+     ],
+     "a": "ET-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Cabo sujeito a cargas concentradas",
+     "Cabo sujeito a uma carga distribuída uniforme",
+     "Cabo sob o próprio peso"
+    ]
+   ],
+   "ea": [
+    "ET-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Características do atrito seco",
+     "d": [
+      "Atrito estático e cinético",
+      "Ângulos de atrito"
+     ],
+     "a": "ET-1.13-T1"
+    },
+    {
+     "t": "Problemas com atrito: tombar ou deslizar",
+     "d": [
+      "Problemas envolvendo atrito seco",
+      "Tombamento e deslizamento"
+     ],
+     "a": "ET-1.13-T2"
+    },
+    {
+     "t": "Calços: levantar uma pedra com uma cunha",
+     "d": [
+      "Calços"
+     ],
+     "a": "ET-1.13-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Atrito estático e cinético",
+     "Ângulos de atrito",
+     "Problemas envolvendo atrito seco",
+     "Tombamento e deslizamento",
+     "Calços"
+    ]
+   ],
+   "ea": [
+    "ET-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "Atrito em parafusos",
+     "d": [
+      "Forças de atrito em parafusos"
+     ],
+     "a": "ET-1.14-T1"
+    },
+    {
+     "t": "Atrito em correias planas: a fórmula do cabrestante",
+     "d": [
+      "Forças de atrito em correias planas"
+     ],
+     "a": "ET-1.14-T2"
+    },
+    {
+     "t": "Mancais de escora, apoios axiais e mancais radiais",
+     "d": [
+      "Forças de atrito em mancais de escora, apoios axiais e discos",
+      "Mancais radiais de deslizamento"
+     ],
+     "a": "ET-1.14-T3"
+    },
+    {
+     "t": "A resistência ao rolamento",
+     "d": [
+      "Resistência ao rolamento"
+     ],
+     "a": "ET-1.14-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Forças de atrito em parafusos",
+     "Forças de atrito em correias planas",
+     "Forças de atrito em mancais de escora, apoios axiais e discos",
+     "Mancais radiais de deslizamento",
+     "Resistência ao rolamento"
+    ]
+   ],
+   "ea": [
+    "ET-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Momento de inércia de área: definição, eixos paralelos e raio de giração",
+     "d": [
+      "Definição de momentos de inércia para áreas",
+      "Teorema dos eixos paralelos",
+      "Raio de giração de uma área"
+     ],
+     "a": "ET-1.15-T1"
+    },
+    {
+     "t": "Momentos de inércia de áreas compostas",
+     "d": [
+      "Áreas compostas"
+     ],
+     "a": "ET-1.15-T2"
+    },
+    {
+     "t": "Produto de inércia, eixos inclinados e o círculo de Mohr",
+     "d": [
+      "Produto de inércia de uma área",
+      "Momentos de inércia em relação a eixos inclinados",
+      "Círculo de Mohr para momentos de inércia"
+     ],
+     "a": "ET-1.15-T3"
+    },
+    {
+     "t": "Momento de inércia de massa",
+     "d": [
+      "Momento de inércia de massa"
+     ],
+     "a": "ET-1.15-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de momentos de inércia para áreas",
+     "Teorema dos eixos paralelos",
+     "Raio de giração de uma área",
+     "Áreas compostas",
+     "Produto de inércia de uma área",
+     "Momentos de inércia em relação a eixos inclinados",
+     "Círculo de Mohr para momentos de inércia",
+     "Momento de inércia de massa"
+    ]
+   ],
+   "ea": [
+    "ET-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Definição de trabalho e o princípio do trabalho virtual",
+     "d": [
+      "Definição de trabalho",
+      "Princípio do trabalho virtual"
+     ],
+     "a": "ET-1.16-T1"
+    },
+    {
+     "t": "Sistemas de corpos conectados e forças conservativas",
+     "d": [
+      "Princípio do trabalho virtual para um sistema de corpos rígidos conectados",
+      "Forças conservativas"
+     ],
+     "a": "ET-1.16-T2"
+    },
+    {
+     "t": "Energia potencial, equilíbrio e estabilidade",
+     "d": [
+      "Energia potencial",
+      "Critério da energia potencial para o equilíbrio",
+      "Estabilidade da configuração de equilíbrio"
+     ],
+     "a": "ET-1.16-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de trabalho",
+     "Princípio do trabalho virtual",
+     "Princípio do trabalho virtual para um sistema de corpos rígidos conectados",
+     "Forças conservativas",
+     "Energia potencial",
+     "Critério da energia potencial para o equilíbrio",
+     "Estabilidade da configuração de equilíbrio"
+    ]
+   ],
+   "ea": [
+    "ET-1.16-E1"
+   ]
+  }
+ }
+}

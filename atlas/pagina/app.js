@@ -1,4 +1,5 @@
-const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms', 'tm', 'rg', 'co', 'fl', 'pa', 'nu', 'es']);
+const ENG = new Set(['ms', 'et', 'dn']);
+const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms', 'et', 'dn', 'e2', 'tm', 'rg', 'co', 'fl', 'pa', 'nu', 'es']);
 var DS = {k: 'tudo', s: 'todas', v: 'disc', d: ''};
 var FOCO = (() => { try { return localStorage.getItem('pl-foco') !== '0'; } catch(e) { return true; } })();
 var FASES_ORD = ['pauta', 'roteiro', 'preview', 'voz', 'final'];
@@ -26,9 +27,8 @@ const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace(
   const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
   return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção' + (v && v.fase ? ' · ' + esc(FASE[v.fase] || v.fase) : '')}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
-  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói.', ['d4','d5','d6','d7','em','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
-  ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','a2','pe','d14','vc','d15','cn','fm','fc']],
-  ['Engenharia', 'Aplicações que usam a base das duas trilhas.', ['ms']]];
+  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói. Em coral, as disciplinas de engenharia que os cursos de física e matemática não trazem.', ['d4','d5','d6','d7','et','dn','ms','em','e2','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
+  ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','a2','pe','d14','vc','d15','cn','fm','fc']],];
 { const seq = TRILHAS.flatMap(t => t[2]); DATA.discs.sort((a,b) => seq.indexOf(a.key) - seq.indexOf(b.key)); }
 const ST = {entregue:['ok','Entregue'], producao:['prod','Em produção']};
 const ORDER = ['entregue','producao'];
@@ -46,7 +46,7 @@ DATA.vids.forEach(v => (VBY[v.m] = VBY[v.m] || []).push(v));
 const NMOD = Object.keys(MODS).length;
 const KINDS = [['tudo','Tudo'],['longo','Longos'],['curto','Curtos']];
 const FILTERS = [['todos','Todas'],['entregue','Entregue'],['producao','Em produção'],['sem','Sem vídeo']];
-const SHORT = {d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromag.',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termodinâmica',rg:'Rel. Geral',co:'Cosmologia',fl:'Fluidos',pa:'Partículas',nu:'Nuclear',es:'Est. Sólido',a2:'Álg. Linear II',vc:'Var. Complexas',cn:'Cálc. Numérico'};
+const SHORT = {d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromag.',e2:'Eletromag. II',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termodinâmica',rg:'Rel. Geral',co:'Cosmologia',fl:'Fluidos',pa:'Partículas',nu:'Nuclear',es:'Est. Sólido',a2:'Álg. Linear II',vc:'Var. Complexas',cn:'Cálc. Numérico'};
 const TAG = {
   d4:'Movimento, forças, energia e colisões: a física que dá para ver acontecendo.',
   d5:'Tudo que oscila, flui ou esquenta: ondas, som, fluidos e termodinâmica.',
@@ -61,10 +61,10 @@ const TAG = {
   d14:'Modelagem, Laplace completo e sistemas dinâmicos: o que vem depois do básico de EDO.',
   d15:'Ondas, calor e potenciais: equações no espaço e no tempo, com Fourier.'
 };
-const NFAM_ = {ma:'Mecânica Analítica',mq:'Mecânica Quântica',fe:'Física Estatística',fm:'Física Matemática',fc:'Física Experimental e Computacional',ms:'Mecânica dos Sólidos',ga:'Geometria Analítica',pe:'Probabilidade e Estatística',tm:'Termodinâmica',rg:'Relatividade Geral',co:'Cosmologia',fl:'Mecânica dos Fluidos',pa:'Física de Partículas',nu:'Física Nuclear',es:'Física do Estado Sólido',a2:'Álgebra Linear II',vc:'Variáveis Complexas',cn:'Cálculo Numérico'};
+const NFAM_ = {ma:'Mecânica Analítica',mq:'Mecânica Quântica',fe:'Física Estatística',fm:'Física Matemática',fc:'Física Experimental e Computacional',ms:'Mecânica dos Sólidos',et:'Estática',dn:'Dinâmica',e2:'Eletromagnetismo II',ga:'Geometria Analítica',pe:'Probabilidade e Estatística',tm:'Termodinâmica',rg:'Relatividade Geral',co:'Cosmologia',fl:'Mecânica dos Fluidos',pa:'Física de Partículas',nu:'Física Nuclear',es:'Física do Estado Sólido',a2:'Álgebra Linear II',vc:'Variáveis Complexas',cn:'Cálculo Numérico'};
 const FAM = {...NFAM_, d4:'Física I',d5:'Física II',d6:'Física III',d7:'Física IV',em:'Eletromagnetismo',d8:'Cálculo I',d9:'Cálculo II',d10:'Cálculo III',d11:'Cálculo IV',d13:'Álgebra Linear',d14:'EDO',d15:'EDP'};
 const SH0 = {d4:'Fís. I',d5:'Fís. II',d6:'Fís. III',d7:'Fís. IV',em:'Eletromag.',d8:'Cálc. I',d9:'Cálc. II',d10:'Cálc. III',d11:'Cálc. IV',d13:'Álg. Linear',d14:'EDO',d15:'EDP'};
-const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termo.',rg:'Rel. Geral',co:'Cosmo.',fl:'Fluidos',pa:'Partíc.',nu:'Nuclear',es:'Est. Sól.',a2:'Álg. Lin. II',vc:'Complexas',cn:'Numérico'});
+const SH = Object.assign({}, SH0, {ma:'Mec. Analítica',mq:'Quântica',fe:'Estatística',fm:'Fís. Matemática',fc:'Exp. e Comp.',ms:'Sólidos',et:'Estática',dn:'Dinâmica',e2:'Eletromag. II',ga:'Geom. Analítica',pe:'Prob. e Estat.',tm:'Termo.',rg:'Rel. Geral',co:'Cosmo.',fl:'Fluidos',pa:'Partíc.',nu:'Nuclear',es:'Est. Sól.',a2:'Álg. Lin. II',vc:'Complexas',cn:'Numérico'});
 const dsp = id => MODS[id].m.disp;
 const lbl = (id, from) => MODS[id].d.key === from ? dsp(id) : SH[MODS[id].d.key] + ' ' + dsp(id);
 const TABS = [{k:'geral',n:'Visão geral'}, ...DATA.discs.map(d => ({k:d.key, n:SHORT[d.key] || d.name})), {k:'mapa',n:'Mapa'}, {k:'videos',n:'Vídeos'}, {k:'avancadas',n:'Avançadas'}];
@@ -94,7 +94,7 @@ function ring(c, n, label){
   return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(140,160,255,.12)" stroke-width="8"/>${segs}</svg><div class="v"><b data-count="${pct}">${pct}%</b><small>${label}</small></div>`;
 }
 function linkify(t, from){
-  return esc(t).replace(/((?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN) \d+\.\d+|EM \d+\b(?!\.\d)|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `<a href="#" data-go="${x}">${lbl(x, from)}</a>` : x)
+  return esc(t).replace(/((?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN|ET|DN|E2) \d+\.\d+|EM \d+\b(?!\.\d)|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `<a href="#" data-go="${x}">${lbl(x, from)}</a>` : x)
     .replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*/g,'');
 }
 function vcard(v, withMod){
@@ -216,7 +216,7 @@ function discCards(){
   const D = k => DATA.discs.find(x => x.key === k);
   const G = TRILHAS;
   let num = 0; const card = k => { const d = D(k); num++; if (!d) return ''; const c = cover(d.mods), n = d.mods.length, pct = Math.round(100*c.entregue/n);
-    return `<button class="dc" data-tab="${k}" data-tr="${TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}" title="${esc((TAG[k] || d.tag || '') + (planSum(k) ? ' · ' + (planSum(k).t + planSum(k).e) + ' vídeos no plano · ' + hrs(planSum(k).min) : ''))}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dm"><b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
+    return `<button class="dc" data-tab="${k}" data-tr="${ENG.has(k) ? 2 : TRILHAS.findIndex(t => t[2].includes(k))}" style="--i:${num}" title="${esc((TAG[k] || d.tag || '') + (planSum(k) ? ' · ' + (planSum(k).t + planSum(k).e) + ' vídeos no plano · ' + hrs(planSum(k).min) : ''))}"><span class="spot" aria-hidden="true"></span><span class="dn"><u>${num}</u>${esc(FAM[k])}</span><span class="dm"><b>${c.entregue}</b>/${n} módulos${c.producao ? ` · <em>${c.producao} em produção</em>` : ''}</span><i><s style="width:${pct}%"></s></i></button>`; };
   return `<section class="dcs"><div class="sechr"><h2 class="sech">Disciplinas</h2><button type="button" class="maplk" data-tab="mapa">Mapa de todos os módulos →</button></div>` + G.map(([t,sub,ks]) => { num = 0; return `<div class="dcg"><div class="dcl">${t}<span>${sub}</span></div><div class="dcgrid">${ks.map(card).join('')}</div></div>`; }).join('') + `</section>`;
 }
 function renderNav(searching){
@@ -581,7 +581,7 @@ function textoYT(slot){
   const n = +sl.slice(1) - 1, it = sl[0] === 'T' ? pl.t[n] : null, pontos = it && it.d ? it.d : ((pl.ed || [])[n] || []);
   const vidOf = x => x.ok ? VID1(x.ok) : null, noAr = v => v && v.s === 'entregue' && v.pub && /^https:\/\//.test(v.pub.url || '');
   const antes = S.slice(0, i).filter(x => x.mid === me.mid);
-  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
+  const pre = []; String((mod.f || {})['Pré-requisitos'] || '').replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN|ET|DN|E2) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, id => { if (MODS[id] && id !== mod.id && !pre.includes(id)) pre.push(id); return id; });
   const dosPre = pre.flatMap(id => (VBY[id] || []).filter(v => v.k === 'longo'));
   const cands = [...antes.map(vidOf).filter(Boolean), ...dosPre].filter((v, j, a) => a.findIndex(z => z.id === v.id) === j);
   const citar = cands.filter(noAr), naoCitar = cands.filter(v => v.s === 'entregue' && !noAr(v));
@@ -615,7 +615,7 @@ function textoYT(slot){
 const LIV_FIS = 'Moysés, Curso de Física Básica (rigor e os problemas mais difíceis) + Sears/Young & Freedman, Física (didática, exemplos, aplicações e base dos exercícios); Feynman, Lições de Física, como consulta teórica';
 const limpaT = t => String(t).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim();
 // "5.1" é o código interno do módulo: para quem não tem o Atlas, vira "Fís. II 2.1 (Movimento harmônico simples)"
-const nomeRef = t => limpaT(t).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN) \d+\.\d+|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `${SH[MODS[x].d.key]} ${MODS[x].m.disp} (${limpaT(MODS[x].m.name)})` : x);
+const nomeRef = t => limpaT(t).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN|ET|DN|E2) \d+\.\d+|\b\d{1,2}\.\d{1,2}(?!\.?\d))/g, x => MODS[x] ? `${SH[MODS[x].d.key]} ${MODS[x].m.disp} (${limpaT(MODS[x].m.name)})` : x);
 const PM_REGRAS = `SOBRE O CANAL E O PADRÃO DE PRODUÇÃO (valem para todo vídeo)
 - Parallax Lab: canal faceless de física e matemática. Animação em Manim (2D é a base); 3D só em Three.js, onde a câmera trabalha (nunca 3D dentro do Manim, nunca Blender). Voz ElevenLabs; nos longos a legenda é um .srt separado.
 - Formato longo horizontal 16:9 (1920×1080; preview 960×540 a 15 fps). Teoria: 15–20 min, uma ideia por vídeo. Exercícios integradores: cerca de 30 min. A voz fala ≈ 3 palavras por segundo (use 3 para orçar a duração). A duração é sempre completa: não ofereça cortar âncoras.
@@ -801,7 +801,7 @@ function constelBuild(){
   const N = ids.map(id => { const c = ctr[di[MODS[id].d.key]]; return {id, d: di[MODS[id].d.key], x: c[0] + (rnd() - .5) * 80, y: c[1] + (rnd() - .5) * 80, vx: 0, vy: 0}; });
   const E = [], seen = new Set();
   ids.forEach(id => { const f = (MODS[id].m.f || {})['Pré-requisitos'] || '';
-    String(f).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, p => { if (MODS[p] && p !== id) { const k = p + '>' + id; if (!seen.has(k)) { seen.add(k); E.push([idx[p], idx[id]]); } } return p; }); });
+    String(f).replace(/(EM \d+\b(?!\.\d)|(?:MA|MQ|FE|FM|FC|MS|GA|PE|TM|RG|CO|FL|PA|NU|ES|A2|VC|CN|ET|DN|E2) \d+\.\d+|\b\d{1,2}\.\d{1,2}\b)/g, p => { if (MODS[p] && p !== id) { const k = p + '>' + id; if (!seen.has(k)) { seen.add(k); E.push([idx[p], idx[id]]); } } return p; }); });
   for (let it = 0; it < 160; it++) { const cool = 1 - it / 160;
     for (let i = 0; i < N.length; i++) { const a = N[i];
       for (let j = i + 1; j < N.length; j++) { const b = N[j]; let dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy; if (d2 > 4900) continue; d2 = Math.max(d2, 4); const f = 340 / d2; dx *= f; dy *= f; a.vx += dx; a.vy += dy; b.vx -= dx; b.vy -= dy; }
@@ -901,7 +901,7 @@ function initPlanos(){
     const f = W > 720 ? Math.min(W * .95, H * 1.9) * .78 : Math.min(W * 1.2, H * 1.3), s = f * 1.35 / (4.6 - z);
     const X = W * .5 + x * s * fit.s + fit.ox, Y = H * .5 - y * s * fit.s + fit.oy; if (raw) return [X, Y, z, s * fit.s];
     return [W * .5 + (X - W * .5) * Z + pan[0], H * .5 + (Y - H * .5) * Z + pan[1], z, s * fit.s * Z]; }
-  const hue = d => FISICA.has(d.key) ? ['rgba(63,224,255,', 'rgba(42,61,255,'] : ['rgba(143,123,255,', 'rgba(255,79,216,'];
+  const hue = d => ENG.has(d.key) ? ['rgba(255,106,77,', 'rgba(255,157,108,'] : FISICA.has(d.key) ? ['rgba(63,224,255,', 'rgba(42,61,255,'] : ['rgba(143,123,255,', 'rgba(255,79,216,'];
   function frame(now){ if (!alive || !cv.isConnected) { alive = false; return; } requestAnimationFrame(frame); T = now;
     if (glide) { const u = Math.min(1, (now - glide.t) / glide.d), e2 = u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; rot = glide.a + (glide.b - glide.a) * e2; vel = 0; dirty = true; if (u >= 1) { const f = glide.f; glide = null; f && f(); } }
     if (!RMo && !drag && !hover && !glide && k >= 1) { rot += .0011 + Math.abs(vel) * 0; dirty = true; }
