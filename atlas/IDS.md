@@ -434,3 +434,26 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | ES-1.4 | ES 1.4 | Rede recíproca e difração |
 | ES-1.5 | ES 1.5 | Elétrons num potencial periódico |
 | ES-1.6 | ES 1.6 | Ligações fortes (tight-binding) |
+| ES-1.7 | ES 1.7 | Difração de raios X e determinação de estruturas |
+| ES-1.8 | ES 1.8 | Classificação das redes de Bravais e estruturas cristalinas |
+| ES-1.9 | ES 1.9 | Elétrons num potencial periódico fraco |
+| ES-1.10 | ES 1.10 | Bandas de metais reais e métodos de cálculo |
+| ES-1.11 | ES 1.11 | Dinâmica semiclássica: massa efetiva e buracos |
+| ES-1.12 | ES 1.12 | Condução semiclássica e além do tempo de relaxação |
+| ES-1.13 | ES 1.13 | Medindo a superfície de Fermi |
+| ES-1.14 | ES 1.14 | Interação elétron–elétron e líquido de Fermi |
+| ES-1.15 | ES 1.15 | Superfícies e função trabalho |
+| ES-1.16 | ES 1.16 | Classificação dos sólidos e energia coesiva |
+| ES-1.17 | ES 1.17 | O cristal harmônico clássico |
+| ES-1.18 | ES 1.18 | Cristal harmônico quântico: fônons e calor específico |
+| ES-1.19 | ES 1.19 | Medindo fônons: espalhamento de nêutrons e de raios X |
+| ES-1.20 | ES 1.20 | Efeitos anarmônicos: dilatação e condução térmica |
+| ES-1.21 | ES 1.21 | Fônons em metais e interação elétron–fônon |
+| ES-1.22 | ES 1.22 | Propriedades dielétricas e ópticas dos sólidos |
+| ES-1.23 | ES 1.23 | Semicondutores homogêneos |
+| ES-1.24 | ES 1.24 | Semicondutores não homogêneos: junção p–n e transistor |
+| ES-1.25 | ES 1.25 | Defeitos em cristais |
+| ES-1.26 | ES 1.26 | Diamagnetismo e paramagnetismo |
+| ES-1.27 | ES 1.27 | Interações eletrônicas e estrutura magnética |
+| ES-1.28 | ES 1.28 | Ordenamento magnético |
+| ES-1.29 | ES 1.29 | Supercondutividade |
