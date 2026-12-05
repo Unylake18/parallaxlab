@@ -45,9 +45,16 @@
    },
    {
     "area": "Termodinâmica",
-    "name": "Calor e primeira lei",
+    "name": "Calor e transporte",
     "ids": [
      "5.8",
+     "5.12"
+    ]
+   },
+   {
+    "area": "Termodinâmica",
+    "name": "Primeira lei e gases ideais",
+    "ids": [
      "5.9",
      "5.10"
     ]
@@ -61,15 +68,10 @@
    },
    {
     "area": "Termodinâmica",
-    "name": "Transporte de calor",
+    "name": "Visão microscópica",
     "ids": [
-     "5.12"
-    ]
-   },
-   {
-    "area": "Termodinâmica",
-    "name": "Mecânica estatística básica",
-    "ids": [
+     "5.15",
+     "5.16",
      "5.14"
     ]
    }
@@ -212,13 +214,14 @@
      "princípio de Arquimedes;",
      "estabilidade de corpos flutuantes, quando útil;",
      "fluido em recipiente acelerado ou em rotação: superfície livre inclinada ou parabólica;",
-     "tensão superficial e capilaridade (extensão)."
+     "tensão superficial e capilaridade (extensão);",
+     "variação da pressão atmosférica com a altitude."
     ],
     "f": {
      "Pré-requisitos": "4.4.",
      "Âncora sugerida": "“Por que vasos de formatos diferentes têm a mesma pressão no fundo?” (o paradoxo hidrostático).",
      "Pontes": "4.14.",
-     "Base bibliográfica": "T1: Moysés 1.1–1.4; Sears 14.1–14.2 · T2: Moysés 1.5; Sears 14.2 · T3: Moysés 1.6; Sears 14.3 · T4: Moysés 1.3"
+     "Base bibliográfica": "T1: Moysés 1.1–1.4; Sears 14.1–14.2 · T2: Moysés 1.5, 1.7; Sears 14.2 · T3: Moysés 1.6; Sears 14.3 · T4: Moysés 1.3"
     },
     "disp": "2.7"
    },
@@ -251,33 +254,23 @@
    },
    {
     "id": "5.8",
-    "name": "Temperatura, calor e teoria cinética",
+    "name": "Temperatura e calor",
     "novo": false,
     "topics": [
-     "temperatura;",
-     "equilíbrio térmico;",
-     "calor;",
-     "capacidade térmica e calor específico;",
-     "mudanças de fase;",
-     "expansão térmica;",
-     "gás ideal;",
-     "interpretação microscópica da pressão e temperatura;",
-     "distribuição de velocidades de Maxwell;",
-     "livre caminho médio;",
-     "graus de liberdade e equipartição da energia;",
-     "Tamanho finito das moléculas e atração entre elas;",
-     "Equação de van der Waals;",
-     "Isotermas, ponto crítico e diagrama de fases;",
+     "Temperatura;",
+     "Equilíbrio térmico;",
+     "Calor;",
+     "Capacidade térmica e calor específico;",
      "Termômetro de gás a volume constante;",
      "Equivalente mecânico da caloria (Joule);",
-     "Teoria atômica: mol e número de Avogadro;",
-     "Difusão, viscosidade e condutividade térmica de um gás;",
+     "Mudanças de fase;",
+     "Expansão térmica;",
      "Equação de Clausius–Clapeyron."
     ],
     "f": {
-     "Pré-requisitos": "4.9 (pressão como troca de momento).",
-     "Âncora sugerida": "“O que a temperatura de um gás mede, molécula por molécula?”",
-     "Base bibliográfica": "T1: Moysés 7.1–7.4, 8.1–8.2, 8.4; Sears 17.1–17.3, 17.5–17.6 · T2: Moysés 7.5; Sears 17.4, 17.6 · T3: Moysés 9.1, 11.1–11.4; Sears 18.1–18.3; Schroeder 1.2 · T4: Moysés 11.4–11.5; Sears 18.4–18.5; Schroeder 1.3, 1.7 · T5: Moysés 11.6; Sears 18.1–18.2, 18.6; Schroeder 5.3"
+     "Pré-requisitos": "4.7; 4.8.",
+     "Âncora sugerida": "“O que significa dizer que dois corpos têm a mesma temperatura?”",
+     "Base bibliográfica": "T1: Moysés 7.1–7.4, 8.1–8.2, 8.4; Sears 17.1–17.3, 17.5; Schroeder 1.1, 1.6 · T2: Moysés 7.5; Sears 17.4, 17.6; Schroeder 5.3 (Clausius–Clapeyron)"
     },
     "disp": "2.9"
    },
@@ -286,36 +279,39 @@
     "name": "Primeira lei da Termodinâmica",
     "novo": false,
     "topics": [
-     "energia interna;",
-     "calor e trabalho;",
-     "convenções de sinal;",
-     "processos quase-estáticos;",
-     "diagramas `P×V`;",
-     "isocórico;",
-     "isobárico;",
-     "isotérmico;",
-     "adiabático;",
-     "capacidades térmicas;",
-     "expansão livre."
+     "Energia interna;",
+     "Calor e trabalho;",
+     "Convenções de sinal;",
+     "Processos quase-estáticos;",
+     "Diagramas `P×V`;",
+     "Isocórico;",
+     "Isobárico;",
+     "Isotérmico;",
+     "Adiabático;",
+     "Capacidades térmicas;",
+     "Expansão livre."
     ],
     "f": {
      "Pré-requisitos": "5.8; 8.11.",
      "Âncora sugerida": "“Por que o calor depende do caminho e a energia interna não?”",
      "Base bibliográfica": "T1: Moysés 8.5; Sears 19.1–19.4 · T2: Moysés 8.6–8.7; Sears 19.2–19.3, 19.5 · T3: Moysés 8.7; Sears 19.5, 19.8 · T4: Moysés 9.2–9.3; Sears 19.6–19.7"
     },
-    "disp": "2.10"
+    "disp": "2.11"
    },
    {
     "id": "5.10",
     "name": "Processos em gases ideais",
     "novo": false,
     "topics": [
-     "equação de estado;",
-     "trabalho em processos;",
+     "Equação de estado;",
+     "Trabalho em processos;",
      "`C_P-C_V=R`;",
+     "Leis de Boyle e de Charles, mol e equação de estado;",
+     "Experiência de Joule: U só depende de T;",
      "`γ=C_P/C_V`;",
-     "derivação de `PV^γ=constante`;",
-     "comparação visual isotérmica × adiabática;",
+     "Derivação de `PV^γ=constante`;",
+     "Comparação visual isotérmica × adiabática;",
+     "Velocidade do som como aplicação da adiabática;",
      "Experiência de Joule;",
      "Entalpia;",
      "Efeito Joule–Thomson e liquefação."
@@ -325,47 +321,45 @@
      "Âncora sugerida": "“Por que a adiabática cai mais rápido que a isotérmica?”",
      "Base bibliográfica": "T1: Moysés 9.1; Sears 19.2, 19.5 · T2: Moysés 9.3; Sears 19.7 · T3: Moysés 9.4; Sears 19.8 · T4: Moysés 9.2; Schroeder 4.4"
     },
-    "disp": "2.11"
+    "disp": "2.12"
    },
    {
     "id": "5.11",
     "name": "Segunda lei e entropia",
     "novo": false,
     "topics": [
-     "processos reversíveis e irreversíveis;",
-     "máquinas térmicas;",
-     "refrigeradores;",
-     "ciclo de Carnot;",
-     "eficiência;",
-     "ciclos Otto e Diesel;",
-     "entropia;",
-     "entropia como contagem de microestados, `S = k ln W`;",
-     "desigualdade de Clausius em nível adequado;",
-     "direção temporal dos processos macroscópicos;",
-     "terceira lei (menção);",
+     "Processos reversíveis e irreversíveis;",
+     "Máquinas térmicas;",
+     "Refrigeradores;",
+     "Ciclo de Carnot;",
+     "Eficiência;",
      "Teorema de Carnot e escala termodinâmica de temperatura;",
+     "Ciclos Otto e Diesel;",
+     "Máquina a vapor;",
+     "Entropia;",
      "Teorema de Clausius;",
-     "Entropia em processos irreversíveis e princípio do aumento da entropia."
+     "Entropia em processos irreversíveis e princípio do aumento da entropia;",
+     "Terceira lei (menção)."
     ],
     "f": {
      "Pré-requisitos": "5.9, 5.10.",
      "Âncora sugerida": "“Por que nenhuma máquina térmica passa do rendimento de Carnot?”",
      "Base bibliográfica": "T1: Moysés 10.1–10.3; Sears 20.1–20.5 · T2: Moysés 10.4–10.5; Sears 20.6 · T3: Sears 20.3–20.4; Schroeder 4.3 · T4: Moysés 10.6–10.9; Sears 20.7 · T5: Moysés 12.5–12.6; Sears 20.8; Schroeder 2.1–2.6"
     },
-    "disp": "2.12"
+    "disp": "2.13"
    },
    {
     "id": "5.12",
     "name": "Transporte térmico",
     "novo": false,
     "topics": [
-     "condução;",
-     "convecção;",
-     "radiação;",
-     "lei de Fourier para condução;",
+     "Condução;",
+     "Convecção;",
+     "Radiação;",
+     "Lei de Fourier para condução;",
      "Stefan–Boltzmann, quando útil;",
-     "escalas de tempo térmico;",
-     "lei do resfriamento de Newton."
+     "Escalas de tempo térmico;",
+     "Lei do resfriamento de Newton."
     ],
     "f": {
      "Pré-requisitos": "5.8; 14.5.",
@@ -373,7 +367,7 @@
      "Pontes": "15.2.",
      "Base bibliográfica": "T1: Moysés 8.3; Sears 17.7; Schroeder 1.7 · T2: Sears 17.7; Schroeder 7.4 · T3: Sears 17.7 (aplicação da lei de Fourier)"
     },
-    "disp": "2.13"
+    "disp": "2.10"
    },
    {
     "id": "5.13",
@@ -396,7 +390,7 @@
    },
    {
     "id": "5.14",
-    "name": "Noções de mecânica estatística",
+    "name": "Maxwell, Boltzmann e movimento browniano",
     "novo": true,
     "topics": [
      "variação da pressão com a altitude;",
@@ -406,15 +400,64 @@
      "relação de Einstein."
     ],
     "f": {
-     "Pré-requisitos": "5.8; 5.11.",
+     "Pré-requisitos": "5.15; 5.16; 5.6 ajuda.",
      "Âncora sugerida": "“Se cada molécula do ar cai, por que a atmosfera não despenca no chão?”",
-     "Base bibliográfica": "T1: Moysés 1.7, 12.2; Schroeder 6.1 · T2: Moysés 12.2–12.3; Sears 18.5; Schroeder 6.4 · T3: Moysés 12.4",
-     "Observação editorial": "Ponte básica da Física II: dá a Maxwell e Boltzmann a dedução que o 5.8 só apresenta. S = k ln W e a seta do tempo ficam no 5.11 (Moysés 12.5–12.6). A teoria completa (ensembles) está na Física Estatística."
+     "Base bibliográfica": "T1: Moysés 1.7, 12.2; Schroeder 6.1 · T2: Moysés 12.1–12.3; Sears 18.5; Schroeder 6.4 · T3: Moysés 12.4",
+     "Observação editorial": "Dá a Maxwell e Boltzmann a dedução que o 2.14 só apresenta. A teoria completa (ensembles) está na Física Estatística."
+    },
+    "disp": "2.16"
+   },
+   {
+    "id": "5.15",
+    "name": "Teoria cinética dos gases",
+    "novo": true,
+    "topics": [
+     "Teoria atômica: mol e número de Avogadro;",
+     "Hipóteses do modelo cinético;",
+     "Pressão como choques das moléculas e velocidade quadrática média;",
+     "Temperatura como energia cinética média;",
+     "Equipartição da energia;",
+     "Calores específicos de gases mono e diatômicos; Dulong–Petit; graus de liberdade congelados;",
+     "Livre caminho médio;",
+     "Difusão;",
+     "Viscosidade e condutividade térmica de um gás;",
+     "Tamanho finito das moléculas e atração entre elas;",
+     "Equação de van der Waals;",
+     "Isotermas, ponto crítico e diagrama de fases."
+    ],
+    "f": {
+     "Pré-requisitos": "5.10; 5.13 ajuda; 4.9 (pressão como troca de momento).",
+     "Âncora sugerida": "“O que a temperatura de um gás mede, molécula por molécula?”",
+     "Base bibliográfica": "T1: Moysés 11.1–11.3; Sears 18.1–18.3; Schroeder 1.2 · T2: Moysés 11.4; Sears 18.3–18.4; Schroeder 1.3 · T3: Moysés 11.5; Schroeder 1.7 · T4: Moysés 11.6; Sears 18.1–18.2, 18.6; Schroeder 5.3, 8.1",
+     "Observação editorial": "Como no Moysés, a explicação molecular vem depois das leis macroscópicas (2.9 a 2.13). Maxwell e Boltzmann ficam no 2.16."
     },
     "disp": "2.14"
+   },
+   {
+    "id": "5.16",
+    "name": "Entropia como contagem e a seta do tempo",
+    "novo": true,
+    "topics": [
+     "Macroestados e microestados;",
+     "Paramagneto de dois estados e sólido de Einstein;",
+     "Multiplicidade de sistemas interagentes;",
+     "Números muito grandes e aproximação de Stirling;",
+     "Nitidez da multiplicidade;",
+     "Multiplicidade do gás ideal;",
+     "Entropia como contagem: S = k ln W;",
+     "Temperatura como 1/T = ∂S/∂U;",
+     "A seta do tempo termodinâmica e cosmológica."
+    ],
+    "f": {
+     "Pré-requisitos": "5.11; 5.15.",
+     "Âncora sugerida": "“Por que o café nunca esquenta sozinho, se nenhuma lei de Newton proíbe?”",
+     "Base bibliográfica": "T1: Moysés 12.5; Schroeder 2.1–2.3 · T2: Schroeder 2.4–2.5 · T3: Moysés 12.5–12.6; Sears 20.8; Schroeder 2.6, 3.1–3.2",
+     "Observação editorial": "A 2ª lei (2.13) fica macroscópica, como no Moysés; aqui ela ganha a leitura estatística."
+    },
+    "disp": "2.15"
    }
   ],
-  "ordem": "5.1 → 5.2 → 5.13 → 5.3 → 5.4 → 5.5 → 5.6 → 5.7 → 5.8 → 5.9 → 5.10 → 5.11 → 5.12 → 5.14.",
+  "ordem": "5.1 → 5.2 → 5.13 → 5.3 → 5.4 → 5.5 → 5.6 → 5.7 → 5.8 → 5.12 → 5.9 → 5.10 → 5.11 → 5.15 → 5.16 → 5.14.",
   "livros": "Moysés, Curso de Física Básica 2 · Sears e Zemansky (Young e Freedman), Física II · Schroeder, An Introduction to Thermal Physics (comparação na parte térmica)"
  },
  "plano": {
@@ -796,7 +839,8 @@
      "t": "Pascal, barômetro e manômetro",
      "d": [
       "Pressão atmosférica, barômetro e manômetro",
-      "Princípio de Pascal"
+      "Princípio de Pascal",
+      "Variação da pressão atmosférica com a altitude"
      ],
      "a": "F2-2.7-T2"
     },
@@ -829,7 +873,8 @@
      "Princípio de Pascal",
      "Empuxo",
      "Princípio de Arquimedes",
-     "Estabilidade de corpos flutuantes, quando útil"
+     "Estabilidade de corpos flutuantes, quando útil",
+     "Variação da pressão atmosférica com a altitude"
     ]
    ],
    "ea": [
@@ -906,7 +951,7 @@
   "2.9": {
    "t": [
     {
-     "t": "Temperatura, calor e calorimetria",
+     "t": "Temperatura, lei zero, termômetros e calorimetria",
      "d": [
       "Temperatura",
       "Equilíbrio térmico",
@@ -921,38 +966,10 @@
      "t": "Mudanças de fase e expansão térmica",
      "d": [
       "Mudanças de fase",
-      "Expansão térmica"
-     ],
-     "a": "F2-2.9-T2"
-    },
-    {
-     "t": "Gás ideal e teoria cinética",
-     "d": [
-      "Gás ideal",
-      "Interpretação microscópica da pressão e temperatura",
-      "Teoria atômica: mol e número de Avogadro"
-     ],
-     "a": "F2-2.9-T3"
-    },
-    {
-     "t": "Maxwell, livre caminho médio e equipartição",
-     "d": [
-      "Distribuição de velocidades de Maxwell",
-      "Livre caminho médio",
-      "Graus de liberdade e equipartição da energia",
-      "Difusão, viscosidade e condutividade térmica de um gás"
-     ],
-     "a": "F2-2.9-T4"
-    },
-    {
-     "t": "Gases reais: van der Waals e as fases da matéria",
-     "d": [
-      "Tamanho finito das moléculas e atração entre elas",
-      "Equação de van der Waals",
-      "Isotermas, ponto crítico e diagrama de fases",
+      "Expansão térmica",
       "Equação de Clausius–Clapeyron"
      ],
-     "a": "F2-2.9-T5"
+     "a": "F2-2.9-T2"
     }
    ],
    "e": 1,
@@ -963,17 +980,10 @@
      "Equilíbrio térmico",
      "Calor",
      "Capacidade térmica e calor específico",
-     "Mudanças de fase",
-     "Expansão térmica",
-     "Gás ideal",
-     "Interpretação microscópica da pressão e temperatura",
-     "Tamanho finito das moléculas e atração entre elas",
-     "Equação de van der Waals",
-     "Isotermas, ponto crítico e diagrama de fases",
      "Termômetro de gás a volume constante",
      "Equivalente mecânico da caloria (Joule)",
-     "Teoria atômica: mol e número de Avogadro",
-     "Difusão, viscosidade e condutividade térmica de um gás",
+     "Mudanças de fase",
+     "Expansão térmica",
      "Equação de Clausius–Clapeyron"
     ]
    ],
@@ -984,185 +994,6 @@
   "2.10": {
    "t": [
     {
-     "t": "Energia interna, calor e trabalho",
-     "d": [
-      "Energia interna",
-      "Calor e trabalho",
-      "Convenções de sinal"
-     ],
-     "a": "F2-2.10-T1"
-    },
-    {
-     "t": "Processos em P×V: iso e adiabáticos — parte 1",
-     "d": [
-      "Processos quase-estáticos",
-      "Diagramas `P×V`",
-      "Isocórico"
-     ],
-     "a": "F2-2.10-T2"
-    },
-    {
-     "t": "Processos em P×V: iso e adiabáticos — parte 2",
-     "d": [
-      "Isobárico",
-      "Isotérmico",
-      "Adiabático"
-     ],
-     "a": "F2-2.10-T3"
-    },
-    {
-     "t": "Capacidades térmicas e expansão livre",
-     "d": [
-      "Capacidades térmicas",
-      "Expansão livre"
-     ],
-     "a": "F2-2.10-T4"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Energia interna",
-     "Calor e trabalho",
-     "Convenções de sinal",
-     "Processos quase-estáticos",
-     "Diagramas `P×V`",
-     "Isocórico",
-     "Isobárico",
-     "Isotérmico"
-    ]
-   ],
-   "ea": [
-    "F2-2.10-E1"
-   ]
-  },
-  "2.11": {
-   "t": [
-    {
-     "t": "Trabalho nos processos do gás ideal",
-     "d": [
-      "Equação de estado",
-      "Trabalho em processos",
-      "`C_P-C_V=R`"
-     ],
-     "a": "F2-2.11-T1"
-    },
-    {
-     "t": "C_P − C_V = R e γ",
-     "d": [
-      "`γ=C_P/C_V`"
-     ],
-     "a": "F2-2.11-T2"
-    },
-    {
-     "t": "PV^γ = constante e isotérmica × adiabática",
-     "d": [
-      "Derivação de `PV^γ=constante`",
-      "Comparação visual isotérmica × adiabática"
-     ],
-     "a": "F2-2.11-T3"
-    },
-    {
-     "t": "Entalpia, Joule–Thomson e a energia interna do gás real",
-     "d": [
-      "Experiência de Joule",
-      "Entalpia",
-      "Efeito Joule–Thomson e liquefação"
-     ],
-     "a": "F2-2.11-T4"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Equação de estado",
-     "Trabalho em processos",
-     "`C_P-C_V=R`",
-     "`γ=C_P/C_V`",
-     "Derivação de `PV^γ=constante`",
-     "Comparação visual isotérmica × adiabática",
-     "Experiência de Joule",
-     "Entalpia",
-     "Efeito Joule–Thomson e liquefação"
-    ]
-   ],
-   "ea": [
-    "F2-2.11-E1"
-   ]
-  },
-  "2.12": {
-   "t": [
-    {
-     "t": "Reversibilidade e máquinas térmicas",
-     "d": [
-      "Processos reversíveis e irreversíveis",
-      "Máquinas térmicas",
-      "Refrigeradores"
-     ],
-     "a": "F2-2.12-T1"
-    },
-    {
-     "t": "Ciclo de Carnot e eficiência",
-     "d": [
-      "Ciclo de Carnot",
-      "Eficiência",
-      "Teorema de Carnot e escala termodinâmica de temperatura"
-     ],
-     "a": "F2-2.12-T2"
-    },
-    {
-     "t": "Otto e Diesel",
-     "d": [
-      "Ciclos Otto e Diesel"
-     ],
-     "a": "F2-2.12-T3"
-    },
-    {
-     "t": "Entropia macroscópica: Clausius e ΔS",
-     "d": [
-      "Entropia",
-      "Teorema de Clausius",
-      "Entropia em processos irreversíveis e princípio do aumento da entropia"
-     ],
-     "a": "F2-2.12-T4"
-    },
-    {
-     "t": "Entropia como contagem de microestados: S = k ln W e a seta do tempo",
-     "d": [
-      "Entropia como contagem de microestados, `S = k ln W`",
-      "Desigualdade de Clausius em nível adequado",
-      "Direção temporal dos processos macroscópicos",
-      "Terceira lei (menção)"
-     ],
-     "a": "F2-2.12-T5"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Processos reversíveis e irreversíveis",
-     "Máquinas térmicas",
-     "Refrigeradores",
-     "Ciclo de Carnot",
-     "Eficiência",
-     "Ciclos Otto e Diesel",
-     "Entropia",
-     "Entropia como contagem de microestados, `S = k ln W`",
-     "Teorema de Carnot e escala termodinâmica de temperatura",
-     "Teorema de Clausius",
-     "Entropia em processos irreversíveis e princípio do aumento da entropia"
-    ]
-   ],
-   "ea": [
-    "F2-2.12-E1"
-   ]
-  },
-  "2.13": {
-   "t": [
-    {
      "t": "Condução e lei de Fourier",
      "d": [
       "Condução",
@@ -1170,7 +1001,7 @@
       "Radiação",
       "Lei de Fourier para condução"
      ],
-     "a": "F2-2.13-T1"
+     "a": "F2-2.10-T1"
     },
     {
      "t": "Convecção e radiação (Stefan–Boltzmann)",
@@ -1178,14 +1009,14 @@
       "Stefan–Boltzmann, quando útil",
       "Escalas de tempo térmico"
      ],
-     "a": "F2-2.13-T2"
+     "a": "F2-2.10-T2"
     },
     {
      "t": "Resfriamento de Newton",
      "d": [
       "Lei do resfriamento de Newton"
      ],
-     "a": "F2-2.13-T3"
+     "a": "F2-2.10-T3"
     }
    ],
    "e": 1,
@@ -1202,10 +1033,301 @@
     ]
    ],
    "ea": [
+    "F2-2.10-E1"
+   ]
+  },
+  "2.11": {
+   "t": [
+    {
+     "t": "Energia interna, calor e trabalho",
+     "d": [
+      "Energia interna",
+      "Calor e trabalho",
+      "Convenções de sinal"
+     ],
+     "a": "F2-2.11-T1"
+    },
+    {
+     "t": "Processos em P×V: iso e adiabáticos — parte 1",
+     "d": [
+      "Processos quase-estáticos",
+      "Diagramas `P×V`",
+      "Isocórico"
+     ],
+     "a": "F2-2.11-T2"
+    },
+    {
+     "t": "Processos em P×V: iso e adiabáticos — parte 2",
+     "d": [
+      "Isobárico",
+      "Isotérmico",
+      "Adiabático"
+     ],
+     "a": "F2-2.11-T3"
+    },
+    {
+     "t": "Capacidades térmicas e expansão livre",
+     "d": [
+      "Capacidades térmicas",
+      "Expansão livre"
+     ],
+     "a": "F2-2.11-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Energia interna",
+     "Calor e trabalho",
+     "Convenções de sinal",
+     "Processos quase-estáticos",
+     "Diagramas `P×V`",
+     "Isocórico",
+     "Isobárico",
+     "Isotérmico",
+     "Adiabático",
+     "Capacidades térmicas",
+     "Expansão livre"
+    ]
+   ],
+   "ea": [
+    "F2-2.11-E1"
+   ]
+  },
+  "2.12": {
+   "t": [
+    {
+     "t": "Trabalho nos processos do gás ideal",
+     "d": [
+      "Equação de estado",
+      "Trabalho em processos",
+      "`C_P-C_V=R`",
+      "Leis de Boyle e de Charles, mol e equação de estado",
+      "Experiência de Joule: U só depende de T"
+     ],
+     "a": "F2-2.12-T1"
+    },
+    {
+     "t": "C_P − C_V = R e γ",
+     "d": [
+      "`γ=C_P/C_V`"
+     ],
+     "a": "F2-2.12-T2"
+    },
+    {
+     "t": "PV^γ = constante e isotérmica × adiabática",
+     "d": [
+      "Derivação de `PV^γ=constante`",
+      "Comparação visual isotérmica × adiabática",
+      "Velocidade do som como aplicação da adiabática"
+     ],
+     "a": "F2-2.12-T3"
+    },
+    {
+     "t": "Entalpia, Joule–Thomson e a energia interna do gás real",
+     "d": [
+      "Experiência de Joule",
+      "Entalpia",
+      "Efeito Joule–Thomson e liquefação"
+     ],
+     "a": "F2-2.12-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de estado",
+     "Trabalho em processos",
+     "`C_P-C_V=R`",
+     "Leis de Boyle e de Charles, mol e equação de estado",
+     "Experiência de Joule: U só depende de T",
+     "`γ=C_P/C_V`",
+     "Derivação de `PV^γ=constante`",
+     "Comparação visual isotérmica × adiabática",
+     "Velocidade do som como aplicação da adiabática",
+     "Experiência de Joule",
+     "Entalpia",
+     "Efeito Joule–Thomson e liquefação"
+    ]
+   ],
+   "ea": [
+    "F2-2.12-E1"
+   ]
+  },
+  "2.13": {
+   "t": [
+    {
+     "t": "Reversibilidade e máquinas térmicas",
+     "d": [
+      "Processos reversíveis e irreversíveis",
+      "Máquinas térmicas",
+      "Refrigeradores"
+     ],
+     "a": "F2-2.13-T1"
+    },
+    {
+     "t": "Ciclo de Carnot e eficiência",
+     "d": [
+      "Ciclo de Carnot",
+      "Eficiência",
+      "Teorema de Carnot e escala termodinâmica de temperatura"
+     ],
+     "a": "F2-2.13-T2"
+    },
+    {
+     "t": "Otto e Diesel",
+     "d": [
+      "Ciclos Otto e Diesel",
+      "Máquina a vapor"
+     ],
+     "a": "F2-2.13-T3"
+    },
+    {
+     "t": "Entropia macroscópica: Clausius e ΔS",
+     "d": [
+      "Entropia",
+      "Teorema de Clausius",
+      "Entropia em processos irreversíveis e princípio do aumento da entropia",
+      "Terceira lei (menção)"
+     ],
+     "a": "F2-2.13-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Processos reversíveis e irreversíveis",
+     "Máquinas térmicas",
+     "Refrigeradores",
+     "Ciclo de Carnot",
+     "Eficiência",
+     "Teorema de Carnot e escala termodinâmica de temperatura",
+     "Ciclos Otto e Diesel",
+     "Máquina a vapor",
+     "Entropia",
+     "Teorema de Clausius",
+     "Entropia em processos irreversíveis e princípio do aumento da entropia",
+     "Terceira lei (menção)"
+    ]
+   ],
+   "ea": [
     "F2-2.13-E1"
    ]
   },
   "2.14": {
+   "t": [
+    {
+     "t": "Teoria atômica, mol e a pressão como choques moleculares",
+     "d": [
+      "Teoria atômica: mol e número de Avogadro",
+      "Hipóteses do modelo cinético",
+      "Pressão como choques das moléculas e velocidade quadrática média"
+     ],
+     "a": "F2-2.14-T1"
+    },
+    {
+     "t": "Temperatura, equipartição e calores específicos",
+     "d": [
+      "Temperatura como energia cinética média",
+      "Equipartição da energia",
+      "Calores específicos de gases mono e diatômicos; Dulong–Petit; graus de liberdade congelados"
+     ],
+     "a": "F2-2.14-T2"
+    },
+    {
+     "t": "Livre caminho médio e o transporte num gás",
+     "d": [
+      "Livre caminho médio",
+      "Difusão",
+      "Viscosidade e condutividade térmica de um gás"
+     ],
+     "a": "F2-2.14-T3"
+    },
+    {
+     "t": "Gases reais: van der Waals e as fases da matéria",
+     "d": [
+      "Tamanho finito das moléculas e atração entre elas",
+      "Equação de van der Waals",
+      "Isotermas, ponto crítico e diagrama de fases"
+     ],
+     "a": "F2-2.14-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teoria atômica: mol e número de Avogadro",
+     "Hipóteses do modelo cinético",
+     "Pressão como choques das moléculas e velocidade quadrática média",
+     "Temperatura como energia cinética média",
+     "Equipartição da energia",
+     "Calores específicos de gases mono e diatômicos; Dulong–Petit; graus de liberdade congelados",
+     "Livre caminho médio",
+     "Difusão",
+     "Viscosidade e condutividade térmica de um gás",
+     "Tamanho finito das moléculas e atração entre elas",
+     "Equação de van der Waals",
+     "Isotermas, ponto crítico e diagrama de fases"
+    ]
+   ],
+   "ea": [
+    "F2-2.14-E1"
+   ]
+  },
+  "2.15": {
+   "t": [
+    {
+     "t": "Microestados, multiplicidade e o sólido de Einstein",
+     "d": [
+      "Macroestados e microestados",
+      "Paramagneto de dois estados e sólido de Einstein",
+      "Multiplicidade de sistemas interagentes"
+     ],
+     "a": "F2-2.15-T1"
+    },
+    {
+     "t": "Sistemas grandes: a multiplicidade fica pontuda",
+     "d": [
+      "Números muito grandes e aproximação de Stirling",
+      "Nitidez da multiplicidade",
+      "Multiplicidade do gás ideal"
+     ],
+     "a": "F2-2.15-T2"
+    },
+    {
+     "t": "S = k ln W, a temperatura como ∂S/∂U e a seta do tempo",
+     "d": [
+      "Entropia como contagem: S = k ln W",
+      "Temperatura como 1/T = ∂S/∂U",
+      "A seta do tempo termodinâmica e cosmológica"
+     ],
+     "a": "F2-2.15-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Macroestados e microestados",
+     "Paramagneto de dois estados e sólido de Einstein",
+     "Multiplicidade de sistemas interagentes",
+     "Números muito grandes e aproximação de Stirling",
+     "Nitidez da multiplicidade",
+     "Multiplicidade do gás ideal",
+     "Entropia como contagem: S = k ln W",
+     "Temperatura como 1/T = ∂S/∂U",
+     "A seta do tempo termodinâmica e cosmológica"
+    ]
+   ],
+   "ea": [
+    "F2-2.15-E1"
+   ]
+  },
+  "2.16": {
    "t": [
     {
      "t": "Atmosfera isotérmica e a distribuição de Boltzmann",
@@ -1213,7 +1335,7 @@
       "Variação da pressão com a altitude",
       "Fator de Boltzmann e a atmosfera isotérmica"
      ],
-     "a": "F2-2.14-T1"
+     "a": "F2-2.16-T1"
     },
     {
      "t": "A distribuição de Maxwell: dedução e verificação experimental",
@@ -1223,7 +1345,7 @@
       "Velocidades características",
       "Verificação com jato molecular"
      ],
-     "a": "F2-2.14-T2"
+     "a": "F2-2.16-T2"
     },
     {
      "t": "Movimento browniano e a relação de Einstein",
@@ -1232,7 +1354,7 @@
       "Relação de Einstein",
       "Movimento browniano e o número de Avogadro"
      ],
-     "a": "F2-2.14-T3"
+     "a": "F2-2.16-T3"
     }
    ],
    "e": 1,
@@ -1249,7 +1371,7 @@
     ]
    ],
    "ea": [
-    "F2-2.14-E1"
+    "F2-2.16-E1"
    ]
   }
  }

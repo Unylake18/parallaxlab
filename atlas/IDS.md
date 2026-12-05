@@ -104,13 +104,15 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F2-2.6 | 5.5 | Som |
 | F2-2.7 | 5.6 | Fluidos em repouso |
 | F2-2.8 | 5.7 | Fluidos em movimento |
-| F2-2.9 | 5.8 | Temperatura, calor e teoria cinética |
-| F2-2.10 | 5.9 | Primeira lei da Termodinâmica |
-| F2-2.11 | 5.10 | Processos em gases ideais |
-| F2-2.12 | 5.11 | Segunda lei e entropia |
-| F2-2.13 | 5.12 | Transporte térmico |
+| F2-2.9 | 5.8 | Temperatura e calor |
+| F2-2.11 | 5.9 | Primeira lei da Termodinâmica |
+| F2-2.12 | 5.10 | Processos em gases ideais |
+| F2-2.13 | 5.11 | Segunda lei e entropia |
+| F2-2.10 | 5.12 | Transporte térmico |
 | F2-2.3 | 5.13 | Oscilações acopladas e modos normais |
-| F2-2.14 | 5.14 | Noções de mecânica estatística |
+| F2-2.16 | 5.14 | Maxwell, Boltzmann e movimento browniano |
+| F2-2.14 | 5.15 | Teoria cinética dos gases |
+| F2-2.15 | 5.16 | Entropia como contagem e a seta do tempo |
 | F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
 | F3-3.2 | 6.2 | Campo elétrico |
 | F3-3.3 | 6.3 | Lei de Gauss |
