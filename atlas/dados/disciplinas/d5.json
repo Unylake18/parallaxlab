@@ -61,6 +61,13 @@
    },
    {
     "area": "Termodinâmica",
+    "name": "Mecânica estatística básica",
+    "ids": [
+     "5.14"
+    ]
+   },
+   {
+    "area": "Termodinâmica",
     "name": "Transporte de calor",
     "ids": [
      "5.12"
@@ -89,7 +96,8 @@
     "f": {
      "Pré-requisitos": "4.4, 4.8; 11.11 pode andar junto.",
      "Âncora sugerida": "“Por que quase tudo que oscila pouco é um oscilador harmônico?”",
-     "Pontes": "8.16, 14.9."
+     "Pontes": "8.16, 14.9.",
+     "Base bibliográfica": "T1: Moysés 3.1–3.2; Sears 13.1–13.2 · T2: Moysés 3.4–3.5; Sears 13.3 · T3: Moysés 3.3; Sears 13.5–13.6 · T4: Moysés 3.3; Sears 13.4"
     },
     "disp": "2.1"
    },
@@ -111,7 +119,8 @@
     "f": {
      "Pré-requisitos": "5.1; 14.9–14.10 podem andar junto.",
      "Âncora sugerida": "“Por que um oscilador forçado responde muito mais perto de uma frequência só?”",
-     "Pontes": "6.11, 6.13 (o RLC obedece à mesma equação)."
+     "Pontes": "6.11, 6.13 (o RLC obedece à mesma equação).",
+     "Base bibliográfica": "T1: Moysés 4.1–4.2; Sears 13.7 · T2: Moysés 4.3–4.4; Sears 13.8 · T3: Moysés 4.4–4.5; Sears 13.8"
     },
     "disp": "2.2"
    },
@@ -135,7 +144,8 @@
     "f": {
      "Pré-requisitos": "5.1; 9.10.",
      "Âncora sugerida": "“De onde sai a equação de onda numa corda?”",
-     "Pontes": "15.1, EM 9."
+     "Pontes": "15.1, EM 9.",
+     "Base bibliográfica": "T1: Moysés 5.1–5.2; Sears 15.1–15.3 · T2: Moysés 5.2–5.3; Sears 15.3–15.4 · T3: Moysés 5.4; Sears 15.5 · T4: Moysés 5.6, 6.5, 6.7; Sears 15.6 · T5: Moysés 5.5"
     },
     "disp": "2.4"
    },
@@ -151,12 +161,16 @@
      "ondas estacionárias;",
      "nós e ventres;",
      "modos normais;",
-     "cordas e tubos."
+     "cordas e tubos;",
+     "Movimento geral da corda como soma de modos;",
+     "Análise e série de Fourier;",
+     "Espectro de uma corda dedilhada."
     ],
     "f": {
      "Pré-requisitos": "5.3.",
      "Âncora sugerida": "“Por que uma corda de violão só toca certas notas?”",
-     "Pontes": "15.5, 7.3."
+     "Pontes": "15.5, 7.3.",
+     "Base bibliográfica": "T1: Moysés 5.5; Sears 15.6 · T2: Moysés 5.5; Sears 16.7 · T3: Moysés 5.5, 5.7; Sears 15.7–15.8, 16.4 · T4: Moysés 5.7–5.8; Sears 15.8"
     },
     "disp": "2.5"
    },
@@ -174,11 +188,13 @@
      "efeito Doppler;",
      "onda de choque e cone de Mach;",
      "cancelamento ativo de ruído como aplicação, com limites do modelo ideal;",
-     "sons musicais e fontes sonoras; ultra-som e aplicações."
+     "sons musicais e fontes sonoras; ultra-som e aplicações;",
+     "Princípio de Huygens: reflexão e refração do som."
     ],
     "f": {
      "Pré-requisitos": "5.3, 5.4.",
-     "Âncora sugerida": "“Por que a sirene muda de tom quando passa por você?”"
+     "Âncora sugerida": "“Por que a sirene muda de tom quando passa por você?”",
+     "Base bibliográfica": "T1: Moysés 6.1–6.3; Sears 16.1, 16.3 · T2: Moysés 6.2, 6.4, 6.6–6.8; Sears 16.2, 16.4–16.6 · T3: Moysés 6.4, 6.9; Sears 16.8–16.9"
     },
     "disp": "2.6"
    },
@@ -201,7 +217,8 @@
     "f": {
      "Pré-requisitos": "4.4.",
      "Âncora sugerida": "“Por que vasos de formatos diferentes têm a mesma pressão no fundo?” (o paradoxo hidrostático).",
-     "Pontes": "4.14."
+     "Pontes": "4.14.",
+     "Base bibliográfica": "T1: Moysés 1.1–1.4; Sears 14.1–14.2 · T2: Moysés 1.5; Sears 14.2 · T3: Moysés 1.6; Sears 14.3 · T4: Moysés 1.3"
     },
     "disp": "2.7"
    },
@@ -219,12 +236,16 @@
      "viscosidade como extensão;",
      "Poiseuille como aplicação/derivação futura;",
      "escoamento laminar e turbulento; número de Reynolds (extensão);",
-     "sustentação: o que Bernoulli explica e o que não explica (extensão, com cuidado)."
+     "sustentação: o que Bernoulli explica e o que não explica (extensão, com cuidado);",
+     "Circulação e escoamentos irrotacionais;",
+     "Efeito Magnus;",
+     "Vórtices e conservação da circulação."
     ],
     "f": {
      "Pré-requisitos": "5.6, 4.7.",
      "Âncora sugerida": "“Por que a pressão cai justamente onde o fluido acelera?”",
-     "Pontes": "10.10 (continuidade como divergente nulo)."
+     "Pontes": "10.10 (continuidade como divergente nulo).",
+     "Base bibliográfica": "T1: Moysés 2.1–2.2; Sears 14.4 · T2: Moysés 2.3–2.4; Sears 14.5 · T3: Moysés 2.5; Sears 14.5 · T4: Moysés 2.7; Sears 14.6 · T5: Moysés 2.6"
     },
     "disp": "2.8"
    },
@@ -243,11 +264,18 @@
      "interpretação microscópica da pressão e temperatura;",
      "distribuição de velocidades de Maxwell;",
      "livre caminho médio;",
-     "graus de liberdade e equipartição da energia."
+     "graus de liberdade e equipartição da energia;",
+     "Tamanho finito das moléculas e atração entre elas;",
+     "Equação de van der Waals;",
+     "Isotermas, ponto crítico e diagrama de fases;",
+     "Termômetro de gás a volume constante;",
+     "Equivalente mecânico da caloria (Joule);",
+     "Teoria atômica: mol e número de Avogadro."
     ],
     "f": {
      "Pré-requisitos": "4.9 (pressão como troca de momento).",
-     "Âncora sugerida": "“O que a temperatura de um gás mede, molécula por molécula?”"
+     "Âncora sugerida": "“O que a temperatura de um gás mede, molécula por molécula?”",
+     "Base bibliográfica": "T1: Moysés 7.1–7.4, 8.1–8.2, 8.4; Sears 17.1–17.3, 17.5–17.6 · T2: Moysés 7.5; Sears 17.4, 17.6 · T3: Moysés 9.1, 11.1–11.4; Sears 18.1–18.3 · T4: Moysés 11.4–11.5; Sears 18.4–18.5 · T5: Moysés 11.6; Sears 18.1–18.2, 18.6"
     },
     "disp": "2.9"
    },
@@ -270,7 +298,8 @@
     ],
     "f": {
      "Pré-requisitos": "5.8; 8.11.",
-     "Âncora sugerida": "“Por que o calor depende do caminho e a energia interna não?”"
+     "Âncora sugerida": "“Por que o calor depende do caminho e a energia interna não?”",
+     "Base bibliográfica": "T1: Moysés 8.5; Sears 19.1–19.4 · T2: Moysés 8.6–8.7; Sears 19.2–19.3, 19.5 · T3: Moysés 8.7; Sears 19.5, 19.8 · T4: Moysés 9.2–9.3; Sears 19.6–19.7"
     },
     "disp": "2.10"
    },
@@ -284,11 +313,15 @@
      "`C_P-C_V=R`;",
      "`γ=C_P/C_V`;",
      "derivação de `PV^γ=constante`;",
-     "comparação visual isotérmica × adiabática."
+     "comparação visual isotérmica × adiabática;",
+     "Experiência de Joule;",
+     "Entalpia;",
+     "Efeito Joule–Thomson e liquefação."
     ],
     "f": {
      "Pré-requisitos": "5.9.",
-     "Âncora sugerida": "“Por que a adiabática cai mais rápido que a isotérmica?”"
+     "Âncora sugerida": "“Por que a adiabática cai mais rápido que a isotérmica?”",
+     "Base bibliográfica": "T1: Moysés 9.1; Sears 19.2, 19.5 · T2: Moysés 9.3; Sears 19.7 · T3: Moysés 9.4; Sears 19.8 · T4: Moysés 9.2"
     },
     "disp": "2.11"
    },
@@ -307,11 +340,15 @@
      "entropia como contagem de microestados, `S = k ln W`;",
      "desigualdade de Clausius em nível adequado;",
      "direção temporal dos processos macroscópicos;",
-     "terceira lei (menção)."
+     "terceira lei (menção);",
+     "Teorema de Carnot e escala termodinâmica de temperatura;",
+     "Teorema de Clausius;",
+     "Entropia em processos irreversíveis e princípio do aumento da entropia."
     ],
     "f": {
      "Pré-requisitos": "5.9, 5.10.",
-     "Âncora sugerida": "“Por que nenhuma máquina térmica passa do rendimento de Carnot?”"
+     "Âncora sugerida": "“Por que nenhuma máquina térmica passa do rendimento de Carnot?”",
+     "Base bibliográfica": "T1: Moysés 10.1–10.3; Sears 20.1–20.5 · T2: Moysés 10.4–10.5; Sears 20.6 · T3: Sears 20.3–20.4 · T4: Moysés 10.6–10.9; Sears 20.7 · T5: Moysés 12.5–12.6; Sears 20.8"
     },
     "disp": "2.12"
    },
@@ -331,7 +368,8 @@
     "f": {
      "Pré-requisitos": "5.8; 14.5.",
      "Âncora sugerida": "“Por que o café esfria rápido no começo e devagar no fim?”",
-     "Pontes": "15.2."
+     "Pontes": "15.2.",
+     "Base bibliográfica": "T1: Moysés 8.3; Sears 17.7 · T2: Sears 17.7 · T3: Sears 17.7 (aplicação da lei de Fourier)"
     },
     "disp": "2.13"
    },
@@ -349,12 +387,33 @@
     "f": {
      "Pré-requisitos": "5.1; 13.5 ajuda.",
      "Âncora sugerida": "“Como dois pêndulos ligados por uma mola trocam a energia sozinhos?”",
-     "Pontes": "13.5, 13.8, 5.4."
+     "Pontes": "13.5, 13.8, 5.4.",
+     "Base bibliográfica": "T1: Moysés 4.6 · T2: Moysés 4.6 · T3: Moysés 4.6, 5.7"
     },
     "disp": "2.3"
+   },
+   {
+    "id": "5.14",
+    "name": "Noções de mecânica estatística",
+    "novo": true,
+    "topics": [
+     "variação da pressão com a altitude;",
+     "fator de Boltzmann e a atmosfera isotérmica;",
+     "distribuição de Maxwell deduzida e verificada no laboratório;",
+     "movimento browniano e passeio ao acaso;",
+     "relação de Einstein."
+    ],
+    "f": {
+     "Pré-requisitos": "5.8; 5.11.",
+     "Âncora sugerida": "“Se cada molécula do ar cai, por que a atmosfera não despenca no chão?”",
+     "Base bibliográfica": "T1: Moysés 1.7, 12.2 · T2: Moysés 12.2–12.3; Sears 18.5 · T3: Moysés 12.4",
+     "Observação editorial": "Ponte básica da Física II: dá a Maxwell e Boltzmann a dedução que o 5.8 só apresenta. S = k ln W e a seta do tempo ficam no 5.11 (Moysés 12.5–12.6). A teoria completa (ensembles) está na Física Estatística."
+    },
+    "disp": "2.14"
    }
   ],
-  "ordem": "5.1 → 5.2 → 5.13 → 5.3 → 5.4 → 5.5 → 5.6 → 5.7 → 5.8 → 5.9 → 5.10 → 5.11 → 5.12."
+  "ordem": "5.1 → 5.2 → 5.13 → 5.3 → 5.4 → 5.5 → 5.6 → 5.7 → 5.8 → 5.9 → 5.10 → 5.11 → 5.12.",
+  "livros": "Moysés, Curso de Física Básica 2 · Sears e Zemansky (Young e Freedman), Física II"
  },
  "plano": {
   "2.1": {
@@ -622,6 +681,15 @@
       "Cordas e tubos"
      ],
      "a": "F2-2.5-T3"
+    },
+    {
+     "t": "Análise de Fourier: o movimento geral da corda",
+     "d": [
+      "Movimento geral da corda como soma de modos",
+      "Análise e série de Fourier",
+      "Espectro de uma corda dedilhada"
+     ],
+     "a": "F2-2.5-T4"
     }
    ],
    "e": 1,
@@ -635,7 +703,10 @@
      "Ondas estacionárias",
      "Nós e ventres",
      "Modos normais",
-     "Cordas e tubos"
+     "Cordas e tubos",
+     "Movimento geral da corda como soma de modos",
+     "Análise e série de Fourier",
+     "Espectro de uma corda dedilhada"
     ]
    ],
    "ea": [
@@ -665,7 +736,8 @@
       "Velocidade do som em gases",
       "Interferência acústica",
       "Ressonância",
-      "Sons musicais e fontes sonoras: harmônicos e timbre"
+      "Sons musicais e fontes sonoras: harmônicos e timbre",
+      "Princípio de Huygens: reflexão e refração do som"
      ],
      "a": "F2-2.6-T2"
     },
@@ -693,7 +765,8 @@
      "Efeito Doppler",
      "Onda de choque e cone de Mach",
      "Sons musicais e fontes sonoras: harmônicos e timbre",
-     "Ultra-som e aplicações"
+     "Ultra-som e aplicações",
+     "Princípio de Huygens: reflexão e refração do som"
     ]
    ],
    "ea": [
@@ -796,6 +869,15 @@
       "Sustentação: o que Bernoulli explica e o que não explica (extensão, com cuidado)"
      ],
      "a": "F2-2.8-T4"
+    },
+    {
+     "t": "Circulação, efeito Magnus e vórtices (extensão)",
+     "d": [
+      "Circulação e escoamentos irrotacionais",
+      "Efeito Magnus",
+      "Vórtices e conservação da circulação"
+     ],
+     "a": "F2-2.8-T5"
     }
    ],
    "e": 1,
@@ -809,7 +891,10 @@
      "Escoamentos ideais",
      "Tubo de Venturi e tubo de Pitot",
      "Viscosidade como extensão",
-     "Poiseuille como aplicação/derivação futura"
+     "Poiseuille como aplicação/derivação futura",
+     "Circulação e escoamentos irrotacionais",
+     "Efeito Magnus",
+     "Vórtices e conservação da circulação"
     ]
    ],
    "ea": [
@@ -824,7 +909,9 @@
       "Temperatura",
       "Equilíbrio térmico",
       "Calor",
-      "Capacidade térmica e calor específico"
+      "Capacidade térmica e calor específico",
+      "Termômetro de gás a volume constante",
+      "Equivalente mecânico da caloria (Joule)"
      ],
      "a": "F2-2.9-T1"
     },
@@ -840,7 +927,8 @@
      "t": "Gás ideal e teoria cinética",
      "d": [
       "Gás ideal",
-      "Interpretação microscópica da pressão e temperatura"
+      "Interpretação microscópica da pressão e temperatura",
+      "Teoria atômica: mol e número de Avogadro"
      ],
      "a": "F2-2.9-T3"
     },
@@ -852,6 +940,15 @@
       "Graus de liberdade e equipartição da energia"
      ],
      "a": "F2-2.9-T4"
+    },
+    {
+     "t": "Gases reais: van der Waals e as fases da matéria",
+     "d": [
+      "Tamanho finito das moléculas e atração entre elas",
+      "Equação de van der Waals",
+      "Isotermas, ponto crítico e diagrama de fases"
+     ],
+     "a": "F2-2.9-T5"
     }
    ],
    "e": 1,
@@ -865,7 +962,13 @@
      "Mudanças de fase",
      "Expansão térmica",
      "Gás ideal",
-     "Interpretação microscópica da pressão e temperatura"
+     "Interpretação microscópica da pressão e temperatura",
+     "Tamanho finito das moléculas e atração entre elas",
+     "Equação de van der Waals",
+     "Isotermas, ponto crítico e diagrama de fases",
+     "Termômetro de gás a volume constante",
+     "Equivalente mecânico da caloria (Joule)",
+     "Teoria atômica: mol e número de Avogadro"
     ]
    ],
    "ea": [
@@ -953,6 +1056,15 @@
       "Comparação visual isotérmica × adiabática"
      ],
      "a": "F2-2.11-T3"
+    },
+    {
+     "t": "Entalpia, Joule–Thomson e a energia interna do gás real",
+     "d": [
+      "Experiência de Joule",
+      "Entalpia",
+      "Efeito Joule–Thomson e liquefação"
+     ],
+     "a": "F2-2.11-T4"
     }
    ],
    "e": 1,
@@ -964,7 +1076,10 @@
      "`C_P-C_V=R`",
      "`γ=C_P/C_V`",
      "Derivação de `PV^γ=constante`",
-     "Comparação visual isotérmica × adiabática"
+     "Comparação visual isotérmica × adiabática",
+     "Experiência de Joule",
+     "Entalpia",
+     "Efeito Joule–Thomson e liquefação"
     ]
    ],
    "ea": [
@@ -986,7 +1101,8 @@
      "t": "Ciclo de Carnot e eficiência",
      "d": [
       "Ciclo de Carnot",
-      "Eficiência"
+      "Eficiência",
+      "Teorema de Carnot e escala termodinâmica de temperatura"
      ],
      "a": "F2-2.12-T2"
     },
@@ -1000,7 +1116,9 @@
     {
      "t": "Entropia macroscópica: Clausius e ΔS",
      "d": [
-      "Entropia"
+      "Entropia",
+      "Teorema de Clausius",
+      "Entropia em processos irreversíveis e princípio do aumento da entropia"
      ],
      "a": "F2-2.12-T4"
     },
@@ -1026,7 +1144,10 @@
      "Eficiência",
      "Ciclos Otto e Diesel",
      "Entropia",
-     "Entropia como contagem de microestados, `S = k ln W`"
+     "Entropia como contagem de microestados, `S = k ln W`",
+     "Teorema de Carnot e escala termodinâmica de temperatura",
+     "Teorema de Clausius",
+     "Entropia em processos irreversíveis e princípio do aumento da entropia"
     ]
    ],
    "ea": [
@@ -1076,6 +1197,53 @@
    ],
    "ea": [
     "F2-2.13-E1"
+   ]
+  },
+  "2.14": {
+   "t": [
+    {
+     "t": "Atmosfera isotérmica e a distribuição de Boltzmann",
+     "d": [
+      "Variação da pressão com a altitude",
+      "Fator de Boltzmann e a atmosfera isotérmica"
+     ],
+     "a": "F2-2.14-T1"
+    },
+    {
+     "t": "A distribuição de Maxwell: dedução e verificação experimental",
+     "d": [
+      "Método de Boltzmann",
+      "Distribuição de uma componente e de Maxwell",
+      "Velocidades características",
+      "Verificação com jato molecular"
+     ],
+     "a": "F2-2.14-T2"
+    },
+    {
+     "t": "Movimento browniano e a relação de Einstein",
+     "d": [
+      "Passeio ao acaso",
+      "Relação de Einstein",
+      "Movimento browniano e o número de Avogadro"
+     ],
+     "a": "F2-2.14-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Variação da pressão com a altitude",
+     "Fator de Boltzmann e a atmosfera isotérmica",
+     "Método de Boltzmann",
+     "Distribuição de Maxwell",
+     "Velocidades características",
+     "Passeio ao acaso",
+     "Relação de Einstein"
+    ]
+   ],
+   "ea": [
+    "F2-2.14-E1"
    ]
   }
  }

@@ -110,6 +110,7 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F2-2.12 | 5.11 | Segunda lei e entropia |
 | F2-2.13 | 5.12 | Transporte térmico |
 | F2-2.3 | 5.13 | Oscilações acopladas e modos normais |
+| F2-2.14 | 5.14 | Noções de mecânica estatística |
 | F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
 | F3-3.2 | 6.2 | Campo elétrico |
 | F3-3.3 | 6.3 | Lei de Gauss |
