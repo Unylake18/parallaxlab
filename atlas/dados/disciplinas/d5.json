@@ -270,12 +270,14 @@
      "Isotermas, ponto crítico e diagrama de fases;",
      "Termômetro de gás a volume constante;",
      "Equivalente mecânico da caloria (Joule);",
-     "Teoria atômica: mol e número de Avogadro."
+     "Teoria atômica: mol e número de Avogadro;",
+     "Difusão, viscosidade e condutividade térmica de um gás;",
+     "Equação de Clausius–Clapeyron."
     ],
     "f": {
      "Pré-requisitos": "4.9 (pressão como troca de momento).",
      "Âncora sugerida": "“O que a temperatura de um gás mede, molécula por molécula?”",
-     "Base bibliográfica": "T1: Moysés 7.1–7.4, 8.1–8.2, 8.4; Sears 17.1–17.3, 17.5–17.6 · T2: Moysés 7.5; Sears 17.4, 17.6 · T3: Moysés 9.1, 11.1–11.4; Sears 18.1–18.3 · T4: Moysés 11.4–11.5; Sears 18.4–18.5 · T5: Moysés 11.6; Sears 18.1–18.2, 18.6"
+     "Base bibliográfica": "T1: Moysés 7.1–7.4, 8.1–8.2, 8.4; Sears 17.1–17.3, 17.5–17.6 · T2: Moysés 7.5; Sears 17.4, 17.6 · T3: Moysés 9.1, 11.1–11.4; Sears 18.1–18.3; Schroeder 1.2 · T4: Moysés 11.4–11.5; Sears 18.4–18.5; Schroeder 1.3, 1.7 · T5: Moysés 11.6; Sears 18.1–18.2, 18.6; Schroeder 5.3"
     },
     "disp": "2.9"
    },
@@ -321,7 +323,7 @@
     "f": {
      "Pré-requisitos": "5.9.",
      "Âncora sugerida": "“Por que a adiabática cai mais rápido que a isotérmica?”",
-     "Base bibliográfica": "T1: Moysés 9.1; Sears 19.2, 19.5 · T2: Moysés 9.3; Sears 19.7 · T3: Moysés 9.4; Sears 19.8 · T4: Moysés 9.2"
+     "Base bibliográfica": "T1: Moysés 9.1; Sears 19.2, 19.5 · T2: Moysés 9.3; Sears 19.7 · T3: Moysés 9.4; Sears 19.8 · T4: Moysés 9.2; Schroeder 4.4"
     },
     "disp": "2.11"
    },
@@ -348,7 +350,7 @@
     "f": {
      "Pré-requisitos": "5.9, 5.10.",
      "Âncora sugerida": "“Por que nenhuma máquina térmica passa do rendimento de Carnot?”",
-     "Base bibliográfica": "T1: Moysés 10.1–10.3; Sears 20.1–20.5 · T2: Moysés 10.4–10.5; Sears 20.6 · T3: Sears 20.3–20.4 · T4: Moysés 10.6–10.9; Sears 20.7 · T5: Moysés 12.5–12.6; Sears 20.8"
+     "Base bibliográfica": "T1: Moysés 10.1–10.3; Sears 20.1–20.5 · T2: Moysés 10.4–10.5; Sears 20.6 · T3: Sears 20.3–20.4; Schroeder 4.3 · T4: Moysés 10.6–10.9; Sears 20.7 · T5: Moysés 12.5–12.6; Sears 20.8; Schroeder 2.1–2.6"
     },
     "disp": "2.12"
    },
@@ -369,7 +371,7 @@
      "Pré-requisitos": "5.8; 14.5.",
      "Âncora sugerida": "“Por que o café esfria rápido no começo e devagar no fim?”",
      "Pontes": "15.2.",
-     "Base bibliográfica": "T1: Moysés 8.3; Sears 17.7 · T2: Sears 17.7 · T3: Sears 17.7 (aplicação da lei de Fourier)"
+     "Base bibliográfica": "T1: Moysés 8.3; Sears 17.7; Schroeder 1.7 · T2: Sears 17.7; Schroeder 7.4 · T3: Sears 17.7 (aplicação da lei de Fourier)"
     },
     "disp": "2.13"
    },
@@ -406,14 +408,14 @@
     "f": {
      "Pré-requisitos": "5.8; 5.11.",
      "Âncora sugerida": "“Se cada molécula do ar cai, por que a atmosfera não despenca no chão?”",
-     "Base bibliográfica": "T1: Moysés 1.7, 12.2 · T2: Moysés 12.2–12.3; Sears 18.5 · T3: Moysés 12.4",
+     "Base bibliográfica": "T1: Moysés 1.7, 12.2; Schroeder 6.1 · T2: Moysés 12.2–12.3; Sears 18.5; Schroeder 6.4 · T3: Moysés 12.4",
      "Observação editorial": "Ponte básica da Física II: dá a Maxwell e Boltzmann a dedução que o 5.8 só apresenta. S = k ln W e a seta do tempo ficam no 5.11 (Moysés 12.5–12.6). A teoria completa (ensembles) está na Física Estatística."
     },
     "disp": "2.14"
    }
   ],
   "ordem": "5.1 → 5.2 → 5.13 → 5.3 → 5.4 → 5.5 → 5.6 → 5.7 → 5.8 → 5.9 → 5.10 → 5.11 → 5.12.",
-  "livros": "Moysés, Curso de Física Básica 2 · Sears e Zemansky (Young e Freedman), Física II"
+  "livros": "Moysés, Curso de Física Básica 2 · Sears e Zemansky (Young e Freedman), Física II · Schroeder, An Introduction to Thermal Physics (comparação na parte térmica)"
  },
  "plano": {
   "2.1": {
@@ -937,7 +939,8 @@
      "d": [
       "Distribuição de velocidades de Maxwell",
       "Livre caminho médio",
-      "Graus de liberdade e equipartição da energia"
+      "Graus de liberdade e equipartição da energia",
+      "Difusão, viscosidade e condutividade térmica de um gás"
      ],
      "a": "F2-2.9-T4"
     },
@@ -946,7 +949,8 @@
      "d": [
       "Tamanho finito das moléculas e atração entre elas",
       "Equação de van der Waals",
-      "Isotermas, ponto crítico e diagrama de fases"
+      "Isotermas, ponto crítico e diagrama de fases",
+      "Equação de Clausius–Clapeyron"
      ],
      "a": "F2-2.9-T5"
     }
@@ -968,7 +972,9 @@
      "Isotermas, ponto crítico e diagrama de fases",
      "Termômetro de gás a volume constante",
      "Equivalente mecânico da caloria (Joule)",
-     "Teoria atômica: mol e número de Avogadro"
+     "Teoria atômica: mol e número de Avogadro",
+     "Difusão, viscosidade e condutividade térmica de um gás",
+     "Equação de Clausius–Clapeyron"
     ]
    ],
    "ea": [
