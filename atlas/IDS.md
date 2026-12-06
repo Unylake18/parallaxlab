@@ -277,7 +277,8 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | AL-1.9 | 13.8 | Sistemas dinâmicos: Markov, EDO e populações |
 | AL-1.10 | 13.6 | Produto interno, Gram–Schmidt e mínimos quadrados |
 | AL-1.11 | 13.7 | Diagonalização ortogonal e formas quadráticas |
-| AL-1.12 | 13.9 | Álgebra linear no computador: LU, PageRank, SVD e PCA |
+| AL-1.12 | 13.13 | Matrizes ortogonais e unitárias |
+| AL-1.13 | 13.9 | Álgebra linear no computador: LU, PageRank, SVD e PCA |
 | A2-1.1 | A2 1.1 | Espaços quociente e espaço dual |
 | A2-1.2 | A2 1.2 | Subespaços invariantes e polinômio mínimo |
 | A2-1.3 | A2 1.3 | Triangularização, diagonalização e operadores que comutam |

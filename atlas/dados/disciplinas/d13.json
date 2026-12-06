@@ -40,7 +40,8 @@
     "name": "Ortogonalidade",
     "ids": [
      "13.6",
-     "13.7"
+     "13.7",
+     "13.13"
     ]
    },
    {
@@ -246,22 +247,37 @@
     "novo": false,
     "topics": [
      "matrizes ortogonais;",
-     "isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento;",
      "diagonalização ortogonal de matrizes simétricas;",
      "formas quadráticas e eixos principais de cônicas;",
      "otimização com formas quadráticas;",
-     "matrizes hermitianas, unitárias e normais;",
      "quádricas em ℝ³ pela diagonalização;",
-     "matrizes positivas definidas e o teste da Hessiana;",
-     "matriz de Fourier e a FFT: matrizes unitárias na prática."
+     "matrizes positivas definidas e o teste da Hessiana."
     ],
     "f": {
      "Pré-requisitos": "13.6.",
      "Âncora sugerida": "“Como achar os eixos de uma elipse inclinada sem desenhar?”",
-     "Base bibliográfica": "T1: Anton e Rorres 7.1–7.2; Boldrini 9 · T2: Anton e Rorres 7.3; Boldrini 11 · T3: Anton e Rorres 7.3–7.4; Axler 7C · T4: Anton e Rorres 7.5, 6.6 · apoio: Boldrini caps. 9–11",
-     "Pontes": "Cálculo II 2.13–2.14 (extremos); GA 1.17 (quádricas); Física (pequenas oscilações)."
+     "Base bibliográfica": "T1: Anton e Rorres 7.1–7.2; Boldrini 9 · T2: Anton e Rorres 7.3; Boldrini 10, 11.4–11.5 · T3: Anton e Rorres 7.3–7.4; Axler 7C · apoio: Boldrini caps. 9–11",
+     "Pontes": "Cálculo II 2.13–2.14 (extremos); GA 1.17 (quádricas e cônicas, que aqui ganham classificação); Física (pequenas oscilações)."
     },
     "disp": "1.11"
+   },
+   {
+    "id": "13.13",
+    "name": "Matrizes ortogonais e unitárias",
+    "novo": true,
+    "topics": [
+     "isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento;",
+     "matrizes ortogonais com determinante ±1;",
+     "matrizes hermitianas, unitárias e normais;",
+     "matriz de Fourier e a FFT: matrizes unitárias na prática."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; 13.6; 13.7.",
+     "Âncora sugerida": "“Por que todo movimento rígido do plano é uma translação, uma rotação ou uma reflexão?”",
+     "Base bibliográfica": "T1: Anton e Rorres 7.1, 4.11; Axler 7D; Boldrini 9.2–9.3 · T2: Anton e Rorres 7.5; Axler 7A · T3: Anton e Rorres 6.6, 7.5",
+     "Pontes": "Rotação e reflexão do 1.7 → classificação das isometrias aqui; Cálculo Numérico (FFT) e EDP (transformada de Fourier)."
+    },
+    "disp": "1.12"
    },
    {
     "id": "13.9",
@@ -277,11 +293,12 @@
      "PCA: componentes principais pela SVD."
     ],
     "f": {
-     "Pré-requisitos": "13.7.",
+     "Pré-requisitos": "13.13; 13.6.",
      "Âncora sugerida": "“Como o Google decidiu qual página aparece primeiro?”",
-     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6; Axler 6C, 7E–7F · apoio: Boldrini cap. 13"
+     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6; Axler 6C, 7E–7F · apoio: Boldrini cap. 13",
+     "Pontes": "Mínimos quadrados do 1.10 → pseudoinversa; correlação do 1.10 → PCA; Cálculo Numérico (SVD e compressão)."
     },
-    "disp": "1.12"
+    "disp": "1.13"
    }
   ]
  },
@@ -725,11 +742,10 @@
   "1.11": {
    "t": [
     {
-     "t": "Matrizes ortogonais, isometrias do plano e diagonalização ortogonal",
+     "t": "Matrizes ortogonais e diagonalização ortogonal",
      "d": [
       "Matrizes ortogonais",
-      "Diagonalização ortogonal de matrizes simétricas",
-      "Isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento"
+      "Diagonalização ortogonal de matrizes simétricas"
      ],
      "a": "AL-1.11-T1"
     },
@@ -748,14 +764,6 @@
       "Otimização com formas quadráticas"
      ],
      "a": "AL-1.11-T3"
-    },
-    {
-     "t": "Matrizes hermitianas, unitárias, Fourier e a FFT",
-     "d": [
-      "Matrizes hermitianas, unitárias e normais",
-      "Matriz de Fourier e a FFT: matrizes unitárias na prática"
-     ],
-     "a": "AL-1.11-T4"
     }
    ],
    "e": 1,
@@ -764,13 +772,10 @@
     [
      "Matrizes ortogonais",
      "Diagonalização ortogonal de matrizes simétricas",
-     "Isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento",
      "Formas quadráticas e eixos principais de cônicas",
      "Otimização com formas quadráticas",
-     "Matrizes hermitianas, unitárias e normais",
      "Quádricas em ℝ³ pela diagonalização",
-     "Matrizes positivas definidas e o teste da Hessiana",
-     "Matriz de Fourier e a FFT: matrizes unitárias na prática"
+     "Matrizes positivas definidas e o teste da Hessiana"
     ]
    ],
    "ea": [
@@ -780,11 +785,50 @@
   "1.12": {
    "t": [
     {
+     "t": "Isometrias do plano e matrizes ortogonais",
+     "d": [
+      "Isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento",
+      "Matrizes ortogonais com determinante ±1"
+     ],
+     "a": "AL-1.12-T1"
+    },
+    {
+     "t": "Matrizes hermitianas, unitárias e normais",
+     "d": [
+      "Matrizes hermitianas, unitárias e normais"
+     ],
+     "a": "AL-1.12-T2"
+    },
+    {
+     "t": "Matriz de Fourier e a FFT",
+     "d": [
+      "Matriz de Fourier e a FFT: matrizes unitárias na prática"
+     ],
+     "a": "AL-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento",
+     "Matrizes ortogonais com determinante ±1",
+     "Matrizes hermitianas, unitárias e normais",
+     "Matriz de Fourier e a FFT: matrizes unitárias na prática"
+    ]
+   ],
+   "ea": [
+    "AL-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
      "t": "Decomposição LU",
      "d": [
       "Decomposição LU"
      ],
-     "a": "AL-1.12-T1"
+     "a": "AL-1.13-T1"
     },
     {
      "t": "Método da potência e o PageRank",
@@ -792,7 +836,7 @@
       "Método da potência",
       "Mecanismos de busca e PageRank"
      ],
-     "a": "AL-1.12-T2"
+     "a": "AL-1.13-T2"
     },
     {
      "t": "SVD, compressão, pseudoinversa e PCA",
@@ -802,7 +846,7 @@
       "Pseudoinversa",
       "PCA: componentes principais pela SVD"
      ],
-     "a": "AL-1.12-T3"
+     "a": "AL-1.13-T3"
     }
    ],
    "e": 1,
@@ -819,7 +863,7 @@
     ]
    ],
    "ea": [
-    "AL-1.12-E1"
+    "AL-1.13-E1"
    ]
   }
  }
