@@ -5,18 +5,9 @@
   "name": "Mecânica dos Sólidos",
   "intro": [],
   "ordem": "",
-  "livros": "Hibbeler, Resistência dos Materiais · Beer & Johnston, Mecânica dos Materiais · Gere & Goodno · Timoshenko",
+  "livros": "Hibbeler, Resistência dos Materiais · Beer & Johnston, Mecânica dos Materiais · Gere & Goodno · Timoshenko · Estática e Dinâmica: Hibbeler (disciplinas próprias)",
   "tag": "Estruturas e materiais: como as coisas aguentam, flexionam e quebram.",
   "blocks": [
-   {
-    "area": "",
-    "name": "Estática de estruturas",
-    "ids": [
-     "MS 1.1",
-     "MS 1.2",
-     "MS 1.3"
-    ]
-   },
    {
     "area": "",
     "name": "Tensão e deformação",
@@ -49,54 +40,6 @@
   ],
   "mods": [
    {
-    "id": "MS 1.1",
-    "name": "Equilíbrio e reações de apoio",
-    "novo": false,
-    "topics": [
-     "equilíbrio de corpos rígidos 2D e 3D;",
-     "diagramas de corpo livre de estruturas;",
-     "apoios, engastes e reações;",
-     "estruturas hiperestáticas (visão geral)."
-    ],
-    "f": {
-     "Pré-requisitos": "4.4; 4.15.",
-     "Âncora sugerida": "“Como saber, só com equilíbrio, o que cada apoio de uma ponte suporta?”"
-    },
-    "disp": "1.1"
-   },
-   {
-    "id": "MS 1.2",
-    "name": "Treliças e estruturas",
-    "novo": false,
-    "topics": [
-     "treliças: método dos nós e das seções;",
-     "barras de força zero;",
-     "estruturas e máquinas;",
-     "atrito em estruturas."
-    ],
-    "f": {
-     "Pré-requisitos": "MS 1.1.",
-     "Âncora sugerida": "“Por que as pontes de ferro têm triângulos?”"
-    },
-    "disp": "1.2"
-   },
-   {
-    "id": "MS 1.3",
-    "name": "Esforços internos",
-    "novo": false,
-    "topics": [
-     "esforço normal, cortante e momento fletor;",
-     "diagramas de esforços em vigas;",
-     "relações entre carga, cortante e momento;",
-     "cabos e arcos (extensão)."
-    ],
-    "f": {
-     "Pré-requisitos": "MS 1.1.",
-     "Âncora sugerida": "“Onde uma viga é mais exigida, e por quê?”"
-    },
-    "disp": "1.3"
-   },
-   {
     "id": "MS 1.4",
     "name": "Tensão e deformação",
     "novo": false,
@@ -107,7 +50,7 @@
      "lei de Hooke e módulos `E`, `G`, `ν`."
     ],
     "f": {
-     "Pré-requisitos": "4.15; 5.6.",
+     "Pré-requisitos": "ET 1.8; ET 1.11; 4.15; 5.6.",
      "Âncora sugerida": "“Por que um fio de aço estica proporcionalmente à carga, até que deixa de esticar?”",
      "Pontes": "4.15."
     },
@@ -172,7 +115,7 @@
      "vigas de materiais compostos."
     ],
     "f": {
-     "Pré-requisitos": "MS 1.3; 4.11.",
+     "Pré-requisitos": "ET 1.11; ET 1.15; 4.11.",
      "Âncora sugerida": "“Por que uma régua é fácil de dobrar de um jeito e dura do outro?”",
      "Pontes": "4.11."
     },
@@ -189,7 +132,7 @@
      "centro de cisalhamento (extensão)."
     ],
     "f": {
-     "Pré-requisitos": "MS 1.8.",
+     "Pré-requisitos": "MS 1.8; ET 1.11.",
      "Âncora sugerida": "“Como um perfil I distribui o esforço que uma viga maciça distribui sozinha?”"
     },
     "disp": "1.9"
@@ -280,114 +223,6 @@
   ]
  },
  "plano": {
-  "1.1": {
-   "t": [
-    {
-     "t": "Equilíbrio de corpos rígidos em 2D e 3D",
-     "d": [
-      "Equilíbrio de corpos rígidos 2D e 3D",
-      "Diagramas de corpo livre de estruturas"
-     ],
-     "a": "MS-1.1-T1"
-    },
-    {
-     "t": "Apoios, engastes e reações; hiperestáticas",
-     "d": [
-      "Apoios, engastes e reações",
-      "Estruturas hiperestáticas (visão geral)"
-     ],
-     "a": "MS-1.1-T2"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Equilíbrio de corpos rígidos 2D e 3D",
-     "Diagramas de corpo livre de estruturas",
-     "Apoios, engastes e reações",
-     "Estruturas hiperestáticas (visão geral)"
-    ]
-   ],
-   "ea": [
-    "MS-1.1-E1"
-   ]
-  },
-  "1.2": {
-   "t": [
-    {
-     "t": "Treliças: método dos nós e das seções",
-     "d": [
-      "Treliças: método dos nós e das seções",
-      "Barras de força zero"
-     ],
-     "a": "MS-1.2-T1"
-    },
-    {
-     "t": "Estruturas, máquinas e atrito",
-     "d": [
-      "Estruturas e máquinas",
-      "Atrito em estruturas"
-     ],
-     "a": "MS-1.2-T2"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Treliças: método dos nós e das seções",
-     "Barras de força zero",
-     "Estruturas e máquinas",
-     "Atrito em estruturas"
-    ]
-   ],
-   "ea": [
-    "MS-1.2-E1"
-   ]
-  },
-  "1.3": {
-   "t": [
-    {
-     "t": "Esforço normal, cortante e momento fletor",
-     "d": [
-      "Esforço normal, cortante e momento fletor"
-     ],
-     "a": "MS-1.3-T1"
-    },
-    {
-     "t": "Diagramas de esforços em vigas",
-     "d": [
-      "Diagramas de esforços em vigas"
-     ],
-     "a": "MS-1.3-T2"
-    },
-    {
-     "t": "Relações carga–cortante–momento",
-     "d": [
-      "Relações entre carga, cortante e momento",
-      "Cabos e arcos (extensão)"
-     ],
-     "a": "MS-1.3-T3"
-    }
-   ],
-   "e": 2,
-   "n": "E1: reações e diagramas · E2: vigas com carregamentos variados",
-   "ed": [
-    [
-     "Esforço normal, cortante e momento fletor",
-     "Diagramas de esforços em vigas"
-    ],
-    [
-     "Relações entre carga, cortante e momento",
-     "Cabos e arcos (extensão)"
-    ]
-   ],
-   "ea": [
-    "MS-1.3-E1",
-    "MS-1.3-E2"
-   ]
-  },
   "1.4": {
    "t": [
     {

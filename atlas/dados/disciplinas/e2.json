@@ -1,0 +1,986 @@
+{
+ "disciplina": {
+  "key": "e2",
+  "num": 0,
+  "name": "Eletromagnetismo II",
+  "intro": [],
+  "ordem": "",
+  "livros": "Jackson, Classical Electrodynamics (3ª ed.) · Griffiths como base",
+  "tag": "Do problema de contorno à reação da radiação: o nível seguinte ao Griffiths.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Problemas de contorno e multipolos",
+    "ids": [
+     "E2 1.1",
+     "E2 1.2"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Ondas e meios",
+    "ids": [
+     "E2 1.3",
+     "E2 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Radiação e espalhamento",
+    "ids": [
+     "E2 1.5",
+     "E2 1.6"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Relatividade e partículas",
+    "ids": [
+     "E2 1.7",
+     "E2 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Radiação de cargas em movimento",
+    "ids": [
+     "E2 1.9",
+     "E2 1.10",
+     "E2 1.11",
+     "E2 1.12"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "E2 1.1",
+    "name": "Funções de Green e problemas de contorno",
+    "novo": true,
+    "topics": [
+     "teorema de Green;",
+     "unicidade com condições de Dirichlet e Neumann;",
+     "solução formal com a função de Green;",
+     "carga diante de uma esfera condutora;",
+     "esfera em campo uniforme;",
+     "função de Green da esfera;",
+     "expansões em funções ortogonais;",
+     "Laplace em coordenadas retangulares;",
+     "soma de séries de Fourier em um problema plano;",
+     "função de Green em coordenadas esféricas e cilíndricas;",
+     "expansão em autofunções;",
+     "abordagem variacional."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 2; EM 3; 15.1.",
+     "Âncora sugerida": "“Como achar o potencial dentro de uma caixa quando só se conhece o que há nas paredes?”",
+     "Base bibliográfica": "T1: Jackson 1.8–1.10 · T2: Jackson 2.1–2.6 · T3: Jackson 2.8–2.10 · T4: Jackson 1.12, 3.9–3.12"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "E2 1.2",
+    "name": "Multipolos e harmônicos esféricos",
+    "novo": true,
+    "topics": [
+     "equação de Laplace em coordenadas esféricas;",
+     "polinômios de Legendre;",
+     "problemas com simetria azimutal;",
+     "funções associadas de Legendre;",
+     "harmônicos esféricos Y_lm;",
+     "teorema da adição;",
+     "funções de Bessel;",
+     "problemas de contorno em cilindros;",
+     "expansão multipolar;",
+     "energia de uma distribuição em campo externo."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.1; 13.5.",
+     "Âncora sugerida": "“Por que o campo de uma molécula de água a longe parece o de um dipolo?”",
+     "Base bibliográfica": "T1: Jackson 3.1–3.3 · T2: Jackson 3.5–3.6 · T3: Jackson 3.7–3.8 · T4: Jackson 4.1–4.2"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "E2 1.3",
+    "name": "Meios dispersivos e propagação",
+    "novo": true,
+    "topics": [
+     "parâmetros de Stokes;",
+     "polarização por reflexão e reflexão total;",
+     "deslocamento de Goos–Hänchen;",
+     "índice de refração complexo;",
+     "modelo de Lorentz;",
+     "plasmas e ionosfera;",
+     "superposição de ondas;",
+     "velocidade de grupo;",
+     "o pulso que se alarga;",
+     "causalidade entre D e E;",
+     "relações de Kramers–Kronig;",
+     "chegada de um sinal."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 9; 14.7; VC 1.1.",
+     "Âncora sugerida": "“Por que o céu é azul e o pôr do sol vermelho, e por que o vidro é transparente?”",
+     "Base bibliográfica": "T1: Jackson 7.2, 7.4 · T2: Jackson 7.5–7.6 · T3: Jackson 7.8–7.9 · T4: Jackson 7.10–7.11"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "E2 1.4",
+    "name": "Guias de onda e cavidades",
+    "novo": true,
+    "topics": [
+     "campos no interior e na superfície de um condutor;",
+     "guias cilíndricos;",
+     "modos TE e TM;",
+     "modos no guia retangular;",
+     "energia e atenuação;",
+     "perturbação das condições de contorno;",
+     "cavidades;",
+     "perdas de potência e Q;",
+     "a Terra e a ionosfera como cavidade: ressonâncias de Schumann;",
+     "propagação multimodo;",
+     "modos em guias dielétricos."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 9; E2 1.3.",
+     "Âncora sugerida": "“Como o forno de micro-ondas esquenta a comida e a fibra óptica leva a luz por quilômetros?”",
+     "Base bibliográfica": "T1: Jackson 8.1–8.3 · T2: Jackson 8.4–8.6 · T3: Jackson 8.7–8.9 · T4: Jackson 8.10–8.11"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "E2 1.5",
+    "name": "Antenas e radiação multipolar",
+    "novo": true,
+    "topics": [
+     "campos e radiação de uma fonte localizada;",
+     "dipolo elétrico;",
+     "dipolo magnético e quadrupolo elétrico;",
+     "a antena de meia onda;",
+     "radiação multipolar da antena linear;",
+     "ondas esféricas escalares;",
+     "expansão multipolar dos campos eletromagnéticos;",
+     "propriedades dos campos multipolares;",
+     "distribuição angular;",
+     "momentos multipolares;",
+     "radiação multipolar em átomos e núcleos."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 11; E2 1.2.",
+     "Âncora sugerida": "“Por que uma antena de rádio tem o tamanho de meio comprimento de onda?”",
+     "Base bibliográfica": "T1: Jackson 9.1–9.3 · T2: Jackson 9.4, 9.12 · T3: Jackson 9.6–9.7 · T4: Jackson 9.8–9.11"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "E2 1.6",
+    "name": "Espalhamento e difração",
+    "novo": true,
+    "topics": [
+     "espalhamento em grandes comprimentos de onda;",
+     "explicação de Rayleigh;",
+     "atenuação em fibras;",
+     "expansão esférica de uma onda plana;",
+     "espalhamento por uma esfera;",
+     "teoria escalar de Kirchhoff;",
+     "equivalentes vetoriais;",
+     "princípio de Babinet;",
+     "difração por abertura circular;",
+     "espalhamento em pequenos comprimentos de onda;",
+     "teorema óptico."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.5; E2 1.2.",
+     "Âncora sugerida": "“Por que a lua cheia tem um halo e o céu espalha mais o azul?”",
+     "Base bibliográfica": "T1: Jackson 10.1–10.2 · T2: Jackson 10.3–10.4 · T3: Jackson 10.5–10.8 · T4: Jackson 10.9–10.11"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "E2 1.7",
+    "name": "Relatividade restrita e o tensor do campo",
+    "novo": true,
+    "topics": [
+     "postulados e transformações de Lorentz;",
+     "adição de velocidades e quadrivelocidade;",
+     "momento e energia relativísticos;",
+     "propriedades matemáticas do espaço-tempo;",
+     "representação matricial e geradores;",
+     "precessão de Thomas;",
+     "invariância da carga elétrica;",
+     "covariância da eletrodinâmica;",
+     "transformação dos campos."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 12; 4.14.",
+     "Âncora sugerida": "“Por que um ímã em movimento e um fio com corrente são o mesmo fenômeno visto de referenciais diferentes?”",
+     "Base bibliográfica": "T1: Jackson 11.3–11.5 · T2: Jackson 11.6–11.8 · T3: Jackson 11.9–11.10"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "E2 1.8",
+    "name": "Partículas relativísticas em campos",
+    "novo": true,
+    "topics": [
+     "lagrangiana de partícula em campos;",
+     "movimento em B uniforme: o cíclotron;",
+     "movimento em campos estáticos combinados;",
+     "derivas em B não uniforme;",
+     "invariância adiabática do fluxo;",
+     "a garrafa magnética;",
+     "lagrangiana de Proca;",
+     "massa efetiva do fóton na supercondutividade."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.7; MA 1.1.",
+     "Âncora sugerida": "“Como um ímã dá a volta numa partícula e a prende numa garrafa magnética?”",
+     "Base bibliográfica": "T1: Jackson 12.1–12.2 · T2: Jackson 12.3 · T3: Jackson 12.4–12.5 · T4: Jackson 12.8–12.9"
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "E2 1.9",
+    "name": "Liénard–Wiechert e a fórmula de Larmor",
+    "novo": true,
+    "topics": [
+     "função de Green da equação de onda;",
+     "soluções retardadas;",
+     "generalização de Jefimenko;",
+     "potenciais de Liénard–Wiechert;",
+     "campos de uma carga pontual;",
+     "potência total radiada;",
+     "generalização relativística;",
+     "distribuição angular da radiação;",
+     "radiação em movimento arbitrário extremamente relativístico."
+    ],
+    "f": {
+     "Pré-requisitos": "EM 10; EM 11; E2 1.7.",
+     "Âncora sugerida": "“Por que uma carga acelerada radia e uma carga em velocidade constante não?”",
+     "Base bibliográfica": "T1: Jackson 6.4–6.5 · T2: Jackson 14.1 · T3: Jackson 14.2–14.3 · T4: Jackson 14.4"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "E2 1.10",
+    "name": "Radiação síncrotron, Cherenkov e transição",
+    "novo": true,
+    "topics": [
+     "distribuição em frequência e ângulo;",
+     "resultados básicos;",
+     "espectro de uma carga em movimento circular instantâneo;",
+     "onduladores e wigglers;",
+     "fontes de luz síncrotron;",
+     "espalhamento de Thomson;",
+     "radiação Cherenkov;",
+     "radiação de transição."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.9.",
+     "Âncora sugerida": "“Por que o anel de um acelerador brilha mais que o Sol em raios X?”",
+     "Base bibliográfica": "T1: Jackson 14.5 · T2: Jackson 14.6 · T3: Jackson 14.7–14.8 · T4: Jackson 13.4, 13.7"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "E2 1.11",
+    "name": "Bremsstrahlung e o método dos quanta virtuais",
+    "novo": true,
+    "topics": [
+     "radiação emitida em colisões;",
+     "bremsstrahlung em colisões de Coulomb;",
+     "efeitos de blindagem;",
+     "perda de energia radiativa;",
+     "o método dos quanta virtuais;",
+     "bremsstrahlung como espalhamento de quanta virtuais."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.9; E2 1.10.",
+     "Âncora sugerida": "“Como o tubo de raios X de um consultório produz a imagem de um osso?”",
+     "Base bibliográfica": "T1: Jackson 15.1–15.2 · T2: Jackson 15.3 · T3: Jackson 15.4–15.5"
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "E2 1.12",
+    "name": "Reação da radiação e modelos clássicos do elétron",
+    "novo": true,
+    "topics": [
+     "considerações introdutórias;",
+     "reação radiativa pela conservação da energia;",
+     "autoforça de Abraham–Lorentz;",
+     "covariância relativística;",
+     "energia e momento eletromagnéticos covariantes;",
+     "partícula carregada estável covariante;",
+     "largura e deslocamento de nível de um oscilador radiante;",
+     "espalhamento e absorção por um oscilador."
+    ],
+    "f": {
+     "Pré-requisitos": "E2 1.9; E2 1.8.",
+     "Âncora sugerida": "“Se uma carga acelerada perde energia radiando, o que a freia?”",
+     "Base bibliográfica": "T1: Jackson 16.1–16.3 · T2: Jackson 16.4–16.6 · T3: Jackson 16.7–16.8"
+    },
+    "disp": "1.12"
+   }
+  ]
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Teorema de Green e unicidade da solução",
+     "d": [
+      "Teorema de Green",
+      "Unicidade com condições de Dirichlet e Neumann",
+      "Solução formal com a função de Green"
+     ],
+     "a": "E2-1.1-T1"
+    },
+    {
+     "t": "O método das imagens e a função de Green da esfera",
+     "d": [
+      "Carga diante de uma esfera condutora",
+      "Esfera em campo uniforme",
+      "Função de Green da esfera"
+     ],
+     "a": "E2-1.1-T2"
+    },
+    {
+     "t": "Funções ortogonais e separação de variáveis",
+     "d": [
+      "Expansões em funções ortogonais",
+      "Laplace em coordenadas retangulares",
+      "Soma de séries de Fourier em um problema plano"
+     ],
+     "a": "E2-1.1-T3"
+    },
+    {
+     "t": "Expansões da função de Green e a energia variacional",
+     "d": [
+      "Função de Green em coordenadas esféricas e cilíndricas",
+      "Expansão em autofunções",
+      "Abordagem variacional"
+     ],
+     "a": "E2-1.1-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Teorema de Green",
+     "Unicidade com condições de Dirichlet e Neumann",
+     "Solução formal com a função de Green",
+     "Carga diante de uma esfera condutora",
+     "Esfera em campo uniforme",
+     "Função de Green da esfera",
+     "Expansões em funções ortogonais",
+     "Laplace em coordenadas retangulares",
+     "Soma de séries de Fourier em um problema plano",
+     "Função de Green em coordenadas esféricas e cilíndricas",
+     "Expansão em autofunções",
+     "Abordagem variacional"
+    ]
+   ],
+   "ea": [
+    "E2-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Legendre e problemas com simetria azimutal",
+     "d": [
+      "Equação de Laplace em coordenadas esféricas",
+      "Polinômios de Legendre",
+      "Problemas com simetria azimutal"
+     ],
+     "a": "E2-1.2-T1"
+    },
+    {
+     "t": "Harmônicos esféricos e o teorema da adição",
+     "d": [
+      "Funções associadas de Legendre",
+      "Harmônicos esféricos Y_lm",
+      "Teorema da adição"
+     ],
+     "a": "E2-1.2-T2"
+    },
+    {
+     "t": "Bessel: Laplace em coordenadas cilíndricas",
+     "d": [
+      "Funções de Bessel",
+      "Problemas de contorno em cilindros"
+     ],
+     "a": "E2-1.2-T3"
+    },
+    {
+     "t": "Expansão em multipolos e energia em campo externo",
+     "d": [
+      "Expansão multipolar",
+      "Energia de uma distribuição em campo externo"
+     ],
+     "a": "E2-1.2-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de Laplace em coordenadas esféricas",
+     "Polinômios de Legendre",
+     "Problemas com simetria azimutal",
+     "Funções associadas de Legendre",
+     "Harmônicos esféricos Y_lm",
+     "Teorema da adição",
+     "Funções de Bessel",
+     "Problemas de contorno em cilindros",
+     "Expansão multipolar",
+     "Energia de uma distribuição em campo externo"
+    ]
+   ],
+   "ea": [
+    "E2-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Polarização de Stokes e a reflexão de Goos–Hänchen",
+     "d": [
+      "Parâmetros de Stokes",
+      "Polarização por reflexão e reflexão total",
+      "Deslocamento de Goos–Hänchen"
+     ],
+     "a": "E2-1.3-T1"
+    },
+    {
+     "t": "Dispersão em dielétricos, condutores e plasmas",
+     "d": [
+      "Índice de refração complexo",
+      "Modelo de Lorentz",
+      "Plasmas e ionosfera"
+     ],
+     "a": "E2-1.3-T2"
+    },
+    {
+     "t": "Velocidade de grupo e o espalhamento do pulso",
+     "d": [
+      "Superposição de ondas",
+      "Velocidade de grupo",
+      "O pulso que se alarga"
+     ],
+     "a": "E2-1.3-T3"
+    },
+    {
+     "t": "Causalidade e as relações de Kramers–Kronig",
+     "d": [
+      "Causalidade entre D e E",
+      "Relações de Kramers–Kronig",
+      "Chegada de um sinal"
+     ],
+     "a": "E2-1.3-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Parâmetros de Stokes",
+     "Polarização por reflexão e reflexão total",
+     "Deslocamento de Goos–Hänchen",
+     "Índice de refração complexo",
+     "Modelo de Lorentz",
+     "Plasmas e ionosfera",
+     "Superposição de ondas",
+     "Velocidade de grupo",
+     "O pulso que se alarga",
+     "Causalidade entre D e E",
+     "Relações de Kramers–Kronig",
+     "Chegada de um sinal"
+    ]
+   ],
+   "ea": [
+    "E2-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Campos na superfície de um condutor e guias de onda",
+     "d": [
+      "Campos no interior e na superfície de um condutor",
+      "Guias cilíndricos",
+      "Modos TE e TM"
+     ],
+     "a": "E2-1.4-T1"
+    },
+    {
+     "t": "Guia retangular, fluxo de energia e atenuação",
+     "d": [
+      "Modos no guia retangular",
+      "Energia e atenuação",
+      "Perturbação das condições de contorno"
+     ],
+     "a": "E2-1.4-T2"
+    },
+    {
+     "t": "Cavidades ressonantes e o fator Q",
+     "d": [
+      "Cavidades",
+      "Perdas de potência e Q",
+      "A Terra e a ionosfera como cavidade: ressonâncias de Schumann"
+     ],
+     "a": "E2-1.4-T3"
+    },
+    {
+     "t": "Fibras ópticas e guias dielétricos",
+     "d": [
+      "Propagação multimodo",
+      "Modos em guias dielétricos"
+     ],
+     "a": "E2-1.4-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Campos no interior e na superfície de um condutor",
+     "Guias cilíndricos",
+     "Modos TE e TM",
+     "Modos no guia retangular",
+     "Energia e atenuação",
+     "Perturbação das condições de contorno",
+     "Cavidades",
+     "Perdas de potência e Q",
+     "A Terra e a ionosfera como cavidade: ressonâncias de Schumann",
+     "Propagação multimodo",
+     "Modos em guias dielétricos"
+    ]
+   ],
+   "ea": [
+    "E2-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Radiação de uma fonte oscilante localizada",
+     "d": [
+      "Campos e radiação de uma fonte localizada",
+      "Dipolo elétrico",
+      "Dipolo magnético e quadrupolo elétrico"
+     ],
+     "a": "E2-1.5-T1"
+    },
+    {
+     "t": "A antena linear alimentada no centro",
+     "d": [
+      "A antena de meia onda",
+      "Radiação multipolar da antena linear"
+     ],
+     "a": "E2-1.5-T2"
+    },
+    {
+     "t": "Ondas esféricas e campos multipolares",
+     "d": [
+      "Ondas esféricas escalares",
+      "Expansão multipolar dos campos eletromagnéticos"
+     ],
+     "a": "E2-1.5-T3"
+    },
+    {
+     "t": "Energia e momento angular: a radiação em átomos e núcleos",
+     "d": [
+      "Propriedades dos campos multipolares",
+      "Distribuição angular",
+      "Momentos multipolares",
+      "Radiação multipolar em átomos e núcleos"
+     ],
+     "a": "E2-1.5-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Campos e radiação de uma fonte localizada",
+     "Dipolo elétrico",
+     "Dipolo magnético e quadrupolo elétrico",
+     "A antena de meia onda",
+     "Radiação multipolar da antena linear",
+     "Ondas esféricas escalares",
+     "Expansão multipolar dos campos eletromagnéticos",
+     "Propriedades dos campos multipolares",
+     "Distribuição angular",
+     "Momentos multipolares",
+     "Radiação multipolar em átomos e núcleos"
+    ]
+   ],
+   "ea": [
+    "E2-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Espalhamento de Rayleigh e o céu azul",
+     "d": [
+      "Espalhamento em grandes comprimentos de onda",
+      "Explicação de Rayleigh",
+      "Atenuação em fibras"
+     ],
+     "a": "E2-1.6-T1"
+    },
+    {
+     "t": "A esfera: a teoria de Mie",
+     "d": [
+      "Expansão esférica de uma onda plana",
+      "Espalhamento por uma esfera"
+     ],
+     "a": "E2-1.6-T2"
+    },
+    {
+     "t": "Difração escalar e o princípio de Babinet",
+     "d": [
+      "Teoria escalar de Kirchhoff",
+      "Equivalentes vetoriais",
+      "Princípio de Babinet"
+     ],
+     "a": "E2-1.6-T3"
+    },
+    {
+     "t": "A abertura circular e o teorema óptico",
+     "d": [
+      "Difração por abertura circular",
+      "Espalhamento em pequenos comprimentos de onda",
+      "Teorema óptico"
+     ],
+     "a": "E2-1.6-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Espalhamento em grandes comprimentos de onda",
+     "Explicação de Rayleigh",
+     "Atenuação em fibras",
+     "Expansão esférica de uma onda plana",
+     "Espalhamento por uma esfera",
+     "Teoria escalar de Kirchhoff",
+     "Equivalentes vetoriais",
+     "Princípio de Babinet",
+     "Difração por abertura circular",
+     "Espalhamento em pequenos comprimentos de onda",
+     "Teorema óptico"
+    ]
+   ],
+   "ea": [
+    "E2-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Transformações de Lorentz e cinemática",
+     "d": [
+      "Postulados e transformações de Lorentz",
+      "Adição de velocidades e quadrivelocidade",
+      "Momento e energia relativísticos"
+     ],
+     "a": "E2-1.7-T1"
+    },
+    {
+     "t": "O espaço-tempo e a precessão de Thomas",
+     "d": [
+      "Propriedades matemáticas do espaço-tempo",
+      "Representação matricial e geradores",
+      "Precessão de Thomas"
+     ],
+     "a": "E2-1.7-T2"
+    },
+    {
+     "t": "Invariância da carga e transformação de E e B",
+     "d": [
+      "Invariância da carga elétrica",
+      "Covariância da eletrodinâmica",
+      "Transformação dos campos"
+     ],
+     "a": "E2-1.7-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Postulados e transformações de Lorentz",
+     "Adição de velocidades e quadrivelocidade",
+     "Momento e energia relativísticos",
+     "Propriedades matemáticas do espaço-tempo",
+     "Representação matricial e geradores",
+     "Precessão de Thomas",
+     "Invariância da carga elétrica",
+     "Covariância da eletrodinâmica",
+     "Transformação dos campos"
+    ]
+   ],
+   "ea": [
+    "E2-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Lagrangiana e hamiltoniana de uma carga relativística",
+     "d": [
+      "Lagrangiana de partícula em campos",
+      "Movimento em B uniforme: o cíclotron"
+     ],
+     "a": "E2-1.8-T1"
+    },
+    {
+     "t": "Campos E e B cruzados: a deriva E×B",
+     "d": [
+      "Movimento em campos estáticos combinados"
+     ],
+     "a": "E2-1.8-T2"
+    },
+    {
+     "t": "Derivas em campos não uniformes e o invariante adiabático",
+     "d": [
+      "Derivas em B não uniforme",
+      "Invariância adiabática do fluxo",
+      "A garrafa magnética"
+     ],
+     "a": "E2-1.8-T3"
+    },
+    {
+     "t": "Fóton massivo e a penetração de London",
+     "d": [
+      "Lagrangiana de Proca",
+      "Massa efetiva do fóton na supercondutividade"
+     ],
+     "a": "E2-1.8-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Lagrangiana de partícula em campos",
+     "Movimento em B uniforme: o cíclotron",
+     "Movimento em campos estáticos combinados",
+     "Derivas em B não uniforme",
+     "Invariância adiabática do fluxo",
+     "A garrafa magnética",
+     "Lagrangiana de Proca",
+     "Massa efetiva do fóton na supercondutividade"
+    ]
+   ],
+   "ea": [
+    "E2-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Funções de Green da onda e Jefimenko",
+     "d": [
+      "Função de Green da equação de onda",
+      "Soluções retardadas",
+      "Generalização de Jefimenko"
+     ],
+     "a": "E2-1.9-T1"
+    },
+    {
+     "t": "Potenciais e campos de Liénard–Wiechert",
+     "d": [
+      "Potenciais de Liénard–Wiechert",
+      "Campos de uma carga pontual"
+     ],
+     "a": "E2-1.9-T2"
+    },
+    {
+     "t": "Fórmula de Larmor e a distribuição angular",
+     "d": [
+      "Potência total radiada",
+      "Generalização relativística",
+      "Distribuição angular da radiação"
+     ],
+     "a": "E2-1.9-T3"
+    },
+    {
+     "t": "Movimento extremamente relativístico",
+     "d": [
+      "Radiação em movimento arbitrário extremamente relativístico"
+     ],
+     "a": "E2-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função de Green da equação de onda",
+     "Soluções retardadas",
+     "Generalização de Jefimenko",
+     "Potenciais de Liénard–Wiechert",
+     "Campos de uma carga pontual",
+     "Potência total radiada",
+     "Generalização relativística",
+     "Distribuição angular da radiação",
+     "Radiação em movimento arbitrário extremamente relativístico"
+    ]
+   ],
+   "ea": [
+    "E2-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Espectro em frequência e ângulo de cargas aceleradas",
+     "d": [
+      "Distribuição em frequência e ângulo",
+      "Resultados básicos"
+     ],
+     "a": "E2-1.10-T1"
+    },
+    {
+     "t": "O espectro síncrotron",
+     "d": [
+      "Espectro de uma carga em movimento circular instantâneo"
+     ],
+     "a": "E2-1.10-T2"
+    },
+    {
+     "t": "Onduladores e wigglers; espalhamento de Thomson",
+     "d": [
+      "Onduladores e wigglers",
+      "Fontes de luz síncrotron",
+      "Espalhamento de Thomson"
+     ],
+     "a": "E2-1.10-T3"
+    },
+    {
+     "t": "Radiação Cherenkov e de transição",
+     "d": [
+      "Radiação Cherenkov",
+      "Radiação de transição"
+     ],
+     "a": "E2-1.10-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Distribuição em frequência e ângulo",
+     "Resultados básicos",
+     "Espectro de uma carga em movimento circular instantâneo",
+     "Onduladores e wigglers",
+     "Fontes de luz síncrotron",
+     "Espalhamento de Thomson",
+     "Radiação Cherenkov",
+     "Radiação de transição"
+    ]
+   ],
+   "ea": [
+    "E2-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Radiação durante colisões e bremsstrahlung de Coulomb",
+     "d": [
+      "Radiação emitida em colisões",
+      "Bremsstrahlung em colisões de Coulomb"
+     ],
+     "a": "E2-1.11-T1"
+    },
+    {
+     "t": "Blindagem e perda radiativa relativística",
+     "d": [
+      "Efeitos de blindagem",
+      "Perda de energia radiativa"
+     ],
+     "a": "E2-1.11-T2"
+    },
+    {
+     "t": "Quanta virtuais de Weizsäcker–Williams",
+     "d": [
+      "O método dos quanta virtuais",
+      "Bremsstrahlung como espalhamento de quanta virtuais"
+     ],
+     "a": "E2-1.11-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Radiação emitida em colisões",
+     "Bremsstrahlung em colisões de Coulomb",
+     "Efeitos de blindagem",
+     "Perda de energia radiativa",
+     "O método dos quanta virtuais",
+     "Bremsstrahlung como espalhamento de quanta virtuais"
+    ]
+   ],
+   "ea": [
+    "E2-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "A força de reação da radiação",
+     "d": [
+      "Considerações introdutórias",
+      "Reação radiativa pela conservação da energia",
+      "Autoforça de Abraham–Lorentz"
+     ],
+     "a": "E2-1.12-T1"
+    },
+    {
+     "t": "Covariância, estabilidade e tensões de Poincaré",
+     "d": [
+      "Covariância relativística",
+      "Energia e momento eletromagnéticos covariantes",
+      "Partícula carregada estável covariante"
+     ],
+     "a": "E2-1.12-T2"
+    },
+    {
+     "t": "Largura de linha e absorção por um oscilador",
+     "d": [
+      "Largura e deslocamento de nível de um oscilador radiante",
+      "Espalhamento e absorção por um oscilador"
+     ],
+     "a": "E2-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Considerações introdutórias",
+     "Reação radiativa pela conservação da energia",
+     "Autoforça de Abraham–Lorentz",
+     "Covariância relativística",
+     "Energia e momento eletromagnéticos covariantes",
+     "Partícula carregada estável covariante",
+     "Largura e deslocamento de nível de um oscilador radiante",
+     "Espalhamento e absorção por um oscilador"
+    ]
+   ],
+   "ea": [
+    "E2-1.12-E1"
+   ]
+  }
+ }
+}
