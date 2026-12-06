@@ -691,6 +691,7 @@ function promptVideo(slot, etapa){
   L.push('', `TÓPICOS DO MÓDULO ${disp} (→ = este vídeo; entre parênteses, o vídeo do plano que também os trata)`, ...tops,
     '', `VÍDEOS DO MÓDULO ${disp}`, ...vids);
   if (pl.n) L.push(`Nota do plano: ${limpaT(pl.n)}`);
+  if (o.nv) L.push(`NOTA DESTE VÍDEO: ${limpaT(o.nv)}`);
   L.push('', 'O QUE PODE SER CITADO');
   if (yt && yt.citar.length) L.push('Já no ar (pode citar e pedir para assistir antes):', ...yt.citar.map(vl));
   else L.push('Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar: não cite nenhum.');
