@@ -5,7 +5,7 @@
   "name": "Álgebra Linear",
   "intro": [],
   "ordem": "",
-  "livros": "Anton e Rorres, Elementary Linear Algebra: Applications Version (10ª ed.) · Boldrini et al., Álgebra Linear (3ª ed.)",
+  "livros": "Anton e Rorres, Elementary Linear Algebra: Applications Version (10ª ed.) · Boldrini et al., Álgebra Linear (3ª ed.) · Strang, Introduction to Linear Algebra (6ª ed., consulta; o arquivo da pasta tem só o sumário) · Axler, Linear Algebra Done Right (4ª ed., consulta)",
   "tag": "Dos sistemas lineares ao PageRank, com uma aplicação real em cada passo.",
   "blocks": [
    {
@@ -66,7 +66,7 @@
     "f": {
      "Pré-requisitos": "Ensino médio.",
      "Âncora sugerida": "“Como os chineses resolviam sistemas há 2 mil anos com varetas num tabuleiro?”",
-     "Base bibliográfica": "T1: Anton e Rorres 1.1 · T2: Anton e Rorres 1.2 · T3: Anton e Rorres 1.2, 10.3"
+     "Base bibliográfica": "T1: Anton e Rorres 1.1 · T2: Anton e Rorres 1.2 · T3: Anton e Rorres 1.2, 10.3 · apoio: Boldrini cap. 2"
     },
     "disp": "1.1"
    },
@@ -86,7 +86,7 @@
     "f": {
      "Pré-requisitos": "13.1.",
      "Âncora sugerida": "“Como um economista previu a produção de um país inteiro com uma matriz?”",
-     "Base bibliográfica": "T1: Anton e Rorres 1.3–1.4 · T2: Anton e Rorres 1.5–1.7 · T3: Anton e Rorres 1.8 · T4: Anton e Rorres 1.9"
+     "Base bibliográfica": "T1: Anton e Rorres 1.3–1.4 · T2: Anton e Rorres 1.5–1.7 · T3: Anton e Rorres 1.8 · T4: Anton e Rorres 1.9 · apoio: Boldrini caps. 1 e 3"
     },
     "disp": "1.2"
    },
@@ -104,7 +104,7 @@
     "f": {
      "Pré-requisitos": "13.10.",
      "Âncora sugerida": "“Por que um número decide se o sistema tem solução e quanto a área estica?”",
-     "Base bibliográfica": "T1: Anton e Rorres 2.1 · T2: Anton e Rorres 2.2–2.3 · T3: Anton e Rorres 2.3"
+     "Base bibliográfica": "T1: Anton e Rorres 2.1 · T2: Anton e Rorres 2.2–2.3 · T3: Anton e Rorres 2.3 · apoio: Boldrini cap. 3"
     },
     "disp": "1.3"
    },
@@ -122,7 +122,7 @@
     "f": {
      "Pré-requisitos": "13.1; GA 1.5.",
      "Âncora sugerida": "“O que é um vetor de 100 dimensões?”",
-     "Base bibliográfica": "T1: Anton e Rorres 3.1–3.2 · T2: Anton e Rorres 3.3 · T3: Anton e Rorres 3.4–3.5"
+     "Base bibliográfica": "T1: Anton e Rorres 3.1–3.2 · T2: Anton e Rorres 3.3 · T3: Anton e Rorres 3.4–3.5 · apoio: Boldrini cap. 4"
     },
     "disp": "1.4"
    },
@@ -141,7 +141,7 @@
     "f": {
      "Pré-requisitos": "13.11.",
      "Âncora sugerida": "“O que polinômios, funções e setas têm em comum?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.1–4.2 · T2: Anton e Rorres 4.3 · T3: Anton e Rorres 4.4–4.5 · T4: Anton e Rorres 4.6"
+     "Base bibliográfica": "T1: Anton e Rorres 4.1–4.2 · T2: Anton e Rorres 4.3 · T3: Anton e Rorres 4.4–4.5 · T4: Anton e Rorres 4.6 · apoio: Boldrini cap. 4"
     },
     "disp": "1.5"
    },
@@ -152,12 +152,13 @@
     "topics": [
      "espaço linha, espaço coluna e núcleo;",
      "posto e nulidade;",
-     "os espaços fundamentais de uma matriz."
+     "os espaços fundamentais de uma matriz;",
+     "fatoração coluna–linha A = CR e o quadro dos quatro subespaços."
     ],
     "f": {
      "Pré-requisitos": "13.2.",
      "Âncora sugerida": "“Por que todo sistema linear se resume a quatro subespaços?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.7 · T2: Anton e Rorres 4.8"
+     "Base bibliográfica": "T1: Anton e Rorres 4.7 · T2: Anton e Rorres 4.8; Strang 3.1–3.5; Axler 3C"
     },
     "disp": "1.6"
    },
@@ -176,7 +177,7 @@
     "f": {
      "Pré-requisitos": "13.12.",
      "Âncora sugerida": "“Como uma matriz gira, reflete e cisalha uma imagem?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.9–4.10 · T2: Anton e Rorres 4.11, 10.10 · T3: Anton e Rorres 8.1–8.5"
+     "Base bibliográfica": "T1: Anton e Rorres 4.9–4.10 · T2: Anton e Rorres 4.11, 10.10 · T3: Anton e Rorres 8.1–8.5 · apoio: Boldrini cap. 5"
     },
     "disp": "1.7"
    },
@@ -193,7 +194,7 @@
     "f": {
      "Pré-requisitos": "13.4; 13.3.",
      "Âncora sugerida": "“Quais direções uma transformação não consegue girar?”",
-     "Base bibliográfica": "T1: Anton e Rorres 5.1 · T2: Anton e Rorres 5.2 · T3: Anton e Rorres 5.3"
+     "Base bibliográfica": "T1: Anton e Rorres 5.1 · T2: Anton e Rorres 5.2 · T3: Anton e Rorres 5.3 · apoio: Boldrini caps. 6–7"
     },
     "disp": "1.8"
    },
@@ -210,7 +211,7 @@
     "f": {
      "Pré-requisitos": "13.5; 14.14.",
      "Âncora sugerida": "“Para onde vai o clima de amanhã se só depende do de hoje?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.12, 10.5 · T2: Anton e Rorres 5.4 · T3: Anton e Rorres 10.17–10.18"
+     "Base bibliográfica": "T1: Anton e Rorres 4.12, 10.5 · T2: Anton e Rorres 5.4 · T3: Anton e Rorres 10.17–10.18 · apoio: Boldrini caps. 1 (Markov) e 12"
     },
     "disp": "1.9"
    },
@@ -225,12 +226,14 @@
      "decomposição QR;",
      "melhor aproximação e mínimos quadrados;",
      "ajuste de dados;",
-     "aproximação de funções e séries de Fourier."
+     "aproximação de funções e séries de Fourier;",
+     "correlação estatística como cosseno entre vetores."
     ],
     "f": {
      "Pré-requisitos": "13.2; 13.11.",
      "Âncora sugerida": "“Qual é a reta que melhor passa por pontos que não estão alinhados?”",
-     "Base bibliográfica": "T1: Anton e Rorres 6.1–6.2 · T2: Anton e Rorres 6.3 · T3: Anton e Rorres 6.4–6.5 · T4: Anton e Rorres 6.6"
+     "Base bibliográfica": "T1: Anton e Rorres 6.1–6.2; Boldrini 8.7 · T2: Anton e Rorres 6.3 · T3: Anton e Rorres 6.4–6.5 · T4: Anton e Rorres 6.6 · apoio: Boldrini cap. 8",
+     "Pontes": "Probabilidade e Estatística."
     },
     "disp": "1.10"
    },
@@ -243,30 +246,35 @@
      "diagonalização ortogonal de matrizes simétricas;",
      "formas quadráticas e eixos principais de cônicas;",
      "otimização com formas quadráticas;",
-     "matrizes hermitianas, unitárias e normais."
+     "matrizes hermitianas, unitárias e normais;",
+     "quádricas em ℝ³ pela diagonalização;",
+     "matrizes positivas definidas e o teste da Hessiana."
     ],
     "f": {
      "Pré-requisitos": "13.6.",
      "Âncora sugerida": "“Como achar os eixos de uma elipse inclinada sem desenhar?”",
-     "Base bibliográfica": "T1: Anton e Rorres 7.1–7.2 · T2: Anton e Rorres 7.3 · T3: Anton e Rorres 7.4–7.5"
+     "Base bibliográfica": "T1: Anton e Rorres 7.1–7.2 · T2: Anton e Rorres 7.3; Boldrini 11 · T3: Anton e Rorres 7.4–7.5; Strang 6.3; Axler 7C · apoio: Boldrini caps. 9–11",
+     "Pontes": "Cálculo II 2.13–2.14 (extremos); GA 1.17 (quádricas); Física (pequenas oscilações)."
     },
     "disp": "1.11"
    },
    {
     "id": "13.9",
-    "name": "Álgebra linear no computador: LU, PageRank e SVD",
+    "name": "Álgebra linear no computador: LU, PageRank, SVD e PCA",
     "novo": false,
     "topics": [
      "decomposição LU;",
      "método da potência;",
      "mecanismos de busca e PageRank;",
      "decomposição em valores singulares;",
-     "compressão de dados com SVD."
+     "compressão de dados com SVD;",
+     "pseudoinversa;",
+     "PCA: componentes principais pela SVD."
     ],
     "f": {
      "Pré-requisitos": "13.7.",
      "Âncora sugerida": "“Como o Google decidiu qual página aparece primeiro?”",
-     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6"
+     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6; Strang 4.5, 7.2–7.3; Axler 6C · apoio: Boldrini cap. 13"
     },
     "disp": "1.12"
    }
@@ -506,10 +514,11 @@
      "a": "AL-1.6-T1"
     },
     {
-     "t": "Posto, nulidade e o teorema do posto",
+     "t": "Posto, nulidade e o quadro dos quatro subespaços",
      "d": [
       "Posto e nulidade",
-      "Os espaços fundamentais de uma matriz"
+      "Os espaços fundamentais de uma matriz",
+      "Fatoração coluna–linha A = CR e o quadro dos quatro subespaços"
      ],
      "a": "AL-1.6-T2"
     }
@@ -520,7 +529,8 @@
     [
      "Espaço linha, espaço coluna e núcleo",
      "Posto e nulidade",
-     "Os espaços fundamentais de uma matriz"
+     "Os espaços fundamentais de uma matriz",
+     "Fatoração coluna–linha A = CR e o quadro dos quatro subespaços"
     ]
    ],
    "ea": [
@@ -651,10 +661,11 @@
   "1.10": {
    "t": [
     {
-     "t": "Produto interno, ângulo e ortogonalidade",
+     "t": "Produto interno, ângulo, ortogonalidade e correlação",
      "d": [
       "Produtos internos",
-      "Ângulo e ortogonalidade em espaços com produto interno"
+      "Ângulo e ortogonalidade em espaços com produto interno",
+      "Correlação estatística como cosseno entre vetores"
      ],
      "a": "AL-1.10-T1"
     },
@@ -692,7 +703,8 @@
      "Decomposição QR",
      "Melhor aproximação e mínimos quadrados",
      "Ajuste de dados",
-     "Aproximação de funções e séries de Fourier"
+     "Aproximação de funções e séries de Fourier",
+     "Correlação estatística como cosseno entre vetores"
     ]
    ],
    "ea": [
@@ -710,15 +722,17 @@
      "a": "AL-1.11-T1"
     },
     {
-     "t": "Formas quadráticas e cônicas",
+     "t": "Formas quadráticas, cônicas e quádricas",
      "d": [
-      "Formas quadráticas e eixos principais de cônicas"
+      "Formas quadráticas e eixos principais de cônicas",
+      "Quádricas em ℝ³ pela diagonalização"
      ],
      "a": "AL-1.11-T2"
     },
     {
-     "t": "Otimização com formas quadráticas; matrizes hermitianas",
+     "t": "Positivas definidas, Hessiana, otimização e matrizes hermitianas",
      "d": [
+      "Matrizes positivas definidas e o teste da Hessiana",
       "Otimização com formas quadráticas",
       "Matrizes hermitianas, unitárias e normais"
      ],
@@ -733,7 +747,9 @@
      "Diagonalização ortogonal de matrizes simétricas",
      "Formas quadráticas e eixos principais de cônicas",
      "Otimização com formas quadráticas",
-     "Matrizes hermitianas, unitárias e normais"
+     "Matrizes hermitianas, unitárias e normais",
+     "Quádricas em ℝ³ pela diagonalização",
+     "Matrizes positivas definidas e o teste da Hessiana"
     ]
    ],
    "ea": [
@@ -758,10 +774,12 @@
      "a": "AL-1.12-T2"
     },
     {
-     "t": "SVD e compressão de imagens",
+     "t": "SVD, compressão, pseudoinversa e PCA",
      "d": [
       "Decomposição em valores singulares",
-      "Compressão de dados com SVD"
+      "Compressão de dados com SVD",
+      "Pseudoinversa",
+      "PCA: componentes principais pela SVD"
      ],
      "a": "AL-1.12-T3"
     }
@@ -774,7 +792,9 @@
      "Método da potência",
      "Mecanismos de busca e PageRank",
      "Decomposição em valores singulares",
-     "Compressão de dados com SVD"
+     "Compressão de dados com SVD",
+     "Pseudoinversa",
+     "PCA: componentes principais pela SVD"
     ]
    ],
    "ea": [
