@@ -437,14 +437,23 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FC-1.12 | FC 1.12 | Luz em pacotes: corpo negro, fotoelétrico e Compton medidos |
 | FC-1.13 | FC 1.13 | O átomo medido: Rutherford, Balmer, Franck–Hertz e Moseley |
 | FC-1.14 | FC 1.14 | Spin e ondas de matéria no laboratório |
-| GA-1.1 | GA 1.1 | Vetores no plano e no espaço |
-| GA-1.2 | GA 1.2 | Produto escalar |
-| GA-1.3 | GA 1.3 | Produto vetorial e produto misto |
-| GA-1.4 | GA 1.4 | Retas e planos |
-| GA-1.5 | GA 1.5 | Posições relativas, ângulos e distâncias |
-| GA-1.6 | GA 1.6 | Mudança de coordenadas |
-| GA-1.7 | GA 1.7 | Cônicas |
-| GA-1.8 | GA 1.8 | Superfícies e quádricas |
+| GA-1.1 | GA 1.1 | Coordenadas e o método analítico |
+| GA-1.2 | GA 1.2 | Gráfico de uma equação e lugar geométrico |
+| GA-1.3 | GA 1.3 | A reta |
+| GA-1.4 | GA 1.4 | A circunferência |
+| GA-1.5 | GA 1.5 | Vetores |
+| GA-1.6 | GA 1.6 | Dependência linear, base e mudança de base |
+| GA-1.7 | GA 1.7 | Produto escalar |
+| GA-1.8 | GA 1.8 | Produto vetorial e produto misto |
+| GA-1.9 | GA 1.9 | Retas e planos no espaço |
+| GA-1.10 | GA 1.10 | Posições relativas, ângulos e distâncias |
+| GA-1.11 | GA 1.11 | A parábola |
+| GA-1.12 | GA 1.12 | Elipse e hipérbole |
+| GA-1.13 | GA 1.13 | Translação, rotação e a equação geral do segundo grau |
+| GA-1.14 | GA 1.14 | Coordenadas polares |
+| GA-1.15 | GA 1.15 | Equações paramétricas |
+| GA-1.16 | GA 1.16 | Curvas notáveis e os três problemas da Antiguidade |
+| GA-1.17 | GA 1.17 | Superfícies e quádricas |
 | PE-1.1 | PE 1.1 | Estatística descritiva |
 | PE-1.2 | PE 1.2 | Probabilidade: fundamentos |
 | PE-1.3 | PE 1.3 | Condicional, independência e Bayes |

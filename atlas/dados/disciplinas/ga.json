@@ -4,162 +4,416 @@
   "num": 0,
   "name": "Geometria Analítica",
   "intro": [],
-  "ordem": "a dos números, de 1.1 a 1.8.",
-  "livros": "Boulos & Camargo, Geometria Analítica: um tratamento vetorial · Steinbruch & Winterle, Geometria Analítica",
-  "tag": "Vetores, retas, planos, cônicas e quádricas: a geometria que o cálculo e a física usam.",
-  "mods": [
-   {
-    "id": "GA 1.1",
-    "disp": "1.1",
-    "name": "Vetores no plano e no espaço",
-    "novo": true,
-    "topics": [
-     "vetores como segmentos orientados; soma e produto por escalar;",
-     "combinação linear, dependência linear e base;",
-     "coordenadas em relação a uma base;"
-    ],
-    "f": {
-     "Pré-requisitos": "ensino médio.",
-     "Âncora sugerida": "“Por que três setas bastam para chegar a qualquer ponto do espaço?”",
-     "Pontes": "4.2."
-    }
-   },
-   {
-    "id": "GA 1.2",
-    "disp": "1.2",
-    "name": "Produto escalar",
-    "novo": true,
-    "topics": [
-     "norma e ângulo entre vetores;",
-     "ortogonalidade;",
-     "projeção ortogonal;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.1.",
-     "Âncora sugerida": "“Como medir o quanto uma força ajuda um deslocamento?”",
-     "Pontes": "4.7 (trabalho)."
-    }
-   },
-   {
-    "id": "GA 1.3",
-    "disp": "1.3",
-    "name": "Produto vetorial e produto misto",
-    "novo": true,
-    "topics": [
-     "produto vetorial: área e regra da mão direita;",
-     "produto misto: volume e orientação;",
-     "coplanaridade;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.2.",
-     "Âncora sugerida": "“Por que o torque aponta para fora da porta?”",
-     "Pontes": "4.11, 6.7."
-    }
-   },
-   {
-    "id": "GA 1.4",
-    "disp": "1.4",
-    "name": "Retas e planos",
-    "novo": true,
-    "topics": [
-     "equações vetorial, paramétrica e simétrica da reta;",
-     "equações vetorial, paramétrica e geral do plano;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.3.",
-     "Âncora sugerida": "“Quantos números descrevem um plano?”"
-    }
-   },
-   {
-    "id": "GA 1.5",
-    "disp": "1.5",
-    "name": "Posições relativas, ângulos e distâncias",
-    "novo": true,
-    "topics": [
-     "posições relativas de retas e planos;",
-     "ângulos entre retas e planos;",
-     "distâncias de ponto a reta, ponto a plano e entre retas reversas;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.4.",
-     "Âncora sugerida": "“Qual a menor distância entre dois fios que não se cruzam?”"
-    }
-   },
-   {
-    "id": "GA 1.6",
-    "disp": "1.6",
-    "name": "Mudança de coordenadas",
-    "novo": true,
-    "topics": [
-     "translação e rotação de eixos;",
-     "eliminação do termo misto;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.4.",
-     "Âncora sugerida": "“Por que girar os eixos endireita uma elipse inclinada?”",
-     "Pontes": "13.7."
-    }
-   },
-   {
-    "id": "GA 1.7",
-    "disp": "1.7",
-    "name": "Cônicas",
-    "novo": true,
-    "topics": [
-     "elipse, hipérbole e parábola;",
-     "focos, excentricidade e diretriz;",
-     "propriedades refletoras;",
-     "cônicas na forma geral;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.6.",
-     "Âncora sugerida": "“Por que o farol do carro é uma parábola?”",
-     "Pontes": "4.13 (órbitas), MA 1.5."
-    }
-   },
-   {
-    "id": "GA 1.8",
-    "disp": "1.8",
-    "name": "Superfícies e quádricas",
-    "novo": true,
-    "topics": [
-     "cilindros e superfícies de revolução;",
-     "elipsoide, hiperboloides, paraboloides e cones;",
-     "seções planas das quádricas;"
-    ],
-    "f": {
-     "Pré-requisitos": "GA 1.7.",
-     "Âncora sugerida": "“Por que a água girando num balde forma um paraboloide?”",
-     "Pontes": "10.1, 5.6."
-    }
-   }
-  ],
+  "ordem": "Plano (1.1–1.4), vetores (1.5–1.8), espaço (1.9–1.10), cônicas (1.11–1.13), curvas (1.14–1.16), superfícies (1.17).",
+  "livros": "Lehmann, Geometria Analítica (ed. em espanhol) · Riddle, Analytic Geometry · Boulos & Camargo, Geometria Analítica: um tratamento vetorial · Stewart, Cálculo vol. 2 (caps. 10 e 12)",
+  "tag": "Do plano cartesiano ao espaço: retas, cônicas, curvas e superfícies que o cálculo e a física usam.",
   "blocks": [
+   {
+    "area": "",
+    "name": "O método analítico no plano",
+    "ids": [
+     "GA 1.1",
+     "GA 1.2",
+     "GA 1.3",
+     "GA 1.4"
+    ]
+   },
    {
     "area": "",
     "name": "Vetores",
     "ids": [
-     "GA 1.1",
-     "GA 1.2",
-     "GA 1.3"
-    ]
-   },
-   {
-    "area": "",
-    "name": "Retas e planos",
-    "ids": [
-     "GA 1.4",
-     "GA 1.5"
-    ]
-   },
-   {
-    "area": "",
-    "name": "Cônicas e quádricas",
-    "ids": [
+     "GA 1.5",
      "GA 1.6",
      "GA 1.7",
      "GA 1.8"
     ]
+   },
+   {
+    "area": "",
+    "name": "Retas e planos no espaço",
+    "ids": [
+     "GA 1.9",
+     "GA 1.10"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Cônicas",
+    "ids": [
+     "GA 1.11",
+     "GA 1.12",
+     "GA 1.13"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Outras descrições de curvas",
+    "ids": [
+     "GA 1.14",
+     "GA 1.15",
+     "GA 1.16"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Superfícies",
+    "ids": [
+     "GA 1.17"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "GA 1.1",
+    "name": "Coordenadas e o método analítico",
+    "novo": true,
+    "topics": [
+     "segmento dirigido e sistema de coordenadas;",
+     "distância entre dois pontos;",
+     "ponto médio e divisão de um segmento;",
+     "inclinação e coeficiente angular;",
+     "ângulo entre duas retas;",
+     "demonstração de teoremas pelo método analítico."
+    ],
+    "f": {
+     "Pré-requisitos": "ensino médio.",
+     "Âncora sugerida": "“Como provar um teorema de geometria sem desenhar nada, só com números?”",
+     "Base bibliográfica": "T1: Lehmann cap. I · Riddle 1.1–1.3 · T2: Lehmann cap. I · Riddle 1.4–1.6"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "GA 1.2",
+    "name": "Gráfico de uma equação e lugar geométrico",
+    "novo": true,
+    "topics": [
+     "gráfico de uma equação;",
+     "interseções com os eixos;",
+     "simetria e extensão da curva;",
+     "assíntotas;",
+     "traçado de polinômios e funções racionais;",
+     "domínio em equações com radicais."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.1.",
+     "Âncora sugerida": "“Como uma equação vira uma curva, e uma curva vira equação?”",
+     "Base bibliográfica": "T1: Lehmann cap. II · Riddle 1.7, 7.1 · T2: Lehmann cap. II · Riddle 7.2–7.5"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "GA 1.3",
+    "name": "A reta",
+    "novo": true,
+    "topics": [
+     "equação ponto–inclinação;",
+     "forma reduzida e forma geral;",
+     "retas paralelas e perpendiculares;",
+     "forma normal da equação;",
+     "distância de um ponto a uma reta;",
+     "área do triângulo por determinante;",
+     "famílias de retas;",
+     "feixe de retas por um ponto;",
+     "reta pela interseção de duas retas."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.1; GA 1.2.",
+     "Âncora sugerida": "“Qual a menor distância entre um ponto e uma estrada reta?”",
+     "Base bibliográfica": "T1: Lehmann cap. III · Riddle 3.1–3.2 · T2: Lehmann cap. III · Riddle 3.3 · T3: Lehmann cap. III · Riddle 3.4"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "GA 1.4",
+    "name": "A circunferência",
+    "novo": true,
+    "topics": [
+     "forma reduzida e forma geral;",
+     "circunferência por três pontos;",
+     "tangente a uma circunferência;",
+     "feixe de circunferências;",
+     "eixo radical;",
+     "centro radical."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.3.",
+     "Âncora sugerida": "“Como um GPS acha sua posição cruzando círculos?”",
+     "Base bibliográfica": "T1: Lehmann cap. IV · Riddle 4.1–4.2 · T2: Lehmann cap. IV"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "GA 1.5",
+    "name": "Vetores",
+    "novo": true,
+    "topics": [
+     "segmentos orientados e vetores;",
+     "soma de vetores;",
+     "produto por escalar;",
+     "soma de ponto com vetor;",
+     "ponto médio e baricentro;",
+     "demonstrações geométricas com vetores."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.1.",
+     "Âncora sugerida": "“Por que setas somam do jeito que somam?”",
+     "Base bibliográfica": "T1: Boulos cap. 1–3 · Riddle 2.1 · Stewart 12.2 · T2: Boulos cap. 4 · Riddle 2.3",
+     "Pontes": "4.2."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "GA 1.6",
+    "name": "Dependência linear, base e mudança de base",
+    "novo": true,
+    "topics": [
+     "combinação linear;",
+     "dependência e independência linear;",
+     "coplanaridade e colinearidade;",
+     "base e coordenadas de um vetor;",
+     "mudança de base;",
+     "matriz de mudança de base."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.5.",
+     "Âncora sugerida": "“Por que três setas bastam para chegar a qualquer ponto do espaço?”",
+     "Base bibliográfica": "T1: Boulos cap. 5 · T2: Boulos cap. 6–7"
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "GA 1.7",
+    "name": "Produto escalar",
+    "novo": true,
+    "topics": [
+     "norma de um vetor;",
+     "ângulo entre dois vetores;",
+     "ortogonalidade e bases ortonormais;",
+     "projeção ortogonal de um vetor sobre outro;",
+     "componente de um vetor;",
+     "a ponte com o trabalho de uma força."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.6.",
+     "Âncora sugerida": "“Como medir o quanto uma força ajuda um deslocamento?”",
+     "Base bibliográfica": "T1: Boulos cap. 8–9 · Riddle 2.2 · Stewart 12.3 · T2: Boulos cap. 9 · Stewart 12.3",
+     "Pontes": "4.7 (trabalho)."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "GA 1.8",
+    "name": "Produto vetorial e produto misto",
+    "novo": true,
+    "topics": [
+     "orientação de V³;",
+     "definição do produto vetorial;",
+     "área do paralelogramo e do triângulo;",
+     "produto misto;",
+     "volume do paralelepípedo e do tetraedro;",
+     "coplanaridade;",
+     "duplo produto vetorial;",
+     "identidade de Lagrange."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.7.",
+     "Âncora sugerida": "“Por que o torque aponta para fora da porta?”",
+     "Base bibliográfica": "T1: Boulos cap. 10–11 · Riddle 9.5 · Stewart 12.4 · T2: Boulos cap. 12 · Stewart 12.4 · T3: Boulos cap. 12",
+     "Pontes": "4.11, 6.7."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "GA 1.9",
+    "name": "Retas e planos no espaço",
+    "novo": true,
+    "topics": [
+     "sistema de coordenadas no espaço;",
+     "equações vetorial, paramétricas e simétricas da reta;",
+     "cossenos diretores;",
+     "equações vetorial e paramétricas do plano;",
+     "equação geral e vetor normal;",
+     "feixe de planos;",
+     "reta como interseção de dois planos;",
+     "plano por três pontos;",
+     "plano por reta e ponto."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.8.",
+     "Âncora sugerida": "“Quantos números descrevem um plano?”",
+     "Base bibliográfica": "T1: Boulos cap. 13–14 · Lehmann cap. XIII, XV · Riddle 9.1–9.4 · Stewart 12.1, 12.5 · T2: Boulos cap. 15 · Lehmann cap. XIV · Riddle 9.6 · Stewart 12.5 · T3: Boulos cap. 14–15"
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "GA 1.10",
+    "name": "Posições relativas, ângulos e distâncias",
+    "novo": true,
+    "topics": [
+     "retas: concorrentes, paralelas, reversas;",
+     "reta e plano;",
+     "planos;",
+     "perpendicularismo e ortogonalidade;",
+     "ângulo entre retas, entre reta e plano, entre planos;",
+     "semiespaços;",
+     "ponto a ponto, a reta e a plano;",
+     "entre retas reversas;",
+     "entre reta e plano e entre planos paralelos."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.9.",
+     "Âncora sugerida": "“Qual a menor distância entre dois fios que não se cruzam?”",
+     "Base bibliográfica": "T1: Boulos cap. 16 · T2: Boulos cap. 17–18 · T3: Boulos cap. 19"
+    },
+    "disp": "1.10"
+   },
+   {
+    "id": "GA 1.11",
+    "name": "A parábola",
+    "novo": true,
+    "topics": [
+     "definição por foco e diretriz;",
+     "equação com vértice na origem;",
+     "parábola com vértice fora da origem;",
+     "reta tangente à parábola;",
+     "propriedade refletora;",
+     "antena, farol e forno solar."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.4; GA 1.3.",
+     "Âncora sugerida": "“Por que o farol do carro e a antena parabólica têm essa forma?”",
+     "Base bibliográfica": "T1: Lehmann cap. VI · Riddle 5.2 · Boulos cap. 21 · Stewart 10.5 · T2: Lehmann cap. VI · Stewart 10.5",
+     "Pontes": "4.13 (órbitas), MA 1.5."
+    },
+    "disp": "1.11"
+   },
+   {
+    "id": "GA 1.12",
+    "name": "Elipse e hipérbole",
+    "novo": true,
+    "topics": [
+     "definição pela soma das distâncias;",
+     "equação reduzida;",
+     "excentricidade;",
+     "definição pela diferença das distâncias;",
+     "equação reduzida e assíntotas;",
+     "hipérbole equilátera e hipérboles conjugadas;",
+     "tangentes e propriedades refletoras;",
+     "órbitas e telescópios;",
+     "localização por diferença de distâncias."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.11.",
+     "Âncora sugerida": "“Por que os planetas giram em elipses e o GPS usa hipérboles?”",
+     "Base bibliográfica": "T1: Lehmann cap. VII · Riddle 5.3 · Boulos cap. 21 · Stewart 10.5 · T2: Lehmann cap. VIII · Riddle 5.4 · Stewart 10.5 · T3: Lehmann cap. VII–VIII"
+    },
+    "disp": "1.12"
+   },
+   {
+    "id": "GA 1.13",
+    "name": "Translação, rotação e a equação geral do segundo grau",
+    "novo": true,
+    "topics": [
+     "transformação de coordenadas;",
+     "translação e simplificação de equações;",
+     "rotação de eixos;",
+     "eliminar o termo xy;",
+     "o indicador B² − 4AC e a classificação;",
+     "definição geral por excentricidade;",
+     "seções planas do cone;",
+     "esferas de Dandelin."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.12.",
+     "Âncora sugerida": "“Por que girar os eixos endireita uma elipse inclinada?”",
+     "Base bibliográfica": "T1: Lehmann cap. V · Riddle 6.1–6.2 · Boulos cap. 20 · T2: Lehmann cap. V, IX · Riddle 6.3–6.4 · Boulos cap. 20–21 · T3: Lehmann cap. IX · Boulos cap. 21",
+     "Pontes": "13.7 (a mesma classificação por diagonalização)."
+    },
+    "disp": "1.13"
+   },
+   {
+    "id": "GA 1.14",
+    "name": "Coordenadas polares",
+    "novo": true,
+    "topics": [
+     "coordenadas polares;",
+     "relação com as cartesianas;",
+     "reta e circunferência em polares;",
+     "traçado de curvas em polares;",
+     "rosáceas, cardioides, lemniscatas e espirais;",
+     "interseção de curvas em polares;",
+     "cônicas com o foco na origem;",
+     "a equação r = ep/(1 + e cos θ);",
+     "a órbita de um planeta."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.2; GA 1.3.",
+     "Âncora sugerida": "“Por que o radar e a bússola pensam em ângulo e distância e não em x e y?”",
+     "Base bibliográfica": "T1: Lehmann cap. X · Riddle 8.1–8.3 · Stewart 10.3 · T2: Lehmann cap. X · Riddle 8.4–8.5 · Stewart 10.3 · T3: Lehmann cap. X · Riddle 8.5 · Stewart 10.6",
+     "Pontes": "4.13 (gravitação e órbitas)."
+    },
+    "disp": "1.14"
+   },
+   {
+    "id": "GA 1.15",
+    "name": "Equações paramétricas",
+    "novo": true,
+    "topics": [
+     "curvas dadas por um parâmetro;",
+     "eliminar o parâmetro;",
+     "parametrização de cônicas;",
+     "a cicloide;",
+     "epicicloide e hipocicloide;",
+     "o espirógrafo."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.14.",
+     "Âncora sugerida": "“Que curva uma pedra presa no pneu desenha?”",
+     "Base bibliográfica": "T1: Lehmann cap. XI · Riddle 8.6 · Stewart 10.1 · T2: Lehmann cap. XI · Stewart 10.1"
+    },
+    "disp": "1.15"
+   },
+   {
+    "id": "GA 1.16",
+    "name": "Curvas notáveis e os três problemas da Antiguidade",
+    "novo": true,
+    "topics": [
+     "cissoide e conchoide;",
+     "curvas de grau superior;",
+     "curvas algébricas e transcendentes;",
+     "os três problemas da Antiguidade;",
+     "senoide, exponencial e logarítmica;",
+     "por que não se resolvem com régua e compasso."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.15.",
+     "Âncora sugerida": "“Por que os gregos não conseguiram trissectar o ângulo?”",
+     "Base bibliográfica": "T1: Lehmann cap. XII · T2: Lehmann cap. XII"
+    },
+    "disp": "1.16"
+   },
+   {
+    "id": "GA 1.17",
+    "name": "Superfícies e quádricas",
+    "novo": true,
+    "topics": [
+     "a esfera;",
+     "cilindros e cones;",
+     "superfícies de revolução;",
+     "elipsoide;",
+     "hiperboloides de uma e de duas folhas;",
+     "paraboloides elíptico e hiperbólico;",
+     "seções planas das quádricas;",
+     "coordenadas cilíndricas;",
+     "coordenadas esféricas."
+    ],
+    "f": {
+     "Pré-requisitos": "GA 1.13; GA 1.10.",
+     "Âncora sugerida": "“Por que a água girando num balde forma um paraboloide?”",
+     "Base bibliográfica": "T1: Boulos cap. 22 · Lehmann cap. XVI · Riddle 9.7 · Stewart 12.6 · T2: Boulos cap. 22 · Riddle 9.8 · Stewart 12.6 · T3: Boulos cap. 22 · Riddle 9.9 · Stewart 12.6",
+     "Pontes": "10.1, 5.6."
+    },
+    "disp": "1.17"
    }
   ]
  },
@@ -167,17 +421,20 @@
   "1.1": {
    "t": [
     {
-     "t": "Vetores: soma, escalar e combinação linear",
+     "t": "A reta orientada, o plano cartesiano e a distância",
      "d": [
-      "Vetores como segmentos orientados; soma e produto por escalar"
+      "Segmento dirigido e sistema de coordenadas",
+      "Distância entre dois pontos",
+      "Ponto médio e divisão de um segmento"
      ],
      "a": "GA-1.1-T1"
     },
     {
-     "t": "Dependência linear, base e coordenadas",
+     "t": "Inclinação, ângulo e a prova de teoremas com coordenadas",
      "d": [
-      "Combinação linear, dependência linear e base",
-      "Coordenadas em relação a uma base"
+      "Inclinação e coeficiente angular",
+      "Ângulo entre duas retas",
+      "Demonstração de teoremas pelo método analítico"
      ],
      "a": "GA-1.1-T2"
     }
@@ -186,9 +443,12 @@
    "n": "",
    "ed": [
     [
-     "Vetores como segmentos orientados; soma e produto por escalar",
-     "Combinação linear, dependência linear e base",
-     "Coordenadas em relação a uma base"
+     "Segmento dirigido e sistema de coordenadas",
+     "Distância entre dois pontos",
+     "Ponto médio e divisão de um segmento",
+     "Inclinação e coeficiente angular",
+     "Ângulo entre duas retas",
+     "Demonstração de teoremas pelo método analítico"
     ]
    ],
    "ea": [
@@ -198,17 +458,20 @@
   "1.2": {
    "t": [
     {
-     "t": "Produto escalar: norma, ângulo e ortogonalidade",
+     "t": "Do gráfico à equação: interseções, simetria e extensão",
      "d": [
-      "Norma e ângulo entre vetores",
-      "Ortogonalidade"
+      "Gráfico de uma equação",
+      "Interseções com os eixos",
+      "Simetria e extensão da curva"
      ],
      "a": "GA-1.2-T1"
     },
     {
-     "t": "Projeção ortogonal",
+     "t": "Assíntotas e o traçado de curvas",
      "d": [
-      "Projeção ortogonal"
+      "Assíntotas",
+      "Traçado de polinômios e funções racionais",
+      "Domínio em equações com radicais"
      ],
      "a": "GA-1.2-T2"
     }
@@ -217,9 +480,12 @@
    "n": "",
    "ed": [
     [
-     "Norma e ângulo entre vetores",
-     "Ortogonalidade",
-     "Projeção ortogonal"
+     "Gráfico de uma equação",
+     "Interseções com os eixos",
+     "Simetria e extensão da curva",
+     "Assíntotas",
+     "Traçado de polinômios e funções racionais",
+     "Domínio em equações com radicais"
     ]
    ],
    "ea": [
@@ -229,28 +495,46 @@
   "1.3": {
    "t": [
     {
-     "t": "Produto vetorial: área e orientação",
+     "t": "Formas da equação da reta",
      "d": [
-      "Produto vetorial: área e regra da mão direita"
+      "Equação ponto–inclinação",
+      "Forma reduzida e forma geral",
+      "Retas paralelas e perpendiculares"
      ],
      "a": "GA-1.3-T1"
     },
     {
-     "t": "Produto misto: volume e coplanaridade",
+     "t": "Forma normal e distância de ponto a reta",
      "d": [
-      "Produto misto: volume e orientação",
-      "Coplanaridade"
+      "Forma normal da equação",
+      "Distância de um ponto a uma reta",
+      "Área do triângulo por determinante"
      ],
      "a": "GA-1.3-T2"
+    },
+    {
+     "t": "Famílias e feixes de retas",
+     "d": [
+      "Famílias de retas",
+      "Feixe de retas por um ponto",
+      "Reta pela interseção de duas retas"
+     ],
+     "a": "GA-1.3-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Produto vetorial: área e regra da mão direita",
-     "Produto misto: volume e orientação",
-     "Coplanaridade"
+     "Equação ponto–inclinação",
+     "Forma reduzida e forma geral",
+     "Retas paralelas e perpendiculares",
+     "Forma normal da equação",
+     "Distância de um ponto a uma reta",
+     "Área do triângulo por determinante",
+     "Famílias de retas",
+     "Feixe de retas por um ponto",
+     "Reta pela interseção de duas retas"
     ]
    ],
    "ea": [
@@ -260,16 +544,20 @@
   "1.4": {
    "t": [
     {
-     "t": "Equações da reta",
+     "t": "Equação da circunferência e o círculo por três pontos",
      "d": [
-      "Equações vetorial, paramétrica e simétrica da reta"
+      "Forma reduzida e forma geral",
+      "Circunferência por três pontos",
+      "Tangente a uma circunferência"
      ],
      "a": "GA-1.4-T1"
     },
     {
-     "t": "Equações do plano",
+     "t": "Famílias de circunferências e o eixo radical",
      "d": [
-      "Equações vetorial, paramétrica e geral do plano"
+      "Feixe de circunferências",
+      "Eixo radical",
+      "Centro radical"
      ],
      "a": "GA-1.4-T2"
     }
@@ -278,8 +566,12 @@
    "n": "",
    "ed": [
     [
-     "Equações vetorial, paramétrica e simétrica da reta",
-     "Equações vetorial, paramétrica e geral do plano"
+     "Forma reduzida e forma geral",
+     "Circunferência por três pontos",
+     "Tangente a uma circunferência",
+     "Feixe de circunferências",
+     "Eixo radical",
+     "Centro radical"
     ]
    ],
    "ea": [
@@ -289,17 +581,20 @@
   "1.5": {
    "t": [
     {
-     "t": "Posições relativas e ângulos",
+     "t": "Vetores como segmentos orientados e a soma",
      "d": [
-      "Posições relativas de retas e planos",
-      "Ângulos entre retas e planos"
+      "Segmentos orientados e vetores",
+      "Soma de vetores",
+      "Produto por escalar"
      ],
      "a": "GA-1.5-T1"
     },
     {
-     "t": "Distâncias: ponto, reta e plano",
+     "t": "Ponto mais vetor e demonstrações geométricas",
      "d": [
-      "Distâncias de ponto a reta, ponto a plano e entre retas reversas"
+      "Soma de ponto com vetor",
+      "Ponto médio e baricentro",
+      "Demonstrações geométricas com vetores"
      ],
      "a": "GA-1.5-T2"
     }
@@ -308,9 +603,12 @@
    "n": "",
    "ed": [
     [
-     "Posições relativas de retas e planos",
-     "Ângulos entre retas e planos",
-     "Distâncias de ponto a reta, ponto a plano e entre retas reversas"
+     "Segmentos orientados e vetores",
+     "Soma de vetores",
+     "Produto por escalar",
+     "Soma de ponto com vetor",
+     "Ponto médio e baricentro",
+     "Demonstrações geométricas com vetores"
     ]
    ],
    "ea": [
@@ -320,51 +618,71 @@
   "1.6": {
    "t": [
     {
-     "t": "Mudança de coordenadas: translação e rotação",
+     "t": "Combinação linear e dependência linear",
      "d": [
-      "Translação e rotação de eixos",
-      "Eliminação do termo misto"
+      "Combinação linear",
+      "Dependência e independência linear",
+      "Coplanaridade e colinearidade"
      ],
      "a": "GA-1.6-T1"
+    },
+    {
+     "t": "Base, coordenadas e mudança de base",
+     "d": [
+      "Base e coordenadas de um vetor",
+      "Mudança de base",
+      "Matriz de mudança de base"
+     ],
+     "a": "GA-1.6-T2"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 1.7",
-   "ea": []
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Combinação linear",
+     "Dependência e independência linear",
+     "Coplanaridade e colinearidade",
+     "Base e coordenadas de um vetor",
+     "Mudança de base",
+     "Matriz de mudança de base"
+    ]
+   ],
+   "ea": [
+    "GA-1.6-E1"
+   ]
   },
   "1.7": {
    "t": [
     {
-     "t": "Elipse, hipérbole e parábola",
+     "t": "Norma, ângulo e ortogonalidade",
      "d": [
-      "Elipse, hipérbole e parábola"
+      "Norma de um vetor",
+      "Ângulo entre dois vetores",
+      "Ortogonalidade e bases ortonormais"
      ],
      "a": "GA-1.7-T1"
     },
     {
-     "t": "Excentricidade, diretriz e propriedade refletora",
+     "t": "Projeção ortogonal",
      "d": [
-      "Focos, excentricidade e diretriz",
-      "Propriedades refletoras"
+      "Projeção ortogonal de um vetor sobre outro",
+      "Componente de um vetor",
+      "A ponte com o trabalho de uma força"
      ],
      "a": "GA-1.7-T2"
-    },
-    {
-     "t": "Cônicas na forma geral: eliminar o termo xy",
-     "d": [
-      "Cônicas na forma geral"
-     ],
-     "a": "GA-1.7-T3"
     }
    ],
    "e": 1,
-   "n": "cobre 1.6–1.7",
+   "n": "",
    "ed": [
     [
-     "Elipse, hipérbole e parábola",
-     "Focos, excentricidade e diretriz",
-     "Propriedades refletoras",
-     "Cônicas na forma geral"
+     "Norma de um vetor",
+     "Ângulo entre dois vetores",
+     "Ortogonalidade e bases ortonormais",
+     "Projeção ortogonal de um vetor sobre outro",
+     "Componente de um vetor",
+     "A ponte com o trabalho de uma força"
     ]
    ],
    "ea": [
@@ -374,32 +692,451 @@
   "1.8": {
    "t": [
     {
-     "t": "Cilindros e superfícies de revolução",
+     "t": "Orientação do espaço e o produto vetorial",
      "d": [
-      "Cilindros e superfícies de revolução",
-      "Elipsoide, hiperboloides, paraboloides e cones"
+      "Orientação de V³",
+      "Definição do produto vetorial",
+      "Área do paralelogramo e do triângulo"
      ],
      "a": "GA-1.8-T1"
     },
     {
-     "t": "Quádricas e suas seções",
+     "t": "O produto misto: volume e coplanaridade",
      "d": [
-      "Seções planas das quádricas"
+      "Produto misto",
+      "Volume do paralelepípedo e do tetraedro",
+      "Coplanaridade"
      ],
      "a": "GA-1.8-T2"
+    },
+    {
+     "t": "O duplo produto vetorial e as identidades",
+     "d": [
+      "Duplo produto vetorial",
+      "Identidade de Lagrange"
+     ],
+     "a": "GA-1.8-T3"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Cilindros e superfícies de revolução",
-     "Elipsoide, hiperboloides, paraboloides e cones",
-     "Seções planas das quádricas"
+     "Orientação de V³",
+     "Definição do produto vetorial",
+     "Área do paralelogramo e do triângulo",
+     "Produto misto",
+     "Volume do paralelepípedo e do tetraedro",
+     "Coplanaridade",
+     "Duplo produto vetorial",
+     "Identidade de Lagrange"
     ]
    ],
    "ea": [
     "GA-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Coordenadas no espaço e a equação da reta",
+     "d": [
+      "Sistema de coordenadas no espaço",
+      "Equações vetorial, paramétricas e simétricas da reta",
+      "Cossenos diretores"
+     ],
+     "a": "GA-1.9-T1"
+    },
+    {
+     "t": "O plano: equações vetorial, paramétricas e geral",
+     "d": [
+      "Equações vetorial e paramétricas do plano",
+      "Equação geral e vetor normal",
+      "Feixe de planos"
+     ],
+     "a": "GA-1.9-T2"
+    },
+    {
+     "t": "Do plano à reta e de volta: passando de uma forma a outra",
+     "d": [
+      "Reta como interseção de dois planos",
+      "Plano por três pontos",
+      "Plano por reta e ponto"
+     ],
+     "a": "GA-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Sistema de coordenadas no espaço",
+     "Equações vetorial, paramétricas e simétricas da reta",
+     "Cossenos diretores",
+     "Equações vetorial e paramétricas do plano",
+     "Equação geral e vetor normal",
+     "Feixe de planos",
+     "Reta como interseção de dois planos",
+     "Plano por três pontos",
+     "Plano por reta e ponto"
+    ]
+   ],
+   "ea": [
+    "GA-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "Posição relativa de retas e planos",
+     "d": [
+      "Retas: concorrentes, paralelas, reversas",
+      "Reta e plano",
+      "Planos"
+     ],
+     "a": "GA-1.10-T1"
+    },
+    {
+     "t": "Perpendicularismo e ângulos",
+     "d": [
+      "Perpendicularismo e ortogonalidade",
+      "Ângulo entre retas, entre reta e plano, entre planos",
+      "Semiespaços"
+     ],
+     "a": "GA-1.10-T2"
+    },
+    {
+     "t": "Distâncias",
+     "d": [
+      "Ponto a ponto, a reta e a plano",
+      "Entre retas reversas",
+      "Entre reta e plano e entre planos paralelos"
+     ],
+     "a": "GA-1.10-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Retas: concorrentes, paralelas, reversas",
+     "Reta e plano",
+     "Planos",
+     "Perpendicularismo e ortogonalidade",
+     "Ângulo entre retas, entre reta e plano, entre planos",
+     "Semiespaços",
+     "Ponto a ponto, a reta e a plano",
+     "Entre retas reversas",
+     "Entre reta e plano e entre planos paralelos"
+    ]
+   ],
+   "ea": [
+    "GA-1.10-E1"
+   ]
+  },
+  "1.11": {
+   "t": [
+    {
+     "t": "Foco, diretriz e a equação reduzida",
+     "d": [
+      "Definição por foco e diretriz",
+      "Equação com vértice na origem",
+      "Parábola com vértice fora da origem"
+     ],
+     "a": "GA-1.11-T1"
+    },
+    {
+     "t": "Tangente e propriedade refletora",
+     "d": [
+      "Reta tangente à parábola",
+      "Propriedade refletora",
+      "Antena, farol e forno solar"
+     ],
+     "a": "GA-1.11-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição por foco e diretriz",
+     "Equação com vértice na origem",
+     "Parábola com vértice fora da origem",
+     "Reta tangente à parábola",
+     "Propriedade refletora",
+     "Antena, farol e forno solar"
+    ]
+   ],
+   "ea": [
+    "GA-1.11-E1"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "A elipse: focos, eixos e excentricidade",
+     "d": [
+      "Definição pela soma das distâncias",
+      "Equação reduzida",
+      "Excentricidade"
+     ],
+     "a": "GA-1.12-T1"
+    },
+    {
+     "t": "A hipérbole: assíntotas e conjugadas",
+     "d": [
+      "Definição pela diferença das distâncias",
+      "Equação reduzida e assíntotas",
+      "Hipérbole equilátera e hipérboles conjugadas"
+     ],
+     "a": "GA-1.12-T2"
+    },
+    {
+     "t": "Tangentes, propriedades refletoras e aplicações",
+     "d": [
+      "Tangentes e propriedades refletoras",
+      "Órbitas e telescópios",
+      "Localização por diferença de distâncias"
+     ],
+     "a": "GA-1.12-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição pela soma das distâncias",
+     "Equação reduzida",
+     "Excentricidade",
+     "Definição pela diferença das distâncias",
+     "Equação reduzida e assíntotas",
+     "Hipérbole equilátera e hipérboles conjugadas",
+     "Tangentes e propriedades refletoras",
+     "Órbitas e telescópios",
+     "Localização por diferença de distâncias"
+    ]
+   ],
+   "ea": [
+    "GA-1.12-E1"
+   ]
+  },
+  "1.13": {
+   "t": [
+    {
+     "t": "Translação de eixos",
+     "d": [
+      "Transformação de coordenadas",
+      "Translação e simplificação de equações"
+     ],
+     "a": "GA-1.13-T1"
+    },
+    {
+     "t": "Rotação e a eliminação do termo xy",
+     "d": [
+      "Rotação de eixos",
+      "Eliminar o termo xy",
+      "O indicador B² − 4AC e a classificação"
+     ],
+     "a": "GA-1.13-T2"
+    },
+    {
+     "t": "As cônicas como seções do cone",
+     "d": [
+      "Definição geral por excentricidade",
+      "Seções planas do cone",
+      "Esferas de Dandelin"
+     ],
+     "a": "GA-1.13-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformação de coordenadas",
+     "Translação e simplificação de equações",
+     "Rotação de eixos",
+     "Eliminar o termo xy",
+     "O indicador B² − 4AC e a classificação",
+     "Definição geral por excentricidade",
+     "Seções planas do cone",
+     "Esferas de Dandelin"
+    ]
+   ],
+   "ea": [
+    "GA-1.13-E1"
+   ]
+  },
+  "1.14": {
+   "t": [
+    {
+     "t": "O sistema polar e a conversão",
+     "d": [
+      "Coordenadas polares",
+      "Relação com as cartesianas",
+      "Reta e circunferência em polares"
+     ],
+     "a": "GA-1.14-T1"
+    },
+    {
+     "t": "Curvas em polares: rosáceas, cardioides e espirais",
+     "d": [
+      "Traçado de curvas em polares",
+      "Rosáceas, cardioides, lemniscatas e espirais",
+      "Interseção de curvas em polares"
+     ],
+     "a": "GA-1.14-T2"
+    },
+    {
+     "t": "As cônicas em polares e a órbita",
+     "d": [
+      "Cônicas com o foco na origem",
+      "A equação r = ep/(1 + e cos θ)",
+      "A órbita de um planeta"
+     ],
+     "a": "GA-1.14-T3"
+    }
+   ],
+   "e": 1,
+   "n": "Na GA fica só a geometria (traçar e reconhecer curvas); áreas e comprimentos em polares são do Cálculo I.",
+   "ed": [
+    [
+     "Coordenadas polares",
+     "Relação com as cartesianas",
+     "Reta e circunferência em polares",
+     "Traçado de curvas em polares",
+     "Rosáceas, cardioides, lemniscatas e espirais",
+     "Interseção de curvas em polares",
+     "Cônicas com o foco na origem",
+     "A equação r = ep/(1 + e cos θ)",
+     "A órbita de um planeta"
+    ]
+   ],
+   "ea": [
+    "GA-1.14-E1"
+   ]
+  },
+  "1.15": {
+   "t": [
+    {
+     "t": "Parâmetro, eliminação e cônicas parametrizadas",
+     "d": [
+      "Curvas dadas por um parâmetro",
+      "Eliminar o parâmetro",
+      "Parametrização de cônicas"
+     ],
+     "a": "GA-1.15-T1"
+    },
+    {
+     "t": "Cicloide, epicicloide, hipocicloide e o espirógrafo",
+     "d": [
+      "A cicloide",
+      "Epicicloide e hipocicloide",
+      "O espirógrafo"
+     ],
+     "a": "GA-1.15-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Curvas dadas por um parâmetro",
+     "Eliminar o parâmetro",
+     "Parametrização de cônicas",
+     "A cicloide",
+     "Epicicloide e hipocicloide",
+     "O espirógrafo"
+    ]
+   ],
+   "ea": [
+    "GA-1.15-E1"
+   ]
+  },
+  "1.16": {
+   "t": [
+    {
+     "t": "Cissoide, conchoide e curvas de grau superior",
+     "d": [
+      "Cissoide e conchoide",
+      "Curvas de grau superior",
+      "Curvas algébricas e transcendentes"
+     ],
+     "a": "GA-1.16-T1"
+    },
+    {
+     "t": "A duplicação do cubo, a trissecção do ângulo e a quadratura do círculo",
+     "d": [
+      "Os três problemas da Antiguidade",
+      "Senoide, exponencial e logarítmica",
+      "Por que não se resolvem com régua e compasso"
+     ],
+     "a": "GA-1.16-T2"
+    }
+   ],
+   "e": 1,
+   "n": "extensão: bom material para curtos.",
+   "ed": [
+    [
+     "Cissoide e conchoide",
+     "Curvas de grau superior",
+     "Curvas algébricas e transcendentes",
+     "Os três problemas da Antiguidade",
+     "Senoide, exponencial e logarítmica",
+     "Por que não se resolvem com régua e compasso"
+    ]
+   ],
+   "ea": [
+    "GA-1.16-E1"
+   ]
+  },
+  "1.17": {
+   "t": [
+    {
+     "t": "Esfera, cilindros, cones e superfícies de revolução",
+     "d": [
+      "A esfera",
+      "Cilindros e cones",
+      "Superfícies de revolução"
+     ],
+     "a": "GA-1.17-T1"
+    },
+    {
+     "t": "Elipsoide, hiperboloides e paraboloides",
+     "d": [
+      "Elipsoide",
+      "Hiperboloides de uma e de duas folhas",
+      "Paraboloides elíptico e hiperbólico"
+     ],
+     "a": "GA-1.17-T2"
+    },
+    {
+     "t": "Seções planas e coordenadas cilíndricas e esféricas",
+     "d": [
+      "Seções planas das quádricas",
+      "Coordenadas cilíndricas",
+      "Coordenadas esféricas"
+     ],
+     "a": "GA-1.17-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "A esfera",
+     "Cilindros e cones",
+     "Superfícies de revolução",
+     "Elipsoide",
+     "Hiperboloides de uma e de duas folhas",
+     "Paraboloides elíptico e hiperbólico",
+     "Seções planas das quádricas",
+     "Coordenadas cilíndricas",
+     "Coordenadas esféricas"
+    ]
+   ],
+   "ea": [
+    "GA-1.17-E1"
    ]
   }
  }
