@@ -1,0 +1,528 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_v3.wav)",
+ "total_s": 1067.2,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 53.3,
+   "gatilhos": [
+    [
+     "Alguém dá um tranco na ponta, e um pulso em forma de triângulo sai correndo pela corda.",
+     5.92
+    ],
+    [
+     "Agora congela a imagem e desenha, em cada conta, a seta da aceleração.",
+     13.9
+    ],
+    [
+     "Olha as rampas: aceleração zero.",
+     26.08
+    ],
+    [
+     "Volta o filme, e as setas andam junto com as quinas.",
+     41.14
+    ],
+    [
+     "quem acelera numa onda?",
+     45.84
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 53.3,
+   "fim": 96.91,
+   "gatilhos": [
+    [
+     "Hoje a gente vai deduzir a equação de onda: a equação que manda em tudo o que ondula numa corda,",
+     55.84
+    ],
+    [
+     "A primeira: numa onda, quem anda é a forma, não a corda.",
+     66.2
+    ],
+    [
+     "A segunda: a nossa corda tem dois newtons de tensão e dois quilos por metro, e uma onda nela anda a um metro por segundo.",
+     87.0
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 96.91,
+   "fim": 114.91,
+   "gatilhos": [
+    [
+     "No ensino médio aparecem duas fórmulas: a velocidade da onda é o comprimento de onda vezes a frequência,",
+     97.02
+    ],
+    [
+     "e numa corda ela é a raiz da tensão sobre a massa por metro.",
+     102.78
+    ],
+    [
+     "Hoje a gente faz as duas aparecerem sozinhas,",
+     107.7
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 114.91,
+   "fim": 163.0,
+   "gatilhos": [
+    [
+     "Para falar de onda, o deslocamento precisa de duas variáveis: onde na corda, que é o x, e quando, que é o t.",
+     115.0
+    ],
+    [
+     "Então faz assim: tira uma foto da corda a cada instante e empilha as fotos uma atrás da outra, com o tempo indo para o fundo.",
+     127.9
+    ],
+    [
+     "Olha a crista desse terreno: é uma reta inclinada no chão.",
+     142.32
+    ],
+    [
+     "E se a mão ficar balançando, o terreno vira uma sequência de cristas paralelas,",
+     154.76
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 163.0,
+   "fim": 203.79,
+   "gatilhos": [
+    [
+     "Corta o terreno num instante fixo:",
+     163.14
+    ],
+    [
+     "Corta agora num x fixo:",
+     172.22
+    ],
+    [
+     "Esse d arredondado é a derivada parcial:",
+     179.82
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 203.79,
+   "fim": 236.82,
+   "gatilhos": [
+    [
+     "Deriva de novo no tempo e você tem a aceleração da conta,",
+     203.9
+    ],
+    [
+     "E deriva de novo no espaço: a derivada segunda em x mede quanto a inclinação muda de um ponto para o outro.",
+     212.6
+    ],
+    [
+     "E num trecho reto a inclinação não muda, então a curvatura é zero.",
+     226.66
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 236.82,
+   "fim": 294.17,
+   "gatilhos": [
+    [
+     "A mão segura a ponta da corda e faz um movimento harmônico simples: a amplitude vezes o cosseno de ômega t.",
+     239.82
+    ],
+    [
+     "Olha uma conta a um metro da mão: ela faz exatamente o mesmo movimento, só que atrasada.",
+     252.62
+    ],
+    [
+     "Então a conta no ponto x faz o que a mão fazia no instante t menos x sobre v.",
+     265.74
+    ],
+    [
+     "Distribui o ômega,",
+     270.98
+    ],
+    [
+     "Chama ômega sobre v de k, o número de onda.",
+     278.6
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 294.17,
+   "fim": 342.34,
+   "gatilhos": [
+    [
+     "No espaço: andando um comprimento de onda, a fase dá uma volta completa, dois pi; então lâmbda é dois pi sobre k.",
+     296.54
+    ],
+    [
+     "No tempo: esperando um período, também dois pi; então o período é dois pi sobre ômega, um sobre a frequência.",
+     304.06
+    ],
+    [
+     "E a velocidade, ômega sobre k, vira o comprimento de onda sobre o período.",
+     310.88
+    ],
+    [
+     "Uma crista anda um comprimento de onda a cada período: velocidade é lâmbda vezes f,",
+     315.48
+    ],
+    [
+     "Na nossa corda, a mão bate meio hertz: uma subida e uma descida a cada dois segundos. Com a onda andando um metro por segundo, cada crista vem dois metros atrás da outra,",
+     324.36
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 342.34,
+   "fim": 384.51,
+   "gatilhos": [
+    [
+     "Agora a mesma mão, no mesmo ritmo, numa corda esticada com quatro vezes mais tensão.",
+     342.48
+    ],
+    [
+     "A frequência continua meio hertz, porque quem bate é a mão, e o comprimento de onda dobra: quatro metros.",
+     359.8
+    ],
+    [
+     "A frequência é da fonte, a velocidade é do meio, e o comprimento de onda é a consequência.",
+     366.02
+    ]
+   ]
+  },
+  "B2-4": {
+   "ini": 384.51,
+   "fim": 431.81,
+   "gatilhos": [
+    [
+     "Tudo o que está dentro do cosseno tem nome: é a fase,",
+     384.62
+    ],
+    [
+     "Gruda o olho numa crista: ali a fase não muda. Então k vezes o quanto ela andou menos ômega vezes o tempo que passou dá zero,",
+     393.64
+    ],
+    [
+     "e a crista anda com ômega sobre k:",
+     401.7
+    ],
+    [
+     "E a fase serve para comparar duas contas: a diferença de fase é k vezes a distância entre elas.",
+     408.48
+    ],
+    [
+     "E meio metro na nossa corda dá pi sobre dois:",
+     423.78
+    ]
+   ]
+  },
+  "B2-5": {
+   "ini": 431.81,
+   "fim": 476.99,
+   "gatilhos": [
+    [
+     "Um exemplo com números: alguém sacode a ponta de um varal duas vezes por segundo, com sete centímetros e meio de amplitude, e a onda corre a doze metros por segundo.",
+     431.92
+    ],
+    [
+     "O comprimento de onda é a velocidade sobre a frequência: seis metros.",
+     441.08
+    ],
+    [
+     "Daí saem o número de onda e o ômega, cada um com o seu dois pi.",
+     445.22
+    ],
+    [
+     "A função de onda fica montada,",
+     455.04
+    ],
+    [
+     "E olha a conta a três metros da mão: três metros é meio comprimento de onda, então k x dá exatamente pi.",
+     461.7
+    ],
+    [
+     "O cosseno de pi menos ômega t é menos o cosseno de ômega t:",
+     468.18
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 476.99,
+   "fim": 549.2,
+   "gatilhos": [
+    [
+     "Pega um pedaço da corda de comprimento delta x: a massa dele é a massa por metro vezes delta x.",
+     478.48
+    ],
+    [
+     "As únicas forças são as do resto da corda puxando as duas pontas,",
+     493.06
+    ],
+    [
+     "Com inclinação pequena, a corda quase não estica, e a tensão tem o mesmo tamanho dos dois lados.",
+     505.92
+    ],
+    [
+     "Olha o triângulo na ponta: a parte vertical da força é a tensão vezes o seno de téta, e para ângulo pequeno o seno é quase a tangente, que é cateto vertical sobre cateto horizontal: a inclinação da corda.",
+     511.92
+    ],
+    [
+     "Já a parte horizontal é a tensão vezes o cosseno, quase a tensão inteira, e ela cancela dos dois lados.",
+     524.22
+    ],
+    [
+     "Na rampa do triângulo do começo, a inclinação é zero vírgula dois: trocar seno por tangente erra só dois por cento.",
+     542.34
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 549.2,
+   "fim": 587.83,
+   "gatilhos": [
+    [
+     "Na ponta da esquerda, o resto da corda puxa para trás, então a parte vertical vem com sinal de menos: menos a tensão vezes a inclinação em x.",
+     549.34
+    ],
+    [
+     "Na ponta da direita, mais a tensão vezes a inclinação em x mais delta x.",
+     557.94
+    ],
+    [
+     "Somando, a força vertical é a tensão vezes a diferença entre as duas inclinações.",
+     573.3
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 587.83,
+   "fim": 659.05,
+   "gatilhos": [
+    [
+     "Segunda lei: massa vezes aceleração igual à força. De um lado, a massa do pedaço vezes a aceleração dele; do outro, a tensão vezes a diferença das inclinações.",
+     587.98
+    ],
+    [
+     "Divide tudo por delta x,",
+     598.72
+    ],
+    [
+     "E agora encolhe o pedaço,",
+     603.44
+    ],
+    [
+     "A diferença das inclinações dividida pela distância entre elas é exatamente a definição da derivada da inclinação:",
+     607.82
+    ],
+    [
+     "Sobra a massa por metro vezes a aceleração igual à tensão vezes a curvatura.",
+     625.16
+    ],
+    [
+     "Passa a massa por metro para o outro lado, e está aí a equação de onda: a aceleração de cada ponto da corda é a tensão sobre a massa por metro, vezes a curvatura da corda ali.",
+     630.1
+    ],
+    [
+     "E repara na unidade: newton por quilo por metro dá metro ao quadrado por segundo ao quadrado.",
+     644.16
+    ]
+   ]
+  },
+  "B3-4": {
+   "ini": 659.05,
+   "fim": 711.96,
+   "gatilhos": [
+    [
+     "Agora a pergunta do começo. Nas rampas a corda é reta, a curvatura é zero, então a aceleração é zero,",
+     659.22
+    ],
+    [
+     "No bico, a inclinação vira de subida para descida num trechinho de poucos centímetros:",
+     672.22
+    ],
+    [
+     "Multiplica pela tensão sobre a massa por metro, que aqui dá um, e a aceleração sai oito metros por segundo ao quadrado, para baixo:",
+     680.46
+    ],
+    [
+     "Nas quinas da base, metade disso, para cima.",
+     692.46
+    ]
+   ]
+  },
+  "B3-5": {
+   "ini": 711.96,
+   "fim": 747.67,
+   "gatilhos": [
+    [
+     "Cada conta é puxada pelos dois pedaços de fio dos lados, cada um com tensão sobre a distância vezes a diferença de altura.",
+     719.3
+    ],
+    [
+     "Com a massa de cada conta igual à massa por metro vezes a distância, sobra a tensão sobre a massa por metro, vezes uma diferença da diferença.",
+     726.52
+    ],
+    [
+     "Quando as contas ficam coladas, essa diferença da diferença dividida pela distância ao quadrado é a curvatura.",
+     735.12
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 747.67,
+   "fim": 789.92,
+   "gatilhos": [
+    [
+     "Chama x menos v t de u. Derivando u no tempo sai menos v; no espaço sai um.",
+     758.48
+    ],
+    [
+     "Pela regra da cadeia, cada derivada no tempo puxa um menos v para fora; na segunda, os dois sinais de menos se cancelam e sobra v ao quadrado vezes a curvatura da forma.",
+     763.98
+    ],
+    [
+     "No espaço não aparece nada: sobra só a curvatura da forma.",
+     774.56
+    ],
+    [
+     "Coloca as duas na equação de onda:",
+     778.2
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 789.92,
+   "fim": 838.79,
+   "gatilhos": [
+    [
+     "Para isso valer com qualquer forma, o v ao quadrado tem que ser a tensão sobre a massa por metro. A velocidade da onda é a raiz da tensão sobre a massa por metro:",
+     790.04
+    ],
+    [
+     "Na nossa corda, um metro por segundo,",
+     809.88
+    ],
+    [
+     "E com x mais v t a conta é a mesma, porque o sinal some no quadrado:",
+     822.42
+    ],
+    [
+     "Qualquer forma, nos dois sentidos, sempre com a mesma velocidade.",
+     829.18
+    ]
+   ]
+  },
+  "B4-3": {
+   "ini": 838.79,
+   "fim": 882.65,
+   "gatilhos": [
+    [
+     "E a senoide, que é a onda da mão.",
+     838.92
+    ],
+    [
+     "Derivando duas vezes no tempo, o cosseno volta com menos ômega ao quadrado: a aceleração de cada conta é menos ômega ao quadrado vezes o deslocamento.",
+     840.98
+    ],
+    [
+     "Derivando duas vezes no espaço, volta com menos k ao quadrado.",
+     852.34
+    ],
+    [
+     "Na equação de onda, o deslocamento cancela dos dois lados e sobra ômega sobre k igual à raiz da tensão sobre a massa por metro:",
+     856.1
+    ],
+    [
+     "E não confunde as duas velocidades: a conta mais rápida da nossa corda anda a dezesseis centímetros por segundo, seis vezes mais devagar que a onda.",
+     867.88
+    ]
+   ]
+  },
+  "B4-4": {
+   "ini": 882.65,
+   "fim": 935.66,
+   "gatilhos": [
+    [
+     "Agora uma aplicação: uma corda de dois quilos e oitenta metros desce pelo poço de uma mina, esticada por uma caixa de minério de vinte quilos.",
+     882.8
+    ],
+    [
+     "A tensão é o peso da caixa: cento e noventa e seis newtons.",
+     894.44
+    ],
+    [
+     "A massa por metro é a massa da corda sobre o comprimento,",
+     898.14
+    ],
+    [
+     "e a raiz da tensão sobre a massa por metro dá oitenta e oito e meio metros por segundo:",
+     901.58
+    ],
+    [
+     "Sacudindo duas vezes por segundo, cada comprimento de onda tem uns quarenta e quatro metros,",
+     912.14
+    ],
+    [
+     "e cabem um vírgula oito comprimentos de onda na corda.",
+     919.62
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 935.66,
+   "fim": 1001.32,
+   "gatilhos": [
+    [
+     "E a equação ainda prevê uma coisa que ninguém adivinha. Puxa a corda pelo meio, num triângulo, e segura parada.",
+     935.78
+    ],
+    [
+     "Solta. Ele se divide em dois triângulos com a metade da altura, um correndo para cada lado.",
+     946.56
+    ],
+    [
+     "A solução é a média de duas cópias da forma inicial, uma indo para a direita e outra para a esquerda.",
+     952.02
+    ],
+    [
+     "No instante zero as duas velocidades se cancelam,",
+     958.06
+    ],
+    [
+     "E em três décimos de segundo os dois já se separaram:",
+     979.62
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 1001.32,
+   "fim": 1042.459,
+   "gatilhos": [
+    [
+     "Uma onda é um terreno de duas variáveis: derivar no tempo conta a história de uma conta, derivar no espaço descreve a foto da corda.",
+     1002.44
+    ],
+    [
+     "Newton num pedacinho de corda diz que a aceleração é a tensão sobre a massa por metro vezes a curvatura:",
+     1010.66
+    ],
+    [
+     "Daí sai que qualquer forma anda sem deformar, com a raiz da tensão sobre a massa por metro, e que na senoide o comprimento de onda e o período se amarram por essa mesma velocidade.",
+     1019.38
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 1042.459,
+   "fim": 1067.2,
+   "gatilhos": [
+    [
+     "E fica uma pergunta: a mão faz força, gasta energia, e a energia vai embora pela corda. Mas nenhuma conta sai do lugar. Quem leva essa energia?",
+     1042.579
+    ]
+   ]
+  }
+ }
+}

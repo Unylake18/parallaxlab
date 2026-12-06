@@ -1,0 +1,1839 @@
+1
+00:00:00,000 --> 00:00:03,820
+Um fio de um metro, bem esticado,
+com contas penduradas.
+
+2
+00:00:03,860 --> 00:00:08,280
+Toda a massa que se mexe está nas contas:
+cada conta carrega o pedaço de fio que
+
+3
+00:00:08,320 --> 00:00:12,960
+está em volta dela. Mesmo fio,
+mesma tensão, a mesma massa por metro.
+
+4
+00:00:13,000 --> 00:00:17,780
+Com uma conta só, ela sobe e desce e leva
+dois segundos e vinte e dois centésimos
+
+5
+00:00:17,820 --> 00:00:20,760
+para ir e voltar. Agora
+troca por duas contas,
+
+6
+00:00:20,800 --> 00:00:24,140
+depois três, sete,
+quinze, quarenta e sete.
+
+7
+00:00:24,180 --> 00:00:28,600
+O comprimento é o mesmo, a tensão é a
+mesma, a massa só foi dividida em pedaços
+
+8
+00:00:28,640 --> 00:00:31,910
+menores. E o período vai
+encostando num número redondo:
+
+9
+00:00:31,980 --> 00:00:35,520
+dois segundos. Mais contas,
+e ele quase não muda mais.
+
+10
+00:00:35,560 --> 00:00:39,280
+Mas o mais bonito não é esse. Olha
+os outros dois jeitos de balançar.
+
+11
+00:00:39,320 --> 00:00:43,360
+Com três contas, os períodos saem
+quebrados, sem nenhuma relação simples
+
+12
+00:00:43,400 --> 00:00:46,400
+entre si. Com quarenta
+e sete, eles ficam dois,
+
+13
+00:00:46,440 --> 00:00:50,360
+um e dois terços de segundo:
+a mesma escada de uma corda de violão,
+
+14
+00:00:50,400 --> 00:00:55,140
+o dobro, o triplo da frequência. Então em
+algum momento uma fileira de contas vira
+
+15
+00:00:55,180 --> 00:00:57,740
+uma corda. Quantas contas fazem uma corda?
+
+16
+00:00:57,780 --> 00:01:00,240
+E de onde sai essa escada? Fala, pessoal!
+
+17
+00:01:00,280 --> 00:01:04,839
+Bem-vindos ao Parallax Lab. Hoje a gente
+sai de duas massas presas por molas e
+
+18
+00:01:04,879 --> 00:01:07,900
+chega numa corda de violão,
+sem pular nenhum degrau.
+
+19
+00:01:07,940 --> 00:01:12,060
+Começa com um sistema simples:
+duas massas presas por três molas.
+
+20
+00:01:12,100 --> 00:01:14,520
+Quando as duas saem juntas,
+para o mesmo lado,
+
+21
+00:01:14,560 --> 00:01:18,660
+a mola do meio nem trabalha, e elas
+balançam a quatro radianos por segundo.
+
+22
+00:01:18,700 --> 00:01:22,880
+Quando saem em sentidos opostos,
+a mola do meio é esticada dos dois lados,
+
+23
+00:01:22,920 --> 00:01:25,540
+e o ritmo dobra: oito
+radianos por segundo.
+
+24
+00:01:25,580 --> 00:01:27,940
+Dois graus de liberdade, dois modos.
+
+25
+00:01:27,980 --> 00:01:31,440
+Com duas massas, ainda dá para
+achar esses dois modos num truque:
+
+26
+00:01:31,480 --> 00:01:34,980
+somando e subtraindo as equações.
+Só que com três massas,
+
+27
+00:01:35,020 --> 00:01:37,680
+ou quarenta e sete,
+não existe truque à vista.
+
+28
+00:01:37,720 --> 00:01:41,400
+Hoje a gente troca o truque por uma
+receita que vale para qualquer número de
+
+29
+00:01:41,440 --> 00:01:44,420
+massas, e essa receita
+tem nome: autovetor.
+
+30
+00:01:44,460 --> 00:01:49,360
+Essa escada você já viu no ensino médio.
+A frequência do harmônico de número n é n
+
+31
+00:01:49,400 --> 00:01:53,400
+vezes a velocidade da onda sobre
+duas vezes o comprimento da corda.
+
+32
+00:01:53,440 --> 00:01:57,080
+A velocidade vem pronta: raiz da
+tensão sobre a massa por metro.
+
+33
+00:01:57,120 --> 00:02:00,860
+E a figura é uma onda estacionária,
+com nós presos nas pontas.
+
+34
+00:02:00,900 --> 00:02:04,360
+Tudo certo, e tudo decorado.
+Por que só números inteiros?
+
+35
+00:02:04,400 --> 00:02:08,499
+E de onde sai essa raiz? No ensino
+médio a corda já nasce contínua.
+
+36
+00:02:08,539 --> 00:02:11,280
+Hoje a gente constrói a
+corda conta por conta,
+
+37
+00:02:11,320 --> 00:02:14,500
+e as duas fórmulas vão aparecer
+sozinhas no fim da conta.
+
+38
+00:02:14,540 --> 00:02:19,520
+Começa pela força em cada massa, chamando
+de k a constante das molas das paredes
+
+39
+00:02:19,560 --> 00:02:21,820
+e de kappa a constante da mola do meio.
+
+40
+00:02:21,860 --> 00:02:26,160
+Na primeira, a mola da parede puxa de
+volta na proporção do deslocamento dela,
+
+41
+00:02:26,200 --> 00:02:29,800
+e a mola do meio puxa com kappa
+vezes o quanto ela foi esticada,
+
+42
+00:02:29,840 --> 00:02:33,020
+que é a diferença entre os dois
+deslocamentos. Na segunda é a mesma
+
+43
+00:02:33,060 --> 00:02:36,920
+história, só trocando os papéis.
+Abrindo os parênteses e juntando os termos
+
+44
+00:02:36,960 --> 00:02:41,660
+parecidos, cada linha vira um número
+vezes o deslocamento da primeira mais um
+
+45
+00:02:41,700 --> 00:02:46,200
+número vezes o da segunda. Note o padrão:
+na diagonal aparece a soma das duas
+
+46
+00:02:46,240 --> 00:02:50,760
+constantes, e fora dela aparece menos
+kappa, igualzinho nas duas linhas.
+
+47
+00:02:50,800 --> 00:02:54,440
+Isso é uma matriz. A gente empilha
+os deslocamentos num vetor,
+
+48
+00:02:54,480 --> 00:02:58,640
+guarda as massas na matriz das massas
+e as constantes na matriz das molas.
+
+49
+00:02:58,680 --> 00:03:03,180
+Assim, as duas equações viram uma linha
+só: matriz das massas vezes o vetor
+
+50
+00:03:03,220 --> 00:03:07,640
+aceleração, igual a menos a matriz
+das molas vezes o vetor deslocamento.
+
+51
+00:03:07,680 --> 00:03:11,460
+Colocando os números do nosso sistema,
+a matriz das molas sai simétrica,
+
+52
+00:03:11,500 --> 00:03:14,260
+com o mesmo menos doze dos
+dois lados da diagonal:
+
+53
+00:03:14,300 --> 00:03:18,480
+simétrica porque a mola do meio puxa
+as duas massas com a mesma intensidade,
+
+54
+00:03:18,520 --> 00:03:21,220
+em sentidos opostos: ação e reação.
+
+55
+00:03:21,260 --> 00:03:24,700
+Agora solta só a primeira massa.
+O movimento é uma bagunça:
+
+56
+00:03:24,740 --> 00:03:27,840
+uma balança, passa a
+energia para a outra, volta.
+
+57
+00:03:27,880 --> 00:03:30,740
+Dentro dessa bagunça estão
+escondidos os dois modos.
+
+58
+00:03:30,780 --> 00:03:33,080
+A matriz vai entregar os dois de uma vez.
+
+59
+00:03:33,120 --> 00:03:35,800
+O que é um modo? É um
+padrão de deslocamentos,
+
+60
+00:03:35,840 --> 00:03:40,720
+um vetor v, que balança inteiro num ritmo
+só: cada massa faz um cosseno com a mesma
+
+61
+00:03:40,760 --> 00:03:43,740
+frequência angular ω,
+cada uma com a sua amplitude.
+
+62
+00:03:43,780 --> 00:03:48,720
+Derivando duas vezes, a aceleração é
+menos ω ao quadrado vezes o mesmo padrão.
+
+63
+00:03:48,760 --> 00:03:51,660
+Colocando na equação,
+o cosseno sai dos dois lados.
+
+64
+00:03:51,700 --> 00:03:56,200
+E sobra a condição: a matriz das molas
+aplicada no padrão dá o mesmo padrão,
+
+65
+00:03:56,240 --> 00:03:59,040
+só multiplicado por ω ao
+quadrado e pela massa.
+
+66
+00:03:59,080 --> 00:04:02,400
+Um vetor que a matriz só estica,
+sem girar a direção dele,
+
+67
+00:04:02,440 --> 00:04:07,210
+tem nome: autovetor. E o ω ao quadrado
+que aparece ali é o autovalor.
+
+68
+00:04:07,300 --> 00:04:12,300
+Com a matriz das massas no meio,
+o nome completo é autovalor generalizado,
+
+69
+00:04:12,340 --> 00:04:16,780
+que é a mesma coisa que o autovalor da
+inversa da matriz das massas vezes a
+
+70
+00:04:16,820 --> 00:04:20,470
+matriz das molas. Dá para ver
+isso no plano das configurações.
+
+71
+00:04:20,519 --> 00:04:25,100
+Cada ponto aqui é uma foto das duas
+massas: na horizontal o deslocamento da
+
+72
+00:04:25,140 --> 00:04:27,360
+primeira, na vertical o da segunda.
+
+73
+00:04:27,400 --> 00:04:31,190
+A seta verde é a aceleração que
+as molas dão para aquela foto.
+
+74
+00:04:31,240 --> 00:04:34,380
+Gira o ponto: quase sempre
+a seta aponta torto,
+
+75
+00:04:34,420 --> 00:04:37,290
+fora da direção do centro,
+e o movimento entorta.
+
+76
+00:04:37,340 --> 00:04:40,740
+Só em duas direções ela aponta
+reto de volta para o centro:
+
+77
+00:04:40,780 --> 00:04:45,620
+as duas diagonais. Ali cada massa é
+puxada de volta na proporção exata do
+
+78
+00:04:45,660 --> 00:04:50,040
+próprio deslocamento, e o padrão
+inteiro vai e volta sem mudar de forma.
+
+79
+00:04:50,080 --> 00:04:53,120
+Isso é um modo normal.
+Passa tudo para o mesmo lado:
+
+80
+00:04:53,160 --> 00:04:57,360
+a matriz das molas menos ω ao
+quadrado vezes a matriz das massas,
+
+81
+00:04:57,400 --> 00:05:02,100
+aplicada no padrão, dá zero. Agora
+pensa: se essa matriz tivesse inversa,
+
+82
+00:05:02,140 --> 00:05:05,240
+a gente multiplicava pela
+inversa e o padrão dava zero,
+
+83
+00:05:05,280 --> 00:05:08,900
+ou seja, nada se mexe. Para
+existir um padrão de verdade,
+
+84
+00:05:08,940 --> 00:05:13,700
+a matriz não pode ter inversa. E matriz
+sem inversa é matriz com determinante
+
+85
+00:05:13,740 --> 00:05:18,200
+zero. Coloca os números do nosso sistema:
+na diagonal entra o meio quilo de cada
+
+86
+00:05:18,240 --> 00:05:22,300
+massa multiplicando ω ao quadrado,
+fora dela fica a mola do meio.
+
+87
+00:05:22,340 --> 00:05:26,840
+Determinante dois por dois, aquele de
+sempre: produto da diagonal principal
+
+88
+00:05:26,880 --> 00:05:31,040
+menos o produto da outra. Aparece um
+quadrado menos cento e quarenta e quatro,
+
+89
+00:05:31,080 --> 00:05:33,600
+e cento e quarenta e
+quatro é doze ao quadrado.
+
+90
+00:05:33,640 --> 00:05:37,020
+Um quadrado que vale doze ao
+quadrado só tem duas saídas:
+
+91
+00:05:37,060 --> 00:05:40,300
+o que está dentro vale
+mais doze ou menos doze.
+
+92
+00:05:40,340 --> 00:05:44,640
+Daí é isolar o ω ao quadrado, uma
+conta de primeiro grau em cada caso,
+
+93
+00:05:44,680 --> 00:05:48,460
+e tirar a raiz positiva, porque a
+frequência angular é sempre maior que
+
+94
+00:05:48,500 --> 00:05:52,880
+zero. E saem as duas frequências:
+quatro e oito radianos por segundo.
+
+95
+00:05:52,920 --> 00:05:56,380
+Exatamente os dois ritmos do
+começo, sem truque nenhum.
+
+96
+00:05:56,420 --> 00:05:59,920
+O determinante é uma peneira:
+de todos os ritmos possíveis,
+
+97
+00:05:59,960 --> 00:06:02,840
+ele deixa passar só os que
+têm um padrão que acompanha.
+
+98
+00:06:02,880 --> 00:06:06,220
+Com a frequência escolhida,
+o padrão sai da própria matriz.
+
+99
+00:06:06,260 --> 00:06:10,920
+Para a primeira frequência, sobra doze na
+diagonal e uma linha da matriz vira menos
+
+100
+00:06:10,960 --> 00:06:15,900
+a outra. E as duas dizem a mesma coisa:
+a amplitude da primeira massa é igual à da
+
+101
+00:06:15,940 --> 00:06:19,740
+segunda. O padrão é um, um:
+as duas para o mesmo lado.
+
+102
+00:06:19,780 --> 00:06:23,240
+Para a segunda frequência,
+a matriz fica toda com menos doze.
+
+103
+00:06:23,280 --> 00:06:26,640
+E a linha agora diz que uma
+amplitude é menos a outra:
+
+104
+00:06:26,680 --> 00:06:29,220
+um, menos um, as duas em oposição.
+
+105
+00:06:29,260 --> 00:06:32,930
+A bancada mostra os dois,
+e são as duas diagonais do plano.
+
+106
+00:06:33,000 --> 00:06:36,280
+Note que a amplitude geral
+do padrão não sai da conta,
+
+107
+00:06:36,320 --> 00:06:40,560
+só a proporção entre as massas. Faz
+sentido: um modo pode vibrar grande ou
+
+108
+00:06:40,600 --> 00:06:44,240
+pequeno, e quem escolhe isso é o
+jeito que você solta o sistema.
+
+109
+00:06:44,280 --> 00:06:48,200
+E agora a receita escala:
+N massas dão uma matriz N por N,
+
+110
+00:06:48,240 --> 00:06:51,760
+o determinante dá uma equação
+de grau N em ω ao quadrado,
+
+111
+00:06:51,800 --> 00:06:56,430
+e saem N modos. Vamos usar isso numa
+coisa que vai crescer até virar corda.
+
+112
+00:06:56,480 --> 00:06:59,840
+Agora o aparato que vai crescer,
+e ele é o fio do começo:
+
+113
+00:06:59,880 --> 00:07:02,920
+um metro de fio leve,
+esticado com dois newtons,
+
+114
+00:07:02,960 --> 00:07:07,420
+e três contas de meio quilo dividindo esse
+metro em quatro pedaços de vinte e cinco
+
+115
+00:07:07,460 --> 00:07:10,080
+centímetros. As contas sobem e descem.
+
+116
+00:07:10,120 --> 00:07:12,560
+Olha de perto uma conta
+e as duas vizinhas.
+
+117
+00:07:12,600 --> 00:07:15,830
+A lupa dá zoom numa conta
+qualquer do meio, a conta j,
+
+118
+00:07:16,060 --> 00:07:18,480
+entre a vizinha de trás
+e a vizinha da frente.
+
+119
+00:07:18,520 --> 00:07:22,200
+O fio puxa a conta ao longo dele
+mesmo, com a força da tensão.
+
+120
+00:07:22,240 --> 00:07:27,020
+Quando o fio inclina, o pedaço vertical
+dessa força é a tensão vezes o seno do
+
+121
+00:07:27,060 --> 00:07:31,900
+ângulo téta. Para ângulo pequeno, o seno
+do ângulo téta é praticamente a tangente,
+
+122
+00:07:31,940 --> 00:07:34,260
+porque o cosseno fica
+praticamente igual a um,
+
+123
+00:07:34,300 --> 00:07:38,440
+e pelo mesmo motivo o fio quase não
+estica, então a tensão fica a mesma.
+
+124
+00:07:38,480 --> 00:07:42,740
+E a tangente sai do triângulo: a diferença
+de altura sobre a distância entre as
+
+125
+00:07:42,780 --> 00:07:47,140
+contas. Cada pedaço de fio puxa a conta
+para cima se a vizinha daquele lado
+
+126
+00:07:47,180 --> 00:07:50,260
+estiver mais alta, e para
+baixo se estiver mais baixa,
+
+127
+00:07:50,300 --> 00:07:53,400
+sempre com a tensão vezes a
+inclinação daquele pedaço,
+
+128
+00:07:53,440 --> 00:07:56,240
+que é a altura da vizinha
+menos a altura da conta,
+
+129
+00:07:56,280 --> 00:08:00,480
+sobre a distância. Aqui no desenho a
+conta está mais alta que as duas vizinhas,
+
+130
+00:08:00,520 --> 00:08:02,880
+então os dois pedaços puxam para baixo.
+
+131
+00:08:02,920 --> 00:08:06,140
+Juntando os dois, aparece a
+altura da vizinha da frente,
+
+132
+00:08:06,180 --> 00:08:10,300
+menos duas vezes a altura da conta,
+mais a altura da vizinha de trás.
+
+133
+00:08:10,340 --> 00:08:15,180
+Põe o dois em evidência, e sobra a média
+das duas vizinhas menos a altura da conta.
+
+134
+00:08:15,220 --> 00:08:20,300
+E isso tem uma leitura linda: cada conta
+é puxada para a média das duas vizinhas.
+
+135
+00:08:20,340 --> 00:08:23,770
+Se ela está acima da média,
+desce; se está abaixo,
+
+136
+00:08:23,820 --> 00:08:27,180
+sobe; se está exatamente
+na média, a força é zero,
+
+137
+00:08:27,220 --> 00:08:29,780
+porque ali o fio está reto, só inclinado.
+
+138
+00:08:29,820 --> 00:08:32,770
+Guarda essa frase, ela é
+a corda inteira no fim.
+
+139
+00:08:32,820 --> 00:08:37,619
+Para cada conta vale a mesma equação,
+e as pontas presas são contas que nunca se
+
+140
+00:08:37,659 --> 00:08:40,960
+mexem: altura zero.
+Escrevendo as três de uma vez,
+
+141
+00:08:41,000 --> 00:08:44,980
+aparece uma matriz com dois na
+diagonal e menos um logo do lado,
+
+142
+00:08:45,020 --> 00:08:48,820
+zero no resto, multiplicando o
+vetor y, que são as três alturas,
+
+143
+00:08:48,860 --> 00:08:52,900
+as mesmas das barras aqui embaixo.
+A primeira conta não toca a terceira,
+
+144
+00:08:52,940 --> 00:08:56,700
+elas não conversam direto, e por
+isso os cantos da matriz são zero.
+
+145
+00:08:56,740 --> 00:09:00,460
+O fator da frente é a tensão
+sobre massa vezes distância,
+
+146
+00:09:00,500 --> 00:09:04,960
+que tem unidade de ω ao quadrado, e com
+o nosso fio dá dezesseis por segundo ao
+
+147
+00:09:05,000 --> 00:09:08,400
+quadrado, um ω₀ de quatro
+radianos por segundo.
+
+148
+00:09:08,440 --> 00:09:11,280
+É o mesmo papel da constante
+da mola sobre a massa,
+
+149
+00:09:11,320 --> 00:09:13,980
+só que agora quem faz o
+papel de mola é a tensão.
+
+150
+00:09:14,020 --> 00:09:18,000
+Procurando um modo, cada conta faz
+um cosseno com a mesma frequência;
+
+151
+00:09:18,040 --> 00:09:22,270
+e a equação de cada conta vira:
+um número vezes a amplitude dela,
+
+152
+00:09:22,320 --> 00:09:25,120
+menos as amplitudes das
+vizinhas, igual a zero.
+
+153
+00:09:25,160 --> 00:09:28,190
+Esse número aparece tanto
+que merece um nome: c,
+
+154
+00:09:28,260 --> 00:09:31,660
+dois menos ω ao quadrado
+sobre ω₀ ao quadrado.
+
+155
+00:09:31,700 --> 00:09:35,340
+Ele é adimensional, e cada
+valor de c fixa uma frequência:
+
+156
+00:09:35,380 --> 00:09:40,080
+quanto maior o c, menor o ω. E é isso
+que deixa a diagonal da matriz limpa,
+
+157
+00:09:40,120 --> 00:09:44,160
+só com c. Para existir um modo,
+o determinante dessa matriz tem que ser
+
+158
+00:09:44,200 --> 00:09:47,260
+zero, como antes.
+Agora ele é três por três.
+
+159
+00:09:47,300 --> 00:09:51,740
+A gente abre pela primeira linha:
+c vezes o determinante pequeno que sobra,
+
+160
+00:09:51,780 --> 00:09:54,840
+menos o menos um vezes o
+outro determinante pequeno,
+
+161
+00:09:54,880 --> 00:09:59,420
+e o zero não contribui. Cada determinante
+pequeno é produto da diagonal menos
+
+162
+00:09:59,460 --> 00:10:01,900
+produto de fora, que
+a gente já sabe fazer.
+
+163
+00:10:01,940 --> 00:10:05,340
+Juntando os termos: sobra
+c ao cubo menos dois c,
+
+164
+00:10:05,380 --> 00:10:09,960
+e o c sai em evidência. Um produto só
+dá zero se um dos fatores for zero:
+
+165
+00:10:10,000 --> 00:10:13,080
+ou o próprio c é zero,
+ou c ao quadrado é dois,
+
+166
+00:10:13,120 --> 00:10:15,650
+e aí vale raiz de dois com os dois sinais.
+
+167
+00:10:15,700 --> 00:10:20,640
+Voltando para ω: ω ao quadrado é
+ω₀ ao quadrado vezes dois menos
+
+168
+00:10:20,680 --> 00:10:24,320
+c, e com o dezesseis do nosso
+fio saem as três frequências,
+
+169
+00:10:24,360 --> 00:10:28,980
+uma perto de três, outra perto de cinco
+e meio e a última perto de sete e meio
+
+170
+00:10:29,020 --> 00:10:32,060
+radianos por segundo.
+Como o c entra subtraindo,
+
+171
+00:10:32,100 --> 00:10:35,700
+o c positivo, raiz de dois,
+dá a frequência mais baixa,
+
+172
+00:10:35,740 --> 00:10:39,220
+e o c negativo, menos raiz
+de dois, dá a mais alta.
+
+173
+00:10:39,260 --> 00:10:42,620
+E a mais baixa é exatamente
+a daquele fio do começo:
+
+174
+00:10:42,660 --> 00:10:47,040
+dois π dividido por ela dá os dois
+segundos e cinco centésimos da corda de
+
+175
+00:10:47,080 --> 00:10:51,660
+três contas. Três contas, três
+frequências, exatamente como a receita
+
+176
+00:10:51,700 --> 00:10:54,660
+prometeu. Cada valor de
+c entrega o seu padrão,
+
+177
+00:10:54,700 --> 00:10:59,300
+e a conta é curtinha: a primeira linha
+diz que a amplitude do meio é c vezes a da
+
+178
+00:10:59,340 --> 00:11:03,490
+ponta. Para c igual a raiz
+de dois: um, raiz de dois,
+
+179
+00:11:03,580 --> 00:11:06,640
+um. As três sobem juntas,
+a do meio mais alta.
+
+180
+00:11:06,680 --> 00:11:10,580
+É o modo mais grave, três vírgula
+zero seis radianos por segundo.
+
+181
+00:11:10,620 --> 00:11:15,400
+Para c igual a zero: a do meio fica
+parada e as das pontas vão em oposição.
+
+182
+00:11:15,440 --> 00:11:19,380
+A conta do meio vira um nó: as duas
+vizinhas estão em lados opostos,
+
+183
+00:11:19,420 --> 00:11:22,960
+a média delas é zero, e a
+conta fica exatamente na média,
+
+184
+00:11:23,000 --> 00:11:26,480
+sem força nenhuma. Para c
+igual a menos raiz de dois:
+
+185
+00:11:26,520 --> 00:11:29,680
+as das pontas sobem e a
+do meio desce, mais fundo.
+
+186
+00:11:29,720 --> 00:11:33,200
+É o modo mais agudo. Quanto mais
+o fio dobra entre as contas,
+
+187
+00:11:33,240 --> 00:11:37,100
+maior a inclinação, maior a força
+que puxa cada conta de volta,
+
+188
+00:11:37,140 --> 00:11:41,280
+e mais rápido o modo balança. É por isso
+que os modos se ordenam pelo número de
+
+189
+00:11:41,320 --> 00:11:44,560
+dobras. Os três padrões têm
+uma propriedade escondida.
+
+190
+00:11:44,600 --> 00:11:49,560
+Multiplica entrada por entrada e soma:
+o produto escalar de dois modos diferentes
+
+191
+00:11:49,600 --> 00:11:54,240
+dá zero. Eles são perpendiculares, como
+os eixos de um gráfico em três dimensões.
+
+192
+00:11:54,280 --> 00:11:58,620
+E isso não é sorte: a matriz é simétrica,
+e matriz simétrica sempre dá
+
+193
+00:11:58,660 --> 00:12:02,020
+autovetores perpendiculares quando
+as frequências são diferentes.
+
+194
+00:12:02,060 --> 00:12:06,620
+E isso serve para uma coisa muito prática:
+prever o movimento quando você desloca
+
+195
+00:12:06,660 --> 00:12:10,880
+quatro centímetros só no centro.
+Puxa só a conta do meio e solta.
+
+196
+00:12:10,920 --> 00:12:14,820
+Esse começo, zero, um, zero,
+é uma soma dos três modos,
+
+197
+00:12:14,860 --> 00:12:18,960
+e o quanto entra de cada um sai por
+projeção, igual a achar a sombra de um
+
+198
+00:12:19,000 --> 00:12:23,320
+vetor num eixo: produto escalar com o
+modo, dividido pelo tamanho do modo ao
+
+199
+00:12:23,360 --> 00:12:27,660
+quadrado. Entra um pouco do primeiro,
+a mesma quantidade com o sinal trocado do
+
+200
+00:12:27,700 --> 00:12:31,740
+terceiro, e nada do segundo.
+O segundo modo tem um nó bem no meio,
+
+201
+00:12:31,780 --> 00:12:34,200
+então puxar o meio não consegue excitá-lo.
+
+202
+00:12:34,240 --> 00:12:38,900
+Acompanha nas barras e nos gráficos:
+só entram o primeiro e o terceiro modos,
+
+203
+00:12:38,940 --> 00:12:43,240
+e os dois têm as pontas iguais,
+então as duas contas das pontas fazem
+
+204
+00:12:43,280 --> 00:12:46,240
+exatamente o mesmo movimento o tempo todo.
+
+205
+00:12:46,280 --> 00:12:51,000
+Falta ver o ritmo. O terceiro modo é um
+mais raiz de dois vezes mais rápido que o
+
+206
+00:12:51,040 --> 00:12:54,140
+primeiro: dois vírgula quarenta
+e um, um número quebrado.
+
+207
+00:12:54,180 --> 00:12:57,680
+Por isso os dois modos nunca
+voltam juntos ao mesmo ponto,
+
+208
+00:12:57,720 --> 00:13:00,320
+e esse movimento nunca
+se repete direitinho.
+
+209
+00:13:00,360 --> 00:13:04,060
+Uma corda de violão tocada no meio
+também perde o segundo harmônico,
+
+210
+00:13:04,100 --> 00:13:07,600
+mas o som dela se repete.
+Três contas ainda desafinam;
+
+211
+00:13:07,640 --> 00:13:12,320
+a corda não. Segura essa diferença. Vamos
+olhar esses três padrões de um jeito novo.
+
+212
+00:13:12,360 --> 00:13:16,460
+Desenha um seno por cima do primeiro
+modo, de uma ponta presa à outra.
+
+213
+00:13:16,500 --> 00:13:18,780
+As três contas caem em cima dele.
+
+214
+00:13:18,820 --> 00:13:23,020
+As alturas são o seno de quarenta e cinco,
+de noventa e de cento e trinta e cinco
+
+215
+00:13:23,060 --> 00:13:27,680
+graus: as duas das pontas iguais e
+a do meio raiz de dois vezes maior,
+
+216
+00:13:27,720 --> 00:13:29,980
+exatamente a proporção do primeiro modo.
+
+217
+00:13:30,020 --> 00:13:32,860
+O segundo modo é um seno
+que dá uma volta inteira:
+
+218
+00:13:32,900 --> 00:13:36,280
+noventa, cento e oitenta,
+duzentos e setenta graus.
+
+219
+00:13:36,320 --> 00:13:38,900
+E o terceiro, um seno ainda mais apertado.
+
+220
+00:13:38,940 --> 00:13:43,920
+As contas estão amostrando senos, como
+fotos tiradas de um seno em três pontos.
+
+221
+00:13:43,960 --> 00:13:48,940
+Então a aposta para N contas é natural:
+a amplitude da conta de número j é o
+
+222
+00:13:48,980 --> 00:13:52,900
+seno de j vezes um ângulo phi,
+que é o passo de fase phi,
+
+223
+00:13:52,940 --> 00:13:55,720
+o quanto o seno avança de
+uma conta para a próxima.
+
+224
+00:13:55,760 --> 00:13:59,350
+E a equação que cada conta tem
+que cumprir é a mesma de antes:
+
+225
+00:13:59,420 --> 00:14:02,920
+c vezes a amplitude dela
+menos as das duas vizinhas,
+
+226
+00:14:02,960 --> 00:14:05,760
+igual a zero. Vamos ver
+se o seno passa no teste.
+
+227
+00:14:05,800 --> 00:14:08,960
+O teste usa uma identidade
+clássica da trigonometria,
+
+228
+00:14:09,000 --> 00:14:12,100
+a soma de senos. O seno
+de um ângulo mais phi,
+
+229
+00:14:12,140 --> 00:14:17,000
+somado com o seno do mesmo ângulo menos
+phi, dá duas vezes o seno do ângulo
+
+230
+00:14:17,040 --> 00:14:21,680
+vezes o cosseno de phi. No desenho:
+soma as duas vizinhas e dá a do meio,
+
+231
+00:14:21,720 --> 00:14:24,660
+esticada, ou invertida se
+o cosseno for negativo,
+
+232
+00:14:24,700 --> 00:14:28,420
+pelo fator dois cosseno de phi.
+Colocando na equação da conta,
+
+233
+00:14:28,460 --> 00:14:32,620
+o seno de j phi aparece nos
+dois termos e sai em evidência.
+
+234
+00:14:32,660 --> 00:14:37,480
+Num modo de verdade esse seno precisa ser
+diferente de zero em pelo menos uma conta,
+
+235
+00:14:37,520 --> 00:14:41,420
+senão nada se mexe, então quem é
+obrigado a zerar é o outro fator.
+
+236
+00:14:41,460 --> 00:14:46,520
+E sobra uma condição que não depende de j:
+vale para todas as contas ao mesmo tempo,
+
+237
+00:14:46,560 --> 00:14:48,780
+o que era exatamente o
+que a gente precisava.
+
+238
+00:14:48,820 --> 00:14:51,260
+O número c é dois cosseno de phi.
+
+239
+00:14:51,300 --> 00:14:56,340
+Voltando para ω: ω ao quadrado
+sobre ω₀ ao quadrado é dois menos
+
+240
+00:14:56,380 --> 00:15:01,080
+dois cosseno de phi, que pela fórmula do
+arco metade é quatro seno ao quadrado de
+
+241
+00:15:01,120 --> 00:15:06,080
+phi sobre dois. Tirando a raiz:
+ω é duas vezes ω₀ vezes o
+
+242
+00:15:06,120 --> 00:15:09,420
+seno de phi sobre dois.
+O seno passou no teste.
+
+243
+00:15:09,460 --> 00:15:11,900
+Falta dizer quais phis são permitidos.
+
+244
+00:15:11,940 --> 00:15:16,780
+Numerando as contas de um até N, os dois
+suportes ficam nas posições zero e N
+
+245
+00:15:16,820 --> 00:15:19,700
+mais um: são como duas
+contas extras, pregadas,
+
+246
+00:15:19,740 --> 00:15:22,860
+que nunca se mexem. Na ponta
+da esquerda, a conta zero,
+
+247
+00:15:22,900 --> 00:15:25,240
+o seno de zero já é zero: de graça.
+
+248
+00:15:25,280 --> 00:15:30,180
+Na ponta da direita, a conta N mais um,
+o seno de N mais um vezes phi também
+
+249
+00:15:30,220 --> 00:15:35,270
+tem que dar zero. Isso só acontece quando
+N mais um vezes phi é um múltiplo de π:
+
+250
+00:15:35,360 --> 00:15:37,660
+phi é n π sobre N mais um.
+
+251
+00:15:37,700 --> 00:15:41,640
+E agora um detalhe bonito. Com três
+contas, tenta n igual a quatro:
+
+252
+00:15:41,680 --> 00:15:44,800
+o seno passa por zero bem
+em cima de cada conta,
+
+253
+00:15:44,840 --> 00:15:48,920
+nada se mexe, não é modo nenhum.
+E cinco: o seno é mais apertado,
+
+254
+00:15:48,960 --> 00:15:52,360
+mas nas contas ele cai exatamente
+nas alturas do modo três,
+
+255
+00:15:52,400 --> 00:15:55,400
+de cabeça para baixo. É o
+mesmo movimento das contas.
+
+256
+00:15:55,440 --> 00:16:00,280
+O zero também deixa todas as contas
+paradas, e qualquer n maior que N repete
+
+257
+00:16:00,320 --> 00:16:03,100
+algum padrão de antes,
+de cabeça para baixo ou não,
+
+258
+00:16:03,140 --> 00:16:07,820
+ou zera tudo. Ondulação mais fina que o
+espaço entre as contas simplesmente não
+
+259
+00:16:07,860 --> 00:16:11,810
+existe para elas. Então n
+vai de um até N, e acabou:
+
+260
+00:16:11,920 --> 00:16:15,660
+N contas, N modos, como a receita
+da matriz tinha prometido.
+
+261
+00:16:15,700 --> 00:16:18,530
+Só que agora a gente tem a
+fórmula de todos de uma vez.
+
+262
+00:16:18,580 --> 00:16:23,340
+Juntando tudo: a frequência do
+modo n é duas vezes ω₀ vezes o
+
+263
+00:16:23,380 --> 00:16:26,400
+seno de n π sobre duas vezes N mais um.
+
+264
+00:16:26,440 --> 00:16:29,340
+Essa é a fórmula de Lagrange
+para a cadeia de contas.
+
+265
+00:16:29,380 --> 00:16:32,780
+Conferindo com três contas,
+cada seno fazendo a sua parte,
+
+266
+00:16:32,820 --> 00:16:36,580
+saem os mesmos três números do
+determinante, agora sem determinante
+
+267
+00:16:36,620 --> 00:16:39,440
+nenhum. No gráfico de ω
+contra o número do modo,
+
+268
+00:16:39,480 --> 00:16:43,060
+os pontos caem num arco de seno.
+E esse arco tem um teto.
+
+269
+00:16:43,100 --> 00:16:47,860
+O seno nunca passa de um, então
+nenhum modo passa de duas vezes ω₀.
+
+270
+00:16:47,900 --> 00:16:51,320
+Com dez contas dá para ver melhor.
+Aqui as contas são as mesmas,
+
+271
+00:16:51,360 --> 00:16:55,560
+com a mesma massa e o mesmo espaçamento,
+então ω₀ continua quatro:
+
+272
+00:16:55,600 --> 00:16:59,090
+a fila só ficou mais comprida.
+O arco sobe e achata.
+
+273
+00:16:59,180 --> 00:17:03,240
+O modo mais alto é aquele em que
+cada conta vai contra as vizinhas,
+
+274
+00:17:03,280 --> 00:17:06,260
+um ziguezague: é o fio
+mais dobrado possível.
+
+275
+00:17:06,300 --> 00:17:10,340
+Não tem como dobrar mais com aquelas
+contas: com cada vizinha indo sempre para
+
+276
+00:17:10,380 --> 00:17:14,500
+o lado oposto, a força de volta por
+deslocamento é a maior possível,
+
+277
+00:17:14,540 --> 00:17:17,680
+e é isso que crava o
+teto em duas vezes ω₀.
+
+278
+00:17:17,720 --> 00:17:20,299
+Uma cadeia de contas tem
+uma frequência máxima;
+
+279
+00:17:20,339 --> 00:17:23,430
+guarda isso, porque a
+corda vai perder esse teto.
+
+280
+00:17:23,599 --> 00:17:26,180
+Chegou a parte que responde
+à pergunta do começo.
+
+281
+00:17:26,220 --> 00:17:29,220
+A gente vai encher o fio
+de contas sem mudar o fio:
+
+282
+00:17:29,260 --> 00:17:33,540
+o mesmo metro, a mesma tensão,
+os mesmos dois quilos por metro.
+
+283
+00:17:33,580 --> 00:17:37,440
+Então a distância entre as contas
+é o comprimento sobre N mais um,
+
+284
+00:17:37,480 --> 00:17:41,580
+e a massa de cada conta é a massa
+por metro vezes essa distância.
+
+285
+00:17:41,620 --> 00:17:44,480
+Contas menores e mais leves, mais coladas.
+
+286
+00:17:44,520 --> 00:17:49,520
+O ω₀ cresce: a massa vezes a distância
+cai com o quadrado de N mais um,
+
+287
+00:17:49,560 --> 00:17:52,880
+então a raiz da tensão sobre
+ela cresce com N mais um,
+
+288
+00:17:52,920 --> 00:17:56,220
+e com o nosso fio dá N mais
+um radianos por segundo.
+
+289
+00:17:56,260 --> 00:18:00,860
+Contas mais leves e mais perto são puxadas
+com mais força por unidade de massa,
+
+290
+00:18:00,900 --> 00:18:05,040
+e isso faz ω₀ crescer; mas
+dentro do seno o ângulo encolhe,
+
+291
+00:18:05,080 --> 00:18:08,210
+e na mesma proporção.
+Nessa disputa, quem ganha?
+
+292
+00:18:08,300 --> 00:18:12,360
+Olha o modo mais grave com três
+contas: um pouquinho acima de três.
+
+293
+00:18:12,400 --> 00:18:16,580
+Com sete contas, sobe um pouco.
+Com quinze, sobe bem menos.
+
+294
+00:18:16,620 --> 00:18:21,620
+Com quarenta e sete, quase parou de mudar,
+e na tela as contas já estão tão juntas
+
+295
+00:18:21,660 --> 00:18:25,500
+que quase parecem um fio contínuo.
+O número está encostando em π!
+
+296
+00:18:25,540 --> 00:18:29,540
+E no gráfico, os primeiros pontos
+colam numa reta que sai da origem.
+
+297
+00:18:29,580 --> 00:18:32,460
+A corda está nascendo.
+Vamos fazer essa conta.
+
+298
+00:18:32,500 --> 00:18:37,520
+Para os primeiros modos, n bem menor que
+N, o ângulo dentro do seno é pequeno,
+
+299
+00:18:37,560 --> 00:18:40,220
+e seno de um ângulo
+pequeno é o próprio ângulo,
+
+300
+00:18:40,260 --> 00:18:45,240
+em radianos. Então ω ene
+fica duas vezes ω₀ vezes n
+
+301
+00:18:45,280 --> 00:18:50,160
+π sobre duas vezes N mais um, e N mais
+um é o comprimento sobre a distância
+
+302
+00:18:50,200 --> 00:18:53,820
+entre as contas: aparece
+ω₀ vezes a distância.
+
+303
+00:18:53,860 --> 00:18:56,320
+O dois de cima corta com o dois de baixo.
+
+304
+00:18:56,360 --> 00:19:01,260
+E aqui está a mágica: ω₀ vezes
+a distância é a raiz da tensão
+
+305
+00:19:01,300 --> 00:19:03,740
+vezes a distância sobre a massa da conta.
+
+306
+00:19:03,780 --> 00:19:07,480
+Mas a massa da conta é a massa
+por metro vezes a distância,
+
+307
+00:19:07,520 --> 00:19:11,580
+e a distância some. Sobra raiz da
+tensão sobre a massa por metro.
+
+308
+00:19:11,620 --> 00:19:16,320
+É o empate da disputa de antes:
+o que fazia o ω₀ crescer compensa o que
+
+309
+00:19:16,360 --> 00:19:19,960
+fazia o ângulo encolher. Nenhum
+detalhe das contas sobreviveu:
+
+310
+00:19:20,000 --> 00:19:22,700
+nem quantas são, nem quanto pesa cada uma.
+
+311
+00:19:22,740 --> 00:19:27,340
+Resultado: ω ene é n π sobre
+o comprimento, vezes a raiz da
+
+312
+00:19:27,380 --> 00:19:31,450
+tensão sobre a massa por metro.
+A frequência cresce em degraus iguais:
+
+313
+00:19:31,520 --> 00:19:33,880
+um, dois, três vezes a primeira.
+
+314
+00:19:33,920 --> 00:19:38,900
+E a forma: o seno de j phi ene
+vira o seno de n π x sobre L,
+
+315
+00:19:38,940 --> 00:19:42,320
+porque j vezes a distância
+é a posição x da conta.
+
+316
+00:19:42,360 --> 00:19:45,020
+Olha os outros modos:
+um seno com uma barriga,
+
+317
+00:19:45,060 --> 00:19:49,000
+com duas, com três, e as contas
+viram pontos de uma curva lisa.
+
+318
+00:19:49,040 --> 00:19:52,250
+Para passar para frequência
+em hertz, divide por dois π:
+
+319
+00:19:52,420 --> 00:19:57,320
+n sobre duas vezes o comprimento, vezes
+a raiz da tensão sobre a massa por metro.
+
+320
+00:19:57,360 --> 00:20:01,000
+Chama essa raiz de v, e olha o cartão:
+é a fórmula do ensino médio,
+
+321
+00:20:01,040 --> 00:20:03,200
+e a velocidade da onda que vinha pronta.
+
+322
+00:20:03,240 --> 00:20:07,280
+O n inteiro vem das pontas presas,
+a raiz vem da conta do limite,
+
+323
+00:20:07,320 --> 00:20:11,520
+e as duas ganham o seu certinho. E o
+comprimento de onda de cada modo é a
+
+324
+00:20:11,560 --> 00:20:16,000
+velocidade sobre a frequência: duas
+vezes o comprimento da corda sobre n.
+
+325
+00:20:16,040 --> 00:20:19,120
+Uma barriga é meio comprimento
+de onda, como no desenho.
+
+326
+00:20:19,160 --> 00:20:22,900
+E o seno de n π x sobre
+L zera nas duas pontas:
+
+327
+00:20:22,940 --> 00:20:26,460
+são os nós presos do cartão,
+que também ganham o seu certinho.
+
+328
+00:20:26,500 --> 00:20:29,900
+Testa num contrabaixo gigante:
+uma corda de cinco metros,
+
+329
+00:20:29,940 --> 00:20:33,680
+quarenta gramas por metro,
+esticada com mil e seiscentos newtons.
+
+330
+00:20:33,720 --> 00:20:37,900
+Passa os gramas para quilos, e a
+velocidade da onda sai duzentos metros por
+
+331
+00:20:37,940 --> 00:20:41,000
+segundo, mais da metade da
+velocidade do som no ar.
+
+332
+00:20:41,040 --> 00:20:44,920
+A fundamental é essa velocidade
+sobre duas vezes o comprimento:
+
+333
+00:20:44,960 --> 00:20:48,220
+vinte hertz, o som mais grave
+que um ouvido humano escuta,
+
+334
+00:20:48,260 --> 00:20:50,400
+e os harmônicos quarenta e sessenta.
+
+335
+00:20:50,440 --> 00:20:53,100
+A mesma escada do violão,
+só que num contrabaixo,
+
+336
+00:20:53,140 --> 00:20:57,840
+e saindo de uma fileira de contas. Agora
+dá para responder quantas contas fazem uma
+
+337
+00:20:57,880 --> 00:21:02,100
+corda. O erro do modo mais grave cai
+com o quadrado do número de contas:
+
+338
+00:21:02,140 --> 00:21:05,680
+com três, dois vírgula seis
+por cento; com quarenta e sete,
+
+339
+00:21:05,720 --> 00:21:10,400
+dois centésimos de por cento. Esse erro
+é exatamente o pedaço do seno que a gente
+
+340
+00:21:10,440 --> 00:21:12,840
+jogou fora quando trocou
+o seno pelo ângulo.
+
+341
+00:21:12,880 --> 00:21:16,940
+Para os modos de cima precisa de mais
+contas, porque cada barriga tem que ter
+
+342
+00:21:16,980 --> 00:21:21,100
+várias contas dentro. A regra é:
+o comprimento de onda tem que ser muito
+
+343
+00:21:21,140 --> 00:21:24,980
+maior que a distância entre as contas.
+E uma corda de aço de violão,
+
+344
+00:21:25,020 --> 00:21:29,860
+de sessenta e cinco centímetros, é uma
+fila de perto de dois vírgula seis bilhões
+
+345
+00:21:29,900 --> 00:21:34,280
+de átomos. Para o ouvido, isso
+é infinito: o erro some de vez.
+
+346
+00:21:34,320 --> 00:21:38,180
+A corda ganha infinitos modos,
+a escada de harmônicos exata,
+
+347
+00:21:38,220 --> 00:21:43,010
+e perde o teto. É por isso que o violão
+soa afinado e as três contas desafinavam.
+
+348
+00:21:43,060 --> 00:21:47,680
+No modelo de corda contínua o teto
+some, mas na natureza ele não some.
+
+349
+00:21:47,720 --> 00:21:51,780
+Num cristal, os átomos são contas
+e as ligações químicas são molas,
+
+350
+00:21:51,820 --> 00:21:56,080
+a distâncias de um terço de nanômetro.
+Ali a cadeia aparece de verdade:
+
+351
+00:21:56,120 --> 00:22:00,360
+as vibrações têm frequência máxima,
+na casa de cinco trilhões de vezes por
+
+352
+00:22:00,400 --> 00:22:03,930
+segundo, e isso aparece no calor
+que um sólido consegue guardar.
+
+353
+00:22:03,980 --> 00:22:08,600
+Então a corda é a cadeia vista de longe,
+quando a ondulação é tão comprida que não
+
+354
+00:22:08,640 --> 00:22:11,160
+enxerga mais as contas. Recapitulando.
+
+355
+00:22:11,200 --> 00:22:14,720
+Um modo normal é um padrão que
+a matriz das molas só estica:
+
+356
+00:22:14,760 --> 00:22:17,840
+um autovetor, com ω ao
+quadrado como autovalor,
+
+357
+00:22:17,880 --> 00:22:21,560
+e o determinante escolhe as frequências.
+Numa fileira de N contas,
+
+358
+00:22:21,600 --> 00:22:24,540
+os autovetores são senos
+amostrados nas contas,
+
+359
+00:22:24,580 --> 00:22:29,270
+há exatamente N deles, e as frequências
+caem num arco de seno com teto.
+
+360
+00:22:29,360 --> 00:22:34,080
+E quantas contas fazem uma corda? Tantas
+que a ondulação não enxerga mais o espaço
+
+361
+00:22:34,120 --> 00:22:39,080
+entre elas. Aí o arco vira reta, o n
+vira a escada dos harmônicos e a raiz da
+
+362
+00:22:39,120 --> 00:22:42,340
+tensão sobre a massa por metro
+vira a velocidade da onda.
+
+363
+00:22:42,380 --> 00:22:45,660
+Lagrange fez essa conta em mil
+setecentos e cinquenta e nove,
+
+364
+00:22:45,700 --> 00:22:49,310
+e é ela que conecta tudo o que
+oscila com tudo o que ondula.
+
+365
+00:22:49,400 --> 00:22:52,940
+No próximo vídeo, a gente junta
+tudo do módulo em exercícios:
+
+366
+00:22:52,980 --> 00:22:55,980
+duas massas, batimento
+e a cadeia de contas.
+
+367
+00:22:56,020 --> 00:22:59,120
+Já fica um desafio: com
+quatro contas no mesmo fio,
+
+368
+00:22:59,160 --> 00:23:01,620
+qual é a frequência
+angular do modo mais grave,
+
+369
+00:23:01,660 --> 00:23:04,730
+em radianos por segundo? Deixa
+a sua conta nos comentários.
+
+370
+00:23:04,800 --> 00:23:08,640
+E imagina o que acontece se você
+der um puxão rápido numa conta só,
+
+371
+00:23:08,680 --> 00:23:12,460
+perto da ponta. A perturbação
+não fica ali: ela anda pelo fio,
+
+372
+00:23:12,500 --> 00:23:15,200
+de conta em conta,
+como uma fila de dominós.
+
+373
+00:23:15,240 --> 00:23:19,890
+Essa caminhada é uma onda, e é dela que
+o próximo módulo inteiro vai tratar.
+
+374
+00:23:19,940 --> 00:23:22,910
+Se curtiu, se inscreve
+no canal e até a próxima.

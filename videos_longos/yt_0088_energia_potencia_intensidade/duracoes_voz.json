@@ -1,0 +1,434 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_v3.wav)",
+ "total_s": 981.84,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 60.52,
+   "gatilhos": [
+    [
+     "Toda batida da mão é trabalho: ela empurra a corda para cima e para baixo, e esse medidor aqui do lado conta a energia que ela já entregou.",
+     5.38
+    ],
+    [
+     "Congela a imagem e desenha, embaixo de cada conta, a energia daquele pedacinho de corda.",
+     17.46
+    ],
+    [
+     "Olha a conta no topo da crista: energia zero.",
+     34.08
+    ],
+    [
+     "Volta o filme: as barras andam junto com a onda,",
+     42.24
+    ],
+    [
+     "quem leva a energia numa onda?",
+     52.2
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 60.52,
+   "fim": 104.03,
+   "gatilhos": [
+    [
+     "Hoje a gente vai descobrir de onde vem a energia que uma onda carrega, e quanta energia ela carrega.",
+     63.18
+    ],
+    [
+     "A onda da nossa corda é uma senoide que anda: a amplitude vezes o cosseno de k x menos ômega t.",
+     72.12
+    ],
+    [
+     "A corda é a de sempre: dois newtons de tensão, dois quilos por metro, e a onda andando a um metro por segundo.",
+     88.76
+    ],
+    [
+     "E a mão bate meio hertz, com cinco centímetros de amplitude, o que deixa as cristas a dois metros uma da outra.",
+     95.02
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 104.03,
+   "fim": 125.44,
+   "gatilhos": [
+    [
+     "No ensino médio aparece uma frase certíssima: a onda transporta energia, mas não transporta matéria.",
+     104.2
+    ],
+    [
+     "Hoje a gente transforma essa frase em conta:",
+     115.1
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 125.44,
+   "fim": 185.97,
+   "gatilhos": [
+    [
+     "Ele puxa. A tensão puxa ao longo do fio, e como aqui a corda está subindo, o puxão aponta para trás e para baixo.",
+     139.84
+    ],
+    [
+     "A parte que importa é a vertical: menos a tensão vezes o seno do ângulo téta.",
+     147.42
+    ],
+    [
+     "Para inclinações pequenas, o seno é praticamente a tangente, e a tangente é a inclinação da corda.",
+     161.78
+    ],
+    [
+     "Então a força vertical é menos a tensão vezes a inclinação.",
+     167.68
+    ],
+    [
+     "Na inclinação de zero vírgula vinte, o erro dessa troca é de dois por cento,",
+     171.66
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 185.97,
+   "fim": 244.48,
+   "gatilhos": [
+    [
+     "Agora lembra de mecânica: potência é força vezes velocidade.",
+     186.1
+    ],
+    [
+     "No ponto x, quem anda é a conta, para cima e para baixo, com a velocidade da conta: a derivada parcial de y em relação a t.",
+     197.1
+    ],
+    [
+     "Multiplica pela força vertical e sai a potência que atravessa o ponto x: menos a tensão, vezes a inclinação da corda, vezes a velocidade da conta.",
+     205.28
+    ],
+    [
+     "E ela já conta uma coisa: se a corda não está inclinada ali, ou se a conta está parada, não passa energia nenhuma.",
+     218.36
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 244.48,
+   "fim": 297.47,
+   "gatilhos": [
+    [
+     "E vale para qualquer onda que anda para a direita: uma forma que só depende de x menos v t.",
+     244.6
+    ],
+    [
+     "Pela regra da cadeia, derivar no tempo puxa um menos v para fora, e derivar no espaço puxa só um.",
+     250.54
+    ],
+    [
+     "Então a velocidade da conta é menos v vezes a inclinação.",
+     256.899
+    ],
+    [
+     "Coloca isso na potência e os dois sinais de menos se cancelam: a tensão, vezes a velocidade da onda, vezes a inclinação ao quadrado.",
+     265.7
+    ],
+    [
+     "Nesse pulso, cada rampa tem inclinação zero vírgula vinte: passam oito centésimos de watt enquanto a rampa atravessa o ponto,",
+     283.68
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 297.47,
+   "fim": 341.84,
+   "gatilhos": [
+    [
+     "A massa dele é a massa por metro vezes o comprimento.",
+     302.78
+    ],
+    [
+     "E ele se mexe com a velocidade da conta, então tem energia cinética: meio, massa, velocidade ao quadrado.",
+     306.0
+    ],
+    [
+     "Divide pelo comprimento e você tem a energia cinética por metro de corda: meio, a massa por metro, vezes a velocidade da conta ao quadrado.",
+     312.36
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 341.84,
+   "fim": 402.05,
+   "gatilhos": [
+    [
+     "Quando a corda inclina, o pedaço fica mais comprido do que era deitado: é a hipotenusa de um triângulo.",
+     343.3
+    ],
+    [
+     "Põe o delta x em evidência e aparece a inclinação da corda dentro da raiz.",
+     348.78
+    ],
+    [
+     "Para inclinação pequena, a raiz de um mais um numerozinho é um mais a metade dele.",
+     353.3
+    ],
+    [
+     "Esticar esse pedaço contra a tensão custa trabalho: a tensão vezes quanto ele cresceu.",
+     366.4
+    ],
+    [
+     "Então a energia potencial por metro é meio, a tensão, vezes a inclinação ao quadrado.",
+     371.8
+    ],
+    [
+     "Com inclinação de zero vírgula vinte, o pedaço cresce só dois por cento,",
+     391.66
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 402.05,
+   "fim": 483.31,
+   "gatilhos": [
+    [
+     "Na onda que anda, a inclinação é a velocidade da conta dividida por menos v; troca isso na energia potencial.",
+     404.26
+    ],
+    [
+     "E a tensão sobre v ao quadrado é exatamente a massa por metro, porque v ao quadrado é a tensão sobre a massa por metro.",
+     410.84
+    ],
+    [
+     "Então a energia por metro é a massa por metro vezes a velocidade da conta ao quadrado.",
+     431.4
+    ],
+    [
+     "E a potência fica a velocidade da onda vezes a energia por metro.",
+     436.72
+    ],
+    [
+     "Agora o gancho se resolve. Na crista, a conta está parada e a corda ali está deitada, sem esticão: as duas energias são zero.",
+     454.14
+    ]
+   ]
+  },
+  "B2-4": {
+   "ini": 483.31,
+   "fim": 540.53,
+   "gatilhos": [
+    [
+     "Pega um pedaço de corda: o que entra pela esquerda, menos o que sai pela direita, é o quanto a energia dele aumenta.",
+     486.26
+    ],
+    [
+     "Em fórmula: a diferença entre a potência que entra e a que sai, vezes o tempo, é o quanto a energia por metro mudou, vezes o comprimento do pedaço.",
+     492.5
+    ],
+    [
+     "Divide pelos dois deltas e faz eles irem a zero: a energia por metro varia no tempo o contrário do quanto a potência varia no espaço.",
+     500.92
+    ],
+    [
+     "E na onda que anda, a conta fecha sozinha: como a potência é v vezes a energia por metro, os dois lados dão o mesmo.",
+     515.32
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 540.53,
+   "fim": 601.72,
+   "gatilhos": [
+    [
+     "É a nossa velha conhecida, a amplitude vezes um cosseno que anda.",
+     544.02
+    ],
+    [
+     "Deriva nas duas variáveis e nas duas aparece um seno: na de x vem o k com um sinal de menos, na de t vem o ômega.",
+     547.8
+    ],
+    [
+     "Coloca as duas na potência: os dois sinais de menos se cancelam, e os dois senos viram um seno ao quadrado.",
+     561.98
+    ],
+    [
+     "Agora um truque que vale guardar: a tensão é a massa por metro vezes v ao quadrado, e k é ômega sobre v, então um v vai embora.",
+     567.92
+    ],
+    [
+     "E sai a potência instantânea da senoide: o que estava espalhado vira uma fórmula só, com ômega ao quadrado e a amplitude ao quadrado na frente do seno ao quadrado.",
+     576.0
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 601.72,
+   "fim": 665.12,
+   "gatilhos": [
+    [
+     "Olha a potência que a mão entrega ao longo do tempo: sobe, desce, mas nunca fica negativa.",
+     601.84
+    ],
+    [
+     "O pico é a mesma fórmula com o seno ao quadrado valendo um: é o máximo que a mão chega a entregar num instante.",
+     617.58
+    ],
+    [
+     "Seno ao quadrado mais cosseno ao quadrado dá um, sempre; então as médias também somam um.",
+     629.88
+    ],
+    [
+     "E o cosseno ao quadrado é o mesmo desenho do seno ao quadrado, só que atrasado um quarto de período: as médias são iguais, e cada uma vale meio.",
+     635.26
+    ],
+    [
+     "Então a potência média é metade do pico: entra só um fator meio na frente da mesma fórmula.",
+     656.28
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 665.12,
+   "fim": 717.59,
+   "gatilhos": [
+    [
+     "A massa por metro vezes a velocidade dá dois quilos por segundo.",
+     667.22
+    ],
+    [
+     "Ômega ao quadrado vezes a amplitude ao quadrado: pi ao quadrado vezes cinco centímetros ao quadrado, uns dois centésimos e meio.",
+     671.0
+    ],
+    [
+     "Multiplicando, o pico é de uns quarenta e nove miliwatts, e a média é a metade: uns vinte e cinco miliwatts.",
+     678.1
+    ],
+    [
+     "E a energia guardada por metro de corda, na média, é de uns vinte e cinco milijoules.",
+     698.36
+    ],
+    [
+     "Agora repara que coisa bonita: numa batida, a mão entrega uns quarenta e nove milijoules, e é exatamente a energia que cabe num comprimento de onda.",
+     703.22
+    ]
+   ]
+  },
+  "B3-4": {
+   "ini": 717.59,
+   "fim": 787.7,
+   "gatilhos": [
+    [
+     "Como a massa por metro vezes a velocidade é a raiz da massa por metro vezes a tensão, a fórmula mostra as alavancas da potência.",
+     717.7
+    ],
+    [
+     "Dobra a amplitude: a potência fica quatro vezes maior.",
+     725.26
+    ],
+    [
+     "Dobra a frequência, mesma coisa: quatro vezes.",
+     728.54
+    ],
+    [
+     "E se quadruplicar a tensão? A onda anda duas vezes mais rápido, e a potência só dobra.",
+     742.16
+    ],
+    [
+     "Um desafio: quatro cordas iguais, todas a dez hertz, com tensões e amplitudes diferentes. Qual leva mais potência?",
+     763.16
+    ],
+    [
+     "Com a frequência igual, compara a raiz da tensão vezes a amplitude ao quadrado.",
+     771.86
+    ],
+    [
+     "Ganha a terceira, a de amplitude quatro vezes maior, com dezesseis vezes a primeira; depois a quarta, a segunda, e por último a primeira.",
+     776.26
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 787.7,
+   "fim": 849.12,
+   "gatilhos": [
+    [
+     "Agora um caso do dia a dia: alguém sacudindo a ponta de um varal duas vezes por segundo, com sete centímetros e meio de amplitude.",
+     787.9
+    ],
+    [
+     "Divide a tensão pela massa por metro e tira a raiz: a onda anda a doze metros por segundo.",
+     800.4
+    ],
+    [
+     "A massa por metro vezes a velocidade dá três quilos por segundo, e ômega é quatro pi.",
+     806.0
+    ],
+    [
+     "Montando a fórmula, o pico de potência fica em dois vírgula sessenta e seis watts.",
+     811.28
+    ],
+    [
+     "E a média, a metade: pouco mais de um watt, um vírgula trinta e três watts.",
+     815.92
+    ],
+    [
+     "E quando a pessoa cansa e a amplitude cai para um décimo? A potência cai para um centésimo: treze miliwatts.",
+     829.28
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 849.12,
+   "fim": 914.07,
+   "gatilhos": [
+    [
+     "Numa corda, a energia passa por um ponto, e a potência média é tudo o que a gente precisa:",
+     849.28
+    ],
+    [
+     "Mas o som, por exemplo, anda pelo ar em três dimensões, e aí a energia atravessa uma área. A intensidade é a potência média dividida pela área que ela atravessa: watts por metro quadrado.",
+     859.3
+    ],
+    [
+     "Pensa num som preso dentro de um tubo de dois centímetros quadrados, levando um miliwatt.",
+     870.58
+    ],
+    [
+     "Divide um pelo outro: cinco watts por metro quadrado.",
+     875.74
+    ],
+    [
+     "E a regra de ouro continua: em toda onda mecânica, a intensidade cresce com a amplitude ao quadrado e com a frequência ao quadrado.",
+     898.52
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 914.07,
+   "fim": 959.77,
+   "gatilhos": [
+    [
+     "A energia atravessa um ponto da corda porque o lado esquerdo puxa o direito, e esse lado se mexe: potência é força vezes velocidade.",
+     915.16
+    ],
+    [
+     "Na onda que anda, a energia de movimento e a energia de esticão são iguais, e a energia por metro sai andando com a velocidade da onda.",
+     923.34
+    ],
+    [
+     "E na senoide, a potência média é a metade do pico, e cresce com o quadrado da amplitude e o quadrado da frequência; num meio de três dimensões, divide pela área e vira intensidade.",
+     936.88
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 959.77,
+   "fim": 981.84,
+   "gatilhos": [
+    [
+     "E fica a pergunta: o que acontece com essa energia quando a corda muda, quando uma corda fina emenda numa grossa?",
+     959.86
+    ]
+   ]
+  }
+ }
+}

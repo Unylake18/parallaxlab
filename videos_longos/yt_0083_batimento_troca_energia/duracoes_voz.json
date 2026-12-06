@@ -1,0 +1,596 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_v3.wav)",
+ "total_s": 1186.48,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 50.39,
+   "gatilhos": [
+    [
+     "Agora a gente troca a mola do meio por uma bem fraquinha,",
+     3.36
+    ],
+    [
+     "Puxa só o bloco um seis centímetros e solta,",
+     8.36
+    ],
+    [
+     "O bloco um começa balançando inteiro e vai diminuindo, diminuindo, enquanto o bloco dois, que estava quietinho, vai acordando.",
+     14.58
+    ],
+    [
+     "Com seis vírgula sete segundos, o bloco um praticamente parou,",
+     21.94
+    ],
+    [
+     "Com treze vírgula três segundos está tudo de volta no bloco um,",
+     31.38
+    ],
+    [
+     "Então a energia atravessa uma mola que quase não faz força, chega inteira do outro lado e depois faz todo o caminho de volta...",
+     42.28
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 50.39,
+   "fim": 97.16,
+   "gatilhos": [
+    [
+     "Hoje a gente vai olhar essa troca de energia de dois jeitos diferentes, e os dois vão dar exatamente a mesma resposta.",
+     52.34
+    ],
+    [
+     "No modo em fase, os dois blocos andam juntos, a mola do meio nem estica, e a frequência é ômega um, raiz quadrada da constante da mola da parede sobre a massa.",
+     62.98
+    ],
+    [
+     "No modo em oposição, eles andam espelhados, a mola do meio estica dos dois lados, e a frequência sobe para ômega dois, raiz quadrada da constante da mola da parede mais duas vezes a constante da mola do meio, tudo sobre a massa.",
+     72.4
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 97.16,
+   "fim": 136.15,
+   "gatilhos": [
+    [
+     "Quando dois sons de frequências bem próximas tocam juntos, como dois diapasões ou duas cordas de violão quase afinadas,",
+     104.98
+    ],
+    [
+     "o volume fica subindo e descendo, subindo e descendo. É o famoso batimento.",
+     111.88
+    ],
+    [
+     "E a conta do ensino médio diz que a frequência do batimento é a diferença entre as duas frequências.",
+     116.6
+    ],
+    [
+     "Então quem é que está batendo aqui? E, mais importante, para onde vai a energia?",
+     127.04
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 136.15,
+   "fim": 181.97,
+   "gatilhos": [
+    [
+     "O puxão inicial foi esse: o bloco um começa na amplitude, seis centímetros, e o bloco dois começa no zero, os dois parados.",
+     139.18
+    ],
+    [
+     "A coordenada do modo em fase é a média dos dois deslocamentos, e a do modo em oposição é a metade da diferença.",
+     149.96
+    ],
+    [
+     "No começo, a do modo em fase dá a amplitude mais zero, sobre dois: metade da amplitude.",
+     156.34
+    ],
+    [
+     "E a do modo em oposição dá a amplitude menos zero, sobre dois: metade também.",
+     161.84
+    ],
+    [
+     "Soma as duas fotos:",
+     173.12
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 181.97,
+   "fim": 228.64,
+   "gatilhos": [
+    [
+     "Agora solta os dois modos.",
+     182.1
+    ],
+    [
+     "O modo em fase balança com metade da amplitude no ritmo de ômega um, e o modo em oposição balança com metade da amplitude no ritmo de ômega dois.",
+     190.32
+    ],
+    [
+     "O deslocamento do bloco um é a soma das duas coordenadas:",
+     201.84
+    ],
+    [
+     "E o do bloco dois é a diferença:",
+     208.8
+    ],
+    [
+     "No instante zero, os dois cossenos valem um: o bloco um fica com a amplitude inteira e o bloco dois fica com zero.",
+     213.36
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 228.64,
+   "fim": 299.44,
+   "gatilhos": [
+    [
+     "O do modo em oposição gira um pouquinho mais rápido, então ele vai abrindo vantagem.",
+     239.04
+    ],
+    [
+     "Deixa o tempo correr.",
+     254.02
+    ],
+    [
+     "Quando o modo em oposição tiver ganhado meia volta de vantagem, a diferença dos ângulos chega em pi.",
+     257.86
+    ],
+    [
+     "Isso acontece no instante pi dividido pela diferença das frequências.",
+     263.96
+    ],
+    [
+     "E aí os dois ponteiros ficam opostos: a soma cai para zero e a diferença ganha o comprimento da amplitude inteira.",
+     267.96
+    ],
+    [
+     "E com mais meia volta,",
+     285.64
+    ]
+   ]
+  },
+  "B1-4": {
+   "ini": 299.44,
+   "fim": 356.85,
+   "gatilhos": [
+    [
+     "Chama de frequência média a média das duas frequências, e de delta ômega a diferença entre elas.",
+     302.2
+    ],
+    [
+     "Então ômega um é a frequência média menos metade da diferença, e ômega dois é a média mais metade da diferença.",
+     308.12
+    ],
+    [
+     "Abre o cosseno da diferença:",
+     315.54
+    ],
+    [
+     "E o cosseno da soma é igualzinho, só que com o sinal de menos no meio.",
+     321.82
+    ],
+    [
+     "Somando as duas, os termos com seno se cancelam e sobra o dobro do produto dos cossenos; subtraindo, quem cancela são os cossenos e sobra o dobro do produto dos senos.",
+     325.7
+    ],
+    [
+     "O dois corta com a metade da amplitude, e o bloco um vira o produto de dois cossenos: um bem lento, guiado por metade da diferença das frequências, multiplicando o balanço rápido da frequência média.",
+     335.44
+    ],
+    [
+     "No bloco dois sai o mesmo produto, só que com dois senos.",
+     347.08
+    ]
+   ]
+  },
+  "B1-5": {
+   "ini": 356.85,
+   "fim": 408.45,
+   "gatilhos": [
+    [
+     "Olha os gráficos nascendo, cada um puxado pelo próprio bloco.",
+     359.26
+    ],
+    [
+     "O fator com a frequência média faz o balanço rápido, quase no mesmo ritmo de cada bloco sozinho.",
+     362.78
+    ],
+    [
+     "Já o fator com metade de delta ômega é lento, bem mais lento: ele funciona como uma amplitude que vai mudando com o tempo. No bloco um, ela começa cheia e vai murchando, acompanhando o cosseno.",
+     368.38
+    ],
+    [
+     "No bloco dois, ela começa do zero e vai crescendo, acompanhando o seno.",
+     379.74
+    ],
+    [
+     "Por isso, quando um bloco chega na amplitude máxima, o outro zera, e vice-versa.",
+     387.58
+    ],
+    [
+     "Aqui no meio,",
+     392.54
+    ]
+   ]
+  },
+  "B1-6": {
+   "ini": 408.45,
+   "fim": 451.78,
+   "gatilhos": [
+    [
+     "Ômega um crava quatro radianos por segundo, e ômega dois sobe só um pouquinho, para quase quatro e meio.",
+     411.9
+    ],
+    [
+     "A média fica perto de quatro vírgula dois, e a diferença é bem pequena, menos de meio radiano por segundo.",
+     418.14
+    ],
+    [
+     "O tempo para passar tudo é pi dividido pela diferença: seis vírgula sessenta e cinco segundos,",
+     424.62
+    ],
+    [
+     "E para ir e voltar, o dobro: treze vírgula três segundos.",
+     433.18
+    ],
+    [
+     "Nesse meio-tempo, o bloco um dá umas quatro idas e voltas e meia enquanto vai murchando.",
+     436.88
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 451.78,
+   "fim": 505.4,
+   "gatilhos": [
+    [
+     "Ou seja, ela vai com o quadrado do tamanho do balanço.",
+     462.34
+    ],
+    [
+     "Então a energia do bloco um é metade da massa, vezes a frequência média ao quadrado, vezes a amplitude lenta dele ao quadrado: cosseno ao quadrado.",
+     470.32
+    ],
+    [
+     "A do bloco dois é a mesma coisa, só que com seno ao quadrado.",
+     479.32
+    ],
+    [
+     "Olha as barras:",
+     482.84
+    ],
+    [
+     "E somando as duas, cosseno ao quadrado mais seno ao quadrado dá um: o total fica constante.",
+     487.28
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 505.4,
+   "fim": 570.98,
+   "gatilhos": [
+    [
+     "Mas espera aí: de onde vem essa ondinha? E a energia guardada na própria mola do meio?",
+     505.54
+    ],
+    [
+     "Ela existe, sim. No instante do puxão, tanto a mola da parede quanto a mola do meio estão esticadas da amplitude, e a energia total é metade da soma da constante da mola da parede com a da mola do meio, vezes a amplitude ao quadrado: dezesseis vírgula dois milijoules, cravado.",
+     510.92
+    ],
+    [
+     "A energia da mola do meio se abre em três pedaços:",
+     526.92
+    ],
+    [
+     "Quando a gente entrega cada pedaço puro para o seu bloco, a contabilidade fecha exata: energia do bloco um mais energia do bloco dois, menos o pedaço misturado, dá sempre a energia total.",
+     536.96
+    ],
+    [
+     "E o pedaço misturado, na média de cada balanço rápido, dá zero,",
+     547.7
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 570.98,
+   "fim": 611.38,
+   "gatilhos": [
+    [
+     "Cosseno ao quadrado de um ângulo é meio, mais meio cosseno do ângulo dobrado.",
+     573.22
+    ],
+    [
+     "Então a energia do bloco um sobe e desce com período dois pi dividido pela diferença das frequências.",
+     581.96
+    ],
+    [
+     "Em hertz: a frequência da troca de energia é a própria diferença entre as duas frequências.",
+     587.94
+    ],
+    [
+     "É a mesmíssima conta do batimento do ensino médio: frequência do batimento igual à diferença das frequências.",
+     593.1
+    ],
+    [
+     "Na bancada, essa diferença é sete centésimos e meio de hertz: uma troca completa a cada treze vírgula três segundos.",
+     604.26
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 611.38,
+   "fim": 664.88,
+   "gatilhos": [
+    [
+     "Pensa na mola do meio do ponto de vista do bloco dois. Ela empurra ou puxa com uma força igual à constante dela vezes a diferença dos deslocamentos.",
+     615.46
+    ],
+    [
+     "a potência é força vezes velocidade.",
+     632.3
+    ],
+    [
+     "Olha as duas setas no bloco dois.",
+     634.96
+    ],
+    [
+     "A potência que a mola do meio entrega para o bloco dois tem dois pedaços: um ligado ao deslocamento do bloco um, outro ligado ao do próprio bloco dois.",
+     636.94
+    ],
+    [
+     "O segundo é só a mola enchendo e esvaziando no ritmo do próprio bloco: em cada balanço ele devolve o que pegou.",
+     645.5
+    ],
+    [
+     "E como a energia de cada bloco que a gente montou já guarda essa parte da mola do meio, a conta fica exata: o que muda a energia do bloco dois é só o primeiro pedaço.",
+     652.04
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 664.88,
+   "fim": 725.88,
+   "gatilhos": [
+    [
+     "O deslocamento do bloco um anda com cosseno e o do bloco dois com seno, que é o mesmo cosseno atrasado de noventa graus.",
+     668.04
+    ],
+    [
+     "E a velocidade do bloco dois, que é a derivada do seno, anda com cosseno: exatamente em fase com o deslocamento do bloco um.",
+     679.2
+    ],
+    [
+     "Marca os picos:",
+     686.42
+    ],
+    [
+     "Fazendo a média de um balanço rápido, cosseno ao quadrado dá meio, e sobra metade da constante da mola do meio, vezes a frequência média, vezes as duas amplitudes lentas. Tudo positivo.",
+     692.6
+    ],
+    [
+     "Força em fase com a velocidade é o ritmo perfeito de um motor: ele só deposita energia, nunca tira.",
+     703.48
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 725.88,
+   "fim": 777.89,
+   "gatilhos": [
+    [
+     "Coloca as amplitudes lentas nessa expressão: o produto delas é a amplitude ao quadrado vezes cosseno vezes seno, que vira metade do seno do ângulo dobrado.",
+     726.0
+    ],
+    [
+     "Então a potência média que atravessa a mola do meio varia como o seno da diferença das frequências vezes o tempo,",
+     735.06
+    ],
+    [
+     "Só que, depois da passagem, o cosseno da amplitude lenta do bloco um fica negativo. Isso equivale a somar meia volta na fase dele: agora quem está noventa graus atrás é o bloco um.",
+     744.58
+    ],
+    [
+     "Passou do zero,",
+     755.58
+    ],
+    [
+     "A potência fica negativa e a energia volta do bloco dois para o bloco um.",
+     757.98
+    ]
+   ]
+  },
+  "B3-4": {
+   "ini": 777.89,
+   "fim": 876.69,
+   "gatilhos": [
+    [
+     "Pela energia: o bloco dois enche com o seno ao quadrado, então a energia dele cresce a uma taxa igual à metade da energia total, vezes delta ômega, vezes o seno.",
+     783.0
+    ],
+    [
+     "Iguala isso com a potência média que a mola do meio entrega, lembra que a energia total é quase metade da massa vezes a frequência média ao quadrado vezes a amplitude ao quadrado, e sai o resultado: a diferença das frequências é a constante da mola do meio dividida pelo produto da massa pela frequência média.",
+     793.28
+    ],
+    [
+     "Ômega dois ao quadrado menos ômega um ao quadrado: a razão entre a constante da mola da parede e a massa cancela, e sobra duas vezes a constante da mola do meio sobre a massa.",
+     815.26
+    ],
+    [
+     "A diferença de quadrados é o produto da diferença pela soma, e a soma é duas vezes a frequência média.",
+     825.66
+    ],
+    [
+     "Então a diferença das frequências é a constante da mola do meio dividida pelo produto da massa pela frequência média. A mesma fórmula, agora exata!",
+     831.98
+    ],
+    [
+     "Jogando os números da bancada, dá cravado os mesmos zero vírgula quarenta e sete radianos por segundo de antes.",
+     841.14
+    ],
+    [
+     "Olha essas três molas do meio:",
+     852.68
+    ],
+    [
+     "E é isso que a gente chama de acoplamento fraco: quando a diferença das frequências é bem menor que a média.",
+     859.84
+    ]
+   ]
+  },
+  "B3-5": {
+   "ini": 876.69,
+   "fim": 929.17,
+   "gatilhos": [
+    [
+     "Cada bloco, sozinho, preso nas molas, balança com a raiz quadrada da soma das constantes da mola da parede e da mola do meio, sobre a sua massa: quatro vírgula vinte e quatro para o bloco de meio quilo.",
+     879.54
+    ],
+    [
+     "Troca o bloco dois",
+     891.14
+    ],
+    [
+     "o ritmo próprio dele cai para três vírgula oitenta e sete.",
+     893.8
+    ],
+    [
+     "Solta as duas bancadas.",
+     897.34
+    ],
+    [
+     "Na de baixo, o bloco dois nunca passa de cinquenta e quatro por cento da energia,",
+     902.02
+    ],
+    [
+     "A moral da história é simples: para a energia passar inteira, os dois precisam ter o mesmo ritmo.",
+     912.36
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 929.17,
+   "fim": 980.12,
+   "gatilhos": [
+    [
+     "Para pequenas oscilações, a gravidade puxa cada um de volta com uma força proporcional ao deslocamento: massa vezes a aceleração da gravidade sobre o comprimento, multiplicado pelo deslocamento.",
+     935.4
+    ],
+    [
+     "Então basta substituir a constante da mola da parede por massa vezes gravidade sobre o comprimento.",
+     950.7
+    ],
+    [
+     "O modo em fase fica com a frequência do pêndulo simples, raiz quadrada da gravidade sobre o comprimento, e o modo em oposição soma a mola do meio.",
+     956.52
+    ],
+    [
+     "Puxa o primeiro pêndulo:",
+     964.58
+    ],
+    [
+     "A mesma troca, o mesmo ritmo, a mesma fórmula da diferença das frequências.",
+     967.02
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 980.12,
+   "fim": 1029.6895,
+   "gatilhos": [
+    [
+     "No som, são duas fontes independentes, dois diapasões, um de quatrocentos e trinta e nove e outro de quatrocentos e quarenta e um hertz. O ouvido recebe a soma, e o volume sobe e desce duas vezes por segundo.",
+     985.5
+    ],
+    [
+     "Nos osciladores acoplados, as duas frequências não vêm de duas fontes, são os dois modos de um sistema só. E cada bloco recebe uma combinação diferente: um fica com a soma, o outro com a diferença.",
+     1002.66
+    ],
+    [
+     "A conta é a mesma: a frequência do batimento é a diferença das frequências nos dois casos.",
+     1020.78
+    ]
+   ]
+  },
+  "B4-3": {
+   "ini": 1029.6895,
+   "fim": 1083.3,
+   "gatilhos": [
+    [
+     "Uma massa pendurada numa mola, com dois bracinhos. Puxa para baixo e solta, sem girar nada.",
+     1032.619
+    ],
+    [
+     "Ela começa subindo e descendo, e aos poucos esse sobe-desce vai morrendo enquanto a massa começa a girar, cada vez mais, até ficar só girando.",
+     1038.56
+    ],
+    [
+     "Quando a massa é afinada para o sobe-desce e o giro terem o mesmo ritmo,",
+     1058.92
+    ],
+    [
+     "Olha os dois modos",
+     1066.38
+    ],
+    [
+     "São duas hélices: subir girando para um lado, ou subir girando para o outro.",
+     1068.12
+    ]
+   ]
+  },
+  "B4-4": {
+   "ini": 1083.3,
+   "fim": 1118.8,
+   "gatilhos": [
+    [
+     "Em alguns arranha-céus, lá no alto, fica pendurada uma massa enorme, afinada para ter o mesmo ritmo de balanço do prédio.",
+     1086.1
+    ],
+    [
+     "Quando o vento sacode o prédio,",
+     1093.56
+    ],
+    [
+     "A energia do balanço passa do prédio para a massa,",
+     1099.38
+    ],
+    [
+     "E a massa fica presa em amortecedores, que transformam essa energia em calor antes que ela tenha chance de voltar.",
+     1104.44
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 1118.8,
+   "fim": 1166.42,
+   "gatilhos": [
+    [
+     "Pelo primeiro jeito: puxar um bloco só é misturar metade de cada modo, e os modos, com frequências um pouquinho diferentes, vão se desencontrando até o modo em oposição ganhar meia volta.",
+     1123.6
+    ],
+    [
+     "Aí a energia, que acompanhava o cosseno ao quadrado num bloco, passou inteira para o seno ao quadrado do outro.",
+     1134.8
+    ],
+    [
+     "Pelo segundo jeito: o bloco que balança funciona como um motor noventa graus adiantado, no ritmo certinho do vizinho, e por isso só deposita; quando a fase vira, a energia volta. As duas leituras dão a mesma taxa, a diferença das frequências, que é a constante da mola do meio dividida pelo produto da massa pela frequência média.",
+     1141.04
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 1166.42,
+   "fim": 1186.48,
+   "gatilhos": [
+    [
+     "No próximo vídeo, a gente coloca três massas, depois cem, e vê a energia passar de uma para a outra até virar uma onda numa corda.",
+     1177.64
+    ]
+   ]
+  }
+ }
+}

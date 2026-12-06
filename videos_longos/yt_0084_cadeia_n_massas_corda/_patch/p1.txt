@@ -1,0 +1,15 @@
+        bars, dots, labs, plac = VGroup(), VGroup(), VGroup(), VGroup()
+        for dd, lb in ((-PHI, r"(j-1)\varphi"), (0.0, r"j\varphi"), (PHI, r"(j+1)\varphi")):
+            ag = JPHI + dd
+            xp, yp = -7.0 + ag * sx, -1.0 + 1.2 * math.sin(ag)
+            bars.add(seg((xp, -1.0), (xp, yp), X1 if dd else X, 2.6))
+            dots.add(Dot(P3(xp, yp), radius=0.1, color=X).set_z_index(5))
+            pl_ = Rectangle(width=1.1, height=0.4).set_fill("#071A22", 0.9).set_stroke(width=0).move_to(P3(xp, -1.55)).set_z_index(8)
+            plac.add(pl_)
+            lab = rot([(lb, ANG)], xp, -1.55, size=24)
+            lab.set_z_index(9)
+            lab._coluna = False
+            labs.add(lab)
+        self.play(*[Create(b_) for b_ in bars], *[GrowFromCenter(d_) for d_ in dots], FadeIn(plac), run_time=0.7)
+        self.pena(*labs, ritmo=0.5)
+        self.palco("B3-2 seno grande", self.t, self.t, 0, 0)

@@ -1,0 +1,3800 @@
+1
+00:00:00,160 --> 00:00:03,750
+Duas calhas iguais,
+exatamente do mesmo raio.
+
+2
+00:00:03,800 --> 00:00:07,770
+Na da esquerda, um bloquinho bem liso,
+que desliza sem atrito nenhum;
+
+3
+00:00:07,820 --> 00:00:11,370
+na da direita, uma bolinha de
+aço, que rola sem escorregar.
+
+4
+00:00:11,420 --> 00:00:16,140
+O bloquinho que desliza faz um movimento
+harmônico simples com ω ao quadrado igual
+
+5
+00:00:16,180 --> 00:00:20,570
+à gravidade sobre o raio da calha,
+igualzinho a um pêndulo desse comprimento.
+
+6
+00:00:20,700 --> 00:00:25,020
+Agora a pergunta que ficou no ar:
+e se a bolinha rolar em vez de deslizar?
+
+7
+00:00:25,060 --> 00:00:28,620
+Mesma calha, mesmo ângulo
+de largada, mesma gravidade.
+
+8
+00:00:28,660 --> 00:00:31,370
+Muda alguma coisa, ou as
+duas chegam empatadas?
+
+9
+00:00:31,420 --> 00:00:34,140
+A gente solta as duas
+juntas, no mesmo instante,
+
+10
+00:00:34,180 --> 00:00:36,430
+e olha depois de algumas idas e voltas.
+
+11
+00:00:36,640 --> 00:00:40,600
+O bloquinho vai ficando na frente.
+A bolinha que rola é mais lenta.
+
+12
+00:00:40,640 --> 00:00:45,080
+Quanto mais lenta, e por quê? A resposta
+vem com a conta inteira lá pela parte
+
+13
+00:00:45,120 --> 00:00:48,740
+final do vídeo, quando a gente tiver
+todas as ferramentas do módulo na mão.
+
+14
+00:00:48,780 --> 00:00:51,400
+Então fica comigo até
+lá. --- Fala, pessoal!
+
+15
+00:00:51,440 --> 00:00:56,280
+Bem-vindos ao Parallax Lab, e bem-vindos
+a mais um episódio da nossa Física Dois.
+
+16
+00:00:56,320 --> 00:01:00,740
+Hoje é dia de exercício: o módulo
+inteiro de movimento harmônico simples,
+
+17
+00:01:00,780 --> 00:01:04,680
+resolvido do começo ao fim.
+O roteiro foi montado como uma escada.
+
+18
+00:01:04,720 --> 00:01:07,820
+A gente começa lendo uma equação
+pronta e pegando um barco,
+
+19
+00:01:07,860 --> 00:01:11,280
+passa por atrito, uma esfera
+que sai voando, colisão,
+
+20
+00:01:11,320 --> 00:01:15,200
+molas, um densímetro,
+energia e fase, duas partículas,
+
+21
+00:01:15,240 --> 00:01:18,960
+pêndulos e pequenas oscilações,
+e termina somando movimentos.
+
+22
+00:01:19,000 --> 00:01:21,720
+Cada exercício é um pouco
+mais difícil que o anterior:
+
+23
+00:01:21,760 --> 00:01:26,360
+os dois primeiros são para aquecer o
+motor, e daí em diante a escada só sobe.
+
+24
+00:01:26,400 --> 00:01:30,340
+Pega papel e caneta, pausa antes de cada
+resolução para tentar montar a ideia
+
+25
+00:01:30,380 --> 00:01:33,260
+sozinho, e bora. --- Antes
+do primeiro exercício,
+
+26
+00:01:33,300 --> 00:01:35,480
+uma receita que vai guiar o vídeo inteiro.
+
+27
+00:01:35,520 --> 00:01:39,500
+Todo problema de movimento harmônico
+simples que você encontrar se resolve com
+
+28
+00:01:39,540 --> 00:01:44,600
+quatro perguntas. Primeira: quem faz o
+papel da mola e quem faz o papel da massa?
+
+29
+00:01:44,640 --> 00:01:47,700
+Às vezes é uma mola mesmo,
+às vezes é a gravidade,
+
+30
+00:01:47,740 --> 00:01:50,520
+o empuxo de um líquido,
+ou até uma ligação química.
+
+31
+00:01:50,560 --> 00:01:55,060
+O ω ao quadrado é sempre a força que
+puxa de volta por unidade de desvio,
+
+32
+00:01:55,100 --> 00:01:59,260
+dividida pela inércia. Segunda:
+isso é da bancada ou da largada?
+
+33
+00:01:59,300 --> 00:02:04,000
+O ω é do sistema, da mola e da massa,
+e não liga para como você soltou o
+
+34
+00:02:04,040 --> 00:02:08,719
+bloco. Já a amplitude e o φ são da
+largada: dependem de onde e com que
+
+35
+00:02:08,759 --> 00:02:13,220
+velocidade o movimento começou.
+Terceira: a energia responde "quanto",
+
+36
+00:02:13,260 --> 00:02:16,760
+e o círculo responde "quando".
+Quanto vale a amplitude,
+
+37
+00:02:16,800 --> 00:02:19,690
+quanto vale a velocidade
+num ponto: energia.
+
+38
+00:02:19,840 --> 00:02:23,760
+Quanto tempo leva, em que fase
+está: o círculo de referência.
+
+39
+00:02:23,800 --> 00:02:28,060
+E a quarta é o hábito que separa
+quem acerta de quem acha que acertou:
+
+40
+00:02:28,100 --> 00:02:33,020
+conferir. Unidade, um caso-limite,
+ou outro caminho até o mesmo número.
+
+41
+00:02:33,060 --> 00:02:35,720
+Todo exercício de hoje vai
+terminar com esse tique.
+
+42
+00:02:35,760 --> 00:02:39,820
+--- Primeiro exercício, para aquecer.
+O enunciado entrega a equação pronta:
+
+43
+00:02:39,860 --> 00:02:44,080
+um bloco de um quilo e meio numa mola,
+com a posição dada por esse cosseno aí no
+
+44
+00:02:44,120 --> 00:02:48,920
+cartão. Ele pede período, constante
+da mola, velocidade máxima e força
+
+45
+00:02:48,960 --> 00:02:51,760
+máxima. O truque é comparar
+com a forma padrão,
+
+46
+00:02:51,800 --> 00:02:56,620
+a amplitude vezes o cosseno de ω t mais
+φ: quem está na frente do cosseno é a
+
+47
+00:02:56,660 --> 00:03:01,540
+amplitude, quem multiplica o tempo é o
+ω, e o número somando lá dentro é o φ.
+
+48
+00:03:01,580 --> 00:03:05,100
+O ω mede a pressa da oscilação,
+em radianos por segundo,
+
+49
+00:03:05,140 --> 00:03:08,300
+e o φ diz em que ponto do
+ciclo o cronômetro começou.
+
+50
+00:03:08,340 --> 00:03:11,340
+O período é o tempo de uma
+volta completa do ângulo:
+
+51
+00:03:11,380 --> 00:03:14,600
+dois π sobre ω, um vírgula
+cinquenta e um segundo.
+
+52
+00:03:14,640 --> 00:03:19,100
+Para achar a constante da mola, a gente
+usa a ponte entre o movimento e o sistema:
+
+53
+00:03:19,140 --> 00:03:22,160
+ω ao quadrado é a constante
+da mola sobre a massa,
+
+54
+00:03:22,200 --> 00:03:25,340
+então a constante é a
+massa vezes ω ao quadrado.
+
+55
+00:03:25,380 --> 00:03:28,360
+É a primeira pergunta da receita
+funcionando ao contrário:
+
+56
+00:03:28,400 --> 00:03:32,480
+observando o ritmo do movimento,
+a gente descobre quão dura é a mola.
+
+57
+00:03:32,520 --> 00:03:35,520
+Elevando o ω ao quadrado e
+multiplicando pela massa,
+
+58
+00:03:35,560 --> 00:03:38,100
+a conta entrega vinte e
+seis newtons por metro.
+
+59
+00:03:38,140 --> 00:03:40,640
+Uma mola bem macia, dessas de brinquedo.
+
+60
+00:03:40,680 --> 00:03:45,420
+A velocidade máxima acontece bem na
+passagem pelo centro e vale a amplitude
+
+61
+00:03:45,460 --> 00:03:48,700
+vezes ω: cerca de trinta e
+um centímetros por segundo.
+
+62
+00:03:48,740 --> 00:03:52,860
+Repara na tela que eu converti a amplitude
+para metros antes de multiplicar,
+
+63
+00:03:52,900 --> 00:03:55,520
+para o resultado sair direto
+em metros por segundo.
+
+64
+00:03:55,560 --> 00:03:59,640
+E a força máxima acontece na ponta,
+onde a mola está mais esticada:
+
+65
+00:03:59,680 --> 00:04:04,040
+a constante da mola vezes a amplitude,
+um vírgula noventa e dois newton.
+
+66
+00:04:04,080 --> 00:04:07,100
+Agora a quarta pergunta:
+confere por outro caminho.
+
+67
+00:04:07,140 --> 00:04:10,580
+Newton diz que força é
+massa vezes aceleração,
+
+68
+00:04:10,620 --> 00:04:14,600
+e a aceleração máxima é a
+amplitude vezes ω ao quadrado.
+
+69
+00:04:14,640 --> 00:04:19,320
+A massa vezes a amplitude vezes ω ao
+quadrado dá o mesmo um vírgula noventa e
+
+70
+00:04:19,360 --> 00:04:22,190
+dois. Dois caminhos
+diferentes, um número só.
+
+71
+00:04:22,280 --> 00:04:24,970
+--- Agora a pergunta mais
+interessante do exercício:
+
+72
+00:04:25,020 --> 00:04:29,440
+onde está o bloco exatamente em um
+segundo, para onde ele vai e o que está
+
+73
+00:04:29,480 --> 00:04:34,000
+fazendo? Primeiro a fase nesse instante:
+substitui o tempo igual a um segundo na
+
+74
+00:04:34,040 --> 00:04:37,500
+expressão e chega em um vírgula
+setenta e quatro radiano,
+
+75
+00:04:37,540 --> 00:04:42,220
+pouco acima de noventa graus. E lembra:
+a calculadora precisa estar em radianos.
+
+76
+00:04:42,260 --> 00:04:45,400
+Com a fase na mão, o cosseno
+sai pequeno e negativo,
+
+77
+00:04:45,440 --> 00:04:49,440
+e o bloco está a um vírgula vinte e
+cinco centímetro à esquerda do centro.
+
+78
+00:04:49,480 --> 00:04:54,500
+A velocidade é a derivada da posição:
+menos a amplitude vezes ω vezes o
+
+79
+00:04:54,540 --> 00:04:57,760
+seno da fase, cerca de trinta
+centímetros por segundo,
+
+80
+00:04:57,800 --> 00:05:01,780
+negativa. Ele está andando para a
+esquerda, e quase na velocidade máxima,
+
+81
+00:05:01,820 --> 00:05:06,600
+porque ainda está pertinho do centro.
+A aceleração vem direto da equação do MHS:
+
+82
+00:05:06,640 --> 00:05:09,080
+menos ω ao quadrado vezes a posição.
+
+83
+00:05:09,120 --> 00:05:13,900
+Posição negativa dá aceleração positiva:
+vinte e um vírgula seis centímetros por
+
+84
+00:05:13,940 --> 00:05:16,380
+segundo ao quadrado,
+apontando para a direita.
+
+85
+00:05:16,420 --> 00:05:20,720
+Olha o atalho: tendo a posição, você não
+precisa derivar duas vezes para chegar na
+
+86
+00:05:20,760 --> 00:05:24,530
+aceleração. E a força é a
+massa vezes essa aceleração:
+
+87
+00:05:24,580 --> 00:05:27,220
+zero vírgula trinta e dois
+newton, para a direita.
+
+88
+00:05:27,260 --> 00:05:30,500
+É a mola comprimida empurrando
+o bloco de volta para o meio.
+
+89
+00:05:30,540 --> 00:05:33,160
+Junta os sinais agora:
+o bloco está à esquerda,
+
+90
+00:05:33,200 --> 00:05:36,460
+andando para a esquerda, e a
+força aponta para a direita.
+
+91
+00:05:36,500 --> 00:05:40,380
+Velocidade e aceleração com sinais
+opostos querem dizer uma coisa só:
+
+92
+00:05:40,420 --> 00:05:43,240
+ele está freando, caminhando
+até a ponta esquerda,
+
+93
+00:05:43,280 --> 00:05:45,480
+onde vai parar e inverter o sentido.
+
+94
+00:05:45,520 --> 00:05:48,120
+E o círculo confirma
+isso sem conta nenhuma.
+
+95
+00:05:48,160 --> 00:05:51,980
+O ponteiro está no segundo quadrante,
+girando no sentido anti-horário:
+
+96
+00:05:52,020 --> 00:05:56,240
+a sombra dele está à esquerda do centro e
+se afastando ainda mais para a esquerda.
+
+97
+00:05:56,280 --> 00:06:00,490
+É a terceira pergunta da receita:
+o círculo responde onde e quando.
+
+98
+00:06:00,540 --> 00:06:03,980
+--- Segundo exercício, ainda de
+aquecimento, e é da vida real.
+
+99
+00:06:04,020 --> 00:06:08,960
+Um barco sobe e desce com as ondas num
+MHS de vinte centímetros de amplitude e
+
+100
+00:06:09,000 --> 00:06:13,120
+três segundos e meio de período.
+No topo, o convés alinha com o cais,
+
+101
+00:06:13,160 --> 00:06:16,500
+e você só pula se ele estiver
+até dez centímetros abaixo.
+
+102
+00:06:16,540 --> 00:06:20,760
+Quanto tempo há em cada ciclo? Mede a
+altura do convés a partir do equilíbrio,
+
+103
+00:06:20,800 --> 00:06:25,380
+para cima: a posição é a amplitude
+vezes o cosseno de um ângulo que gira.
+
+104
+00:06:25,420 --> 00:06:29,280
+O embarque é quando o convés está
+entre dez e vinte centímetros,
+
+105
+00:06:29,320 --> 00:06:32,240
+ou seja, na metade superior
+acima do equilíbrio,
+
+106
+00:06:32,280 --> 00:06:37,030
+tanto subindo quanto descendo. O cosseno
+tem que ser pelo menos dez sobre vinte,
+
+107
+00:06:37,100 --> 00:06:41,060
+meio, e isso dá o ângulo entre menos
+sessenta e mais sessenta graus.
+
+108
+00:06:41,100 --> 00:06:44,560
+Olha no círculo de referência:
+é um arco de cento e vinte graus,
+
+109
+00:06:44,600 --> 00:06:48,660
+um terço da volta inteira. E como o
+ponteiro gira sempre no mesmo ritmo,
+
+110
+00:06:48,700 --> 00:06:51,420
+um terço do círculo
+vira um terço do tempo.
+
+111
+00:06:51,460 --> 00:06:54,890
+Terceira pergunta da receita:
+"quando" é com o círculo.
+
+112
+00:06:54,940 --> 00:06:57,780
+Então a janela de embarque
+é um terço do período:
+
+113
+00:06:57,820 --> 00:07:00,140
+um vírgula dezessete segundo por ciclo.
+
+114
+00:07:00,180 --> 00:07:03,920
+Repara que esse trecho é só um quarto
+dos quarenta centímetros totais,
+
+115
+00:07:03,960 --> 00:07:06,540
+mas o barco passa um
+terço do tempo ali dentro,
+
+116
+00:07:06,580 --> 00:07:09,320
+porque perto do topo ele
+desacelera para virar.
+
+117
+00:07:09,360 --> 00:07:13,980
+Confere: um vírgula dezessete para pular
+e dois vírgula trinta e três esperando,
+
+118
+00:07:14,020 --> 00:07:16,880
+somando os três segundos
+e meio exatos do ciclo.
+
+119
+00:07:16,920 --> 00:07:20,280
+E repara: nem a sua massa nem
+a do barco entraram na conta,
+
+120
+00:07:20,320 --> 00:07:23,040
+porque o problema inteiro
+é geometria do círculo.
+
+121
+00:07:23,080 --> 00:07:26,580
+--- Terceiro exercício, e daqui
+em diante a dificuldade sobe.
+
+122
+00:07:26,620 --> 00:07:30,740
+Um disco preso numa mola horizontal,
+e em cima dele um bloquinho solto,
+
+123
+00:07:30,780 --> 00:07:35,060
+segurado apenas pelo atrito. Qual é a
+maior amplitude em que o conjunto oscila
+
+124
+00:07:35,100 --> 00:07:37,740
+sem o bloquinho escorregar?
+Olha só para o bloquinho:
+
+125
+00:07:37,780 --> 00:07:40,660
+na horizontal, a única
+força nele é o atrito.
+
+126
+00:07:40,700 --> 00:07:43,780
+Então é o atrito quem fornece
+toda a aceleração dele.
+
+127
+00:07:43,820 --> 00:07:48,320
+Só que o atrito estático tem um teto:
+no máximo o coeficiente de atrito vezes o
+
+128
+00:07:48,360 --> 00:07:53,100
+peso. Dividindo pela massa do bloquinho, a
+condição vira uma condição na aceleração:
+
+129
+00:07:53,140 --> 00:07:56,380
+ela não pode passar do
+coeficiente vezes a gravidade.
+
+130
+00:07:56,420 --> 00:07:59,260
+A massa do bloquinho cancelou.
+Enquanto não escorrega,
+
+131
+00:07:59,300 --> 00:08:04,120
+os dois andam juntos, como um corpo só: o
+ω ao quadrado é a constante da mola sobre
+
+132
+00:08:04,160 --> 00:08:08,780
+a massa total, e a aceleração máxima
+é ω ao quadrado vezes a amplitude.
+
+133
+00:08:08,820 --> 00:08:12,200
+Primeira pergunta da receita:
+quem faz o papel da massa aqui?
+
+134
+00:08:12,240 --> 00:08:17,060
+A soma das duas massas. A massa do
+bloquinho cancelou na condição do atrito,
+
+135
+00:08:17,100 --> 00:08:21,130
+mas volta nessa soma porque a mola
+precisa empurrar o conjunto inteiro.
+
+136
+00:08:21,240 --> 00:08:24,600
+Põe uma desigualdade dentro
+da outra e isola a amplitude:
+
+137
+00:08:24,640 --> 00:08:28,500
+a amplitude máxima é o coeficiente
+de atrito vezes a gravidade,
+
+138
+00:08:28,540 --> 00:08:31,680
+dividido por ω ao quadrado.
+Abrindo o ω ao quadrado,
+
+139
+00:08:31,720 --> 00:08:35,540
+aparece a expressão clássica com a
+massa total e a constante da mola.
+
+140
+00:08:35,580 --> 00:08:39,440
+Substituindo os números da bancada,
+ω ao quadrado dá quatrocentos,
+
+141
+00:08:39,480 --> 00:08:42,720
+ou seja, ω igual a vinte
+radianos por segundo,
+
+142
+00:08:42,760 --> 00:08:45,740
+e a amplitude máxima fica
+em quase um centímetro.
+
+143
+00:08:45,780 --> 00:08:50,460
+Pouquinho! Se puxar dois centímetros, a
+aceleração chega a oito metros por segundo
+
+144
+00:08:50,500 --> 00:08:54,070
+ao quadrado, o dobro do que o
+atrito aguenta, e ele escorrega.
+
+145
+00:08:54,120 --> 00:08:57,740
+E onde escorrega primeiro? Como
+a aceleração cresce com o desvio,
+
+146
+00:08:57,780 --> 00:09:00,480
+ela é máxima nas pontas e zero no centro.
+
+147
+00:09:00,520 --> 00:09:04,960
+É nas pontas que o atrito trabalha no
+limite; no centro ele nem precisa existir.
+
+148
+00:09:05,000 --> 00:09:08,740
+Pensa numa xícara no painel de um carro:
+ela escorrega na hora da freada mais
+
+149
+00:09:08,780 --> 00:09:11,760
+forte, não quando o carro
+anda em velocidade constante.
+
+150
+00:09:11,800 --> 00:09:14,780
+--- Quarto exercício,
+e agora a mola trabalha em pé.
+
+151
+00:09:14,820 --> 00:09:18,940
+Uma bandeja de um quilo e meio em cima de
+uma mola vertical carrega uma esfera de
+
+152
+00:09:18,980 --> 00:09:21,860
+metal solta, de duzentos
+e setenta e cinco gramas.
+
+153
+00:09:21,900 --> 00:09:25,880
+Alguém comprime a bandeja quinze
+centímetros abaixo do equilíbrio e solta
+
+154
+00:09:25,920 --> 00:09:30,950
+do repouso. Em que altura a esfera decola,
+quanto tempo depois e com que velocidade?
+
+155
+00:09:31,000 --> 00:09:34,380
+Olha só para a esfera: a normal
+da bandeja empurra para cima,
+
+156
+00:09:34,420 --> 00:09:38,940
+o peso puxa para baixo, e a diferença
+é a massa vezes a aceleração.
+
+157
+00:09:38,980 --> 00:09:42,560
+A bandeja só sabe empurrar,
+nunca puxar a esfera de volta.
+
+158
+00:09:42,600 --> 00:09:45,540
+Então a esfera solta no
+instante em que a normal zera,
+
+159
+00:09:45,580 --> 00:09:48,860
+e aí a aceleração dela é
+a da gravidade para baixo.
+
+160
+00:09:48,900 --> 00:09:51,600
+Enquanto a bandeja freia
+mais devagar que a gravidade,
+
+161
+00:09:51,640 --> 00:09:54,680
+ela ainda empurra a esfera;
+quando tenta frear mais rápido,
+
+162
+00:09:54,720 --> 00:09:58,520
+a esfera descola. A bancada até
+esse instante é o conjunto todo,
+
+163
+00:09:58,560 --> 00:10:03,460
+bandeja mais esfera: ω ao quadrado é a
+constante da mola sobre a massa total,
+
+164
+00:10:03,500 --> 00:10:06,460
+cento e quatro por segundo
+ao quadrado. No MHS,
+
+165
+00:10:06,500 --> 00:10:10,080
+a aceleração é menos ω ao
+quadrado vezes a posição,
+
+166
+00:10:10,120 --> 00:10:14,540
+e precisa valer menos a gravidade.
+Repara que isso só pode acontecer acima do
+
+167
+00:10:14,580 --> 00:10:17,440
+equilíbrio, que é onde a
+aceleração aponta para baixo.
+
+168
+00:10:17,480 --> 00:10:20,620
+A posição sai a gravidade
+sobre ω ao quadrado:
+
+169
+00:10:20,660 --> 00:10:23,640
+nove vírgula quatro centímetros
+acima do equilíbrio.
+
+170
+00:10:23,680 --> 00:10:28,160
+E olha que bonito: nove vírgula quatro
+centímetros é exatamente quanto a mola
+
+171
+00:10:28,200 --> 00:10:32,620
+estava comprimida no equilíbrio. A esfera
+decola no instante em que a mola volta ao
+
+172
+00:10:32,660 --> 00:10:37,240
+tamanho natural. Passou desse ponto,
+a mola fica esticada e puxa a bandeja para
+
+173
+00:10:37,280 --> 00:10:41,220
+baixo além do peso, então a bandeja
+cai mais rápido que a esfera,
+
+174
+00:10:41,260 --> 00:10:44,750
+e a esfera ficou para trás.
+E isso cabe no movimento?
+
+175
+00:10:44,840 --> 00:10:48,100
+Nove vírgula quatro é menos
+que os quinze de amplitude,
+
+176
+00:10:48,140 --> 00:10:51,120
+então ela passa por ali
+antes do topo e decola;
+
+177
+00:10:51,160 --> 00:10:53,790
+com amplitude menor,
+nunca perderia contato.
+
+178
+00:10:53,860 --> 00:10:56,960
+Somando os quinze centímetros
+desde o ponto mais baixo,
+
+179
+00:10:57,000 --> 00:11:00,460
+chamado de A na tela: quinze
+mais nove vírgula quatro,
+
+180
+00:11:00,500 --> 00:11:02,740
+vinte e quatro vírgula quatro centímetros.
+
+181
+00:11:02,780 --> 00:11:07,280
+Confere uma tentação clássica: muita
+gente chuta que a esfera sai no centro,
+
+182
+00:11:07,320 --> 00:11:12,120
+onde a velocidade é máxima. Mas no centro
+a aceleração é zero e a normal é igual ao
+
+183
+00:11:12,160 --> 00:11:15,740
+peso: a bandeja ainda está
+sustentando a esfera com folga.
+
+184
+00:11:15,780 --> 00:11:19,400
+Quem descola a esfera é a
+aceleração, não a velocidade.
+
+185
+00:11:19,440 --> 00:11:22,400
+--- Agora o "quando",
+e quem responde é o círculo.
+
+186
+00:11:22,440 --> 00:11:26,900
+A bandeja sai do ponto mais baixo
+e parada, então a posição é menos a
+
+187
+00:11:26,940 --> 00:11:32,000
+amplitude vezes o cosseno de ω t, com o
+ponteiro começando apontado para baixo no
+
+188
+00:11:32,040 --> 00:11:35,940
+círculo de eixo vertical. Igualando
+a nove vírgula quatro centímetros,
+
+189
+00:11:35,980 --> 00:11:40,140
+o cosseno de ω t dá menos zero
+vírgula seiscentos e vinte e sete.
+
+190
+00:11:40,180 --> 00:11:44,720
+Negativo, porque a bandeja já passou do
+equilíbrio para cima e o ponteiro cruzou a
+
+191
+00:11:44,760 --> 00:11:48,940
+horizontal. Fazendo o arco-cosseno,
+o ângulo é dois vírgula vinte e cinco
+
+192
+00:11:48,980 --> 00:11:51,900
+radianos, quase cento e
+vinte e nove graus de volta.
+
+193
+00:11:51,940 --> 00:11:56,660
+No círculo: o ponteiro saiu de baixo,
+passou da horizontal e ainda não chegou no
+
+194
+00:11:56,700 --> 00:12:01,220
+topo. Dividindo pelo ω, dez vírgula
+dois, dá zero vírgula vinte e dois
+
+195
+00:12:01,260 --> 00:12:04,760
+segundo. Pouco mais de um quinto
+de segundo depois de soltar,
+
+196
+00:12:04,800 --> 00:12:08,060
+a esfera perde o contato.
+E com que velocidade ela sai?
+
+197
+00:12:08,100 --> 00:12:11,580
+Terceira pergunta da receita:
+a energia responde o "quanto",
+
+198
+00:12:11,620 --> 00:12:16,660
+dando a velocidade em função da posição:
+ω vezes a raiz da amplitude ao quadrado
+
+199
+00:12:16,700 --> 00:12:21,220
+menos a posição ao quadrado. Substituindo
+os valores da tela e escolhendo o sinal
+
+200
+00:12:21,260 --> 00:12:26,460
+positivo, já que ela ainda está subindo:
+dá um vírgula dezenove metro por segundo,
+
+201
+00:12:26,500 --> 00:12:30,500
+para cima. Confere pelo outro caminho,
+derivando a posição no tempo:
+
+202
+00:12:30,540 --> 00:12:34,060
+a amplitude vezes ω vezes
+o seno do mesmo ângulo,
+
+203
+00:12:34,100 --> 00:12:38,820
+o mesmo um vírgula dezenove. E a partir
+daí a esfera vira um lançamento vertical
+
+204
+00:12:38,860 --> 00:12:42,780
+livre, sem bandeja nenhuma: sobe
+mais uns sete centímetros sozinha,
+
+205
+00:12:42,820 --> 00:12:46,620
+enquanto a bandeja completa a subida
+até o topo e já começa a voltar.
+
+206
+00:12:46,660 --> 00:12:50,200
+Na descida elas se reencontram,
+mas isso já é outra história.
+
+207
+00:12:50,240 --> 00:12:53,660
+--- Quinto exercício, e esse
+mistura três assuntos de uma vez.
+
+208
+00:12:53,700 --> 00:12:57,320
+Uma balança de açougue: um prato
+apoiado numa mola vertical,
+
+209
+00:12:57,360 --> 00:13:01,420
+e o açougueiro deixa cair uma peça de
+carne de quarenta centímetros de altura.
+
+210
+00:13:01,460 --> 00:13:04,220
+Ela gruda no prato e o
+conjunto passa a oscilar.
+
+211
+00:13:04,260 --> 00:13:06,520
+Qual é a amplitude e qual é o período?
+
+212
+00:13:06,560 --> 00:13:11,120
+Primeiro a queda livre: a velocidade da
+carne ao chegar no prato é a raiz de dois
+
+213
+00:13:11,160 --> 00:13:15,350
+vezes a gravidade vezes a altura,
+dois vírgula oito metros por segundo.
+
+214
+00:13:15,420 --> 00:13:19,140
+Agora a colisão. Ela é muito
+rápida e a carne gruda no prato,
+
+215
+00:13:19,180 --> 00:13:23,420
+então a energia mecânica não se conserva
+e o impulso da mola e do peso durante o
+
+216
+00:13:23,460 --> 00:13:28,080
+impacto é desprezível. O momento se
+conserva: o momento da carne antes é o
+
+217
+00:13:28,120 --> 00:13:32,160
+momento da carne com o prato depois.
+Isolando a velocidade do conjunto logo
+
+218
+00:13:32,200 --> 00:13:36,800
+após o impacto, a velocidade logo depois
+da colisão fica dois vírgula cinquenta e
+
+219
+00:13:36,840 --> 00:13:39,680
+sete metros por segundo:
+um pouco menor que antes,
+
+220
+00:13:39,720 --> 00:13:42,080
+porque agora a carne
+carrega o prato junto.
+
+221
+00:13:42,120 --> 00:13:44,860
+E dá para medir quanta
+energia a colisão consumiu:
+
+222
+00:13:44,900 --> 00:13:49,340
+a energia cinética cai de oito vírgula
+sessenta e dois para sete vírgula noventa
+
+223
+00:13:49,380 --> 00:13:52,900
+e um joules. Quase três
+quartos de joule viraram calor,
+
+224
+00:13:52,940 --> 00:13:57,600
+som e deformação da carne. Repara que a
+fração perdida é exatamente a massa do
+
+225
+00:13:57,640 --> 00:14:00,720
+prato dividida pela massa
+total, uns oito por cento.
+
+226
+00:14:00,760 --> 00:14:04,840
+Por isso não dá para conservar energia
+desde a altura da queda até a compressão
+
+227
+00:14:04,880 --> 00:14:08,520
+máxima: esse pedaço perdido no
+impacto nunca chega na mola.
+
+228
+00:14:08,560 --> 00:14:10,940
+--- Aqui mora o pulo do gato do exercício.
+
+229
+00:14:10,980 --> 00:14:13,600
+Quando a carne gruda,
+o equilíbrio muda de lugar:
+
+230
+00:14:13,640 --> 00:14:18,060
+a mola agora precisa sustentar mais
+peso, então o ponto de repouso desce.
+
+231
+00:14:18,100 --> 00:14:21,100
+Vou medir tudo para baixo,
+a partir desse novo equilíbrio,
+
+232
+00:14:21,140 --> 00:14:23,540
+porque é em torno dele que
+o conjunto vai oscilar.
+
+233
+00:14:23,580 --> 00:14:28,440
+Quanto ele desce? A mola precisa comprimir
+o bastante para segurar o peso extra da
+
+234
+00:14:28,480 --> 00:14:32,880
+carne: a constante da mola vezes
+esse deslocamento é o peso da carne,
+
+235
+00:14:32,920 --> 00:14:35,440
+e dá cinco vírgula quatro centímetros.
+
+236
+00:14:35,480 --> 00:14:39,920
+Então, no instante exato da colisão,
+o prato não está no equilíbrio novo:
+
+237
+00:14:39,960 --> 00:14:43,080
+está cinco vírgula quatro
+centímetros acima dele,
+
+238
+00:14:43,120 --> 00:14:46,540
+e descendo a dois vírgula cinquenta
+e sete metros por segundo.
+
+239
+00:14:46,580 --> 00:14:50,730
+Como o eixo aponta para baixo,
+essa posição inicial entra negativa.
+
+240
+00:14:50,800 --> 00:14:54,320
+Segunda pergunta da receita:
+a colisão escolheu a largada.
+
+241
+00:14:54,360 --> 00:14:57,760
+E a bancada? Agora as duas
+massas oscilam juntas:
+
+242
+00:14:57,800 --> 00:15:01,360
+o ω é a raiz da constante
+da mola sobre a massa total,
+
+243
+00:15:01,400 --> 00:15:03,780
+doze vírgula nove radianos por segundo.
+
+244
+00:15:03,820 --> 00:15:08,780
+Pela energia ou pelo círculo, a posição
+inicial e a velocidade sobre ω formam
+
+245
+00:15:08,820 --> 00:15:13,420
+os catetos de um triângulo retângulo:
+a velocidade inicial sobre ω vale quase
+
+246
+00:15:13,460 --> 00:15:16,630
+vinte centímetros, e a
+amplitude é a hipotenusa:
+
+247
+00:15:16,700 --> 00:15:20,380
+zero vírgula duzentos e seis metro,
+uns vinte e um centímetros.
+
+248
+00:15:20,420 --> 00:15:25,000
+Quem esquece que o equilíbrio mudou e usa
+só o cateto da velocidade erra o resultado
+
+249
+00:15:25,040 --> 00:15:27,520
+por pouco, e erra a física por muito.
+
+250
+00:15:27,560 --> 00:15:31,980
+O período é dois π sobre ω: zero
+vírgula quarenta e nove segundo,
+
+251
+00:15:32,020 --> 00:15:35,280
+meio segundo quase cravado.
+Confere pela energia,
+
+252
+00:15:35,320 --> 00:15:37,840
+medindo a deformação a
+partir do equilíbrio novo:
+
+253
+00:15:37,880 --> 00:15:42,600
+cinética depois da colisão mais a energia
+da mola no ponto de largada dá a energia
+
+254
+00:15:42,640 --> 00:15:45,820
+da mola na ponta, oito e
+meio joules dos dois lados.
+
+255
+00:15:45,860 --> 00:15:49,820
+O peso some dessa conta justamente
+porque medimos do equilíbrio novo:
+
+256
+00:15:49,860 --> 00:15:52,890
+na mola vertical,
+a gravidade só muda o centro.
+
+257
+00:15:52,960 --> 00:15:56,940
+--- Sexto exercício, e ele é a primeira
+pergunta da receita em estado puro:
+
+258
+00:15:56,980 --> 00:16:01,040
+quem faz o papel da constante da mola?
+Sempre que houver molas associadas,
+
+259
+00:16:01,080 --> 00:16:05,440
+o método é o mesmo: desloca o bloco um
+pouquinho a partir do equilíbrio e soma as
+
+260
+00:16:05,480 --> 00:16:08,900
+forças extras. Aqui o bloco
+está preso entre duas molas,
+
+261
+00:16:08,940 --> 00:16:12,680
+uma em cima e outra embaixo.
+Empurra ele um tantinho para baixo:
+
+262
+00:16:12,720 --> 00:16:16,460
+a mola de cima estica esse
+tantinho a mais, e puxa para cima.
+
+263
+00:16:16,500 --> 00:16:19,520
+E a de baixo é comprimida
+esse mesmo tantinho a mais,
+
+264
+00:16:19,560 --> 00:16:22,700
+e empurra para cima também.
+As duas trabalham juntas,
+
+265
+00:16:22,740 --> 00:16:27,300
+somando esforços contra o desvio.
+A força extra é menos a soma das duas
+
+266
+00:16:27,340 --> 00:16:31,060
+constantes vezes o desvio:
+as constantes simplesmente se somam.
+
+267
+00:16:31,100 --> 00:16:34,880
+É a associação em paralelo, mesmo
+com uma mola de cada lado do bloco.
+
+268
+00:16:34,920 --> 00:16:37,580
+O que define paralelo não
+é o desenho lado a lado,
+
+269
+00:16:37,620 --> 00:16:40,540
+e sim as duas sofrerem
+o mesmo deslocamento.
+
+270
+00:16:40,580 --> 00:16:43,960
+Com os números do cartão,
+ω dá raiz de quatrocentos,
+
+271
+00:16:44,000 --> 00:16:46,690
+vinte radianos por segundo.
+E o peso do bloco?
+
+272
+00:16:46,740 --> 00:16:50,380
+O peso só define onde fica o
+equilíbrio; ele não muda o ω,
+
+273
+00:16:50,420 --> 00:16:52,760
+porque é constante e
+não muda com o desvio.
+
+274
+00:16:52,800 --> 00:16:55,720
+Mesmo que as molas já estejam
+pré-esticadas no equilíbrio,
+
+275
+00:16:55,760 --> 00:16:59,000
+a gravidade só desloca o
+centro e deixa o ritmo em paz.
+
+276
+00:16:59,040 --> 00:17:01,820
+--- Agora uma mola
+pendurada na outra, em fila,
+
+277
+00:17:01,860 --> 00:17:04,680
+com o bloco lá embaixo.
+Como as molas não têm massa,
+
+278
+00:17:04,720 --> 00:17:07,440
+a força que entra numa
+ponta sai igual na outra:
+
+279
+00:17:07,480 --> 00:17:11,600
+cada mola segura o que está abaixo dela,
+e o que está abaixo das duas é o mesmo
+
+280
+00:17:11,640 --> 00:17:14,640
+bloco: a mesma força
+passa pelas duas molas.
+
+281
+00:17:14,680 --> 00:17:17,779
+Só que cada uma estica
+conforme a sua própria rigidez,
+
+282
+00:17:17,819 --> 00:17:20,950
+e o desvio do bloco é a
+soma dos dois esticamentos.
+
+283
+00:17:21,020 --> 00:17:24,980
+Dividindo tudo pela força, os inversos
+das constantes é que se somam.
+
+284
+00:17:25,020 --> 00:17:28,560
+Fica o produto sobre a soma,
+sempre menor que a menor das duas:
+
+285
+00:17:28,600 --> 00:17:31,600
+duas molas em fila viram
+uma mola mais comprida,
+
+286
+00:17:31,640 --> 00:17:36,080
+mais mole. Com os números do cartão, a
+constante cai para setenta e cinco newtons
+
+287
+00:17:36,120 --> 00:17:40,340
+por metro, e ω dá oito vírgula
+sessenta e seis radianos por segundo.
+
+288
+00:17:40,380 --> 00:17:44,920
+Com exatamente as mesmas duas molas,
+o bloco oscila mais de duas vezes mais
+
+289
+00:17:44,960 --> 00:17:48,960
+devagar do que na montagem anterior.
+Agora um teste clássico de compreensão:
+
+290
+00:17:49,000 --> 00:17:52,140
+corta uma mola ao meio. Qual
+é a constante de cada metade?
+
+291
+00:17:52,180 --> 00:17:55,400
+Pensa ao contrário: as duas
+metades, uma depois da outra,
+
+292
+00:17:55,440 --> 00:18:00,000
+formam a mola inteira. Duas metades iguais
+em série dão metade da constante de uma
+
+293
+00:18:00,040 --> 00:18:02,920
+delas, e isso tem que ser a
+constante da mola inteira:
+
+294
+00:18:02,960 --> 00:18:06,180
+cada metade tem o dobro.
+Pensa também direto na força:
+
+295
+00:18:06,220 --> 00:18:10,980
+para esticar a mola inteira um centímetro,
+cada metade só estica meio centímetro sob
+
+296
+00:18:11,020 --> 00:18:14,120
+a mesma força, então ela
+é duas vezes mais dura.
+
+297
+00:18:14,160 --> 00:18:19,340
+Logo, com a mesma massa, a frequência com
+meia mola fica raiz de dois vezes maior.
+
+298
+00:18:19,380 --> 00:18:22,140
+Mola mais curta é mais
+dura e vibra mais rápido:
+
+299
+00:18:22,180 --> 00:18:25,720
+é por isso que um trampolim curto
+é bem mais nervoso que um comprido.
+
+300
+00:18:25,760 --> 00:18:28,980
+--- Sétimo exercício, e aqui
+não há nenhuma mola à vista.
+
+301
+00:18:29,020 --> 00:18:33,180
+Um densímetro, aquele tubinho de vidro
+com lastro no fundo que flutua em pé para
+
+302
+00:18:33,220 --> 00:18:36,720
+medir densidade. Empurra ele um
+pouquinho para baixo e solta:
+
+303
+00:18:36,760 --> 00:18:41,020
+ele sobe e desce. Mostre que
+é um MHS e ache o período.
+
+304
+00:18:41,060 --> 00:18:46,080
+Primeiro o equilíbrio: o empuxo, que é a
+densidade vezes a gravidade vezes o volume
+
+305
+00:18:46,120 --> 00:18:51,200
+submerso, segura o peso. Então a massa
+do densímetro é a densidade do líquido
+
+306
+00:18:51,240 --> 00:18:55,420
+vezes esse volume. Agora afunda
+ele um pouco a partir dessa marca,
+
+307
+00:18:55,460 --> 00:18:59,000
+supondo a haste cilíndrica e
+desprezando o arrasto do líquido.
+
+308
+00:18:59,040 --> 00:19:03,820
+Entra mais um pedaço da haste no líquido,
+com volume igual à área da haste vezes o
+
+309
+00:19:03,860 --> 00:19:06,880
+afundamento, e aparece um
+empuxo extra para cima.
+
+310
+00:19:06,920 --> 00:19:09,620
+O peso e o empuxo do
+equilíbrio já se cancelam,
+
+311
+00:19:09,660 --> 00:19:13,300
+então só sobra esse empurrão extra.
+Primeira pergunta da receita:
+
+312
+00:19:13,340 --> 00:19:15,700
+quem faz o papel da constante da mola?
+
+313
+00:19:15,740 --> 00:19:19,320
+A força extra é proporcional
+ao desvio e contra ele:
+
+314
+00:19:19,360 --> 00:19:23,660
+a mola aqui é o próprio líquido,
+com constante igual à densidade vezes a
+
+315
+00:19:23,700 --> 00:19:25,950
+gravidade vezes a área da haste.
+
+316
+00:19:26,000 --> 00:19:30,300
+ω ao quadrado é essa constante sobre
+a massa, e a densidade cancela:
+
+317
+00:19:30,340 --> 00:19:33,900
+sobra a gravidade vezes a área,
+sobre o volume submerso.
+
+318
+00:19:33,940 --> 00:19:37,280
+Passando a área da haste e o
+volume submerso para metros,
+
+319
+00:19:37,320 --> 00:19:42,020
+a conta na tela entrega: ω ao quadrado
+dá oito vírgula dezessete por segundo ao
+
+320
+00:19:42,060 --> 00:19:45,080
+quadrado. Tirando a raiz e
+invertendo para o período,
+
+321
+00:19:45,120 --> 00:19:48,520
+ω dá dois vírgula oitenta e
+seis radianos por segundo,
+
+322
+00:19:48,560 --> 00:19:52,820
+e o período, dois vírgula dois
+segundos: um balanço bem preguiçoso,
+
+323
+00:19:52,860 --> 00:19:55,690
+dá para contar olhando o
+relógio. Confere a unidade:
+
+324
+00:19:55,760 --> 00:19:58,720
+metro por segundo ao quadrado,
+vezes metro quadrado,
+
+325
+00:19:58,760 --> 00:20:01,720
+sobre metro cúbico, dá um
+por segundo ao quadrado.
+
+326
+00:20:01,760 --> 00:20:03,940
+Bate certinho com ω ao quadrado.
+
+327
+00:20:03,980 --> 00:20:07,660
+E uma sutileza: a densidade
+sumiu da fórmula escrita assim,
+
+328
+00:20:07,700 --> 00:20:10,680
+mas volta escondida
+dentro do volume submerso.
+
+329
+00:20:10,720 --> 00:20:13,620
+Num líquido mais denso o
+densímetro afunda menos,
+
+330
+00:20:13,660 --> 00:20:18,040
+e por isso oscila mais rápido. E é
+exatamente por afundar menos que a gente
+
+331
+00:20:18,080 --> 00:20:20,670
+lê a densidade direto nos riscos da haste.
+
+332
+00:20:20,740 --> 00:20:24,400
+--- Oitavo exercício:
+energia e fase, em duas partes,
+
+333
+00:20:24,440 --> 00:20:29,300
+e a segunda sobe bem o degrau. Na
+primeira, o bloco começa com zero vírgula
+
+334
+00:20:29,340 --> 00:20:33,460
+cento e quarenta joule de energia
+potencial e zero vírgula zero seis de
+
+335
+00:20:33,500 --> 00:20:37,700
+cinética. A energia total é a
+soma: zero vírgula dois joule,
+
+336
+00:20:37,740 --> 00:20:41,710
+e ela não muda mais. No gráfico,
+é essa linha branca horizontal.
+
+337
+00:20:41,840 --> 00:20:45,780
+A amplitude aparece onde a linha
+da energia encontra a parábola:
+
+338
+00:20:45,820 --> 00:20:49,260
+ali a cinética zerou e tudo
+virou energia elástica.
+
+339
+00:20:49,300 --> 00:20:53,400
+Meio da constante da mola vezes a
+amplitude ao quadrado igual à energia
+
+340
+00:20:53,440 --> 00:20:56,230
+total dá amplitude de vinte centímetros.
+
+341
+00:20:56,280 --> 00:20:59,680
+Terceira pergunta da receita:
+"quanto" é com energia.
+
+342
+00:20:59,720 --> 00:21:02,740
+E na metade da amplitude,
+quanto vale a potencial?
+
+343
+00:21:02,780 --> 00:21:07,220
+A tentação é responder metade, mas a
+energia da mola vai com o quadrado:
+
+344
+00:21:07,260 --> 00:21:11,840
+metade da distância dá um quarto da
+energia, cinco centésimos de joule.
+
+345
+00:21:11,880 --> 00:21:14,880
+O resto, três quartos, ainda é cinética.
+
+346
+00:21:14,920 --> 00:21:17,340
+E onde a cinética empata com a potencial?
+
+347
+00:21:17,380 --> 00:21:22,280
+Cada uma fica com metade da energia total:
+o quadrado da posição vale metade do
+
+348
+00:21:22,320 --> 00:21:26,640
+quadrado da amplitude, e a posição
+é a amplitude sobre raiz de dois,
+
+349
+00:21:26,680 --> 00:21:28,960
+uns catorze centímetros, de cada lado.
+
+350
+00:21:29,000 --> 00:21:32,970
+Repara que esse empate acontece mais
+perto da ponta do que do centro.
+
+351
+00:21:33,040 --> 00:21:37,500
+Agora a fase. O enunciado avisa que o
+bloco larga à esquerda do equilíbrio e
+
+352
+00:21:37,540 --> 00:21:41,740
+andando para a direita. Da energia
+potencial sai a posição inicial,
+
+353
+00:21:41,780 --> 00:21:45,400
+menos dezessete centímetros,
+e da cinética sai a velocidade,
+
+354
+00:21:45,440 --> 00:21:48,380
+pouco mais de setenta e sete
+centímetros por segundo,
+
+355
+00:21:48,420 --> 00:21:51,380
+positiva. Cada raiz
+quadrada abre dois sinais,
+
+356
+00:21:51,420 --> 00:21:55,940
+e são essas duas palavras do enunciado
+que escolhem menos na posição e mais na
+
+357
+00:21:55,980 --> 00:21:59,140
+velocidade. Com o cosseno
+e o seno de φ separados,
+
+358
+00:21:59,180 --> 00:22:02,720
+cada um com seu sinal, como
+sempre: cosseno vem da posição,
+
+359
+00:22:02,760 --> 00:22:05,560
+e o seno vem da velocidade
+com o sinal trocado.
+
+360
+00:22:05,600 --> 00:22:10,180
+Como a derivada do cosseno é menos
+seno, velocidade positiva pede seno
+
+361
+00:22:10,220 --> 00:22:14,920
+negativo. Os dois dão negativos:
+o ponteiro está no terceiro quadrante,
+
+362
+00:22:14,960 --> 00:22:18,500
+e φ vale menos dois vírgula
+cinquenta e seis radianos,
+
+363
+00:22:18,540 --> 00:22:21,420
+uns cento e quarenta e
+sete graus abaixo do eixo.
+
+364
+00:22:21,460 --> 00:22:26,100
+E olha a armadilha de sempre: quem divide
+seno por cosseno e aperta o arco-tangente
+
+365
+00:22:26,140 --> 00:22:30,060
+direto na calculadora ganha zero
+vírgula cinquenta e oito radiano,
+
+366
+00:22:30,100 --> 00:22:34,160
+que está no primeiro quadrante.
+Errou por π, meia volta inteira:
+
+367
+00:22:34,200 --> 00:22:38,080
+esse φ colocaria o bloco do lado
+direito e andando para a esquerda.
+
+368
+00:22:38,120 --> 00:22:41,100
+A tangente não distingue
+sinais opostos juntos;
+
+369
+00:22:41,140 --> 00:22:43,980
+olhar seno e cosseno separados nunca erra.
+
+370
+00:22:44,020 --> 00:22:46,660
+--- Agora a segunda parte, e ela é linda.
+
+371
+00:22:46,700 --> 00:22:51,160
+Um oscilador parte no instante inicial
+e, um quarto de período depois,
+
+372
+00:22:51,200 --> 00:22:54,240
+a energia cinética vale
+três vezes a potencial.
+
+373
+00:22:54,280 --> 00:22:57,500
+Qual é a fase inicial?
+Dê todas as possibilidades.
+
+374
+00:22:57,540 --> 00:23:00,260
+Repara que não há número
+nenhum, nem amplitude,
+
+375
+00:23:00,300 --> 00:23:03,860
+nem massa. Um quarto de
+período é um quarto de volta:
+
+376
+00:23:03,900 --> 00:23:08,880
+o ângulo andou π sobre dois, e o
+cosseno de π sobre dois mais φ é menos
+
+377
+00:23:08,920 --> 00:23:13,600
+o seno de φ. Então a energia potencial
+nesse instante depende do seno ao
+
+378
+00:23:13,640 --> 00:23:16,820
+quadrado de φ, e a cinética,
+que é o resto da energia,
+
+379
+00:23:16,860 --> 00:23:21,920
+depende do cosseno ao quadrado. A condição
+cinética igual a três vezes a potencial
+
+380
+00:23:21,960 --> 00:23:25,140
+vira tangente ao quadrado
+de φ igual a um terço.
+
+381
+00:23:25,180 --> 00:23:28,440
+A amplitude, a massa e
+a mola cancelaram todas.
+
+382
+00:23:28,480 --> 00:23:32,680
+Tirando a raiz, a tangente vale
+mais ou menos um sobre raiz de três:
+
+383
+00:23:32,720 --> 00:23:37,120
+trinta graus, mais ou menos π sobre
+seis, ou cento e cinquenta graus,
+
+384
+00:23:37,160 --> 00:23:40,740
+mais ou menos cinco π sobre
+seis. São quatro respostas,
+
+385
+00:23:40,780 --> 00:23:44,560
+que a gente resume numa forma só:
+mais ou menos π sobre seis,
+
+386
+00:23:44,600 --> 00:23:47,700
+mais um múltiplo de π.
+Cada um desses dois ângulos,
+
+387
+00:23:47,740 --> 00:23:52,140
+mais e menos π sobre seis, vale também
+com meia volta a mais no círculo,
+
+388
+00:23:52,180 --> 00:23:54,940
+porque o quadrado do seno
+não percebe a diferença.
+
+389
+00:23:54,980 --> 00:23:59,920
+Daí as quatro respostas. A pergunta "dê
+todas" está ali justamente para pegar
+
+390
+00:23:59,960 --> 00:24:03,150
+quem para na primeira. E dá
+para conferir direto na energia:
+
+391
+00:24:03,220 --> 00:24:07,460
+seno ao quadrado igual a um quarto quer
+dizer potencial igual a um quarto da
+
+392
+00:24:07,500 --> 00:24:11,740
+energia, e cinética igual a
+três quartos, o triplo certinho.
+
+393
+00:24:11,780 --> 00:24:14,540
+No círculo de referência,
+isso ganha uma cara só.
+
+394
+00:24:14,580 --> 00:24:17,500
+Os quatro ponteiros de
+largada giram noventa graus,
+
+395
+00:24:17,540 --> 00:24:21,200
+e a sombra de todos cai em mais
+ou menos metade da amplitude.
+
+396
+00:24:21,240 --> 00:24:23,840
+E metade da distância,
+a gente acabou de provar,
+
+397
+00:24:23,880 --> 00:24:28,480
+é um quarto da energia. As quatro fases
+são exatamente as quatro maneiras de
+
+398
+00:24:28,520 --> 00:24:31,910
+chegar na metade do caminho
+depois de um quarto de volta.
+
+399
+00:24:32,020 --> 00:24:34,860
+--- Nono exercício,
+juntando tudo o que veio antes.
+
+400
+00:24:34,900 --> 00:24:39,880
+Duas partículas iguais de dez gramas, cada
+uma numa mola de cem newtons por metro
+
+401
+00:24:39,920 --> 00:24:43,720
+presa a paredes opostas,
+se encostando no centro em equilíbrio.
+
+402
+00:24:43,760 --> 00:24:48,720
+A gente afasta cada uma um centímetro
+para fora e lança para fora com raiz de
+
+403
+00:24:48,760 --> 00:24:51,620
+três metros por segundo.
+Queremos as equações,
+
+404
+00:24:51,660 --> 00:24:55,370
+a colisão e a energia.
+A bancada é a mesma para as duas:
+
+405
+00:24:55,440 --> 00:24:57,920
+ω igual a cem radianos por segundo.
+
+406
+00:24:57,960 --> 00:25:01,840
+A velocidade inicial sobre ω
+dá raiz de três centímetros,
+
+407
+00:25:01,880 --> 00:25:06,710
+e o triângulo retângulo aparece de novo:
+a amplitude é a raiz de um mais três,
+
+408
+00:25:06,800 --> 00:25:10,940
+dois centímetros. Olha os lados:
+um, raiz de três e dois,
+
+409
+00:25:10,980 --> 00:25:13,820
+o clássico triângulo de
+trinta e sessenta graus.
+
+410
+00:25:13,860 --> 00:25:18,000
+Partícula dois, a da direita:
+posição e velocidade positivas,
+
+411
+00:25:18,040 --> 00:25:21,840
+logo seno negativo.
+Cosseno de φ positivo, meio,
+
+412
+00:25:21,880 --> 00:25:25,000
+e seno negativo, menos
+raiz de três sobre dois.
+
+413
+00:25:25,040 --> 00:25:28,380
+Quarto quadrante: φ igual
+a menos π sobre três.
+
+414
+00:25:28,420 --> 00:25:32,700
+Partícula um, a da esquerda: tudo vem com
+o sinal trocado em relação à partícula
+
+415
+00:25:32,740 --> 00:25:36,680
+dois, cosseno negativo e seno
+positivo, segundo quadrante:
+
+416
+00:25:36,720 --> 00:25:41,230
+dois π sobre três, que é exatamente
+a fase da outra somada com π.
+
+417
+00:25:41,280 --> 00:25:44,860
+Somar π na fase simplesmente
+inverte o sinal do cosseno,
+
+418
+00:25:44,900 --> 00:25:49,660
+como você vê no círculo. Então a posição
+da partícula dois é dois centímetros vezes
+
+419
+00:25:49,700 --> 00:25:54,720
+o cosseno de cem t menos π sobre três,
+e a da partícula um é exatamente
+
+420
+00:25:54,760 --> 00:25:59,080
+menos isso. Uma é o espelho da outra,
+em todo instante do movimento.
+
+421
+00:25:59,120 --> 00:26:03,480
+No círculo de referência, são dois
+ponteiros sempre diametralmente opostos,
+
+422
+00:26:03,520 --> 00:26:08,200
+girando juntos no mesmo ritmo. E essa
+simetria resolve quase sozinha a próxima
+
+423
+00:26:08,240 --> 00:26:12,100
+pergunta. --- Elas colidem?
+No começo elas se afastam ainda mais,
+
+424
+00:26:12,140 --> 00:26:16,460
+porque saíram lançadas para fora,
+chegam nos dois centímetros e aí voltam.
+
+425
+00:26:16,500 --> 00:26:20,340
+Como uma é o espelho da outra,
+elas se encontram exatamente no meio,
+
+426
+00:26:20,380 --> 00:26:23,000
+quando a posição da
+partícula dois volta a zero.
+
+427
+00:26:23,040 --> 00:26:27,000
+Como a fase começa em menos π
+sobre três e só cresce com o tempo,
+
+428
+00:26:27,040 --> 00:26:30,540
+o primeiro zero do cosseno à
+frente é mais π sobre dois.
+
+429
+00:26:30,580 --> 00:26:35,300
+Igualando a fase a π sobre dois, o tempo
+de encontro sai π sobre cento e vinte
+
+430
+00:26:35,340 --> 00:26:39,150
+segundo. Em número decimal,
+uns vinte e seis milissegundos.
+
+431
+00:26:39,240 --> 00:26:43,640
+Muito rápido: essas molas são bem
+duras para massas de apenas dez gramas.
+
+432
+00:26:43,680 --> 00:26:46,920
+E o círculo entrega a mesma
+resposta sem equação nenhuma:
+
+433
+00:26:46,960 --> 00:26:50,660
+o ponteiro sai de menos sessenta
+graus e tem que chegar a noventa,
+
+434
+00:26:50,700 --> 00:26:54,120
+cento e cinquenta graus, que
+são cinco doze avos da volta.
+
+435
+00:26:54,160 --> 00:26:57,760
+Cinco doze avos do período dá
+o mesmo π sobre cento e vinte.
+
+436
+00:26:57,800 --> 00:27:01,140
+Por fim, a energia total
+do par: duas partículas,
+
+437
+00:27:01,180 --> 00:27:05,200
+cada uma com meio da constante da
+mola vezes a amplitude ao quadrado,
+
+438
+00:27:05,240 --> 00:27:07,520
+total de quatro centésimos de joule.
+
+439
+00:27:07,560 --> 00:27:11,460
+Confere direto na largada, somando
+cinética e potencial das duas:
+
+440
+00:27:11,500 --> 00:27:15,350
+cada uma tem quinze milésimos de
+cinética e cinco de potencial,
+
+441
+00:27:15,420 --> 00:27:18,620
+vinte milésimos; as duas
+juntas, quatro centésimos.
+
+442
+00:27:18,660 --> 00:27:23,180
+Bateu cravado. Amplitude, fase
+e energia saíram todas da mesma
+
+443
+00:27:23,220 --> 00:27:26,880
+largada. --- Décimo exercício,
+e agora entramos nos pêndulos:
+
+444
+00:27:26,920 --> 00:27:29,420
+quatro problemas,
+subindo a escada um por um.
+
+445
+00:27:29,460 --> 00:27:31,900
+Primeiro, o famoso sino silencioso.
+
+446
+00:27:31,940 --> 00:27:34,740
+Um sino de trinta e quatro
+quilos balança numa viga,
+
+447
+00:27:34,780 --> 00:27:38,000
+com o badalo pendurado no
+mesmo eixo, numa haste leve.
+
+448
+00:27:38,040 --> 00:27:42,620
+Em pequenas oscilações, qual o comprimento
+da haste para eles balançarem juntos e o
+
+449
+00:27:42,660 --> 00:27:46,860
+sino NUNCA tocar? O sino é um corpo
+rígido girando em torno do eixo:
+
+450
+00:27:46,900 --> 00:27:50,540
+é um pêndulo físico, com o período
+que depende do momento de inércia e da
+
+451
+00:27:50,580 --> 00:27:55,180
+distância do centro de massa ao eixo. O
+badalo é praticamente um pêndulo simples,
+
+452
+00:27:55,220 --> 00:27:59,100
+uma massa na ponta de uma haste leve,
+com o período que você já conhece.
+
+453
+00:27:59,140 --> 00:28:03,600
+Soltos juntos, para o sino não tocar,
+o badalo precisa manter sempre o mesmo
+
+454
+00:28:03,640 --> 00:28:08,260
+ângulo que ele. Os dois períodos iguais:
+o comprimento sobre a gravidade igual ao
+
+455
+00:28:08,300 --> 00:28:12,760
+momento de inércia sobre a massa vezes a
+gravidade vezes a distância do centro de
+
+456
+00:28:12,800 --> 00:28:15,500
+massa. A gravidade cancela dos dois lados.
+
+457
+00:28:15,540 --> 00:28:19,700
+O comprimento sai o momento de inércia
+sobre a massa vezes essa distância:
+
+458
+00:28:19,740 --> 00:28:24,000
+oitenta e oito centímetros. E os dois
+balançam com um vírgula oitenta e oito
+
+459
+00:28:24,040 --> 00:28:26,880
+segundo de período, em silêncio absoluto.
+
+460
+00:28:26,920 --> 00:28:30,700
+Esse comprimento tem nome próprio:
+é o comprimento equivalente do sino,
+
+461
+00:28:30,740 --> 00:28:33,500
+o tamanho do pêndulo simples
+que oscila igual a ele.
+
+462
+00:28:33,540 --> 00:28:36,700
+O ponto a essa distância do
+eixo é o centro de oscilação.
+
+463
+00:28:36,740 --> 00:28:39,260
+E repara que ele fica
+abaixo do centro de massa:
+
+464
+00:28:39,300 --> 00:28:41,700
+oitenta e oito centímetros
+contra sessenta.
+
+465
+00:28:41,740 --> 00:28:45,960
+Isso acontece sempre: a massa espalhada
+em volta do centro de massa aumenta a
+
+466
+00:28:46,000 --> 00:28:49,340
+inércia de giro, e o pêndulo
+equivalente precisa ser mais longo.
+
+467
+00:28:49,380 --> 00:28:54,360
+Confere: a massa do badalo não entrou, e a
+unidade é quilograma metro quadrado sobre
+
+468
+00:28:54,400 --> 00:28:58,920
+quilograma metro, sobrando metro.
+Quem funde sino de igreja aprende isso na
+
+469
+00:28:58,960 --> 00:29:03,670
+prática: um badalo no comprimento
+errado deixa o sino completamente mudo,
+
+470
+00:29:03,720 --> 00:29:07,920
+mesmo balançando com força. --- Agora
+um pêndulo com ajuda de uma mola.
+
+471
+00:29:07,960 --> 00:29:12,000
+Uma bola de meio quilo na ponta
+de uma haste leve de um metro e,
+
+472
+00:29:12,040 --> 00:29:15,520
+bem no meio da haste, uma mola
+horizontal presa na parede,
+
+473
+00:29:15,560 --> 00:29:20,250
+relaxada quando a haste está na vertical.
+Qual é o período das pequenas oscilações?
+
+474
+00:29:20,300 --> 00:29:25,080
+A gravidade faz o torque de sempre:
+menos a massa vezes a gravidade vezes o
+
+475
+00:29:25,120 --> 00:29:29,430
+comprimento vezes o seno de θ,
+que vira θ para ângulos pequenos.
+
+476
+00:29:29,500 --> 00:29:33,340
+A mola está presa no meio,
+então ela estica só metade do arco,
+
+477
+00:29:33,380 --> 00:29:38,080
+metade do comprimento vezes θ, e puxa
+com um braço de metade do comprimento.
+
+478
+00:29:38,120 --> 00:29:42,360
+Para ângulos pequenos, a mola continua
+praticamente perpendicular à haste,
+
+479
+00:29:42,400 --> 00:29:45,440
+então essa alavanca vale
+mesmo metade do comprimento.
+
+480
+00:29:45,480 --> 00:29:49,740
+Multiplicando força pelo braço,
+metade vezes metade dá um quarto:
+
+481
+00:29:49,780 --> 00:29:54,360
+o torque da mola fica menos a constante
+da mola vezes o comprimento ao quadrado
+
+482
+00:29:54,400 --> 00:29:57,800
+sobre quatro, vezes θ.
+Também proporcional ao ângulo,
+
+483
+00:29:57,840 --> 00:30:01,780
+e também puxando de volta. Os dois
+torques restauradores se somam,
+
+484
+00:30:01,820 --> 00:30:06,420
+como duas molas trabalhando juntas, e a
+inércia é o momento de inércia da bola,
+
+485
+00:30:06,460 --> 00:30:08,700
+a massa vezes o comprimento ao quadrado.
+
+486
+00:30:08,740 --> 00:30:12,600
+Primeira pergunta da receita:
+restauração dividida por inércia.
+
+487
+00:30:12,640 --> 00:30:17,780
+Dividindo tudo pela inércia, ω ao quadrado
+fica a gravidade sobre o comprimento,
+
+488
+00:30:17,820 --> 00:30:20,980
+mais a constante da mola
+sobre quatro vezes a massa:
+
+489
+00:30:21,020 --> 00:30:23,820
+a parcela do pêndulo
+somada à parcela da mola.
+
+490
+00:30:23,860 --> 00:30:28,320
+Colocando os números da bancada, nove
+vírgula oito da gravidade mais dez da
+
+491
+00:30:28,360 --> 00:30:31,420
+mola, dezenove vírgula oito
+por segundo ao quadrado.
+
+492
+00:30:31,460 --> 00:30:34,530
+O período cai para um vírgula
+quarenta e um segundo;
+
+493
+00:30:34,580 --> 00:30:39,180
+sem a mola, esse pêndulo de um metro
+levaria dois vírgula zero um segundos.
+
+494
+00:30:39,220 --> 00:30:43,440
+Confere nos dois extremos: tira
+a mola e volta o pêndulo simples;
+
+495
+00:30:43,480 --> 00:30:48,140
+desliga a gravidade e sobra a bola com uma
+mola de um quarto da constante original,
+
+496
+00:30:48,180 --> 00:30:52,960
+porque uma mola presa na metade do braço
+anda metade e faz metade da alavanca,
+
+497
+00:30:53,000 --> 00:30:56,140
+valendo um quarto na ponta.
+Os dois limites batem.
+
+498
+00:30:56,180 --> 00:30:59,520
+--- Agora um exercício com
+derivada. Uma barra homogênea,
+
+499
+00:30:59,560 --> 00:31:03,840
+pendurada por um furo a uma distância
+do centro que a tela chama de s.
+
+500
+00:31:03,880 --> 00:31:07,180
+Onde fazer o furo para ela
+oscilar o mais rápido possível?
+
+501
+00:31:07,220 --> 00:31:11,260
+O momento de inércia em torno do furo
+vem do teorema dos eixos paralelos:
+
+502
+00:31:11,300 --> 00:31:15,100
+o do centro, massa vezes o
+comprimento ao quadrado sobre doze,
+
+503
+00:31:15,140 --> 00:31:18,060
+mais a massa vezes essa
+distância ao quadrado.
+
+504
+00:31:18,100 --> 00:31:20,980
+No período do pêndulo
+físico, a massa cancela,
+
+505
+00:31:21,020 --> 00:31:23,340
+e sobra uma função só dessa distância.
+
+506
+00:31:23,380 --> 00:31:28,080
+O dois π, a gravidade e a raiz são
+constantes positivas e não mudam onde fica
+
+507
+00:31:28,120 --> 00:31:32,300
+o mínimo. Então basta minimizar o
+comprimento ao quadrado sobre doze vezes a
+
+508
+00:31:32,340 --> 00:31:37,020
+distância, mais a própria distância. Um
+termo cai e o outro cresce conforme o furo
+
+509
+00:31:37,060 --> 00:31:40,300
+se afasta do centro: tem que haver
+um mínimo no meio do caminho.
+
+510
+00:31:40,340 --> 00:31:43,340
+Perto do centro falta alavanca
+para a gravidade puxar;
+
+511
+00:31:43,380 --> 00:31:45,780
+perto da ponta sobra inércia para girar.
+
+512
+00:31:45,820 --> 00:31:48,060
+O ponto ótimo equilibra os dois.
+
+513
+00:31:48,100 --> 00:31:50,720
+Deriva em relação à
+distância e iguala a zero:
+
+514
+00:31:50,760 --> 00:31:54,200
+a distância ao quadrado dá o
+comprimento ao quadrado sobre doze.
+
+515
+00:31:54,240 --> 00:31:58,540
+O furo ideal fica ao comprimento
+dividido por dois raiz de três do centro,
+
+516
+00:31:58,580 --> 00:32:01,980
+e essa distância tem nome:
+é o raio de giração da barra.
+
+517
+00:32:02,020 --> 00:32:06,560
+É a distância onde, se toda a massa da
+barra estivesse concentrada num ponto só,
+
+518
+00:32:06,600 --> 00:32:10,240
+o momento de inércia em torno do
+centro seria exatamente o mesmo.
+
+519
+00:32:10,280 --> 00:32:15,000
+E o período mínimo fica dois π raiz de
+duas vezes essa distância ótima sobre a
+
+520
+00:32:15,040 --> 00:32:18,960
+gravidade: igual a um pêndulo simples
+com o dobro do raio de giração.
+
+521
+00:32:19,000 --> 00:32:23,320
+Com uma régua de um metro: o furo fica
+a vinte e nove centímetros do centro e o
+
+522
+00:32:23,360 --> 00:32:26,140
+período cai para um vírgula
+cinquenta e dois segundo.
+
+523
+00:32:26,180 --> 00:32:30,300
+Pendurada pela ponta, ela demoraria
+um vírgula sessenta e quatro segundo.
+
+524
+00:32:30,340 --> 00:32:33,720
+Confere com os limites e a
+concavidade: com o furo no centro,
+
+525
+00:32:33,760 --> 00:32:37,100
+o período vai para infinito, porque a
+barra fica em equilíbrio em qualquer
+
+526
+00:32:37,140 --> 00:32:40,760
+posição; e a segunda derivada é
+positiva, então é mínimo mesmo.
+
+527
+00:32:40,800 --> 00:32:45,740
+No gráfico fica clarinho: a curva desce,
+toca o fundo no raio de giração e volta a
+
+528
+00:32:45,780 --> 00:32:49,520
+subir. --- E o último de pêndulo,
+agora caprichando na geometria.
+
+529
+00:32:49,560 --> 00:32:53,260
+Um arame rígido dobrado em V,
+com sessenta graus entre os braços,
+
+530
+00:32:53,300 --> 00:32:56,380
+os dois braços com o mesmo
+comprimento e a mesma massa,
+
+531
+00:32:56,420 --> 00:33:00,880
+pendurado pelo vértice num prego. Qual é
+o período das pequenas oscilações no plano
+
+532
+00:33:00,920 --> 00:33:05,360
+do V? Cada braço é uma barra, e o
+centro de massa dela fica no meio:
+
+533
+00:33:05,400 --> 00:33:09,280
+a metade do comprimento a partir do
+vértice, inclinado trinta graus da
+
+534
+00:33:09,320 --> 00:33:12,920
+vertical. A distância até o
+prego é a projeção vertical,
+
+535
+00:33:12,960 --> 00:33:16,000
+metade do comprimento
+vezes o cosseno de trinta:
+
+536
+00:33:16,040 --> 00:33:18,290
+raiz de três quartos do comprimento.
+
+537
+00:33:18,340 --> 00:33:22,360
+Como os dois braços são simétricos,
+o centro de massa do V inteiro fica
+
+538
+00:33:22,400 --> 00:33:25,410
+exatamente nessa altura,
+sobre o eixo central.
+
+539
+00:33:25,520 --> 00:33:29,820
+Agora o momento de inércia em torno do
+prego: cada braço gira em torno da própria
+
+540
+00:33:29,860 --> 00:33:33,780
+ponta, um terço da massa de um braço
+vezes o comprimento ao quadrado,
+
+541
+00:33:33,820 --> 00:33:38,660
+e são dois braços. Repara num detalhe
+lindo: o ângulo do V não entra no momento
+
+542
+00:33:38,700 --> 00:33:43,240
+de inércia, porque cada pedacinho do
+arame continua à mesma distância do prego,
+
+543
+00:33:43,280 --> 00:33:46,320
+dobrado ou aberto.
+No período do pêndulo físico,
+
+544
+00:33:46,360 --> 00:33:51,300
+a massa cancela, e a razão fica quatro
+vezes o comprimento sobre três raiz de
+
+545
+00:33:51,340 --> 00:33:55,680
+três vezes a gravidade. Simplificando
+e racionalizando como mostra a tela,
+
+546
+00:33:55,720 --> 00:34:00,440
+o período é quatro π sobre três,
+vezes a raiz de raiz de três vezes o
+
+547
+00:34:00,480 --> 00:34:03,760
+comprimento sobre a gravidade.
+Com braços de meio metro,
+
+548
+00:34:03,800 --> 00:34:06,760
+a conta entrega um vírgula
+vinte e cinco segundo.
+
+549
+00:34:06,800 --> 00:34:11,120
+E o comprimento equivalente: o pêndulo
+simples que balança junto com o V tem
+
+550
+00:34:11,160 --> 00:34:15,179
+setenta e sete por cento do braço,
+trinta e oito centímetros e meio.
+
+551
+00:34:15,219 --> 00:34:19,100
+Olha ele aqui do lado na tela,
+andando exatamente no mesmo compasso.
+
+552
+00:34:19,140 --> 00:34:23,460
+Confere com o sino: o centro de
+oscilação fica abaixo do centro de massa,
+
+553
+00:34:23,500 --> 00:34:26,700
+setenta e sete contra quarenta
+e três por cento do braço,
+
+554
+00:34:26,740 --> 00:34:28,940
+como sempre acontece num pêndulo físico.
+
+555
+00:34:28,980 --> 00:34:31,740
+E se a gente abrisse o V
+até virar uma barra reta,
+
+556
+00:34:31,780 --> 00:34:35,960
+o centro de massa subiria até o
+prego e o período iria para infinito:
+
+557
+00:34:36,000 --> 00:34:38,710
+a mesma física do furo no centro da régua.
+
+558
+00:34:38,800 --> 00:34:42,860
+--- Décimo primeiro exercício, abrindo
+o bloco de pequenas oscilações com uma
+
+559
+00:34:42,900 --> 00:34:47,400
+ferramenta poderosa. Muitas vezes é
+chato escrever a força ou o torque,
+
+560
+00:34:47,440 --> 00:34:51,380
+mas muito fácil escrever a energia.
+Suponha que a energia de um sistema,
+
+561
+00:34:51,420 --> 00:34:55,780
+perto do equilíbrio, tenha a forma da
+tela: uma constante vezes a velocidade do
+
+562
+00:34:55,820 --> 00:35:00,160
+desvio ao quadrado, mais ω ao
+quadrado vezes o desvio ao quadrado.
+
+563
+00:35:00,200 --> 00:35:04,210
+Esse desvio pode ser uma posição,
+um ângulo, o que o problema pedir.
+
+564
+00:35:04,300 --> 00:35:09,180
+Sem dissipação, energia conservada
+significa derivada no tempo igual a zero.
+
+565
+00:35:09,220 --> 00:35:13,820
+Deriva com a regra da cadeia: cada
+quadrado vira duas vezes ele mesmo vezes a
+
+566
+00:35:13,860 --> 00:35:17,340
+derivada. E se houver qualquer
+constante somando na energia,
+
+567
+00:35:17,380 --> 00:35:19,680
+ela simplesmente some nessa derivada.
+
+568
+00:35:19,720 --> 00:35:23,600
+Põe duas vezes a constante
+multiplicando a velocidade em evidência,
+
+569
+00:35:23,640 --> 00:35:25,920
+e o que sobra no parêntese
+tem que ser zero.
+
+570
+00:35:25,960 --> 00:35:30,320
+Como o corpo só para nos instantes de
+retorno e a velocidade não é zero o tempo
+
+571
+00:35:30,360 --> 00:35:34,980
+todo, o parêntese é zero: a aceleração
+é menos ω ao quadrado vezes o
+
+572
+00:35:35,020 --> 00:35:38,680
+desvio. Saiu direto a
+equação do MHS, com esse ω.
+
+573
+00:35:38,720 --> 00:35:43,580
+Então a receita prática é: escreve a
+energia, aproxima para desvios pequenos,
+
+574
+00:35:43,620 --> 00:35:48,100
+e lê ω ao quadrado como o número que
+multiplica o desvio ao quadrado dividido
+
+575
+00:35:48,140 --> 00:35:50,620
+pelo número que multiplica
+a velocidade ao quadrado.
+
+576
+00:35:50,660 --> 00:35:54,480
+Testa no caso que você conhece de cor:
+meio da massa vezes a velocidade ao
+
+577
+00:35:54,520 --> 00:35:58,720
+quadrado, mais meio da constante da
+mola vezes a posição ao quadrado,
+
+578
+00:35:58,760 --> 00:36:02,320
+dá ω ao quadrado igual à
+constante da mola sobre a massa.
+
+579
+00:36:02,360 --> 00:36:04,660
+Os meios se cancelam e volta o clássico.
+
+580
+00:36:04,700 --> 00:36:08,620
+Agora vamos usar esse atalho onde
+força e torque seriam um pesadelo.
+
+581
+00:36:08,660 --> 00:36:11,400
+--- Até aqui toda mola
+foi ideal, sem massa.
+
+582
+00:36:11,440 --> 00:36:15,820
+E se ela tiver massa? Uma mola de cento e
+sessenta newtons por metro e cento e vinte
+
+583
+00:36:15,860 --> 00:36:18,540
+gramas puxa um bloco
+de quatrocentos gramas.
+
+584
+00:36:18,580 --> 00:36:21,680
+Quanto muda o ω? A saída
+é o atalho da energia,
+
+585
+00:36:21,720 --> 00:36:24,140
+calculando a energia
+cinética da própria mola.
+
+586
+00:36:24,180 --> 00:36:27,640
+Supondo que ela estica por igual,
+a ponta da parede fica parada,
+
+587
+00:36:27,680 --> 00:36:31,880
+e cada pedaço anda com uma fração da
+velocidade do bloco proporcional à
+
+588
+00:36:31,920 --> 00:36:36,480
+distância até a parede. Um pedacinho bem
+curto da mola tem massa igual à massa da
+
+589
+00:36:36,520 --> 00:36:40,220
+mola dividida pelo comprimento
+total, vezes esse pedacinho,
+
+590
+00:36:40,260 --> 00:36:44,060
+porque ela é uniforme. Somando a
+energia cinética de todos os pedacinhos,
+
+591
+00:36:44,100 --> 00:36:48,440
+da parede até o bloco, aparece uma
+integral da distância ao quadrado ao longo
+
+592
+00:36:48,480 --> 00:36:52,400
+de toda a mola, que entrega o
+comprimento total ao cubo sobre três.
+
+593
+00:36:52,440 --> 00:36:55,300
+E esse comprimento ao cubo
+cancela com o denominador.
+
+594
+00:36:55,340 --> 00:37:00,300
+A mola inteira se mexe como se um terço
+da massa dela andasse junto com o bloco.
+
+595
+00:37:00,340 --> 00:37:04,840
+Um terço, e não metade, porque a
+metade perto da parede anda devagar e,
+
+596
+00:37:04,880 --> 00:37:08,840
+com a velocidade ao quadrado, contribui
+quase nada para a energia cinética.
+
+597
+00:37:08,880 --> 00:37:13,400
+Agora aplica o atalho: na energia,
+a inércia efetiva virou a massa do bloco
+
+598
+00:37:13,440 --> 00:37:18,280
+mais um terço da massa da mola, e ω ao
+quadrado é a constante da mola sobre essa
+
+599
+00:37:18,320 --> 00:37:22,940
+massa efetiva. Com os números,
+dezenove vírgula zero sete radianos por
+
+600
+00:37:22,980 --> 00:37:26,810
+segundo. Sem contar a massa
+da mola, daria vinte certinho.
+
+601
+00:37:26,900 --> 00:37:29,760
+Confere no limite: se a
+massa da mola vai a zero,
+
+602
+00:37:29,800 --> 00:37:32,720
+volta a constante da mola sobre
+a massa do bloco de sempre,
+
+603
+00:37:32,760 --> 00:37:36,500
+e aqui a correção deixou o oscilador
+quase cinco por cento mais lento.
+
+604
+00:37:36,540 --> 00:37:38,940
+É por isso que, num
+laboratório com mola real,
+
+605
+00:37:38,980 --> 00:37:42,600
+o período medido sai sempre um
+pouco maior do que o da conta ideal.
+
+606
+00:37:42,640 --> 00:37:45,620
+--- E agora sim, a pergunta
+lá do comecinho do vídeo:
+
+607
+00:37:45,660 --> 00:37:49,740
+a bolinha que rola no fundo da calha.
+Vamos resolver com o atalho da energia.
+
+608
+00:37:49,780 --> 00:37:54,480
+O centro da bolinha anda num círculo com
+raio igual ao raio da calha menos o raio
+
+609
+00:37:54,520 --> 00:37:58,880
+da bolinha, então a velocidade do
+centro é essa diferença de raios vezes a
+
+610
+00:37:58,920 --> 00:38:04,000
+velocidade angular do ângulo θ. Rolar
+sem deslizar amarra o giro à velocidade:
+
+611
+00:38:04,040 --> 00:38:07,860
+a velocidade angular de rotação é a
+velocidade do centro sobre o raio da
+
+612
+00:38:07,900 --> 00:38:12,560
+bolinha. E para uma esfera maciça, o
+momento de inércia é dois quintos da massa
+
+613
+00:38:12,600 --> 00:38:16,460
+vezes o raio ao quadrado. A cinética
+de quem rola tem duas partes,
+
+614
+00:38:16,500 --> 00:38:21,580
+andar e girar. A de girar vale um quinto
+da massa vezes a velocidade ao quadrado,
+
+615
+00:38:21,620 --> 00:38:26,300
+e somando com a de andar dá sete décimos
+da massa vezes a velocidade ao quadrado.
+
+616
+00:38:26,340 --> 00:38:30,500
+Para a mesma velocidade no centro, quem
+rola guarda mais energia cinética do que
+
+617
+00:38:30,540 --> 00:38:34,300
+quem só desliza. A potencial vem
+da altura do centro da bolinha,
+
+618
+00:38:34,340 --> 00:38:37,580
+com um menos o cosseno de
+θ. Para ângulo pequeno,
+
+619
+00:38:37,620 --> 00:38:41,019
+um menos cosseno de θ vira
+θ ao quadrado sobre dois.
+
+620
+00:38:41,059 --> 00:38:45,560
+A energia fica exatamente na forma
+do atalho: um número vezes θ ponto ao
+
+621
+00:38:45,600 --> 00:38:48,740
+quadrado, mais outro
+número vezes θ ao quadrado.
+
+622
+00:38:48,780 --> 00:38:53,480
+Divide um pelo outro: ω ao quadrado igual
+a cinco sétimos da gravidade sobre a
+
+623
+00:38:53,520 --> 00:38:56,940
+diferença dos raios, e quando a
+bolinha é bem menor que a calha,
+
+624
+00:38:56,980 --> 00:38:59,740
+cinco sétimos da gravidade
+sobre o raio da calha.
+
+625
+00:38:59,780 --> 00:39:03,340
+Deslizando sem atrito era só a
+gravidade sobre o raio da calha,
+
+626
+00:39:03,380 --> 00:39:08,040
+sem esse cinco sétimos. Então o período
+rolando é raiz de sete quintos maior:
+
+627
+00:39:08,080 --> 00:39:11,100
+dezoito por cento mais lento.
+Numa calha de meio metro,
+
+628
+00:39:11,140 --> 00:39:13,700
+dá um vírgula sessenta
+e oito segundo rolando,
+
+629
+00:39:13,740 --> 00:39:16,200
+contra um vírgula quarenta
+e dois deslizando.
+
+630
+00:39:16,240 --> 00:39:20,080
+E o porquê fica transparente:
+a gravidade tem que acelerar a bolinha e,
+
+631
+00:39:20,120 --> 00:39:24,320
+ao mesmo tempo, fazer ela girar.
+Parte da energia vai para a rotação,
+
+632
+00:39:24,360 --> 00:39:26,600
+sobra menos para andar, e ela atrasa.
+
+633
+00:39:26,640 --> 00:39:30,300
+A massa sumiu e, para bolinha
+pequena, só conta o formato:
+
+634
+00:39:30,340 --> 00:39:35,080
+uma esfera oca seria ainda mais lenta,
+porque tem mais massa longe do centro.
+
+635
+00:39:35,120 --> 00:39:37,890
+--- Pequenas oscilações
+onde o olho não enxerga:
+
+636
+00:39:37,980 --> 00:39:42,960
+dentro de uma molécula. O ácido
+clorídrico, que na tela aparece como HCl,
+
+637
+00:39:43,000 --> 00:39:45,320
+é um próton e um íon cloro ligados.
+
+638
+00:39:45,360 --> 00:39:49,760
+A energia potencial tem uma atração
+elétrica e uma repulsão muito forte quando
+
+639
+00:39:49,800 --> 00:39:53,200
+eles chegam perto demais.
+No equilíbrio, a força é zero:
+
+640
+00:39:53,240 --> 00:39:56,340
+a derivada da energia é zero
+na distância de equilíbrio,
+
+641
+00:39:56,380 --> 00:39:59,620
+um vírgula vinte e oito angstrom,
+bem na escala atômica.
+
+642
+00:39:59,660 --> 00:40:02,380
+Essa condição entrega a
+constante da repulsão,
+
+643
+00:40:02,420 --> 00:40:06,530
+que o enunciado nem precisou dar.
+E quem faz o papel da mola da ligação?
+
+644
+00:40:06,580 --> 00:40:09,860
+Perto do mínimo, toda curva
+suave parece uma parábola,
+
+645
+00:40:09,900 --> 00:40:13,580
+e a constante da mola é a segunda
+derivada da energia no mínimo.
+
+646
+00:40:13,620 --> 00:40:18,100
+Na mola comum, a energia é meio da
+constante vezes o desvio ao quadrado;
+
+647
+00:40:18,140 --> 00:40:21,980
+derivando duas vezes, sobra
+exatamente a constante da mola.
+
+648
+00:40:22,020 --> 00:40:26,180
+Substitui a constante da repulsão:
+menos dois mais onze dá nove.
+
+649
+00:40:26,220 --> 00:40:30,460
+Tudo colapsa numa expressão limpinha,
+só com a carga elementar e a distância de
+
+650
+00:40:30,500 --> 00:40:34,740
+equilíbrio. Com os números, novecentos
+e oitenta e nove newtons por metro.
+
+651
+00:40:34,780 --> 00:40:38,160
+Quase mil newtons por metro:
+uma mola bem rígida,
+
+652
+00:40:38,200 --> 00:40:40,880
+só para segurar dois átomos. E a massa?
+
+653
+00:40:40,920 --> 00:40:43,820
+Os dois átomos vibram em
+torno do centro de massa.
+
+654
+00:40:43,860 --> 00:40:48,460
+Para duas partículas presas por uma mola,
+a massa que entra é a massa reduzida:
+
+655
+00:40:48,500 --> 00:40:52,760
+o produto sobre a soma. Como o cloro
+é trinta e cinco vezes mais pesado,
+
+656
+00:40:52,800 --> 00:40:55,820
+ela fica quase igual à massa
+do hidrogênio: na prática,
+
+657
+00:40:55,860 --> 00:40:59,480
+quem balança mesmo é o hidrogênio.
+Jogando tudo na frequência,
+
+658
+00:40:59,520 --> 00:41:04,220
+a frequência dá um vírgula vinte e
+quatro vezes dez elevado a catorze hertz.
+
+659
+00:41:04,260 --> 00:41:07,270
+Mais de cem trilhões de
+vibrações por segundo.
+
+660
+00:41:07,360 --> 00:41:11,380
+E isso bate com o mundo real?
+Essa frequência cai no infravermelho,
+
+661
+00:41:11,420 --> 00:41:16,320
+e o valor medido para o ácido clorídrico
+é cerca de oito vírgula sete vezes dez
+
+662
+00:41:16,360 --> 00:41:21,060
+elevado a treze. Esse modelo clássico
+simples fica uns quarenta por cento acima,
+
+663
+00:41:21,100 --> 00:41:23,380
+mas acerta em cheio a ordem de grandeza.
+
+664
+00:41:23,420 --> 00:41:27,040
+É assim que a espectroscopia no
+infravermelho identifica moléculas:
+
+665
+00:41:27,080 --> 00:41:30,670
+cada ligação química é uma mola
+com sua própria frequência.
+
+666
+00:41:30,780 --> 00:41:34,230
+--- Último exercício,
+a superposição, em três atos:
+
+667
+00:41:34,280 --> 00:41:37,500
+mesma direção, batimento
+e figuras de Lissajous.
+
+668
+00:41:37,540 --> 00:41:41,800
+Primeiro, dois MHS na mesma
+direção e com a mesma frequência,
+
+669
+00:41:41,840 --> 00:41:44,240
+um escrito com cosseno e o outro com seno.
+
+670
+00:41:44,280 --> 00:41:48,660
+O truque é escrever os dois do
+mesmo jeito: seno de ω t é o cosseno
+
+671
+00:41:48,700 --> 00:41:53,360
+atrasado de noventa graus, já que o seno
+atinge o pico um quarto de volta depois do
+
+672
+00:41:53,400 --> 00:41:56,680
+cosseno. Agora cada um vira
+um ponteiro de tamanho um:
+
+673
+00:41:56,720 --> 00:41:59,680
+um em menos trinta graus,
+o outro em menos noventa.
+
+674
+00:41:59,720 --> 00:42:03,260
+Somar os movimentos vira somar
+os ponteiros, ponta com cauda,
+
+675
+00:42:03,300 --> 00:42:06,080
+e o ponteiro resultante
+gira junto, rígido.
+
+676
+00:42:06,120 --> 00:42:09,580
+Isso só funciona assim porque
+os dois giram com o mesmo ω;
+
+677
+00:42:09,620 --> 00:42:12,660
+se um girasse mais rápido,
+o ângulo entre eles mudaria.
+
+678
+00:42:12,700 --> 00:42:15,500
+Somando por componentes,
+um método à prova de erro:
+
+679
+00:42:15,540 --> 00:42:18,780
+na horizontal, raiz de
+três sobre dois mais zero.
+
+680
+00:42:18,820 --> 00:42:22,480
+Na vertical, menos meio
+menos um, menos três meios.
+
+681
+00:42:22,520 --> 00:42:25,540
+Aplicando Pitágoras e olhando
+o quadrante das componentes,
+
+682
+00:42:25,580 --> 00:42:29,540
+o tamanho é raiz de três, e a
+tangente dá menos raiz de três,
+
+683
+00:42:29,580 --> 00:42:32,260
+no quarto quadrante: menos sessenta graus.
+
+684
+00:42:32,300 --> 00:42:37,460
+A soma é raiz de três vezes o
+cosseno de ω t menos π sobre três.
+
+685
+00:42:37,500 --> 00:42:41,860
+Outro MHS com a mesma frequência,
+amplitude raiz de três e fase
+
+686
+00:42:41,900 --> 00:42:46,020
+exatamente no meio das duas.
+Confere pela regra do paralelogramo,
+
+687
+00:42:46,060 --> 00:42:50,900
+a lei dos cossenos para soma de vetores:
+as duas amplitudes ao quadrado mais duas
+
+688
+00:42:50,940 --> 00:42:54,140
+vezes o produto vezes o
+cosseno do ângulo entre elas,
+
+689
+00:42:54,180 --> 00:42:57,360
+sessenta graus: um mais um mais um, três.
+
+690
+00:42:57,400 --> 00:43:00,960
+Raiz de três de novo. E nas curvas
+embaixo dá para ver ao vivo:
+
+691
+00:43:01,000 --> 00:43:04,990
+a soma tem pico raiz de três e
+caminha entre as duas componentes.
+
+692
+00:43:05,040 --> 00:43:07,580
+--- Segundo ato, e esse é música pura.
+
+693
+00:43:07,620 --> 00:43:11,800
+Uma violinista afina a corda lá junto a
+um som de referência de quatrocentos e
+
+694
+00:43:11,840 --> 00:43:15,440
+quarenta hertz, e ouve o som
+pulsar três vezes por segundo.
+
+695
+00:43:15,480 --> 00:43:18,840
+Quando aperta a corda, o pulso
+sobe para quatro por segundo.
+
+696
+00:43:18,880 --> 00:43:21,810
+Qual era a nota, e ela
+deve apertar ou afrouxar?
+
+697
+00:43:21,860 --> 00:43:25,180
+Somar dois cossenos de frequências
+próximas dá um produto:
+
+698
+00:43:25,220 --> 00:43:27,920
+um cosseno rápido, com
+a média das frequências,
+
+699
+00:43:27,960 --> 00:43:30,900
+vezes um cosseno lento,
+com a metade da diferença.
+
+700
+00:43:30,940 --> 00:43:35,100
+O fator lento desenha o envelope,
+o volume que sobe e desce.
+
+701
+00:43:35,140 --> 00:43:39,440
+Como o ouvido sente a intensidade,
+tanto o pico positivo quanto o negativo do
+
+702
+00:43:39,480 --> 00:43:43,960
+cosseno lento soam altos, e o envelope
+pulsa duas vezes por volta do cosseno
+
+703
+00:43:44,000 --> 00:43:47,420
+lento: a frequência do batimento
+é a diferença entre as duas.
+
+704
+00:43:47,460 --> 00:43:51,880
+Com três batimentos por segundo, a corda
+pode estar em quatrocentos e trinta e sete
+
+705
+00:43:51,920 --> 00:43:54,160
+ou em quatrocentos e
+quarenta e três hertz.
+
+706
+00:43:54,200 --> 00:43:57,140
+O batimento sozinho só diz
+a distância até o alvo,
+
+707
+00:43:57,180 --> 00:43:59,420
+não diz se a corda está baixa ou alta.
+
+708
+00:43:59,460 --> 00:44:03,760
+Esse é o detalhe que derruba muita gente.
+Por isso ela testou apertando a cravelha.
+
+709
+00:44:03,800 --> 00:44:07,210
+Apertar a corda aumenta a
+tensão e sobe a frequência,
+
+710
+00:44:07,260 --> 00:44:10,960
+sempre. Se a corda estivesse baixa,
+em quatrocentos e trinta e sete,
+
+711
+00:44:11,000 --> 00:44:15,280
+subir aproximaria de quatrocentos e
+quarenta e o batimento cairia para dois.
+
+712
+00:44:15,320 --> 00:44:18,080
+Se estivesse acima,
+em quatrocentos e quarenta e três,
+
+713
+00:44:18,120 --> 00:44:20,900
+subir afastaria, e o
+batimento iria para quatro.
+
+714
+00:44:20,940 --> 00:44:24,880
+Ouviu quatro: a corda estava em
+quatrocentos e quarenta e três hertz,
+
+715
+00:44:24,920 --> 00:44:27,670
+um pouquinho aguda.
+Então ela tem que afrouxar,
+
+716
+00:44:27,740 --> 00:44:31,940
+devagar, até o batimento ficar
+cada vez mais lento e sumir.
+
+717
+00:44:31,980 --> 00:44:34,540
+É exatamente assim que um
+músico afina de ouvido:
+
+718
+00:44:34,580 --> 00:44:37,360
+ninguém escuta uma diferença
+isolada de três hertz,
+
+719
+00:44:37,400 --> 00:44:41,030
+mas todo mundo escuta o som
+respirando três vezes por segundo.
+
+720
+00:44:41,120 --> 00:44:45,840
+--- Terceiro ato: dois MHS
+perpendiculares, um na horizontal e outro
+
+721
+00:44:45,880 --> 00:44:49,100
+na vertical com o dobro da
+frequência. Que figura nasce?
+
+722
+00:44:49,140 --> 00:44:52,220
+Vamos começar pelo caso b,
+o mais fácil de identificar.
+
+723
+00:44:52,260 --> 00:44:56,440
+No caso b, a horizontal é a
+amplitude vezes o seno de ω t,
+
+724
+00:44:56,480 --> 00:45:00,260
+e a vertical é a amplitude
+vezes o cosseno de dois ω t.
+
+725
+00:45:00,300 --> 00:45:03,600
+Traçando pelos dois círculos
+de referência, sai esse arco.
+
+726
+00:45:03,640 --> 00:45:07,140
+Mas que curva é essa? Para
+descobrir a forma da trajetória,
+
+727
+00:45:07,180 --> 00:45:09,830
+a meta é eliminar o tempo entre x e y.
+
+728
+00:45:10,120 --> 00:45:13,300
+A chave é uma identidade
+trigonométrica bem conhecida,
+
+729
+00:45:13,340 --> 00:45:16,560
+o cosseno do arco duplo
+escrito com o seno ao quadrado.
+
+730
+00:45:16,600 --> 00:45:21,001
+Aplicando na coordenada vertical,
+ela vira a amplitude menos duas vezes a
+
+731
+00:45:21,041 --> 00:45:24,020
+amplitude vezes o seno ao quadrado de ω t.
+
+732
+00:45:24,060 --> 00:45:28,940
+E pela equação horizontal, o seno
+de ω t é justamente x dividido pela
+
+733
+00:45:28,980 --> 00:45:33,940
+amplitude. Substitui: y igual à
+amplitude menos dois x ao quadrado sobre
+
+734
+00:45:33,980 --> 00:45:37,600
+a amplitude. É uma parábola!
+O vértice fica lá em cima,
+
+735
+00:45:37,640 --> 00:45:39,980
+e as pontas embaixo, nos cantos do quadro.
+
+736
+00:45:40,020 --> 00:45:44,740
+E o ponto não fecha um laço: ele percorre
+o arco de uma ponta até a outra e volta
+
+737
+00:45:44,780 --> 00:45:47,850
+pelo mesmo caminho,
+acompanhando o vaivém do seno.
+
+738
+00:45:47,900 --> 00:45:51,680
+Agora o caso a, que troca seno
+por cosseno e cosseno por seno.
+
+739
+00:45:51,720 --> 00:45:56,451
+A vertical fica duas vezes a amplitude
+vezes o seno e o cosseno de ω t,
+
+740
+00:45:56,500 --> 00:46:00,560
+pelo seno do arco duplo. Elevando ao
+quadrado e trocando o cosseno pela razão
+
+741
+00:46:00,600 --> 00:46:04,200
+entre x e a amplitude, sai a
+equação do famoso oito deitado,
+
+742
+00:46:04,240 --> 00:46:08,740
+que cruza a origem, atinge a altura
+máxima no meio do caminho e fecha o laço.
+
+743
+00:46:08,780 --> 00:46:11,520
+Repara na lição: a mesma
+razão de frequências,
+
+744
+00:46:11,560 --> 00:46:14,720
+um para dois, e desenhos
+completamente diferentes,
+
+745
+00:46:14,760 --> 00:46:19,140
+só porque a fase mudou. A razão de
+frequências diz quantas vezes a curva toca
+
+746
+00:46:19,180 --> 00:46:21,660
+cada borda; a fase define o desenho.
+
+747
+00:46:21,700 --> 00:46:24,450
+É assim que um osciloscópio
+compara duas frequências.
+
+748
+00:46:24,560 --> 00:46:28,380
+--- Vamos olhar o caminho todo. Quem
+faz o papel da mola e da massa decidiu o
+
+749
+00:46:28,420 --> 00:46:31,780
+atrito, a esfera que solta,
+as molas, o densímetro,
+
+750
+00:46:31,820 --> 00:46:35,620
+os pêndulos, a mola com massa,
+a bolinha que rola e a molécula.
+
+751
+00:46:35,660 --> 00:46:40,420
+Em cada um deles, achar o ω foi enxergar
+a mola escondida e a inércia certa.
+
+752
+00:46:40,460 --> 00:46:43,600
+Bancada ou largada decidiu
+a esfera, o açougueiro,
+
+753
+00:46:43,640 --> 00:46:47,640
+a fase pelo gráfico e as duas
+partículas: o sistema dita o ritmo,
+
+754
+00:46:47,680 --> 00:46:49,920
+a largada escolhe o tamanho e o ângulo.
+
+755
+00:46:49,960 --> 00:46:53,980
+Energia para "quanto" e círculo
+para "quando" resolveram a equação,
+
+756
+00:46:54,020 --> 00:46:58,180
+o barco, a esfera, a fase,
+as partículas e a superposição.
+
+757
+00:46:58,220 --> 00:47:02,580
+E a conferência fechou todos. Esse é o
+módulo inteiro de movimento harmônico
+
+758
+00:47:02,620 --> 00:47:06,190
+simples: uma equação,
+um círculo e quatro perguntas.
+
+759
+00:47:06,260 --> 00:47:09,690
+--- Tudo o que a gente resolveu hoje
+carregava uma hipótese escondida:
+
+760
+00:47:09,780 --> 00:47:12,680
+nada de atrito, a energia
+guardada para sempre.
+
+761
+00:47:12,720 --> 00:47:16,240
+Olha essas duas bancadas iguais.
+A de cima balança sem parar,
+
+762
+00:47:16,280 --> 00:47:20,520
+sempre com a mesma amplitude. A de baixo
+tem o bloco preso num pistão dentro de um
+
+763
+00:47:20,560 --> 00:47:22,819
+óleo, e vai perdendo fôlego até parar.
+
+764
+00:47:22,859 --> 00:47:25,500
+E quando a energia vaza? Ainda é MHS?
+
+765
+00:47:25,540 --> 00:47:28,540
+O que acontece com o ω, com
+a amplitude, com o período?
+
+766
+00:47:28,580 --> 00:47:31,470
+E se o óleo for grosso demais,
+ele ainda chega a oscilar?
+
+767
+00:47:31,540 --> 00:47:34,920
+É isso que vem no próximo vídeo:
+oscilações amortecidas.
+
+768
+00:47:34,960 --> 00:47:39,540
+É a física do amortecedor do carro, feito
+de propósito para parar o balanço o mais
+
+769
+00:47:39,580 --> 00:47:42,740
+rápido possível sem oscilar.
+Se esse vídeo te ajudou,
+
+770
+00:47:42,780 --> 00:47:47,180
+se inscreve no canal, ativa o sininho e
+manda para aquele colega que vai fazer
+
+771
+00:47:47,220 --> 00:47:49,470
+prova de oscilações. Até a próxima!

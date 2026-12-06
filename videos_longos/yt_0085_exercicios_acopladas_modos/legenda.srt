@@ -1,0 +1,2543 @@
+1
+00:00:00,040 --> 00:00:04,220
+Três moléculas do ar: nitrogênio,
+oxigênio e gás carbônico,
+
+2
+00:00:04,260 --> 00:00:06,680
+cada uma vibrando quietinha no seu canto.
+
+3
+00:00:06,720 --> 00:00:10,600
+Agora passa por elas uma luz
+infravermelha, o calor que o chão manda de
+
+4
+00:00:10,640 --> 00:00:13,080
+volta para o céu. O nitrogênio nem liga.
+
+5
+00:00:13,120 --> 00:00:16,860
+O oxigênio também não. Mas o gás
+carbônico começa a vibrar forte,
+
+6
+00:00:16,900 --> 00:00:20,320
+com o carbono indo para um lado
+e os dois oxigênios para o outro,
+
+7
+00:00:20,360 --> 00:00:24,740
+e a luz chega mais fraca do outro lado.
+Então a pergunta deste vídeo é essa:
+
+8
+00:00:24,780 --> 00:00:28,560
+por que o gás carbônico segura o
+infravermelho e o nitrogênio não?
+
+9
+00:00:28,600 --> 00:00:33,160
+A resposta é um modo normal, e ela vem
+com a conta inteira no último exercício.
+
+10
+00:00:33,200 --> 00:00:36,780
+No caminho, a gente ainda resolve
+aquele desafio das quatro contas.
+
+11
+00:00:36,820 --> 00:00:39,660
+Fica comigo até lá.
+Bem-vindos ao Parallax Lab,
+
+12
+00:00:39,700 --> 00:00:42,240
+e a mais um episódio da nossa Física Dois.
+
+13
+00:00:42,280 --> 00:00:46,280
+Hoje é dia de exercício: o módulo
+inteiro de oscilações acopladas,
+
+14
+00:00:46,320 --> 00:00:49,300
+resolvido do começo ao fim,
+com a conta inteira.
+
+15
+00:00:49,340 --> 00:00:52,940
+A gente começa com dois carrinhos
+num trilho, lê uma solução pronta,
+
+16
+00:00:52,980 --> 00:00:57,460
+dá um empurrão num bloco e vê a energia
+passar de um pêndulo para o outro e travar
+
+17
+00:00:57,500 --> 00:00:59,820
+no meio do caminho quando
+eles não são iguais.
+
+18
+00:00:59,860 --> 00:01:03,200
+Depois vêm duas massas penduradas
+que escondem a razão áurea,
+
+19
+00:01:03,240 --> 00:01:06,100
+o desafio das quatro contas,
+uma corda de piano,
+
+20
+00:01:06,140 --> 00:01:08,900
+um pêndulo que fica parado
+mesmo sendo empurrado,
+
+21
+00:01:08,940 --> 00:01:12,820
+e o gás carbônico. Cada exercício é
+um pouco mais difícil que o anterior:
+
+22
+00:01:12,860 --> 00:01:16,300
+os dois primeiros são para aquecer.
+E este vídeo fecha um ciclo:
+
+23
+00:01:16,340 --> 00:01:19,740
+com ele terminam os três módulos
+de oscilações da Física Dois,
+
+24
+00:01:19,780 --> 00:01:23,060
+o movimento harmônico simples,
+as amortecidas e forçadas,
+
+25
+00:01:23,100 --> 00:01:27,800
+e agora as acopladas. Daqui para a frente
+as oscilações começam a andar pelo espaço,
+
+26
+00:01:27,840 --> 00:01:30,580
+e isso a gente vai ver no
+módulo de ondas mecânicas.
+
+27
+00:01:30,620 --> 00:01:34,640
+Pega papel e caneta, pausa antes de
+cada resolução para tentar sozinho,
+
+28
+00:01:34,680 --> 00:01:38,240
+e bora. Antes do primeiro exercício,
+uma combinação de escrita,
+
+29
+00:01:38,280 --> 00:01:40,560
+porque ela aparece em
+todas as contas de hoje.
+
+30
+00:01:40,600 --> 00:01:43,700
+Um ponto em cima do x quer
+dizer: derivada no tempo,
+
+31
+00:01:43,740 --> 00:01:46,980
+a velocidade. Dois pontos,
+derivada duas vezes,
+
+32
+00:01:47,020 --> 00:01:50,320
+a aceleração. É só um jeito
+curto de escrever a mesma coisa:
+
+33
+00:01:50,360 --> 00:01:52,660
+em vez de d x d t, um pontinho.
+
+34
+00:01:52,700 --> 00:01:56,480
+Com três ou quatro massas na tela,
+isso economiza muita tinta.
+
+35
+00:01:56,520 --> 00:02:00,640
+Vamos à receita do módulo. Primeiro
+passo: escreve uma equação por massa,
+
+36
+00:02:00,680 --> 00:02:03,440
+com todas as molas que
+encostam nela. Segundo:
+
+37
+00:02:03,480 --> 00:02:07,400
+acha os modos, os padrões em que
+todo mundo oscila no mesmo ritmo;
+
+38
+00:02:07,440 --> 00:02:11,260
+às vezes basta somar e subtrair
+as equações, às vezes precisa do
+
+39
+00:02:11,300 --> 00:02:15,620
+determinante. Terceiro: monta
+a solução como soma dos modos,
+
+40
+00:02:15,660 --> 00:02:19,660
+e usa as condições iniciais para
+dizer quanto de cada modo entra.
+
+41
+00:02:19,700 --> 00:02:23,860
+E o quarto é conferir: substituir
+de volta, olhar um caso-limite,
+
+42
+00:02:23,900 --> 00:02:28,140
+ver se o número faz sentido. Todo
+exercício de hoje termina com esse tique.
+
+43
+00:02:28,180 --> 00:02:31,620
+Primeiro aquecimento. Dois
+carrinhos iguais num trilho de ar,
+
+44
+00:02:31,660 --> 00:02:34,480
+presos um no outro por
+uma mola, e mais nada.
+
+45
+00:02:34,520 --> 00:02:39,320
+Afasta os dois e solta. A pergunta é:
+isso é um movimento harmônico simples?
+
+46
+00:02:39,360 --> 00:02:43,900
+E o período é maior ou menor que o de um
+carrinho só preso numa parede pela mesma
+
+47
+00:02:43,940 --> 00:02:47,200
+mola? Começa pelo de referência:
+um carrinho na parede,
+
+48
+00:02:47,240 --> 00:02:51,960
+a mola puxa de volta, e a frequência é a
+raiz da constante da mola sobre a massa,
+
+49
+00:02:52,000 --> 00:02:56,580
+quatro radianos por segundo. O período
+dá um vírgula cinquenta e sete segundo.
+
+50
+00:02:56,620 --> 00:02:59,100
+Até aqui é o ensino médio. Agora o par.
+
+51
+00:02:59,140 --> 00:03:01,940
+Passo um da receita:
+uma equação por carrinho.
+
+52
+00:03:01,980 --> 00:03:06,320
+Aqui aparece o ponto: x₁ dois pontos
+é a aceleração do carrinho um.
+
+53
+00:03:06,360 --> 00:03:09,740
+A mola puxa o carrinho um para a
+direita quando ela está esticada,
+
+54
+00:03:09,780 --> 00:03:12,560
+e puxa o dois para a
+esquerda com a mesma força.
+
+55
+00:03:12,600 --> 00:03:15,880
+Somando as duas equações,
+as forças da mola se cancelam:
+
+56
+00:03:15,920 --> 00:03:19,720
+o centro de massa não acelera.
+Ele fica parado ou anda reto,
+
+57
+00:03:19,760 --> 00:03:23,880
+para sempre. Subtraindo, aparece a
+variação da distância entre eles,
+
+58
+00:03:23,920 --> 00:03:28,860
+u, o quanto a mola estica ou encolhe:
+a aceleração dela é menos duas vezes a
+
+59
+00:03:28,900 --> 00:03:31,400
+constante da mola sobre a massa, vezes u.
+
+60
+00:03:31,440 --> 00:03:35,500
+Cada carrinho sente a mola, e os
+dois aceleram um em direção ao outro:
+
+61
+00:03:35,540 --> 00:03:39,640
+por isso a distância entre eles encolhe
+com o dobro da aceleração de cada um.
+
+62
+00:03:39,680 --> 00:03:44,120
+Então é um movimento harmônico simples,
+sim, mas dessa variação da distância:
+
+63
+00:03:44,160 --> 00:03:46,940
+cinco vírgula sessenta e
+seis radianos por segundo,
+
+64
+00:03:46,980 --> 00:03:49,800
+período de um vírgula onze segundo. Menor.
+
+65
+00:03:49,840 --> 00:03:53,480
+Conferindo: a razão dos períodos
+é um sobre raiz de dois.
+
+66
+00:03:53,520 --> 00:03:57,560
+E aqui está a novidade da faculdade:
+esse sistema tem dois modos,
+
+67
+00:03:57,600 --> 00:04:00,820
+um que oscila e um que só
+desliza, com frequência zero.
+
+68
+00:04:00,860 --> 00:04:04,920
+Dá um empurrão nos dois juntos,
+e o par anda e oscila ao mesmo tempo.
+
+69
+00:04:04,960 --> 00:04:07,720
+Olha as setas de velocidade
+presas nos carrinhos:
+
+70
+00:04:07,760 --> 00:04:12,200
+elas crescem e encolhem enquanto eles
+vibram, e o par todo segue andando para a
+
+71
+00:04:12,240 --> 00:04:16,050
+direita. Guarda isso, porque a
+molécula do final tem um modo igual.
+
+72
+00:04:16,220 --> 00:04:20,460
+Segundo aquecimento, e aqui o jogo
+vira: a solução já vem pronta,
+
+73
+00:04:20,500 --> 00:04:24,400
+e a gente tem que ler o sistema
+nela. Mesma bancada de três molas,
+
+74
+00:04:24,440 --> 00:04:27,980
+meio quilo em cada bloco.
+Solta. De onde os blocos saíram,
+
+75
+00:04:28,020 --> 00:04:30,770
+quanto valem as molas, e quem é cada modo?
+
+76
+00:04:30,860 --> 00:04:35,660
+No instante zero os dois cossenos valem
+um: o bloco um sai de três centímetros,
+
+77
+00:04:35,700 --> 00:04:39,540
+o dois de um. Para a
+velocidade, deriva: x₁ ponto.
+
+78
+00:04:39,580 --> 00:04:44,020
+A derivada do cosseno é menos seno,
+e o quatro e o oito de dentro descem
+
+79
+00:04:44,060 --> 00:04:47,360
+multiplicando. No instante
+zero todo seno é zero:
+
+80
+00:04:47,400 --> 00:04:50,600
+os dois blocos saíram do
+repouso. Derivando de novo,
+
+81
+00:04:50,640 --> 00:04:53,200
+x₁ dois pontos: a aceleração.
+
+82
+00:04:53,240 --> 00:04:58,060
+O quatro e o oito descem mais uma vez, e
+fica menos trinta e dois no primeiro termo
+
+83
+00:04:58,100 --> 00:05:01,320
+e menos sessenta e quatro
+no segundo. Agora a leitura:
+
+84
+00:05:01,360 --> 00:05:05,840
+o pedaço dois cosseno de quatro t
+aparece igualzinho nos dois blocos:
+
+85
+00:05:05,880 --> 00:05:08,800
+é o modo em fase, com
+quatro radianos por segundo.
+
+86
+00:05:08,840 --> 00:05:12,300
+O pedaço cosseno de oito t
+aparece com sinal trocado:
+
+87
+00:05:12,340 --> 00:05:17,550
+é o modo em oposição, com oito. A solução
+é literalmente a soma dos dois modos.
+
+88
+00:05:17,620 --> 00:05:22,280
+No modo em fase a mola do meio não estica,
+e a frequência ao quadrado é a mola da
+
+89
+00:05:22,320 --> 00:05:26,380
+parede sobre a massa: a constante
+da mola dá oito newtons por metro.
+
+90
+00:05:26,420 --> 00:05:29,820
+Como os dois blocos andam juntos,
+a mola do meio vai de carona,
+
+91
+00:05:29,860 --> 00:05:34,360
+sem fazer força nenhuma. No modo em
+oposição a mola do meio estica o dobro,
+
+92
+00:05:34,400 --> 00:05:37,880
+e aparece duas vezes kappa:
+a mola do meio dá doze.
+
+93
+00:05:37,920 --> 00:05:42,760
+Cada bloco afasta uma ponta para o seu
+lado, então o esticamento dela é o dobro
+
+94
+00:05:42,800 --> 00:05:47,880
+do deslocamento de cada bloco. Conferindo:
+substitui tudo na equação do bloco um.
+
+95
+00:05:47,920 --> 00:05:51,520
+Os termos em quatro t se
+cancelam, os em oito t também.
+
+96
+00:05:51,560 --> 00:05:56,640
+A solução obedece à física. Mais uma
+leitura, e essa é a que mais ensina.
+
+97
+00:05:56,680 --> 00:06:01,580
+No instante zero tudo está parado, então
+a energia inteira está nas três molas:
+
+98
+00:06:01,620 --> 00:06:05,580
+as duas da parede e a do meio,
+que está esticada de três menos um,
+
+99
+00:06:05,620 --> 00:06:10,080
+dois centímetros. Somando as três molas,
+seis vírgula quatro milijoules.
+
+100
+00:06:10,120 --> 00:06:13,620
+As parcelas estão escritas na
+tela; o que interessa é o total,
+
+101
+00:06:13,660 --> 00:06:16,080
+porque é ele que vai se
+repartir entre os modos.
+
+102
+00:06:16,120 --> 00:06:20,680
+Então vem a pergunta que interessa: quanto
+desses seis vírgula quatro milijoules é
+
+103
+00:06:20,720 --> 00:06:25,080
+de cada modo? Só o modo em fase são
+dois centímetros nos dois blocos,
+
+104
+00:06:25,120 --> 00:06:28,670
+a mola do meio nem estica:
+três vírgula dois milijoules.
+
+105
+00:06:28,720 --> 00:06:32,120
+Só o modo em oposição é um
+centímetro para cada lado,
+
+106
+00:06:32,160 --> 00:06:35,760
+e aí a mola do meio estica
+dois: as parcelas mudam,
+
+107
+00:06:35,800 --> 00:06:38,540
+mas o total dá de novo três vírgula dois.
+
+108
+00:06:38,580 --> 00:06:43,500
+E três vírgula dois mais três vírgula
+dois dá exatamente os seis vírgula quatro.
+
+109
+00:06:43,540 --> 00:06:48,400
+Não sobra termo cruzado nenhum: as barras
+dos dois modos somam exatamente os seis
+
+110
+00:06:48,440 --> 00:06:52,420
+vírgula quatro o tempo todo. Cada
+modo é um oscilador independente,
+
+111
+00:06:52,460 --> 00:06:55,900
+com a sua energia guardada, e ela
+não passa de um modo para o outro.
+
+112
+00:06:55,940 --> 00:06:59,920
+Conferindo mais uma coisa:
+a frequência rápida é o dobro da lenta,
+
+113
+00:06:59,960 --> 00:07:03,220
+então depois de um período do
+modo lento tudo volta igual.
+
+114
+00:07:03,260 --> 00:07:07,460
+A cada um vírgula cinquenta e sete
+segundo o modo lento fecha uma volta,
+
+115
+00:07:07,500 --> 00:07:10,560
+o rápido fecha duas, e o
+desenho recomeça do zero.
+
+116
+00:07:10,600 --> 00:07:13,280
+Se a razão entre as
+frequências fosse irracional,
+
+117
+00:07:13,320 --> 00:07:17,100
+sem virar fração de inteiros,
+os blocos nunca repetiriam o caminho.
+
+118
+00:07:17,140 --> 00:07:20,120
+Daqui para a frente o nível
+sobe. A mesma bancada,
+
+119
+00:07:20,160 --> 00:07:24,300
+os dois blocos parados no equilíbrio,
+e um martelinho bate no bloco dois,
+
+120
+00:07:24,340 --> 00:07:28,760
+que sai com velocidade v. Sem números
+ainda: qual é a posição de cada bloco em
+
+121
+00:07:28,800 --> 00:07:32,540
+qualquer instante? Primeiro,
+as condições: posições zero,
+
+122
+00:07:32,580 --> 00:07:35,660
+o bloco um parado, o bloco
+dois com velocidade v.
+
+123
+00:07:35,700 --> 00:07:38,060
+Passo dois da receita: os modos.
+
+124
+00:07:38,100 --> 00:07:41,840
+Nessa bancada, a semissoma e
+a semidiferença das posições,
+
+125
+00:07:41,880 --> 00:07:46,280
+q₁ e q₂, são osciladores
+independentes, cada um no seu ritmo.
+
+126
+00:07:46,320 --> 00:07:49,720
+Traduzindo as condições para
+eles: os dois começam em zero,
+
+127
+00:07:49,760 --> 00:07:54,190
+e as velocidades são a média e a meia
+diferença das velocidades dos blocos:
+
+128
+00:07:54,240 --> 00:07:56,700
+v sobre dois e menos v sobre dois.
+
+129
+00:07:56,740 --> 00:07:59,680
+Quem começa em zero e
+com velocidade é um seno,
+
+130
+00:07:59,720 --> 00:08:03,360
+e a amplitude é a velocidade
+inicial dividida pela frequência.
+
+131
+00:08:03,400 --> 00:08:07,820
+Para conferir, deriva: q₁ ponto
+no zero devolve v sobre dois.
+
+132
+00:08:07,860 --> 00:08:11,800
+Voltando aos blocos:
+x₁ é a soma de q₁ e q₂.
+
+133
+00:08:11,840 --> 00:08:16,300
+E x₂ é a diferença. Cada bloco
+é uma combinação de dois senos,
+
+134
+00:08:16,340 --> 00:08:21,100
+um lento e um rápido, e a amplitude de
+cada pedaço é inversamente proporcional à
+
+135
+00:08:21,140 --> 00:08:25,520
+sua frequência: o modo rápido entra menor,
+porque o mesmo empurrão inverte o
+
+136
+00:08:25,560 --> 00:08:27,940
+movimento mais cedo e ele não chega longe.
+
+137
+00:08:27,980 --> 00:08:32,960
+Conferindo: no instante zero, a velocidade
+do bloco um dá v sobre dois vezes
+
+138
+00:08:33,000 --> 00:08:35,890
+um menos um, zero; e a do dois dá v.
+
+139
+00:08:35,940 --> 00:08:40,540
+Exatamente o empurrão do enunciado.
+Agora o mesmo empurrão em dois pêndulos:
+
+140
+00:08:40,580 --> 00:08:43,379
+duzentos e cinquenta gramas
+pendurados em meio metro,
+
+141
+00:08:43,419 --> 00:08:46,300
+ligados por uma mola de vinte
+e cinco newtons por metro,
+
+142
+00:08:46,340 --> 00:08:49,200
+e o pêndulo dois sai com
+dez centímetros por segundo.
+
+143
+00:08:49,240 --> 00:08:52,210
+Onde não tem parede,
+quem segura? A gravidade.
+
+144
+00:08:52,260 --> 00:08:56,500
+Para ângulo pequeno, o peso puxa a
+bolinha de volta com força proporcional ao
+
+145
+00:08:56,540 --> 00:09:00,600
+deslocamento, e a constante é a
+massa vezes g sobre o comprimento:
+
+146
+00:09:00,640 --> 00:09:05,200
+a mola da gravidade. Com esses números,
+quatro vírgula nove newtons por metro.
+
+147
+00:09:05,240 --> 00:09:09,340
+Chamando o comprimento do fio de l e
+a constante da mola do meio de kappa,
+
+148
+00:09:09,380 --> 00:09:12,960
+a bancada e os pêndulos viram
+exatamente o mesmo problema.
+
+149
+00:09:13,000 --> 00:09:17,500
+O modo em fase só sente a gravidade:
+frequência ao quadrado g sobre l,
+
+150
+00:09:17,540 --> 00:09:21,680
+dezenove vírgula seis, quatro vírgula
+quarenta e três radianos por segundo.
+
+151
+00:09:21,720 --> 00:09:25,020
+O modo em oposição soma duas
+vezes kappa sobre a massa,
+
+152
+00:09:25,060 --> 00:09:27,280
+duzentos: catorze vírgula oito.
+
+153
+00:09:27,320 --> 00:09:31,860
+Uma mola forte desse jeito deixa o segundo
+modo mais de três vezes mais rápido.
+
+154
+00:09:31,900 --> 00:09:36,320
+As amplitudes saem da fórmula de antes:
+velocidade sobre duas vezes cada
+
+155
+00:09:36,360 --> 00:09:40,280
+frequência, um vírgula treze e zero
+vírgula trinta e quatro centímetro.
+
+156
+00:09:40,320 --> 00:09:42,960
+E as posições,
+em centímetros, ficam assim.
+
+157
+00:09:43,000 --> 00:09:46,450
+O balanço lento manda, com um
+tremidinho rápido por cima.
+
+158
+00:09:46,500 --> 00:09:50,880
+Conferindo a hipótese: o maior desvio
+possível é um vírgula quarenta e sete
+
+159
+00:09:50,920 --> 00:09:54,000
+centímetro em cinquenta,
+menos de dois graus.
+
+160
+00:09:54,040 --> 00:09:57,710
+Ângulo pequeno de verdade:
+a mola da gravidade vale.
+
+161
+00:09:57,860 --> 00:10:02,521
+Essa é a pergunta do módulo inteiro: como
+dois pêndulos ligados por uma mola trocam
+
+162
+00:10:02,561 --> 00:10:07,790
+a energia sozinhos? Os mesmos pêndulos,
+desta vez ligados por uma mola bem fraca,
+
+163
+00:10:07,840 --> 00:10:12,040
+zero vírgula vinte newton por metro.
+Afasta o primeiro cinco centímetros e
+
+164
+00:10:12,080 --> 00:10:16,600
+solta, com o segundo parado. Quanto tempo
+até o primeiro parar e o segundo ficar com
+
+165
+00:10:16,640 --> 00:10:21,620
+tudo? Os modos de novo: a semissoma e a
+semidiferença começam as duas em dois e
+
+166
+00:10:21,660 --> 00:10:24,660
+meio centímetros, paradas,
+então são cossenos.
+
+167
+00:10:24,700 --> 00:10:27,560
+As frequências: quatro
+vírgula quarenta e três e,
+
+168
+00:10:27,600 --> 00:10:30,200
+com a mola fraca, quatro vírgula sessenta.
+
+169
+00:10:30,240 --> 00:10:32,720
+Quase iguais, e é aí que mora a graça.
+
+170
+00:10:32,760 --> 00:10:37,620
+Cada pêndulo é a soma ou a diferença de
+dois cossenos de frequências vizinhas.
+
+171
+00:10:37,660 --> 00:10:40,800
+E soma de cossenos tem uma
+identidade de trigonometria:
+
+172
+00:10:40,840 --> 00:10:45,020
+vira duas vezes o cosseno da média
+vezes o cosseno da meia diferença.
+
+173
+00:10:45,060 --> 00:10:47,300
+A diferença vira um produto de senos.
+
+174
+00:10:47,340 --> 00:10:50,980
+Aplicando: o pêndulo um balança
+na média das frequências,
+
+175
+00:10:51,020 --> 00:10:55,140
+dentro de um cosseno lento;
+o pêndulo dois, dentro de um seno lento.
+
+176
+00:10:55,180 --> 00:10:58,980
+O fator rápido é o balanço de
+cada pêndulo; o fator lento,
+
+177
+00:10:59,020 --> 00:11:01,940
+essa envoltória tracejada
+que abraça o gráfico,
+
+178
+00:11:01,980 --> 00:11:06,900
+é quem comanda a troca de energia. E o
+lento de um está noventa graus defasado do
+
+179
+00:11:06,940 --> 00:11:10,350
+lento do outro: quando um está
+no máximo, o outro está no zero.
+
+180
+00:11:10,420 --> 00:11:13,920
+Conferindo no instante zero:
+o primeiro dá cinco centímetros,
+
+181
+00:11:13,960 --> 00:11:16,860
+o segundo dá zero. Exatamente o início.
+
+182
+00:11:16,900 --> 00:11:19,910
+O primeiro pêndulo para
+quando o cosseno lento zera:
+
+183
+00:11:20,000 --> 00:11:24,060
+meia diferença das frequências
+vezes o tempo igual a π sobre dois.
+
+184
+00:11:24,100 --> 00:11:28,700
+Dá dezessete vírgula sete segundos. Como
+cada balanço leva um vírgula trinta e nove
+
+185
+00:11:28,740 --> 00:11:32,240
+segundo, são uns treze balanços
+até a energia toda passar.
+
+186
+00:11:32,280 --> 00:11:35,920
+E a energia: cada pêndulo guarda
+o quadrado da sua envoltória,
+
+187
+00:11:35,960 --> 00:11:38,560
+então a do primeiro cai
+como cosseno ao quadrado,
+
+188
+00:11:38,600 --> 00:11:41,080
+e a do segundo sobe como seno ao quadrado.
+
+189
+00:11:41,120 --> 00:11:44,640
+Perto de seis milijoules nos
+pêndulos, a soma quase não muda,
+
+190
+00:11:44,680 --> 00:11:48,780
+só troca de dono: ela oscila entre
+seis vírgula um e seis vírgula quatro,
+
+191
+00:11:48,820 --> 00:11:50,960
+porque a mola fraca guarda um pedacinho.
+
+192
+00:11:51,000 --> 00:11:55,520
+Como a mola é fraca, os dois modos têm
+frequências quase iguais e levam muitos
+
+193
+00:11:55,560 --> 00:11:59,940
+ciclos para sair de passo: é essa ponte
+leve que entrega um pouquinho de energia a
+
+194
+00:11:59,980 --> 00:12:02,490
+cada balanço, sempre no ritmo certo.
+
+195
+00:12:02,540 --> 00:12:05,700
+Dá para prever isso sem a
+raiz exata: com mola fraca,
+
+196
+00:12:05,740 --> 00:12:09,700
+a raiz de um mais um número pequeno
+é quase um mais a metade dele,
+
+197
+00:12:09,740 --> 00:12:13,380
+e a diferença das frequências
+fica a mola do meio sobre a massa,
+
+198
+00:12:13,420 --> 00:12:17,361
+dividida pela frequência de um pêndulo.
+O atalho entrega zero vírgula cento e
+
+199
+00:12:17,401 --> 00:12:22,080
+oitenta e um, colado no zero vírgula cento
+e setenta e sete radianos por segundo da
+
+200
+00:12:22,120 --> 00:12:25,720
+conta exata. Conferindo:
+o atalho erra dois por cento.
+
+201
+00:12:25,760 --> 00:12:29,360
+E a energia vai e volta a cada
+trinta e cinco segundos e meio:
+
+202
+00:12:29,400 --> 00:12:33,180
+a frequência dessa ida e volta,
+zero vírgula zero vinte e oito hertz,
+
+203
+00:12:33,220 --> 00:12:35,460
+é a diferença das frequências dos modos.
+
+204
+00:12:35,500 --> 00:12:40,340
+É a mesma conta do batimento do ensino
+médio, só que aqui o que pulsa é a energia
+
+205
+00:12:40,380 --> 00:12:44,160
+passando de um pêndulo para o outro.
+Mola duas vezes mais fraca,
+
+206
+00:12:44,200 --> 00:12:48,350
+troca duas vezes mais lenta.
+E se os pêndulos não forem iguais?
+
+207
+00:12:48,440 --> 00:12:52,240
+O segundo agora é quatro vírgula
+quatro centímetros mais comprido,
+
+208
+00:12:52,280 --> 00:12:55,840
+com a mesma mola fraca e o mesmo
+início: o primeiro afastado,
+
+209
+00:12:55,880 --> 00:12:58,930
+o segundo parado. Quanto da
+energia chega no segundo?
+
+210
+00:12:59,020 --> 00:13:02,630
+As equações mudam pouco: cada
+pêndulo com a sua gravidade,
+
+211
+00:13:02,720 --> 00:13:05,420
+g sobre o seu comprimento,
+mais a mola do meio.
+
+212
+00:13:05,460 --> 00:13:09,640
+Com números: vinte vírgula quatro para
+o primeiro e dezoito vírgula oito para o
+
+213
+00:13:09,680 --> 00:13:14,340
+segundo. Com os dois lados diferentes,
+soma e diferença não desacoplam mais nada.
+
+214
+00:13:14,380 --> 00:13:18,880
+É hora do caminho geral. O caminho geral:
+procura um padrão em que os dois oscilam
+
+215
+00:13:18,920 --> 00:13:21,980
+no mesmo ritmo, com
+amplitudes A um e A dois.
+
+216
+00:13:22,020 --> 00:13:26,660
+Procurando a frequência ω, isso vira uma
+matriz vezes o vetor das amplitudes igual
+
+217
+00:13:26,700 --> 00:13:29,700
+a zero. Para ter solução
+diferente de tudo zero,
+
+218
+00:13:29,740 --> 00:13:32,300
+o determinante dessa
+matriz tem que ser zero.
+
+219
+00:13:32,340 --> 00:13:35,020
+É o passo dois da receita
+na versão de faculdade.
+
+220
+00:13:35,060 --> 00:13:38,080
+Resolvendo a equação do
+segundo grau em ω ao quadrado:
+
+221
+00:13:38,120 --> 00:13:40,320
+a média, mais ou menos uma raiz.
+
+222
+00:13:40,360 --> 00:13:43,580
+Os dois modos ficam em quatro
+vírgula trinta no modo lento,
+
+223
+00:13:43,620 --> 00:13:47,280
+e quatro vírgula cinquenta e cinco
+radianos por segundo no rápido.
+
+224
+00:13:47,320 --> 00:13:50,860
+E as formas dos modos entortam:
+no plano das posições,
+
+225
+00:13:50,900 --> 00:13:54,440
+as retas que eram as diagonais
+giram vinte e dois graus e meio.
+
+226
+00:13:54,480 --> 00:13:58,640
+O ângulo téta, vinte e dois graus e meio,
+é medido a partir do eixo do primeiro
+
+227
+00:13:58,680 --> 00:14:03,080
+pêndulo, e o ponto que marca as posições
+anda ao longo dessas retas inclinadas.
+
+228
+00:14:03,120 --> 00:14:05,980
+O modo lento fica quase
+só no pêndulo comprido,
+
+229
+00:14:06,020 --> 00:14:09,400
+o rápido quase só no curto.
+Conferindo o caso-limite:
+
+230
+00:14:09,440 --> 00:14:14,040
+com os pêndulos iguais, a diferença
+zera, a tangente de dois téta explode,
+
+231
+00:14:14,080 --> 00:14:17,880
+dois téta vai para noventa graus
+e téta volta a quarenta e cinco.
+
+232
+00:14:17,920 --> 00:14:22,160
+As diagonais de sempre. O ponto de
+partida, cinco centímetros no primeiro e
+
+233
+00:14:22,200 --> 00:14:25,240
+zero no segundo, se divide
+nas duas retas tortas:
+
+234
+00:14:25,280 --> 00:14:28,780
+cosseno de téta no modo rápido
+e seno de téta no lento.
+
+235
+00:14:28,820 --> 00:14:31,640
+Com a amplitude inicial
+A de cinco centímetros,
+
+236
+00:14:31,680 --> 00:14:36,580
+cada pedaço oscila no seu ritmo. O pêndulo
+dois recebe a parte de cada modo que cai
+
+237
+00:14:36,620 --> 00:14:39,930
+no eixo dele, e as duas
+aparecem com sinais opostos:
+
+238
+00:14:39,980 --> 00:14:44,190
+seno vezes cosseno de téta,
+vezes a diferença de dois cossenos.
+
+239
+00:14:44,240 --> 00:14:47,620
+Seno vezes cosseno é meio
+seno do dobro do ângulo.
+
+240
+00:14:47,660 --> 00:14:50,900
+O máximo vem quando os dois
+cossenos ficam opostos:
+
+241
+00:14:50,940 --> 00:14:55,680
+a amplitude do segundo pêndulo chega a
+A vezes seno de quarenta e cinco graus,
+
+242
+00:14:55,720 --> 00:14:58,300
+setenta e um por cento.
+Nunca mais que isso.
+
+243
+00:14:58,340 --> 00:15:02,840
+E a energia vai com o quadrado: zero
+vírgula setenta e um ao quadrado é meio.
+
+244
+00:15:02,880 --> 00:15:05,660
+Quatro centímetros a mais
+num pêndulo de meio metro,
+
+245
+00:15:05,700 --> 00:15:09,230
+quase nove por cento, e só
+metade da energia atravessa.
+
+246
+00:15:09,280 --> 00:15:13,760
+Essa é a armadilha do módulo:
+a troca completa exige pêndulos iguais.
+
+247
+00:15:13,800 --> 00:15:16,980
+A fórmula geral é o quadrado
+do seno de dois téta:
+
+248
+00:15:17,020 --> 00:15:21,280
+quatro c ao quadrado sobre delta ao
+quadrado mais quatro c ao quadrado.
+
+249
+00:15:21,320 --> 00:15:26,120
+Aqui delta é a desafinação entre os
+pêndulos e c é o acoplamento da mola:
+
+250
+00:15:26,160 --> 00:15:29,340
+quanto mais desafinado em relação
+ao tamanho do acoplamento,
+
+251
+00:15:29,380 --> 00:15:33,480
+menos passa. É a mesma ideia da
+ressonância: energia só atravessa bem
+
+252
+00:15:33,520 --> 00:15:36,420
+entre ritmos iguais.
+Conferindo por simulação,
+
+253
+00:15:36,460 --> 00:15:39,740
+integrando as equações:
+cinquenta por cento cravado,
+
+254
+00:15:39,780 --> 00:15:42,520
+e a meia troca acontece
+em doze segundos e pouco.
+
+255
+00:15:42,560 --> 00:15:46,200
+A conta é feita sobre a energia que
+o primeiro pêndulo tinha no começo.
+
+256
+00:15:46,240 --> 00:15:49,600
+Mais rápido que antes,
+e incompleto. Exercício seis,
+
+257
+00:15:49,640 --> 00:15:53,000
+e é vertical: uma mola
+presa no teto, uma massa,
+
+258
+00:15:53,040 --> 00:15:56,480
+outra mola igual, outra massa.
+Puxa a de baixo e solta:
+
+259
+00:15:56,520 --> 00:16:00,100
+o movimento sai bagunçado.
+A missão é achar os dois modos,
+
+260
+00:16:00,140 --> 00:16:02,400
+e o enunciado sugere um caminho elegante.
+
+261
+00:16:02,440 --> 00:16:07,180
+A massa de cima sente as duas molas:
+a de cima puxa contra o deslocamento dela,
+
+262
+00:16:07,220 --> 00:16:09,360
+a de baixo puxa contra a diferença.
+
+263
+00:16:09,400 --> 00:16:12,040
+A de baixo sente só uma mola, a do meio.
+
+264
+00:16:12,080 --> 00:16:15,840
+O peso não aparece porque a posição
+vertical z é medida a partir do
+
+265
+00:16:15,880 --> 00:16:19,420
+equilíbrio, onde as molas
+esticadas já cancelam a gravidade.
+
+266
+00:16:19,460 --> 00:16:24,500
+Agora o truque: inventa uma combinação,
+alfa vezes z um mais beta vezes z dois,
+
+267
+00:16:24,540 --> 00:16:27,580
+e calcula a aceleração dela
+usando as duas equações.
+
+268
+00:16:27,620 --> 00:16:32,580
+A gente quer que essa combinação seja
+um MHS: a aceleração dela igual a menos
+
+269
+00:16:32,620 --> 00:16:37,420
+ω ao quadrado vezes ela mesma. Chamando
+de K a constante da mola sobre a massa,
+
+270
+00:16:37,460 --> 00:16:40,780
+dezesseis por segundo ao quadrado,
+a conta fica bem mais limpa.
+
+271
+00:16:40,820 --> 00:16:43,680
+Comparando os coeficientes
+de z um e de z dois,
+
+272
+00:16:43,720 --> 00:16:47,720
+saem duas condições, com s
+sendo ω ao quadrado sobre K.
+
+273
+00:16:47,760 --> 00:16:51,760
+Isolando beta na primeira e alfa
+na segunda e juntando as duas,
+
+274
+00:16:51,800 --> 00:16:56,600
+tudo se reduz a uma equação só:
+s ao quadrado menos três s mais um
+
+275
+00:16:56,640 --> 00:16:59,820
+igual a zero. A álgebra de
+cada passo está na tela,
+
+276
+00:16:59,860 --> 00:17:04,819
+linha a linha; a ideia é eliminar uma das
+amplitudes para sobrar só a frequência.
+
+277
+00:17:04,859 --> 00:17:07,829
+Uma equação do segundo grau
+escolhendo as frequências.
+
+278
+00:17:07,920 --> 00:17:11,569
+Bhaskara: s é três mais
+ou menos raiz de cinco,
+
+279
+00:17:11,619 --> 00:17:16,260
+sobre dois, zero vírgula trezentos e
+oitenta e dois ou dois vírgula seiscentos
+
+280
+00:17:16,300 --> 00:17:20,980
+e dezoito. E esses números têm nome:
+são o inverso do quadrado e o quadrado da
+
+281
+00:17:21,020 --> 00:17:23,680
+razão áurea, um vírgula
+seiscentos e dezoito.
+
+282
+00:17:23,720 --> 00:17:28,540
+Então as frequências ficam quatro dividido
+pela razão áurea e quatro vezes a razão
+
+283
+00:17:28,580 --> 00:17:33,080
+áurea: dois vírgula quarenta e sete e
+seis vírgula quarenta e sete radianos por
+
+284
+00:17:33,120 --> 00:17:37,820
+segundo. Duas molas e duas massas iguais,
+e a razão áurea aparece sozinha.
+
+285
+00:17:37,860 --> 00:17:41,380
+No modo lento, beta sobre
+alfa dá a própria razão áurea:
+
+286
+00:17:41,420 --> 00:17:45,580
+as duas descem juntas e a de baixo
+anda um vírgula seis vezes mais.
+
+287
+00:17:45,620 --> 00:17:49,120
+Faz sentido: a de baixo está
+pendurada em duas molas em série,
+
+288
+00:17:49,160 --> 00:17:52,860
+mais mole. No modo rápido,
+menos o inverso da razão áurea:
+
+289
+00:17:52,900 --> 00:17:56,000
+elas vão em sentidos opostos,
+e a de baixo anda menos.
+
+290
+00:17:56,040 --> 00:17:59,220
+E aqui está o que o
+módulo chama de autovetor:
+
+291
+00:17:59,260 --> 00:18:02,420
+a matriz das molas, aplicada
+no padrão do modo lento,
+
+292
+00:18:02,460 --> 00:18:05,580
+devolve o mesmo padrão,
+só multiplicado por um número.
+
+293
+00:18:05,620 --> 00:18:10,280
+Ela só estica, sem torcer. Esse
+número é o s, e o padrão é o modo.
+
+294
+00:18:10,320 --> 00:18:13,800
+A combinação que o enunciado
+sugeriu é exatamente isso.
+
+295
+00:18:13,840 --> 00:18:17,730
+Conferindo: o produto escalar
+dos dois padrões dá um menos um,
+
+296
+00:18:17,800 --> 00:18:21,260
+zero. Modos perpendiculares,
+como nas diagonais da bancada,
+
+297
+00:18:21,300 --> 00:18:25,360
+e isso não é coincidência: com
+massas iguais a matriz é simétrica,
+
+298
+00:18:25,400 --> 00:18:28,660
+e matriz simétrica sempre
+dá modos perpendiculares.
+
+299
+00:18:28,700 --> 00:18:32,660
+Agora o desafio que ficou no fim
+do módulo: o mesmo fio de um metro,
+
+300
+00:18:32,700 --> 00:18:35,460
+tensão de dois newtons,
+dois quilos por metro,
+
+301
+00:18:35,500 --> 00:18:39,320
+só que com quatro contas. Qual é
+a frequência do modo mais grave?
+
+302
+00:18:39,360 --> 00:18:41,460
+Se você deixou a sua
+resposta nos comentários,
+
+303
+00:18:41,500 --> 00:18:45,140
+confere agora. Cinco espaços
+iguais de vinte centímetros,
+
+304
+00:18:45,180 --> 00:18:48,920
+e cada conta carrega o seu pedaço
+de fio: quatrocentos gramas.
+
+305
+00:18:48,960 --> 00:18:53,660
+A frequência de referência é a raiz da
+tensão sobre a massa vezes o espaçamento:
+
+306
+00:18:53,700 --> 00:18:57,700
+cinco radianos por segundo. Cada
+conta é puxada pelas duas vizinhas,
+
+307
+00:18:57,740 --> 00:19:00,140
+e as pontas do fio ficam presas em zero.
+
+308
+00:19:00,180 --> 00:19:02,820
+Chutando um padrão com
+todo mundo no mesmo ritmo,
+
+309
+00:19:02,860 --> 00:19:07,680
+cada linha vira o número c vezes a
+amplitude da conta menos as amplitudes das
+
+310
+00:19:07,720 --> 00:19:12,740
+vizinhas. Esse c guarda a frequência
+do modo: é dois menos a frequência
+
+311
+00:19:12,780 --> 00:19:16,260
+sobre a de referência,
+ao quadrado. Quatro equações,
+
+312
+00:19:16,300 --> 00:19:19,980
+quatro amplitudes: de novo,
+o determinante tem que ser zero.
+
+313
+00:19:20,020 --> 00:19:24,500
+Abrindo pela primeira linha, o
+determinante quatro por quatro é c vezes o
+
+314
+00:19:24,540 --> 00:19:28,580
+três por três menos o dois por dois,
+e o mesmo vale para os menores.
+
+315
+00:19:28,620 --> 00:19:32,120
+Abrir pela primeira linha é o caminho
+curto porque ela só tem dois números
+
+316
+00:19:32,160 --> 00:19:35,300
+diferentes de zero: só sobram
+dois pedaços para calcular.
+
+317
+00:19:35,340 --> 00:19:38,790
+É uma escada: cada determinante
+sai dos dois anteriores.
+
+318
+00:19:38,900 --> 00:19:42,720
+Subindo a escada: c à quarta,
+menos três c ao quadrado,
+
+319
+00:19:42,760 --> 00:19:47,240
+mais um, igual a zero. Parece de quarto
+grau, mas só tem potências pares:
+
+320
+00:19:47,280 --> 00:19:49,900
+é uma equação do segundo
+grau em c ao quadrado.
+
+321
+00:19:49,940 --> 00:19:54,740
+Resolvendo o segundo grau, c ao quadrado
+é três mais ou menos raiz de cinco
+
+322
+00:19:54,780 --> 00:19:58,280
+sobre dois, e olha quem voltou:
+a razão áurea ao quadrado,
+
+323
+00:19:58,320 --> 00:20:01,520
+ou o inverso dela.
+Então c tem quatro valores,
+
+324
+00:20:01,560 --> 00:20:04,760
+mais ou menos a razão áurea
+e mais ou menos o inverso,
+
+325
+00:20:04,800 --> 00:20:09,440
+e cada um deles é um dos quatro modos:
+o maior c é o modo mais lento,
+
+326
+00:20:09,480 --> 00:20:14,140
+o menor é o mais agitado. A frequência
+ao quadrado é a de referência ao quadrado
+
+327
+00:20:14,180 --> 00:20:17,630
+vezes dois menos c, e o
+mais grave vem do maior c:
+
+328
+00:20:17,680 --> 00:20:21,740
+dois menos a razão áurea, zero
+vírgula trezentos e oitenta e dois.
+
+329
+00:20:21,780 --> 00:20:24,700
+Tirando a raiz: cinco
+dividido pela razão áurea,
+
+330
+00:20:24,740 --> 00:20:27,580
+três vírgula zero nove
+radianos por segundo.
+
+331
+00:20:27,620 --> 00:20:32,280
+Essa é a resposta do desafio. Os outros
+três: cinco vírgula oitenta e oito,
+
+332
+00:20:32,320 --> 00:20:35,540
+oito vírgula zero nove e
+nove vírgula cinquenta e um,
+
+333
+00:20:35,580 --> 00:20:40,580
+e todos batem com a fórmula geral da
+cadeia, dez vezes o seno de n π sobre
+
+334
+00:20:40,620 --> 00:20:43,160
+dez. Quatro contas, quatro modos.
+
+335
+00:20:43,200 --> 00:20:46,020
+A forma do modo mais grave
+sai da primeira equação:
+
+336
+00:20:46,060 --> 00:20:49,240
+a segunda conta anda a razão
+áurea vezes a primeira.
+
+337
+00:20:49,280 --> 00:20:53,140
+As do meio sobem mais, as das
+pontas menos, como uma barriga só.
+
+338
+00:20:53,180 --> 00:20:57,900
+E agora o espelho: nos modos um e três,
+o pedaço do fio do meio fica sempre na
+
+339
+00:20:57,940 --> 00:21:02,060
+horizontal, e um fio horizontal não
+puxa nada para cima nem para baixo.
+
+340
+00:21:02,100 --> 00:21:06,820
+É como se ali fosse uma ponta solta.
+Metade do fio vira duas massas penduradas
+
+341
+00:21:06,860 --> 00:21:10,020
+com a de baixo livre,
+exatamente o exercício seis.
+
+342
+00:21:10,060 --> 00:21:14,780
+Por isso a razão entre esses dois modos
+é a razão áurea ao quadrado de novo.
+
+343
+00:21:14,820 --> 00:21:17,870
+Dois problemas que pareciam
+diferentes são o mesmo.
+
+344
+00:21:18,140 --> 00:21:21,510
+Exercício oito: uma corda
+de piano de verdade.
+
+345
+00:21:21,620 --> 00:21:26,400
+Aço, quarenta centímetros, três gramas,
+esticada com oitocentos newtons,
+
+346
+00:21:26,440 --> 00:21:29,120
+o peso de uma pessoa
+grande. O martelo bate.
+
+347
+00:21:29,160 --> 00:21:33,480
+Qual é a nota fundamental, e quantos
+harmônicos dela uma pessoa ainda consegue
+
+348
+00:21:33,520 --> 00:21:36,330
+ouvir, se o ouvido vai até dez mil hertz?
+
+349
+00:21:36,540 --> 00:21:39,880
+A massa por metro: três gramas
+em quarenta centímetros,
+
+350
+00:21:39,920 --> 00:21:44,860
+sete gramas e meio por metro. A velocidade
+da onda no fio é a raiz da tensão sobre a
+
+351
+00:21:44,900 --> 00:21:48,440
+massa por metro: trezentos e
+vinte e sete metros por segundo.
+
+352
+00:21:48,480 --> 00:21:51,340
+Quase a velocidade do
+som no ar. O fundamental:
+
+353
+00:21:51,380 --> 00:21:55,760
+velocidade sobre duas vezes o
+comprimento, quatrocentos e oito hertz.
+
+354
+00:21:55,800 --> 00:21:58,400
+Fica entre o sol e o
+lá do meio do teclado.
+
+355
+00:21:58,440 --> 00:22:03,120
+Os harmônicos são múltiplos inteiros: dez
+mil dividido por quatrocentos e oito dá
+
+356
+00:22:03,160 --> 00:22:06,360
+vinte e quatro e meio, então
+vão até o vigésimo quarto.
+
+357
+00:22:06,400 --> 00:22:09,280
+São vinte e três harmônicos
+acima do fundamental,
+
+358
+00:22:09,320 --> 00:22:13,560
+todos audíveis. No pente da tela,
+a primeira barra é o fundamental e a
+
+359
+00:22:13,600 --> 00:22:17,940
+vigésima quarta encosta no limite do
+ouvido: essa família de harmônicos é o que
+
+360
+00:22:17,980 --> 00:22:20,420
+dá cor ao som de um piano ou de um violão.
+
+361
+00:22:20,460 --> 00:22:23,500
+No ensino médio, essas duas
+fórmulas chegam prontas.
+
+362
+00:22:23,540 --> 00:22:27,640
+No módulo, elas saíram da cadeia de
+contas, quando as contas ficam muitas e
+
+363
+00:22:27,680 --> 00:22:30,760
+coladas. E isso levanta a
+pergunta do próximo passo:
+
+364
+00:22:30,800 --> 00:22:34,380
+quantas contas a cadeia precisa
+ter para imitar esse piano?
+
+365
+00:22:34,420 --> 00:22:39,160
+A cadeia e a corda têm quase a mesma
+fórmula: a cadeia usa o seno de um ângulo
+
+366
+00:22:39,200 --> 00:22:43,340
+u, a corda usa o próprio u.
+Quando o número de contas N cresce,
+
+367
+00:22:43,380 --> 00:22:46,900
+esse ângulo u encolhe e
+o seno cola no próprio u:
+
+368
+00:22:46,940 --> 00:22:51,780
+o fator N mais um se cancela e a cadeia
+vira exatamente a corda contínua.
+
+369
+00:22:51,820 --> 00:22:55,000
+Para ângulo pequeno,
+seno e ângulo quase empatam,
+
+370
+00:22:55,040 --> 00:22:57,900
+e o erro da cadeia é
+exatamente essa diferença.
+
+371
+00:22:57,940 --> 00:23:02,140
+Pela série do seno, o seno é
+u menos u ao cubo sobre seis,
+
+372
+00:23:02,180 --> 00:23:05,500
+então o erro relativo é
+u ao quadrado sobre seis.
+
+373
+00:23:05,540 --> 00:23:09,400
+Cresce com o número do harmônico ao
+quadrado e cai com o número de contas ao
+
+374
+00:23:09,440 --> 00:23:12,700
+quadrado. Para o fundamental
+errar menos de um por cento,
+
+375
+00:23:12,740 --> 00:23:15,880
+N mais um tem que passar de
+seis vírgula quarenta e um:
+
+376
+00:23:15,920 --> 00:23:18,860
+seis contas bastam.
+Conferindo com o seno exato:
+
+377
+00:23:18,900 --> 00:23:22,220
+com seis contas, zero vírgula
+oitenta e quatro por cento;
+
+378
+00:23:22,260 --> 00:23:25,060
+com cinco, um vírgula catorze, não serve.
+
+379
+00:23:25,100 --> 00:23:29,450
+Mas para o vigésimo quarto harmônico,
+o número do harmônico multiplica tudo:
+
+380
+00:23:29,520 --> 00:23:33,320
+cento e cinquenta e três contas.
+Seis contas acertam a nota,
+
+381
+00:23:33,360 --> 00:23:37,860
+mas não acertam o timbre. Os harmônicos
+altos são os primeiros a perceber que a
+
+382
+00:23:37,900 --> 00:23:40,790
+corda é feita de pedaços.
+E o fio de verdade?
+
+383
+00:23:40,880 --> 00:23:44,750
+Quarenta centímetros de aço com
+átomos a um quarto de nanômetro:
+
+384
+00:23:44,800 --> 00:23:47,520
+um bilhão e seiscentos milhões de contas.
+
+385
+00:23:47,560 --> 00:23:52,530
+Para qualquer ouvido, contínuo. É por isso
+que a corda contínua é um modelo tão bom.
+
+386
+00:23:52,640 --> 00:23:55,620
+Exercício nove. Voltamos
+aos pêndulos do empurrão,
+
+387
+00:23:55,660 --> 00:23:59,020
+desta vez com alguém empurrando
+o pêndulo dois o tempo todo,
+
+388
+00:23:59,060 --> 00:24:02,160
+com uma força que vai e
+volta numa frequência ω.
+
+389
+00:24:02,200 --> 00:24:05,220
+A mão começa a empurrar.
+Como cada pêndulo responde,
+
+390
+00:24:05,260 --> 00:24:08,090
+em cada ritmo? E existe um ritmo especial?
+
+391
+00:24:08,140 --> 00:24:12,620
+As equações: as mesmas de sempre, com
+a força a mais só na equação do pêndulo
+
+392
+00:24:12,660 --> 00:24:16,800
+dois. Somando e subtraindo, cada
+coordenada normal vira um oscilador
+
+393
+00:24:16,840 --> 00:24:21,880
+forçado, recebendo metade da força, uma
+com sinal mais e a outra com sinal menos.
+
+394
+00:24:21,920 --> 00:24:26,350
+Um empurrão num pêndulo só é, ao mesmo
+tempo, meio empurrão em cada modo.
+
+395
+00:24:26,420 --> 00:24:31,220
+Sem atrito, a resposta estacionária de
+cada um é metade da força sobre a massa,
+
+396
+00:24:31,260 --> 00:24:35,200
+dividida pela diferença entre a sua
+frequência ao quadrado e a do empurrão.
+
+397
+00:24:35,240 --> 00:24:39,700
+O pêndulo um é a soma: juntando as
+frações, sobra a diferença das frequências
+
+398
+00:24:39,740 --> 00:24:42,800
+ao quadrado em cima.
+O pêndulo dois é a diferença,
+
+399
+00:24:42,840 --> 00:24:47,480
+e em cima aparece outra coisa: a soma
+das frequências ao quadrado menos duas
+
+400
+00:24:47,520 --> 00:24:52,100
+vezes ω ao quadrado. Conferindo: os
+denominadores zeram nas duas frequências
+
+401
+00:24:52,140 --> 00:24:54,620
+dos modos, os dois picos de ressonância.
+
+402
+00:24:54,660 --> 00:24:57,900
+E com o ritmo bem lento os
+dois andam para o mesmo lado,
+
+403
+00:24:57,940 --> 00:25:01,040
+como esperado. Mas repara no
+numerador do pêndulo dois:
+
+404
+00:25:01,080 --> 00:25:06,060
+ele pode zerar. O numerador do pêndulo
+dois zera quando ω ao quadrado é a média
+
+405
+00:25:06,100 --> 00:25:09,920
+das duas frequências ao quadrado:
+cento e dezenove vírgula seis.
+
+406
+00:25:09,960 --> 00:25:13,040
+Dez vírgula nove radianos
+por segundo: nesse ritmo,
+
+407
+00:25:13,080 --> 00:25:15,760
+o pêndulo que está sendo
+empurrado não se mexe.
+
+408
+00:25:15,800 --> 00:25:18,300
+E se ele não se mexe,
+quem está fazendo o quê?
+
+409
+00:25:18,340 --> 00:25:22,240
+O pêndulo um balança com dois
+centímetros, em oposição à força.
+
+410
+00:25:22,280 --> 00:25:26,680
+E a mola do meio, esticada por esse
+balanço, puxa o pêndulo dois com meio
+
+411
+00:25:26,720 --> 00:25:29,050
+newton, exatamente contra a mão.
+
+412
+00:25:29,100 --> 00:25:33,420
+As duas setas na altura da bola dois,
+a mão de um lado e a mola do outro,
+
+413
+00:25:33,460 --> 00:25:36,400
+têm sempre o mesmo tamanho
+e sentidos opostos,
+
+414
+00:25:36,440 --> 00:25:40,810
+como um cabo de guerra empatado o tempo
+todo, e o pêndulo dois fica parado.
+
+415
+00:25:40,900 --> 00:25:45,940
+Conferindo de um jeito independente:
+cento e dezenove vírgula seis é g sobre
+
+416
+00:25:45,980 --> 00:25:50,360
+l mais kappa sobre m, a frequência do
+pêndulo um sozinho com o pêndulo dois
+
+417
+00:25:50,400 --> 00:25:54,560
+travado. Não é ressonância, é o
+contrário, uma antirressonância:
+
+418
+00:25:54,600 --> 00:25:57,260
+o empurrão está no ritmo
+do pêndulo um sozinho,
+
+419
+00:25:57,300 --> 00:26:01,450
+com o dois travado, e o que o um
+devolve pela mola anula o empurrão.
+
+420
+00:26:01,500 --> 00:26:04,680
+Isso tem nome: absorvedor
+dinâmico de vibração.
+
+421
+00:26:04,720 --> 00:26:07,760
+Pendura um oscilador sintonizado
+numa máquina que vibra,
+
+422
+00:26:07,800 --> 00:26:10,300
+e a máquina para de vibrar naquele ritmo.
+
+423
+00:26:10,340 --> 00:26:13,840
+Prédios muito altos e pontes de
+pedestres usam a mesma ideia,
+
+424
+00:26:13,880 --> 00:26:18,340
+com uma massa enorme pendurada lá em cima
+e amortecedores para segurar o resto da
+
+425
+00:26:18,380 --> 00:26:21,840
+faixa. Último exercício,
+e ele paga a pergunta do começo.
+
+426
+00:26:21,880 --> 00:26:26,420
+O gás carbônico ao longo da sua linha:
+dois oxigênios de dezesseis unidades de
+
+427
+00:26:26,460 --> 00:26:31,220
+massa nas pontas, um carbono de doze no
+meio, e as ligações químicas tratadas como
+
+428
+00:26:31,260 --> 00:26:35,300
+molas iguais, de constante k.
+Cutuca um oxigênio e solta.
+
+429
+00:26:35,340 --> 00:26:38,430
+Quais são os modos, e qual a
+razão entre as frequências?
+
+430
+00:26:38,480 --> 00:26:40,680
+Passo um: uma equação por átomo.
+
+431
+00:26:40,720 --> 00:26:44,860
+Cada oxigênio sente só a sua
+ligação; o carbono sente as duas.
+
+432
+00:26:44,900 --> 00:26:48,400
+Somando as três com as massas,
+as forças internas se cancelam:
+
+433
+00:26:48,440 --> 00:26:52,220
+o centro de massa não acelera, igual
+aos carrinhos do primeiro exercício.
+
+434
+00:26:52,260 --> 00:26:56,660
+Para os modos, o melhor é olhar o
+quanto cada ligação estica ou encolhe,
+
+435
+00:26:56,700 --> 00:27:01,640
+u e w. Subtraindo as equações, cada
+ligação acelera puxada por ela mesma
+
+436
+00:27:01,680 --> 00:27:04,680
+e empurrada pela outra,
+com o carbono fazendo a ponte.
+
+437
+00:27:04,720 --> 00:27:07,480
+É um par acoplado com a
+mesma estrutura da bancada,
+
+438
+00:27:07,520 --> 00:27:11,740
+mas feito de ligações. Somando
+as duas: o termo do carbono some,
+
+439
+00:27:11,780 --> 00:27:15,800
+e sobra a frequência ao quadrado
+igual a k sobre a massa do oxigênio.
+
+440
+00:27:15,840 --> 00:27:18,640
+Subtraindo: o termo do
+carbono entra em dobro,
+
+441
+00:27:18,680 --> 00:27:23,520
+e a frequência ao quadrado vira k sobre a
+massa do oxigênio mais duas vezes k sobre
+
+442
+00:27:23,560 --> 00:27:27,560
+a massa do carbono. Soma e diferença,
+de novo resolvendo tudo.
+
+443
+00:27:27,600 --> 00:27:30,880
+No modo da soma, a diferença
+entre as ligações fica zero:
+
+444
+00:27:30,920 --> 00:27:35,840
+as duas esticam juntas e encolhem juntas,
+o carbono fica parado e os oxigênios
+
+445
+00:27:35,880 --> 00:27:39,170
+vão e voltam em oposição.
+É a molécula respirando.
+
+446
+00:27:39,220 --> 00:27:43,840
+No modo da diferença, é a soma que fica
+zero: quando uma ligação estica a outra
+
+447
+00:27:43,880 --> 00:27:48,280
+encolhe, os oxigênios andam para o
+mesmo lado e o carbono vai para o outro,
+
+448
+00:27:48,320 --> 00:27:51,440
+andando oito terços vezes
+mais, quase o triplo,
+
+449
+00:27:51,480 --> 00:27:56,300
+para o centro de massa ficar no lugar. A
+razão das frequências é a raiz de um mais
+
+450
+00:27:56,340 --> 00:27:59,260
+duas vezes a massa do
+oxigênio sobre a do carbono:
+
+451
+00:27:59,300 --> 00:28:02,320
+raiz de onze terços,
+um vírgula noventa e um.
+
+452
+00:28:02,360 --> 00:28:06,630
+A constante da mola nem aparece:
+a resposta só depende das massas.
+
+453
+00:28:06,680 --> 00:28:09,960
+E na molécula de verdade?
+Medindo os espectros da molécula,
+
+454
+00:28:10,000 --> 00:28:14,740
+o modo assimétrico aparece na luz
+absorvida, em setenta trilhões de hertz,
+
+455
+00:28:14,780 --> 00:28:17,680
+e o simétrico na luz espalhada,
+perto de quarenta:
+
+456
+00:28:17,720 --> 00:28:21,900
+razão um vírgula setenta e cinco.
+O modelo erra uns nove por cento.
+
+457
+00:28:21,940 --> 00:28:25,820
+Não é um erro de conta: as duas
+ligações de verdade conversam entre si,
+
+458
+00:28:25,860 --> 00:28:28,920
+e o modelo trata cada uma
+como uma mola independente.
+
+459
+00:28:28,960 --> 00:28:32,320
+Para um modelo de duas molas,
+nove por cento é muito bom.
+
+460
+00:28:32,360 --> 00:28:35,440
+E o terceiro modo ao longo da
+linha é aquele dos carrinhos:
+
+461
+00:28:35,480 --> 00:28:39,500
+os três juntos, frequência zero.
+Três massas, três modos.
+
+462
+00:28:39,540 --> 00:28:43,920
+Conferindo a escala: da frequência do
+modo simétrico sai a constante da ligação,
+
+463
+00:28:43,960 --> 00:28:46,540
+perto de mil e setecentos
+newtons por metro.
+
+464
+00:28:46,580 --> 00:28:50,730
+Uma mola dura, numa coisa milhões
+de vezes menor que um grão de areia.
+
+465
+00:28:50,800 --> 00:28:55,500
+Agora sim, a resposta. A luz é um
+campo elétrico que vai e volta.
+
+466
+00:28:55,540 --> 00:29:00,260
+Para uma molécula absorver essa luz, ela
+precisa ter carga elétrica que vai e volta
+
+467
+00:29:00,300 --> 00:29:04,620
+no mesmo ritmo. O nitrogênio tem
+dois átomos iguais e um modo só:
+
+468
+00:29:04,660 --> 00:29:08,740
+os dois se afastam e se aproximam,
+e nenhum lado fica mais positivo que o
+
+469
+00:29:08,780 --> 00:29:12,300
+outro. Sem separação de cargas,
+a luz não tem onde puxar.
+
+470
+00:29:12,340 --> 00:29:17,220
+No gás carbônico, o carbono fica levemente
+positivo e os oxigênios levemente
+
+471
+00:29:17,260 --> 00:29:22,200
+negativos. No modo simétrico, o centro das
+cargas negativas fica sempre em cima do
+
+472
+00:29:22,240 --> 00:29:26,000
+carbono: nenhum dipolo oscila,
+e a luz também passa direto.
+
+473
+00:29:26,040 --> 00:29:30,540
+Dipolo é justamente essa separação
+entre o centro positivo e o negativo:
+
+474
+00:29:30,580 --> 00:29:34,520
+se eles não se afastam, o campo
+elétrico da luz passa sem enxergar nada.
+
+475
+00:29:34,560 --> 00:29:38,000
+É por isso que o modo simétrico
+não aparece na luz absorvida,
+
+476
+00:29:38,040 --> 00:29:40,460
+só na espalhada, como a
+gente viu nas medidas.
+
+477
+00:29:40,500 --> 00:29:44,180
+Mas no modo assimétrico o carbono
+sai do meio dos oxigênios:
+
+478
+00:29:44,220 --> 00:29:47,380
+a carga positiva vai para um
+lado e a negativa para o outro,
+
+479
+00:29:47,420 --> 00:29:50,140
+setenta trilhões de vezes por segundo.
+
+480
+00:29:50,180 --> 00:29:54,080
+Esse é o modo que conversa com a luz.
+Dividindo a velocidade da luz por essa
+
+481
+00:29:54,120 --> 00:29:57,180
+frequência: quatro vírgula
+vinte e seis micrômetros,
+
+482
+00:29:57,220 --> 00:30:01,170
+infravermelho. É a onda desenhada
+logo embaixo do modo assimétrico.
+
+483
+00:30:01,300 --> 00:30:05,520
+E, saindo da linha reta, existe mais
+um modo de vibrar que o modelo em uma
+
+484
+00:30:05,560 --> 00:30:09,620
+dimensão não enxerga: a dobra,
+transversal, como as contas do fio.
+
+485
+00:30:09,660 --> 00:30:12,820
+Ela também balança a carga
+e cai em quinze micrômetros,
+
+486
+00:30:12,860 --> 00:30:16,160
+a onda mais comprida desenhada
+embaixo da molécula dobrada,
+
+487
+00:30:16,200 --> 00:30:18,940
+bem na faixa do calor que
+o chão devolve para o céu.
+
+488
+00:30:18,980 --> 00:30:23,310
+É esse modo que faz do gás carbônico
+um gás de efeito estufa tão eficiente.
+
+489
+00:30:23,380 --> 00:30:28,100
+Conferindo a ideia que amarra tudo: a luz
+só é absorvida quando entra no ritmo de um
+
+490
+00:30:28,140 --> 00:30:31,200
+modo normal que mexe a carga.
+É ressonância de novo,
+
+491
+00:30:31,240 --> 00:30:35,750
+a mesma ideia dos pêndulos trocando
+energia, agora entre a luz e a molécula.
+
+492
+00:30:35,840 --> 00:30:38,720
+Dez exercícios, e a
+receita foi sempre a mesma.
+
+493
+00:30:38,760 --> 00:30:42,140
+Uma equação por massa, com o
+ponto marcando cada derivada.
+
+494
+00:30:42,180 --> 00:30:45,420
+Os modos, por soma e diferença
+quando o sistema é simétrico,
+
+495
+00:30:45,460 --> 00:30:49,260
+e pelo determinante quando não é.
+A solução como soma dos modos,
+
+496
+00:30:49,300 --> 00:30:53,100
+ajustada pelo começo. E a conferência,
+que pegou duas armadilhas:
+
+497
+00:30:53,140 --> 00:30:55,780
+os pêndulos desafinados,
+que só trocam metade,
+
+498
+00:30:55,820 --> 00:30:58,880
+e o modelo do gás carbônico,
+que erra nove por cento.
+
+499
+00:30:58,920 --> 00:31:03,760
+E por trás de tudo, a ideia do módulo: os
+modos normais são os padrões que a matriz
+
+500
+00:31:03,800 --> 00:31:07,300
+das molas só estica. Cada um
+é um oscilador independente,
+
+501
+00:31:07,340 --> 00:31:10,680
+com a sua energia, e todo
+movimento é uma soma deles.
+
+502
+00:31:10,720 --> 00:31:13,410
+Dos carrinhos à molécula, foi sempre isso.
+
+503
+00:31:13,460 --> 00:31:17,480
+Com este vídeo fecham os três módulos
+de oscilações da nossa Física Dois.
+
+504
+00:31:17,520 --> 00:31:21,360
+Começou com uma massa numa mola,
+ganhou atrito e força de fora,
+
+505
+00:31:21,400 --> 00:31:24,060
+e terminou com muitas
+massas trocando energia,
+
+506
+00:31:24,100 --> 00:31:28,520
+até virar uma corda. E repara no que
+acontece quando a gente puxa uma conta só,
+
+507
+00:31:28,560 --> 00:31:32,000
+perto da ponta. O movimento não
+fica ali: ele anda pelo fio,
+
+508
+00:31:32,040 --> 00:31:35,980
+de conta em conta. Isso é uma onda,
+e é por ela que a gente vai seguir:
+
+509
+00:31:36,020 --> 00:31:39,760
+velocidade, energia que
+viaja, reflexão, som.
+
+510
+00:31:39,800 --> 00:31:42,700
+Isso a gente vai ver no
+módulo de ondas mecânicas.
+
+511
+00:31:42,740 --> 00:31:46,840
+Conta nos comentários qual desses dez
+exercícios foi o mais difícil para você,
+
+512
+00:31:46,880 --> 00:31:49,420
+e qual você acertou
+antes de ver a resolução.
+
+513
+00:31:49,460 --> 00:31:52,520
+A Física Dois inteira está
+sendo montada aqui no canal,
+
+514
+00:31:52,560 --> 00:31:56,940
+na ordem de um curso de graduação,
+com teoria e exercícios de cada módulo.
+
+515
+00:31:56,980 --> 00:31:59,800
+Se está te ajudando,
+se inscreve no Parallax Lab,
+
+516
+00:31:59,840 --> 00:32:03,520
+ativa o sininho e manda para aquele
+colega que está na mesma matéria.
+
+517
+00:32:03,560 --> 00:32:05,560
+Até a próxima.

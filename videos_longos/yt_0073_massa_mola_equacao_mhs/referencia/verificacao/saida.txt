@@ -1,0 +1,58 @@
+OK    k = 6,0 N / 0,030 m = 200 N/m
+OK    (N/m)/kg = 1/s²
+OK    d/dt cos(ωt) = −ω sen(ωt)
+OK    d²/dt² cos(ωt) = −ω² cos(ωt)
+OK    sen(ωt) também resolve
+OK    dx/dt = −Aω sen(ωt+φ)
+OK    d²x/dt² = −Aω² cos(ωt+φ)
+OK    d²x/dt² + ω² x = 0
+OK    m x'' = −k x com ω = √(k/m)
+OK    dsolve: C1 sen + C2 cos (2 constantes)
+OK    C1 sen + C2 cos = A cos(ωt+φ) (numérico)
+OK    x(0)=A ⇒ cos φ = 1 ⇒ φ = 0
+OK    φ=0 ⇒ v(0) = −Aω sen 0 = 0
+OK    φ = −π/2: x(0) = 0
+OK    φ = −π/2: v(0) = +Aω
+OK    φ = +π/2: v(0) = −Aω (sentido errado)
+OK    A cos(ωt − π/2) = A sen ωt
+OK    v0 = Aω ⇒ A = v0/ω
+OK    ωT = 2π ⇒ T = 2π/ω
+OK    x(t+T) = x(t)
+OK    T = 2π√(m/k)
+OK    f = 1/T = ω/2π
+OK    T não contém A
+OK    linear: 2x(t) também resolve
+OK    gancho: T = 2π√(1/10) ≈ 1,99 s
+OK    m×4 ⇒ T×2
+OK    k×4 ⇒ T÷2
+OK    ω = √(200/0,50) = √400 = 20 rad/s
+OK    f = 20/2π ≈ 3,18 Hz
+OK    T = 2π/20 ≈ 0,314 s
+OK    T = 1/f confere
+OK    a = −ω² x
+OK    v_max = Aω (em ωt+φ = π/2... |v| máx)
+OK    v = 0 quando x = ±A (ωt+φ = 0)
+OK    |a| máx = Aω² em x = A
+OK    a = 0 em x = 0
+OK    −sen θ = cos(θ + π/2)
+OK    cos(θ+π/2) = cosθ·cos(π/2) − senθ·sen(π/2)
+OK    −cos θ = cos(θ + π)
+OK    v = Aω cos(ωt+φ+π/2)
+OK    a = Aω² cos(ωt+φ+π)
+OK    deslocamento de π/2 = T/4
+OK    v_max = 0,020·20 = 0,40 m/s
+OK    a_max = 0,020·400 = 8,0 m/s²
+OK    8,0/9,8 ≈ 0,82 g
+OK    F_max = k A = 200·0,020 = 4,0 N = m a_max
+OK    equilíbrio: kΔL = mg ⇒ ΔL = mg/k
+OK    mg − k(ΔL + y) = −k y
+OK    k = 300·9,8/0,030 = 98 000 N/m
+OK    300·9,8 = 2940 N
+OK    98 000/1 500 = 65,33
+OK    ω = √65,33 ≈ 8,08 rad/s
+OK    f = 8,08/2π ≈ 1,29 Hz
+OK    T = 2π/8,08 ≈ 0,78 s
+OK    flecha estática total 1500·9,8/98000 ≈ 15 cm (plausível)
+OK    sombra de R(cos ωt, sen ωt) no eixo x = R cos ωt
+
+56/56 OK

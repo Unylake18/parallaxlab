@@ -1,0 +1,2778 @@
+1
+00:00:00,140 --> 00:00:03,940
+Dois diapasões iguaizinhos,
+de quatrocentos e quarenta hertz,
+
+2
+00:00:03,980 --> 00:00:07,130
+cada um na sua caixa de madeira,
+um de frente para o outro.
+
+3
+00:00:07,200 --> 00:00:10,040
+Agora bate só no primeiro.
+Repara no da direita:
+
+4
+00:00:10,080 --> 00:00:13,880
+ninguém encostou nele, e mesmo
+assim ele começa a cantar sozinho,
+
+5
+00:00:13,920 --> 00:00:16,329
+empurrado só pelo ar
+que chega do primeiro.
+
+6
+00:00:16,379 --> 00:00:20,660
+Só que entra um detalhe minúsculo:
+um clipe de papel preso num dos braços do
+
+7
+00:00:20,700 --> 00:00:25,200
+segundo. Ele fica um pouquinho mais pesado
+e cai para quatrocentos e trinta e nove
+
+8
+00:00:25,240 --> 00:00:28,090
+hertz, uma diferença de
+um quarto de por cento.
+
+9
+00:00:28,140 --> 00:00:31,770
+Bate de novo no primeiro.
+O segundo quase não responde.
+
+10
+00:00:31,920 --> 00:00:36,180
+A pergunta deste vídeo é essa: por
+que o segundo diapasão só canta se for
+
+11
+00:00:36,220 --> 00:00:40,600
+igualzinho ao primeiro? A resposta vem
+com a conta inteira no último exercício,
+
+12
+00:00:40,640 --> 00:00:45,060
+e no caminho a gente ainda descobre
+quantas idas e voltas um diapasão aguenta
+
+13
+00:00:45,100 --> 00:00:48,840
+antes de se calar. Fica comigo até
+lá. Bem-vindos ao Parallax Lab,
+
+14
+00:00:48,880 --> 00:00:51,320
+e a mais um episódio da nossa Física Dois.
+
+15
+00:00:51,360 --> 00:00:56,120
+Hoje é dia de exercício: o módulo inteiro
+de oscilações amortecidas e forçadas,
+
+16
+00:00:56,160 --> 00:01:01,000
+resolvido do começo ao fim. A gente começa
+medindo a energia que sumiu em oito idas
+
+17
+00:01:01,040 --> 00:01:04,760
+e voltas, passa por um rato numa
+mola, pelo atrito triplicado,
+
+18
+00:01:04,800 --> 00:01:08,920
+por um fator de qualidade dez, por um
+tranco num oscilador crítico e por uma
+
+19
+00:01:08,960 --> 00:01:12,700
+gotinha de neblina, e depois encara
+um cubo mergulhado num fluido,
+
+20
+00:01:12,740 --> 00:01:17,180
+o atrito seco, uma mão que sacode uma
+mola, um empurrão que vai se apagando,
+
+21
+00:01:17,220 --> 00:01:20,540
+a conta de quem paga a energia,
+e fecha nos diapasões.
+
+22
+00:01:20,580 --> 00:01:23,260
+Cada exercício é um pouco
+mais difícil que o anterior:
+
+23
+00:01:23,300 --> 00:01:27,280
+os dois primeiros são para aquecer,
+e daí em diante a escada só sobe.
+
+24
+00:01:27,320 --> 00:01:31,500
+Pega papel e caneta, pausa antes de cada
+resolução para tentar montar a ideia
+
+25
+00:01:31,540 --> 00:01:35,900
+sozinho, e bora. Antes do primeiro
+exercício, a receita que vai guiar o vídeo
+
+26
+00:01:35,940 --> 00:01:39,260
+inteiro. Todo problema deste
+módulo é a mesma equação:
+
+27
+00:01:39,300 --> 00:01:43,900
+massa vezes aceleração, mais a constante
+de amortecimento vezes a velocidade,
+
+28
+00:01:43,940 --> 00:01:47,720
+mais a constante da mola vezes a
+posição, igual à força de fora.
+
+29
+00:01:47,760 --> 00:01:51,100
+O que muda de um problema para
+outro é quem faz cada papel.
+
+30
+00:01:51,140 --> 00:01:54,840
+Primeira pergunta: escreva essa
+equação e diga quem é a massa,
+
+31
+00:01:54,880 --> 00:01:57,940
+quem freia, quem puxa
+de volta e quem empurra.
+
+32
+00:01:57,980 --> 00:02:00,700
+Às vezes o freio é um
+pistão, às vezes é o ar,
+
+33
+00:02:00,740 --> 00:02:03,840
+às vezes é o atrito seco do
+chão, que nem é desse tipo.
+
+34
+00:02:03,880 --> 00:02:07,420
+Segunda: compare as duas
+taxas, gama e ω zero.
+
+35
+00:02:07,460 --> 00:02:10,780
+Gama menor que ω zero,
+o oscilador balança apagando;
+
+36
+00:02:10,820 --> 00:02:14,500
+igual, é o crítico; maior,
+ele escorre sem balançar.
+
+37
+00:02:14,540 --> 00:02:19,370
+E o fator de qualidade diz quantas idas
+e voltas cabem antes de ele se calar.
+
+38
+00:02:19,440 --> 00:02:22,390
+Terceira: ele está
+livre ou alguém empurra?
+
+39
+00:02:22,480 --> 00:02:24,900
+Livre, tudo morre como uma exponencial.
+
+40
+00:02:24,940 --> 00:02:28,080
+Forçado, a resposta é a
+soma de um pedaço que morre,
+
+41
+00:02:28,120 --> 00:02:31,520
+o transiente, com um pedaço
+que fica, no ritmo da força.
+
+42
+00:02:31,560 --> 00:02:36,280
+E a quarta é conferir: pela energia,
+pela unidade ou por um caso-limite.
+
+43
+00:02:36,320 --> 00:02:38,840
+Todo exercício de hoje
+termina com esse tique.
+
+44
+00:02:38,880 --> 00:02:42,300
+Primeiro aquecimento. Um bloco de
+um vírgula trinta e cinco quilo,
+
+45
+00:02:42,340 --> 00:02:44,540
+numa mola, em cima de um trilho de ar.
+
+46
+00:02:44,580 --> 00:02:47,000
+A gente puxa seis centímetros e solta.
+
+47
+00:02:47,040 --> 00:02:50,880
+Depois de oito idas e voltas,
+o pico já está só em três e meio.
+
+48
+00:02:50,920 --> 00:02:53,320
+A pergunta é: quanta energia foi embora?
+
+49
+00:02:53,360 --> 00:02:58,040
+Primeiro, a unidade: dois e meio newtons
+por centímetro são duzentos e cinquenta
+
+50
+00:02:58,080 --> 00:03:01,660
+newtons por metro. Esse tipo
+de deslize derruba muita gente.
+
+51
+00:03:01,700 --> 00:03:05,480
+Nos picos a velocidade é zero,
+então toda a energia está na mola.
+
+52
+00:03:05,520 --> 00:03:10,500
+No começo, meio vezes a constante da mola
+vezes a amplitude ao quadrado dá zero
+
+53
+00:03:10,540 --> 00:03:14,300
+vírgula quarenta e cinco joule,
+quatrocentos e cinquenta milijoules.
+
+54
+00:03:14,340 --> 00:03:18,640
+Depois de oito ciclos, a mesma conta
+com três e meio centímetros dá cento e
+
+55
+00:03:18,680 --> 00:03:23,140
+cinquenta e três. A diferença é a
+resposta: quase trezentos milijoules.
+
+56
+00:03:23,180 --> 00:03:27,720
+E para onde ela foi? A potência que some
+é a constante de amortecimento vezes a
+
+57
+00:03:27,760 --> 00:03:31,600
+velocidade ao quadrado: o ar
+empurrado pelo bloco e a própria mola,
+
+58
+00:03:31,640 --> 00:03:34,040
+que esquenta um pouquinho
+a cada vez que estica.
+
+59
+00:03:34,080 --> 00:03:38,440
+É energia mecânica virando calor.
+Conferindo: a energia vai com o quadrado
+
+60
+00:03:38,480 --> 00:03:41,580
+da amplitude, então sobra
+três e meio sobre seis,
+
+61
+00:03:41,620 --> 00:03:43,780
+ao quadrado, trinta e quatro por cento.
+
+62
+00:03:43,820 --> 00:03:47,120
+A amplitude caiu para pouco
+mais da metade, e a energia,
+
+63
+00:03:47,160 --> 00:03:49,800
+que vai com o quadrado,
+desabou para um terço.
+
+64
+00:03:49,840 --> 00:03:53,360
+Dá para ir além do que foi pedido
+e descobrir quem é esse freio.
+
+65
+00:03:53,400 --> 00:03:57,000
+A frequência natural é a raiz da
+constante da mola sobre a massa:
+
+66
+00:03:57,040 --> 00:03:59,320
+treze vírgula seis radianos por segundo.
+
+67
+00:03:59,360 --> 00:04:04,420
+O período sai quase meio segundo, e oito
+períodos são três vírgula sete segundos.
+
+68
+00:04:04,460 --> 00:04:08,240
+Os picos encostam na envoltória,
+que cai como uma exponencial:
+
+69
+00:04:08,280 --> 00:04:13,220
+a amplitude depois de oito períodos
+é a inicial vezes e elevado a menos
+
+70
+00:04:13,260 --> 00:04:17,160
+gama vezes oito períodos. Para
+tirar a taxa de dentro do expoente,
+
+71
+00:04:17,200 --> 00:04:21,900
+o logaritmo desfaz a exponencial. Tira
+o logaritmo da razão das amplitudes e
+
+72
+00:04:21,940 --> 00:04:26,380
+divide pelos oito períodos: a taxa de
+amortecimento sai perto de zero vírgula
+
+73
+00:04:26,420 --> 00:04:30,900
+quinze por segundo. A constante de
+amortecimento é duas vezes a massa vezes
+
+74
+00:04:30,940 --> 00:04:34,630
+essa taxa: zero vírgula trinta
+e nove quilograma por segundo.
+
+75
+00:04:34,680 --> 00:04:39,540
+E agora o fator de qualidade: massa vezes
+frequência natural sobre a constante de
+
+76
+00:04:39,580 --> 00:04:42,050
+amortecimento, quase quarenta e sete.
+
+77
+00:04:42,100 --> 00:04:45,280
+Esse número tem uma leitura
+direta: dividido por dois π,
+
+78
+00:04:45,320 --> 00:04:49,980
+dá sete vírgula quatro, que é o número de
+idas e voltas até a energia cair a trinta
+
+79
+00:04:50,020 --> 00:04:54,060
+e sete por cento. Guarda essa receita,
+porque ela volta no último exercício.
+
+80
+00:04:54,100 --> 00:04:58,320
+Conferindo: a taxa de amortecimento é
+quase cem vezes menor que a frequência
+
+81
+00:04:58,360 --> 00:05:02,980
+natural. A frequência amortecida bate com
+a natural nos quatro primeiros algarismos,
+
+82
+00:05:03,020 --> 00:05:05,280
+e usar o período sem atrito foi honesto.
+
+83
+00:05:05,320 --> 00:05:09,610
+É por isso que um pêndulo de relógio não
+atrasa só porque o ar freia um pouquinho.
+
+84
+00:05:09,720 --> 00:05:13,580
+Segundo aquecimento, com o
+personagem mais injustiçado da lista:
+
+85
+00:05:13,620 --> 00:05:17,980
+um rato de trezentos gramas preso numa
+mola, com uma força de amortecimento
+
+86
+00:05:18,020 --> 00:05:20,640
+puxando contra a velocidade. Solta o rato.
+
+87
+00:05:20,680 --> 00:05:24,120
+A pergunta é com que frequência ele
+oscila, e para qual constante de
+
+88
+00:05:24,160 --> 00:05:26,620
+amortecimento o movimento seria crítico.
+
+89
+00:05:26,660 --> 00:05:29,520
+Pergunta dois da receita:
+comparar as taxas.
+
+90
+00:05:29,560 --> 00:05:33,340
+A frequência natural ao quadrado é
+a constante da mola sobre a massa,
+
+91
+00:05:33,380 --> 00:05:38,340
+oito vírgula três. A taxa de amortecimento
+é a constante de amortecimento sobre duas
+
+92
+00:05:38,380 --> 00:05:41,880
+vezes a massa, um e meio;
+ao quadrado, dois e um quarto.
+
+93
+00:05:41,920 --> 00:05:44,400
+Dois e um quarto é menor
+que oito vírgula três:
+
+94
+00:05:44,440 --> 00:05:49,400
+é subcrítico, o rato balança. A frequência
+amortecida é a raiz da diferença:
+
+95
+00:05:49,440 --> 00:05:52,140
+dois vírgula quarenta e
+sete radianos por segundo.
+
+96
+00:05:52,180 --> 00:05:56,350
+Dividindo por dois π, zero vírgula
+trezentos e noventa e três hertz.
+
+97
+00:05:56,420 --> 00:05:59,560
+Menos de meia volta por
+segundo. Para ser crítico,
+
+98
+00:05:59,600 --> 00:06:02,940
+a taxa de amortecimento tem que
+empatar com a frequência natural,
+
+99
+00:06:02,980 --> 00:06:07,640
+e isso dá a constante de amortecimento
+igual a duas vezes a raiz da constante da
+
+100
+00:06:07,680 --> 00:06:11,800
+mola vezes a massa: um vírgula
+setenta e três quilograma por segundo.
+
+101
+00:06:11,840 --> 00:06:15,200
+O amortecedor do rato está a
+pouco mais da metade disso.
+
+102
+00:06:15,240 --> 00:06:19,340
+Conferindo, e aqui está a lição:
+a frequência caiu quinze por cento,
+
+103
+00:06:19,380 --> 00:06:21,710
+e o fator de qualidade dá menos de um.
+
+104
+00:06:21,760 --> 00:06:25,380
+Com um freio desse tamanho,
+a frequência muda de verdade,
+
+105
+00:06:25,420 --> 00:06:28,800
+e numa única volta a amplitude
+cai para dois por cento.
+
+106
+00:06:28,840 --> 00:06:33,200
+No primeiro exercício, o do trilho de ar,
+com fator de qualidade quase cinquenta,
+
+107
+00:06:33,240 --> 00:06:37,500
+o ritmo quase não mudava. Daqui
+em diante a escada começa a subir.
+
+108
+00:06:37,540 --> 00:06:41,680
+Pega um oscilador amortecido, empurrado
+por uma força que varia como um seno,
+
+109
+00:06:41,720 --> 00:06:45,180
+no ritmo exato da raiz da
+constante da mola sobre a massa.
+
+110
+00:06:45,220 --> 00:06:49,100
+Para um atrito de partida, a amplitude
+se firma num valor de referência,
+
+111
+00:06:49,140 --> 00:06:52,950
+que a gente chama de amplitude um.
+E se a gente triplica o atrito?
+
+112
+00:06:53,000 --> 00:06:57,720
+E se corta pela metade? A amplitude do
+regime estacionário é a força máxima sobre
+
+113
+00:06:57,760 --> 00:07:01,000
+a raiz de duas partes:
+a mola menos a inércia,
+
+114
+00:07:01,040 --> 00:07:04,460
+ao quadrado, mais o atrito
+vezes ω, ao quadrado.
+
+115
+00:07:04,500 --> 00:07:08,500
+Nesse ritmo, a mola e a inércia
+se cancelam: sobra só o atrito,
+
+116
+00:07:08,540 --> 00:07:12,800
+e a amplitude é a força máxima sobre
+a constante de amortecimento vezes a
+
+117
+00:07:12,840 --> 00:07:16,960
+frequência natural. A amplitude é
+inversamente proporcional ao atrito.
+
+118
+00:07:17,000 --> 00:07:20,300
+Então três vezes o atrito
+dá um terço da amplitude,
+
+119
+00:07:20,340 --> 00:07:23,740
+e metade do atrito dá o dobro.
+É a resposta fechada,
+
+120
+00:07:23,780 --> 00:07:28,240
+e no gráfico dá para ver o motivo: tirar
+atrito é o que faz uma taça de cristal,
+
+121
+00:07:28,280 --> 00:07:32,360
+ou uma ponte com pouco amortecimento,
+vibrar tanto na frequência certa.
+
+122
+00:07:32,400 --> 00:07:34,960
+Mas dá para enxergar
+mais uma coisa na figura.
+
+123
+00:07:35,000 --> 00:07:38,460
+A largura do pico é a constante
+de amortecimento sobre a massa:
+
+124
+00:07:38,500 --> 00:07:41,960
+triplica junto com o atrito,
+e cai à metade junto com ele.
+
+125
+00:07:42,000 --> 00:07:46,300
+Multiplica a altura pela largura:
+a constante de amortecimento de cima corta
+
+126
+00:07:46,340 --> 00:07:51,040
+com a de baixo, e sobra a força máxima
+sobre a massa vezes a frequência natural:
+
+127
+00:07:51,080 --> 00:07:55,680
+um número que não depende do atrito.
+Menos atrito não cria resposta do nada:
+
+128
+00:07:55,720 --> 00:07:59,700
+ele empilha a mesma resposta num
+pico mais alto e mais estreito.
+
+129
+00:07:59,740 --> 00:08:03,600
+Conferindo a unidade: newton sobre
+quilograma por segundo é metro por
+
+130
+00:08:03,640 --> 00:08:07,160
+segundo, que é exatamente
+metro vezes um sobre segundo,
+
+131
+00:08:07,200 --> 00:08:11,620
+a altura vezes a largura. Agora uma
+pergunta de compreensão que pega muita
+
+132
+00:08:11,660 --> 00:08:14,600
+gente: longe da ressonância,
+quem responde mais,
+
+133
+00:08:14,640 --> 00:08:17,490
+o oscilador com pouco
+atrito ou o com muito?
+
+134
+00:08:17,540 --> 00:08:20,700
+Para enxergar, a gente escreve
+a amplitude sem unidade:
+
+135
+00:08:20,740 --> 00:08:23,720
+dividida pela deformação
+estática, em função de u,
+
+136
+00:08:23,760 --> 00:08:26,880
+a frequência da força sobre
+a natural. As duas curvas:
+
+137
+00:08:26,920 --> 00:08:29,630
+fator de qualidade dez e um terço disso.
+
+138
+00:08:29,680 --> 00:08:34,440
+Bem no pico, u igual a um, a amplitude
+relativa é o próprio fator de qualidade:
+
+139
+00:08:34,480 --> 00:08:37,480
+dez contra três vírgula
+três, três vezes mais.
+
+140
+00:08:37,520 --> 00:08:41,940
+Agora no dobro da frequência natural:
+um sobre a raiz de nove mais um pedacinho,
+
+141
+00:08:41,980 --> 00:08:46,340
+e o pedacinho é a única coisa que muda:
+zero vírgula trezentos e trinta e três
+
+142
+00:08:46,380 --> 00:08:48,820
+contra zero vírgula
+trezentos e vinte e sete.
+
+143
+00:08:48,860 --> 00:08:53,560
+Menos de dois por cento de diferença, e na
+metade da frequência natural é exatamente
+
+144
+00:08:53,600 --> 00:08:57,140
+a mesma. Lá a amplitude é
+quatro vezes maior que no dobro,
+
+145
+00:08:57,180 --> 00:08:59,980
+mas a diferença entre as
+duas curvas continua a mesma,
+
+146
+00:09:00,020 --> 00:09:04,620
+menos de dois por cento. O veredito: o
+de pouco atrito responde mais em qualquer
+
+147
+00:09:04,660 --> 00:09:08,880
+frequência, mas a vantagem só faz
+diferença de verdade perto do pico.
+
+148
+00:09:08,920 --> 00:09:13,420
+Perto do pico quem manda é o atrito;
+longe, abaixo do pico quem segura é a
+
+149
+00:09:13,460 --> 00:09:16,100
+mola, e acima quem segura é a inércia.
+
+150
+00:09:16,140 --> 00:09:19,900
+E é por isso que um prédio em região de
+terremoto é projetado com a frequência
+
+151
+00:09:19,940 --> 00:09:22,440
+natural longe das
+frequências típicas do chão,
+
+152
+00:09:22,480 --> 00:09:26,700
+e com amortecimento grande: se mesmo
+assim o terremoto cair perto do pico,
+
+153
+00:09:26,740 --> 00:09:31,570
+é o amortecimento que segura; longe dele,
+o atrito extra quase não custa nada.
+
+154
+00:09:31,680 --> 00:09:35,680
+Exercício quatro, e o enunciado é
+daqueles que parecem faltar dados.
+
+155
+00:09:35,720 --> 00:09:38,660
+Um oscilador amortecido
+com fator de qualidade dez,
+
+156
+00:09:38,700 --> 00:09:42,960
+parado no equilíbrio, recebe um tranco
+que lhe comunica cinco metros por segundo.
+
+157
+00:09:43,000 --> 00:09:47,700
+E a energia total diminui, a cada segundo,
+quatro vezes a energia cinética daquele
+
+158
+00:09:47,740 --> 00:09:51,000
+instante. A pergunta é a
+posição em função do tempo.
+
+159
+00:09:51,040 --> 00:09:54,160
+A chave é a pergunta um
+da receita: quem freia.
+
+160
+00:09:54,200 --> 00:09:58,380
+A energia some na taxa da constante
+de amortecimento vezes a velocidade ao
+
+161
+00:09:58,420 --> 00:10:02,980
+quadrado. O enunciado diz que essa taxa
+é quatro por segundo vezes a cinética,
+
+162
+00:10:03,020 --> 00:10:07,320
+e quatro vezes meio da massa vezes a
+velocidade ao quadrado é duas vezes a
+
+163
+00:10:07,360 --> 00:10:11,480
+massa vezes a velocidade ao quadrado.
+A velocidade ao quadrado corta dos dois
+
+164
+00:10:11,520 --> 00:10:15,760
+lados, e sobra a constante de
+amortecimento igual a duas vezes a massa:
+
+165
+00:10:15,800 --> 00:10:19,200
+a constante de amortecimento sobre
+a massa vale dois por segundo,
+
+166
+00:10:19,240 --> 00:10:23,270
+e a taxa de amortecimento vale
+um. Agora o fator de qualidade:
+
+167
+00:10:23,400 --> 00:10:27,600
+massa vezes frequência natural sobre a
+constante de amortecimento é a frequência
+
+168
+00:10:27,640 --> 00:10:31,300
+natural dividida pela constante
+de amortecimento sobre a massa,
+
+169
+00:10:31,340 --> 00:10:33,940
+ou seja, a frequência natural sobre dois.
+
+170
+00:10:33,980 --> 00:10:38,200
+Se isso vale dez, a frequência natural
+vale vinte radianos por segundo.
+
+171
+00:10:38,240 --> 00:10:42,620
+Conferindo: a constante de amortecimento
+sobre a massa tem unidade de um sobre
+
+172
+00:10:42,660 --> 00:10:45,180
+segundo, e a massa
+nunca precisou aparecer.
+
+173
+00:10:45,220 --> 00:10:49,900
+Ela não foi dada porque não faz falta:
+o movimento só depende das duas taxas.
+
+174
+00:10:49,940 --> 00:10:54,460
+Com as duas taxas na mão, a frequência
+amortecida é a raiz de quatrocentos menos
+
+175
+00:10:54,500 --> 00:10:57,920
+um: dezenove vírgula noventa
+e sete, praticamente vinte.
+
+176
+00:10:57,960 --> 00:11:02,060
+Fator de qualidade dez já é fraco o
+bastante para o atrito quase não mexer na
+
+177
+00:11:02,100 --> 00:11:07,100
+frequência. A solução subcrítica é a
+exponencial que apaga vezes uma combinação
+
+178
+00:11:07,140 --> 00:11:10,960
+de cosseno e seno. Começando no
+equilíbrio, a parte do cosseno tem que ser
+
+179
+00:11:11,000 --> 00:11:15,360
+zero. Derivando com a regra do produto,
+aparece a frequência amortecida no cosseno
+
+180
+00:11:15,400 --> 00:11:20,200
+e a taxa de amortecimento no seno; no
+instante zero sobra só a constante do seno
+
+181
+00:11:20,240 --> 00:11:24,360
+vezes a frequência amortecida, e isso tem
+que dar os cinco metros por segundo do
+
+182
+00:11:24,400 --> 00:11:26,840
+tranco: zero vírgula vinte e cinco metro.
+
+183
+00:11:26,880 --> 00:11:31,400
+E o resultado fecha com a resposta
+esperada: vinte e cinco centímetros vezes
+
+184
+00:11:31,440 --> 00:11:34,580
+e elevado a menos t,
+vezes o seno de vinte t.
+
+185
+00:11:34,620 --> 00:11:38,700
+O gráfico: um seno rápido, com um
+período de três décimos de segundo,
+
+186
+00:11:38,740 --> 00:11:42,580
+dentro de uma envoltória que cai a
+trinta e sete por cento a cada segundo.
+
+187
+00:11:42,620 --> 00:11:46,720
+Conferindo a velocidade inicial: zero
+vírgula vinte e cinco vezes vinte dá
+
+188
+00:11:46,760 --> 00:11:49,260
+cinco. E no gráfico dá
+para ver isso na origem:
+
+189
+00:11:49,300 --> 00:11:53,460
+a curva sai do zero inclinada, com a
+inclinação de cinco metros por segundo,
+
+190
+00:11:53,500 --> 00:11:58,180
+que é justamente o tranco. Exercício
+cinco, e agora o oscilador é crítico.
+
+191
+00:11:58,220 --> 00:12:02,280
+Ele está parado no equilíbrio e leva um
+tranco que lhe dá uma velocidade inicial.
+
+192
+00:12:02,320 --> 00:12:06,100
+Ele chega no deslocamento máximo,
+três vírgula sessenta e oito metros,
+
+193
+00:12:06,140 --> 00:12:08,340
+exatamente um segundo depois.
+
+194
+00:12:08,380 --> 00:12:12,800
+Qual foi a velocidade do tranco?
+No crítico, a posição é uma reta vezes uma
+
+195
+00:12:12,840 --> 00:12:17,250
+exponencial que apaga, com a taxa de
+amortecimento igual à frequência natural.
+
+196
+00:12:17,300 --> 00:12:21,700
+Saindo do equilíbrio, sobra a
+velocidade inicial vezes o tempo vezes a
+
+197
+00:12:21,740 --> 00:12:26,220
+exponencial. Para achar o máximo,
+derivar com a regra do produto e colocar a
+
+198
+00:12:26,260 --> 00:12:30,600
+exponencial em evidência: a derivada
+zera quando o tempo é um sobre a taxa de
+
+199
+00:12:30,640 --> 00:12:33,800
+amortecimento, e o enunciado
+diz que isso é um segundo:
+
+200
+00:12:33,840 --> 00:12:36,580
+a taxa de amortecimento
+vale um por segundo.
+
+201
+00:12:36,620 --> 00:12:41,520
+Substituindo de volta, o máximo é a
+velocidade inicial vezes um sobre a taxa
+
+202
+00:12:41,560 --> 00:12:43,940
+de amortecimento, dividido pelo número e.
+
+203
+00:12:43,980 --> 00:12:47,700
+Então a velocidade inicial é três
+vírgula sessenta e oito metros,
+
+204
+00:12:47,740 --> 00:12:52,080
+vezes a taxa de um por segundo,
+vezes e: dez metros por segundo,
+
+205
+00:12:52,120 --> 00:12:55,140
+redondinho. O número do enunciado
+foi escolhido para isso,
+
+206
+00:12:55,180 --> 00:12:58,000
+e a taxa de um por segundo
+some da conta numérica,
+
+207
+00:12:58,040 --> 00:13:01,260
+mas fica ali garantindo a
+unidade. Conferindo a unidade:
+
+208
+00:13:01,300 --> 00:13:04,240
+velocidade dividida por uma taxa dá metro.
+
+209
+00:13:04,280 --> 00:13:07,820
+Sente a escala disso: um tranco
+de dez metros por segundo,
+
+210
+00:13:07,860 --> 00:13:10,840
+numa mola bem lenta de
+um radiano por segundo,
+
+211
+00:13:10,880 --> 00:13:13,670
+leva o bloco quase quatro
+metros para frente.
+
+212
+00:13:13,720 --> 00:13:17,100
+Só aí o freio crítico traz
+tudo de volta numa curva só,
+
+213
+00:13:17,140 --> 00:13:20,140
+como uma porta com mola
+hidráulica que fecha sem bater.
+
+214
+00:13:20,180 --> 00:13:24,840
+A segunda parte muda uma coisa só:
+o oscilador já começa dois metros fora do
+
+215
+00:13:24,880 --> 00:13:28,080
+equilíbrio, com o mesmo tranco
+de dez metros por segundo.
+
+216
+00:13:28,120 --> 00:13:32,920
+Na reta do crítico, o coeficiente do tempo
+é a velocidade inicial mais a taxa de
+
+217
+00:13:32,960 --> 00:13:36,920
+amortecimento vezes a posição
+inicial: doze metros por segundo.
+
+218
+00:13:36,960 --> 00:13:41,740
+E a posição fica dois mais doze
+t, vezes e elevado a menos t.
+
+219
+00:13:41,780 --> 00:13:44,760
+O enunciado para aí, mas
+vale olhar o máximo de novo.
+
+220
+00:13:44,800 --> 00:13:49,340
+A derivada: doze vezes a exponencial,
+menos a reta inteira vezes a
+
+221
+00:13:49,380 --> 00:13:52,370
+exponencial; sobra dez menos doze t.
+
+222
+00:13:52,460 --> 00:13:56,480
+Zera em cinco sextos de segundo,
+antes do um segundo de antes.
+
+223
+00:13:56,520 --> 00:13:59,420
+E o máximo sobe para
+cinco vírgula dois metros.
+
+224
+00:13:59,460 --> 00:14:03,200
+Por que antes? Porque, saindo
+já a dois metros do equilíbrio,
+
+225
+00:14:03,240 --> 00:14:07,120
+a mola começa esticada, puxando de
+volta no mesmo sentido do freio,
+
+226
+00:14:07,160 --> 00:14:10,380
+desde o primeiro instante.
+No caso anterior, partindo do zero,
+
+227
+00:14:10,420 --> 00:14:13,900
+ela começava desligada. E conferindo
+o comportamento do crítico:
+
+228
+00:14:13,940 --> 00:14:17,580
+para todo tempo positivo a
+posição continua positiva,
+
+229
+00:14:17,620 --> 00:14:20,300
+então o bloco volta sem
+nunca cruzar o zero.
+
+230
+00:14:20,340 --> 00:14:23,960
+É exatamente o que se quer de um
+ponteiro de velocímetro ou de uma balança
+
+231
+00:14:24,000 --> 00:14:28,160
+analógica: vai direto ao valor e
+crava lá, sem ficar balançando.
+
+232
+00:14:28,200 --> 00:14:31,760
+Exercício seis, e agora o
+amortecimento aparece sozinho,
+
+233
+00:14:31,800 --> 00:14:36,060
+sem mola nenhuma. Uma gotinha no ar,
+com uma força de atrito proporcional à
+
+234
+00:14:36,100 --> 00:14:39,760
+velocidade. Ela sai na horizontal
+com uma velocidade inicial.
+
+235
+00:14:39,800 --> 00:14:44,140
+Primeiro, só o movimento na
+horizontal: lá o peso não puxa nada,
+
+236
+00:14:44,180 --> 00:14:48,200
+e como o arrasto é proporcional à
+velocidade, cada direção cuida da sua
+
+237
+00:14:48,240 --> 00:14:51,590
+vida. Onde ela vai estar,
+na horizontal, em cada instante?
+
+238
+00:14:51,780 --> 00:14:56,000
+Massa vezes a derivada da velocidade
+horizontal é menos a constante de
+
+239
+00:14:56,040 --> 00:14:58,480
+amortecimento vezes essa velocidade.
+
+240
+00:14:58,520 --> 00:15:01,300
+Separando as variáveis e
+integrando dos dois lados,
+
+241
+00:15:01,340 --> 00:15:04,600
+cada um com seus limites,
+aparece o tempo característico,
+
+242
+00:15:04,640 --> 00:15:07,360
+τ, massa sobre constante de amortecimento.
+
+243
+00:15:07,400 --> 00:15:11,300
+O logaritmo da razão das
+velocidades é menos o tempo sobre τ,
+
+244
+00:15:11,340 --> 00:15:13,740
+e a velocidade cai como uma exponencial.
+
+245
+00:15:13,780 --> 00:15:16,560
+Para a posição, integrar
+a velocidade de novo:
+
+246
+00:15:16,600 --> 00:15:20,140
+a primitiva da exponencial
+é menos τ vezes ela mesma,
+
+247
+00:15:20,180 --> 00:15:23,200
+avaliada entre zero e t.
+Substituindo os limites,
+
+248
+00:15:23,240 --> 00:15:27,240
+a posição é a inicial mais a
+velocidade inicial vezes τ,
+
+249
+00:15:27,280 --> 00:15:30,800
+vezes um menos a exponencial.
+Conferindo o caso-limite:
+
+250
+00:15:30,840 --> 00:15:35,260
+para tempos grandes a exponencial some,
+e o avanço horizontal para numa distância
+
+251
+00:15:35,300 --> 00:15:37,840
+finita, a velocidade inicial vezes τ.
+
+252
+00:15:37,880 --> 00:15:42,000
+Ela nunca chega a parar de verdade,
+mas também nunca passa dessa marca.
+
+253
+00:15:42,040 --> 00:15:45,820
+Na segunda parte o peso entra em
+cena, e a gotinha é de neblina:
+
+254
+00:15:45,860 --> 00:15:50,080
+dez micrômetros de raio, com a massa e
+a constante de amortecimento no cartão.
+
+255
+00:15:50,120 --> 00:15:53,820
+Ela é lançada para baixo a seis
+centímetros por segundo e cai.
+
+256
+00:15:53,860 --> 00:15:56,140
+A equação ganha a força da gravidade.
+
+257
+00:15:56,180 --> 00:16:00,500
+Existe uma velocidade em que o peso
+empata com o arrasto e a aceleração zera:
+
+258
+00:16:00,540 --> 00:16:04,180
+a velocidade terminal, peso sobre
+a constante de amortecimento,
+
+259
+00:16:04,220 --> 00:16:08,900
+que é a gravidade vezes τ. O truque
+é medir a velocidade a partir dela:
+
+260
+00:16:08,940 --> 00:16:13,540
+a diferença para a velocidade terminal
+obedece exatamente a equação da parte um,
+
+261
+00:16:13,580 --> 00:16:17,440
+e cai como a mesma exponencial.
+Então a velocidade é a terminal,
+
+262
+00:16:17,480 --> 00:16:19,700
+que fica, mais um pedaço que morre.
+
+263
+00:16:19,740 --> 00:16:23,260
+Isso é o oscilador forçado na
+versão mais simples possível:
+
+264
+00:16:23,300 --> 00:16:27,860
+um estacionário mais um transiente. O
+peso faz o papel de um motor de frequência
+
+265
+00:16:27,900 --> 00:16:32,840
+zero. Integrando como antes, a posição
+é a velocidade terminal vezes o tempo
+
+266
+00:16:32,880 --> 00:16:37,360
+mais o desvio da largada. Com os números,
+τ dá um vírgula vinte e quatro
+
+267
+00:16:37,400 --> 00:16:42,420
+milissegundo. E a velocidade terminal, um
+vírgula vinte e um centímetro por segundo.
+
+268
+00:16:42,460 --> 00:16:44,950
+É por isso que a neblina
+parece parada no ar.
+
+269
+00:16:45,100 --> 00:16:49,940
+Conferindo o que o transiente faz: a gota
+anda só seis centésimos de milímetro a
+
+270
+00:16:49,980 --> 00:16:52,660
+mais do que andaria se
+já começasse na terminal.
+
+271
+00:16:52,700 --> 00:16:56,470
+Em seis milissegundos ela esqueceu
+completamente como foi lançada.
+
+272
+00:16:56,560 --> 00:16:59,030
+Daqui para a frente a
+escada sobe de verdade.
+
+273
+00:16:59,100 --> 00:17:02,060
+Imagina um cubo de aço de
+dez centímetros de aresta,
+
+274
+00:17:02,100 --> 00:17:06,020
+densidade oito gramas por centímetro
+cúbico, oito vezes a da água,
+
+275
+00:17:06,060 --> 00:17:10,420
+pendurado no teto por uma mola, e
+mergulhado inteiro num fluido viscoso mais
+
+276
+00:17:10,460 --> 00:17:15,059
+denso que a água. O fluido freia com uma
+constante de amortecimento de dois newtons
+
+277
+00:17:15,099 --> 00:17:19,279
+segundo por metro. O cubo é puxado
+um centímetro para baixo e solto.
+
+278
+00:17:19,319 --> 00:17:23,220
+O problema quer a posição do topo
+do cubo, medida a partir do teto,
+
+279
+00:17:23,260 --> 00:17:26,700
+em cada instante. Pergunta
+um da receita, com calma,
+
+280
+00:17:26,740 --> 00:17:31,320
+porque aqui tem força de todo lado.
+A massa é a densidade vezes a aresta ao
+
+281
+00:17:31,360 --> 00:17:35,820
+cubo: oito quilos. O peso, setenta
+e oito vírgula quatro newtons.
+
+282
+00:17:35,860 --> 00:17:40,620
+O empuxo é o peso do fluido deslocado:
+doze vírgula vinte e cinco newtons.
+
+283
+00:17:40,660 --> 00:17:43,840
+No equilíbrio, a mola segura
+o peso menos o empuxo,
+
+284
+00:17:43,880 --> 00:17:46,880
+e o alongamento dá um vírgula
+sessenta e cinco metro.
+
+285
+00:17:46,920 --> 00:17:49,340
+Uma mola macia, que estica bastante.
+
+286
+00:17:49,380 --> 00:17:53,920
+Somando o comprimento natural, o topo do
+cubo fica a dois vírgula quinze metros do
+
+287
+00:17:53,960 --> 00:17:56,800
+teto. E aqui está a ideia
+que simplifica tudo:
+
+288
+00:17:56,840 --> 00:18:00,340
+com o cubo sempre inteiro dentro
+do fluido, o empuxo não muda,
+
+289
+00:18:00,380 --> 00:18:05,200
+igual ao peso. Olhando as setas no cubo,
+o peso para baixo e o empuxo para cima
+
+290
+00:18:05,240 --> 00:18:08,160
+não mudam de tamanho enquanto
+ele continua submerso.
+
+291
+00:18:08,200 --> 00:18:11,680
+As duas forças constantes só
+escolhem onde fica o equilíbrio.
+
+292
+00:18:11,720 --> 00:18:15,760
+Elas não mexem na frequência.
+A segunda lei com todas as forças:
+
+293
+00:18:15,800 --> 00:18:19,820
+peso, menos empuxo, menos a mola,
+menos o atrito do fluido.
+
+294
+00:18:19,860 --> 00:18:24,140
+Medindo a posição a partir do equilíbrio,
+as forças constantes cancelam com a mola
+
+295
+00:18:24,180 --> 00:18:27,700
+esticada, e sobra a equação
+do oscilador amortecido livre,
+
+296
+00:18:27,740 --> 00:18:31,760
+sem nada no segundo membro.
+Pergunta dois: comparar as taxas.
+
+297
+00:18:31,800 --> 00:18:34,740
+A taxa de amortecimento
+é dois sobre dezesseis,
+
+298
+00:18:34,780 --> 00:18:37,120
+zero vírgula cento e
+vinte e cinco por segundo,
+
+299
+00:18:37,160 --> 00:18:39,600
+e a frequência natural
+ao quadrado é cinco.
+
+300
+00:18:39,640 --> 00:18:42,840
+A frequência amortecida quase
+não sai da raiz de cinco:
+
+301
+00:18:42,880 --> 00:18:45,580
+dois vírgula vinte e três
+radianos por segundo.
+
+302
+00:18:45,620 --> 00:18:49,760
+Solução subcrítica, e a posição
+inicial dá a constante do cosseno:
+
+303
+00:18:49,800 --> 00:18:54,100
+um centímetro. Soltando do repouso,
+a derivada no instante zero tem que ser
+
+304
+00:18:54,140 --> 00:18:58,360
+zero, e a constante do seno fica a taxa
+de amortecimento sobre a frequência
+
+305
+00:18:58,400 --> 00:19:00,730
+amortecida, vezes um centímetro.
+
+306
+00:19:00,780 --> 00:19:05,720
+Montando tudo: o novo equilíbrio, mais
+o centímetro inicial apagando devagar na
+
+307
+00:19:05,760 --> 00:19:09,460
+exponencial, vezes o cosseno
+com um termo pequeno de seno,
+
+308
+00:19:09,500 --> 00:19:12,500
+menos de seis por cento, só para
+garantir que ele largou parado.
+
+309
+00:19:12,540 --> 00:19:15,080
+É a resposta fechada, letra por letra.
+
+310
+00:19:15,120 --> 00:19:18,720
+Conferindo com a receita:
+o fator de qualidade é quase nove,
+
+311
+00:19:18,760 --> 00:19:21,780
+e a amplitude cai à metade
+em cinco segundos e meio.
+
+312
+00:19:21,820 --> 00:19:24,560
+O cubo dá umas duas idas
+e voltas nesse tempo.
+
+313
+00:19:24,600 --> 00:19:28,800
+Um fluido desse, mesmo viscoso,
+ainda deixa o cubo balançar bastante.
+
+314
+00:19:28,840 --> 00:19:32,100
+Exercício oito, e é o freio
+que ficou de fora do modelo:
+
+315
+00:19:32,140 --> 00:19:35,180
+o atrito seco. Um bloco
+de um quilo numa mola,
+
+316
+00:19:35,220 --> 00:19:38,780
+sobre um piso com coeficiente de
+atrito zero vírgula vinte e cinco,
+
+317
+00:19:38,820 --> 00:19:42,220
+puxado vinte e quatro e meio
+centímetros e solto do repouso.
+
+318
+00:19:42,260 --> 00:19:45,420
+O enunciado pede para
+descrever o movimento, e avisa:
+
+319
+00:19:45,460 --> 00:19:48,560
+como o atrito troca de sentido
+junto com a velocidade,
+
+320
+00:19:48,600 --> 00:19:51,420
+cada meio período tem
+que ser tratado separado.
+
+321
+00:19:51,460 --> 00:19:56,220
+O atrito cinético tem módulo fixo:
+o coeficiente de atrito vezes a massa
+
+322
+00:19:56,260 --> 00:19:59,460
+vezes a gravidade, dois vírgula
+quarenta e cinco newtons,
+
+323
+00:19:59,500 --> 00:20:03,140
+sempre contra a velocidade.
+Não depende da rapidez do bloco,
+
+324
+00:20:03,180 --> 00:20:07,400
+só do sentido em que ele anda, e por isso
+a equação não é a do freio viscoso que a
+
+325
+00:20:07,440 --> 00:20:10,280
+gente vinha usando. Enquanto
+o bloco vai para a esquerda,
+
+326
+00:20:10,320 --> 00:20:15,000
+o atrito aponta para a direita, e a
+equação fica menos a constante da mola
+
+327
+00:20:15,040 --> 00:20:19,760
+vezes a distância até um centro deslocado:
+o deslocamento do centro é o atrito sobre
+
+328
+00:20:19,800 --> 00:20:24,160
+a constante da mola. Esse deslocamento do
+centro vale dois vírgula quarenta e cinco
+
+329
+00:20:24,200 --> 00:20:27,840
+centímetros. Isso é um movimento
+harmônico simples perfeito,
+
+330
+00:20:27,880 --> 00:20:32,040
+só que em torno de um centro deslocado,
+com a frequência natural de dez radianos
+
+331
+00:20:32,080 --> 00:20:36,720
+por segundo. O atrito constante faz o
+mesmo papel do peso numa mola vertical:
+
+332
+00:20:36,760 --> 00:20:39,400
+só muda o centro. Saindo
+de vinte e quatro e meio,
+
+333
+00:20:39,440 --> 00:20:41,920
+a distância até o centro
+é vinte e dois e pouco,
+
+334
+00:20:41,960 --> 00:20:44,820
+e o bloco para do outro
+lado, à mesma distância:
+
+335
+00:20:44,860 --> 00:20:48,410
+menos dezenove vírgula seis.
+Isso leva meio período:
+
+336
+00:20:48,520 --> 00:20:52,020
+zero vírgula trinta e um segundo.
+Conferindo o que aconteceu:
+
+337
+00:20:52,060 --> 00:20:55,660
+o bloco perdeu quatro vírgula
+nove centímetros de amplitude,
+
+338
+00:20:55,700 --> 00:20:59,030
+duas vezes o deslocamento
+do centro, em meio período.
+
+339
+00:20:59,120 --> 00:21:03,200
+Na volta, o atrito troca de lado,
+e o centro passa para o outro lado:
+
+340
+00:21:03,240 --> 00:21:07,620
+de novo um movimento harmônico simples,
+de novo perdendo quatro vírgula nove
+
+341
+00:21:07,660 --> 00:21:10,660
+centímetros. E assim por diante:
+vinte e quatro e meio,
+
+342
+00:21:10,700 --> 00:21:14,860
+dezenove vírgula seis, catorze
+vírgula sete, nove vírgula oito,
+
+343
+00:21:14,900 --> 00:21:19,700
+quatro vírgula nove, zero. Mas em cada
+parada tem que conferir se o bloco sai do
+
+344
+00:21:19,740 --> 00:21:22,540
+lugar. Parado em quatro
+vírgula nove centímetros,
+
+345
+00:21:22,580 --> 00:21:26,600
+a mola puxa com quatro vírgula nove
+newtons, mais que o atrito estático
+
+346
+00:21:26,640 --> 00:21:29,980
+aguenta: ele anda. No zero,
+a mola não puxa nada,
+
+347
+00:21:30,020 --> 00:21:33,080
+e o bloco fica lá de vez.
+Cinco meios períodos:
+
+348
+00:21:33,120 --> 00:21:37,480
+um vírgula cinquenta e sete segundo. E
+aqui está a diferença de natureza entre os
+
+349
+00:21:37,520 --> 00:21:41,080
+dois freios: o atrito seco
+tira sempre a mesma quantidade,
+
+350
+00:21:41,120 --> 00:21:44,580
+e a amplitude cai em linha reta
+até parar num tempo finito;
+
+351
+00:21:44,620 --> 00:21:49,360
+o atrito viscoso tira sempre a mesma
+fração, e a amplitude cai em exponencial,
+
+352
+00:21:49,400 --> 00:21:54,280
+sem nunca chegar a zero. Cada meio período
+dura o mesmo tempo e perde sempre a mesma
+
+353
+00:21:54,320 --> 00:21:57,780
+fatia de amplitude, por isso a
+envoltória no gráfico é uma reta,
+
+354
+00:21:57,820 --> 00:22:02,180
+e não uma exponencial. E é por isso que
+o atrito seco não tem fator de qualidade:
+
+355
+00:22:02,220 --> 00:22:04,480
+não existe uma fração fixa por volta.
+
+356
+00:22:04,520 --> 00:22:09,140
+Conferindo os números do enunciado: vinte
+e quatro e meio é exatamente cinco vezes
+
+357
+00:22:09,180 --> 00:22:12,500
+quatro vírgula nove, por isso
+o bloco termina bem no centro.
+
+358
+00:22:12,540 --> 00:22:15,180
+No atrito viscoso, quando
+o bloco para na ponta,
+
+359
+00:22:15,220 --> 00:22:18,720
+o freio zera junto e a mola
+sempre consegue puxar de volta.
+
+360
+00:22:18,760 --> 00:22:22,720
+Aqui não: perto do zero existe uma
+faixa de dois vírgula quarenta e cinco
+
+361
+00:22:22,760 --> 00:22:27,000
+centímetros para cada lado onde a mola
+já é fraca demais para vencer o atrito
+
+362
+00:22:27,040 --> 00:22:29,200
+estático, e o bloco trava de vez.
+
+363
+00:22:29,240 --> 00:22:32,970
+Com outro número, ele pararia antes,
+em algum ponto dessa faixa.
+
+364
+00:22:33,020 --> 00:22:37,920
+Exercício nove. Uma pessoa segura a ponta
+de cima de uma mola de oitenta newtons por
+
+365
+00:22:37,960 --> 00:22:41,140
+metro, com meio quilo
+pendurado embaixo, tudo parado.
+
+366
+00:22:41,180 --> 00:22:44,340
+No instante zero, a pessoa
+começa a sacudir a ponta,
+
+367
+00:22:44,380 --> 00:22:48,080
+cinco centímetros para cima e
+para baixo, uma vez por segundo.
+
+368
+00:22:48,120 --> 00:22:52,170
+Onde está a massa em cada instante,
+e com que força a mola puxa a mão?
+
+369
+00:22:52,220 --> 00:22:55,940
+O movimento da mão é um seno
+com ω de dois π por segundo.
+
+370
+00:22:55,980 --> 00:22:58,720
+A mola só sente a diferença
+entre as duas pontas,
+
+371
+00:22:58,760 --> 00:23:03,560
+então a força na massa é menos a
+constante da mola vezes a posição da massa
+
+372
+00:23:03,600 --> 00:23:07,060
+menos a posição da mão. O peso
+cancela com a mola esticada,
+
+373
+00:23:07,100 --> 00:23:10,660
+como sempre. Isso é um
+oscilador forçado sem atrito,
+
+374
+00:23:10,700 --> 00:23:15,380
+e a força chega pela mola, do mesmo jeito
+que a suspensão de um carro recebe cada
+
+375
+00:23:15,420 --> 00:23:20,420
+ondulação da estrada: é a força máxima
+igual à constante da mola vezes o curso da
+
+376
+00:23:20,460 --> 00:23:24,900
+mão. Para o estacionário, chutar um
+seno no ritmo da mão e substituir.
+
+377
+00:23:24,940 --> 00:23:29,680
+A amplitude dá ω zero ao quadrado vezes
+cinco centímetros sobre a diferença dos
+
+378
+00:23:29,720 --> 00:23:32,400
+quadrados: seis vírgula seis centímetros.
+
+379
+00:23:32,440 --> 00:23:36,820
+Mais que a mão, e no mesmo sentido, porque
+a mão está abaixo da frequência natural.
+
+380
+00:23:36,860 --> 00:23:41,460
+Só que a massa parte do repouso, e o
+estacionário sozinho não começa parado.
+
+381
+00:23:41,500 --> 00:23:45,340
+Então entra a solução livre, com
+cosseno e seno no ritmo próprio,
+
+382
+00:23:45,380 --> 00:23:48,080
+e a posição inicial zero mata o cosseno.
+
+383
+00:23:48,120 --> 00:23:52,170
+A velocidade inicial zero diz quanto
+de seno no ritmo próprio entra:
+
+384
+00:23:52,220 --> 00:23:55,260
+menos a amplitude vezes
+a razão das frequências.
+
+385
+00:23:55,300 --> 00:23:59,940
+E o resultado: seis vírgula seis
+centímetros vezes o seno no ritmo da mão,
+
+386
+00:23:59,980 --> 00:24:02,260
+menos metade disso no ritmo próprio.
+
+387
+00:24:02,300 --> 00:24:06,900
+Dois movimentos somados, e sem atrito
+nenhum o segundo nunca vai embora.
+
+388
+00:24:06,940 --> 00:24:11,740
+A força na mão é a tração na ponta de
+cima: o peso da massa mais a constante da
+
+389
+00:24:11,780 --> 00:24:15,240
+mola vezes o quanto a mola está
+esticada além do equilíbrio.
+
+390
+00:24:15,280 --> 00:24:18,320
+E o esticão é a posição
+da massa menos a da mão.
+
+391
+00:24:18,360 --> 00:24:22,080
+Substituindo os dois senos, com a
+constante da mola multiplicando cada
+
+392
+00:24:22,120 --> 00:24:25,020
+amplitude, quatro vírgula
+nove newtons de base,
+
+393
+00:24:25,060 --> 00:24:29,580
+mais um vírgula três no ritmo da mão,
+menos dois vírgula seis no ritmo próprio.
+
+394
+00:24:29,620 --> 00:24:34,020
+Curioso: a parte no ritmo próprio da mola,
+que só existe porque a massa largou
+
+395
+00:24:34,060 --> 00:24:38,010
+parada, puxa a mão o dobro da
+parte no ritmo da própria mão.
+
+396
+00:24:38,080 --> 00:24:40,460
+Esse é o problema ideal, sem atrito.
+
+397
+00:24:40,500 --> 00:24:42,960
+Na vida real tem sempre
+um pouquinho de atrito,
+
+398
+00:24:43,000 --> 00:24:46,080
+e o termo no ritmo próprio
+morre como uma exponencial:
+
+399
+00:24:46,120 --> 00:24:49,700
+é o transiente. Depois de um
+tempo sobra só o estacionário:
+
+400
+00:24:49,740 --> 00:24:52,560
+seis vírgula seis centímetros,
+em fase com a mão.
+
+401
+00:24:52,600 --> 00:24:55,840
+Conferindo um caso-limite:
+se a mão for bem devagar,
+
+402
+00:24:55,880 --> 00:24:58,340
+a amplitude tende ao próprio curso da mão.
+
+403
+00:24:58,380 --> 00:25:03,350
+A massa simplesmente copia a mão, e a
+mola nem percebe que tem alguém sacudindo.
+
+404
+00:25:03,420 --> 00:25:06,880
+Exercício dez, e agora
+a força não é um seno.
+
+405
+00:25:06,920 --> 00:25:09,620
+Um oscilador sem atrito,
+parado no equilíbrio,
+
+406
+00:25:09,660 --> 00:25:14,260
+e um empurrão começa com a força máxima
+e vai se apagando como uma exponencial,
+
+407
+00:25:14,300 --> 00:25:18,860
+com uma taxa β. Pensa numa rajada de vento
+que bate de uma vez numa placa presa a
+
+408
+00:25:18,900 --> 00:25:22,820
+uma mola e vai acalmando. A equação
+tem o empurrão no segundo membro,
+
+409
+00:25:22,860 --> 00:25:25,120
+e as duas condições iniciais são zero.
+
+410
+00:25:25,160 --> 00:25:29,480
+O enunciado dá a dica de procurar uma
+solução particular com a mesma cara da
+
+411
+00:25:29,520 --> 00:25:34,480
+força, e isso funciona porque derivar uma
+exponencial devolve a própria exponencial.
+
+412
+00:25:34,520 --> 00:25:37,300
+Chutar uma constante
+vezes a mesma exponencial:
+
+413
+00:25:37,340 --> 00:25:41,980
+a segunda derivada traz β ao quadrado, e
+a equação vira uma conta de uma constante
+
+414
+00:25:42,020 --> 00:25:47,000
+só. Essa constante é a força máxima
+sobre a massa vezes β ao quadrado mais
+
+415
+00:25:47,040 --> 00:25:50,660
+ω zero ao quadrado. A solução
+geral soma a parte livre,
+
+416
+00:25:50,700 --> 00:25:54,320
+com cosseno e seno no ritmo
+próprio. Posição inicial zero:
+
+417
+00:25:54,360 --> 00:25:57,220
+a constante do cosseno é
+menos a da exponencial.
+
+418
+00:25:57,260 --> 00:26:01,940
+Velocidade inicial zero:
+a constante do seno é β sobre ω zero
+
+419
+00:26:01,980 --> 00:26:06,880
+vezes a da exponencial. E fica a resposta:
+a força máxima sobre a massa vezes a
+
+420
+00:26:06,920 --> 00:26:11,920
+soma dos quadrados, multiplicando a
+exponencial menos o cosseno mais β sobre
+
+421
+00:26:11,960 --> 00:26:15,980
+ω zero do seno. Agora vem a parte
+boa, que é ler essa fórmula.
+
+422
+00:26:16,020 --> 00:26:18,800
+Depois de um tempo,
+a exponencial da força some,
+
+423
+00:26:18,840 --> 00:26:22,580
+e o que sobra é a combinação de
+cosseno e seno no ritmo próprio.
+
+424
+00:26:22,620 --> 00:26:27,560
+A amplitude dessa sobra é a constante
+vezes a raiz de um mais β sobre ω
+
+425
+00:26:27,600 --> 00:26:32,560
+zero ao quadrado, que simplifica para a
+força máxima sobre a massa vezes ω zero
+
+426
+00:26:32,600 --> 00:26:36,540
+vezes a raiz da soma dos quadrados.
+Essa fórmula conta uma história,
+
+427
+00:26:36,580 --> 00:26:41,180
+e a gente lê nos casos-limite.
+β indo a zero: a força nunca desliga,
+
+428
+00:26:41,220 --> 00:26:45,980
+vira um degrau. A resposta é a deformação
+estática vezes um menos o cosseno,
+
+429
+00:26:46,020 --> 00:26:48,640
+e o bloco chega ao dobro
+da deformação estática.
+
+430
+00:26:48,680 --> 00:26:51,620
+Quem já pendurou um peso de
+uma vez numa mola viu isso:
+
+431
+00:26:51,660 --> 00:26:55,020
+ela passa do ponto e volta.
+β indo ao infinito,
+
+432
+00:26:55,060 --> 00:26:58,560
+com a força máxima crescendo
+junto para o impulso ficar fixo:
+
+433
+00:26:58,600 --> 00:27:02,620
+é uma pancada. E sobra o impulso
+sobre massa vezes ω zero,
+
+434
+00:27:02,660 --> 00:27:06,320
+vezes o seno: exatamente o bloco
+que leva um tranco no equilíbrio.
+
+435
+00:27:06,360 --> 00:27:10,260
+E no meio do caminho, com a força
+apagando no mesmo ritmo do oscilador,
+
+436
+00:27:10,300 --> 00:27:13,100
+sobra setenta e um por cento
+da deformação estática.
+
+437
+00:27:13,140 --> 00:27:17,320
+A regra é: quanto mais devagar a
+força desliga comparada com o período,
+
+438
+00:27:17,360 --> 00:27:20,260
+mais a amplitude que sobra
+se aproxima da do degrau.
+
+439
+00:27:20,300 --> 00:27:24,980
+Conferindo o sentido físico: sem atrito,
+essa oscilação que sobra nunca vai
+
+440
+00:27:25,020 --> 00:27:27,740
+embora. É um transiente
+sem ninguém para apagar.
+
+441
+00:27:27,780 --> 00:27:31,470
+Com um amortecedor, ela morreria
+como e elevado a menos gama t,
+
+442
+00:27:31,560 --> 00:27:33,850
+e o bloco voltaria a
+repousar no equilíbrio.
+
+443
+00:27:33,900 --> 00:27:36,940
+Exercício onze, e agora
+a pergunta é de energia:
+
+444
+00:27:36,980 --> 00:27:39,340
+no regime estacionário, quem paga a conta?
+
+445
+00:27:39,380 --> 00:27:42,980
+Toda resposta estacionária pode ser
+escrita como um pedaço em cosseno,
+
+446
+00:27:43,020 --> 00:27:47,180
+em fase com a força, mais um pedaço
+em seno, um quarto de volta atrasado:
+
+447
+00:27:47,220 --> 00:27:51,420
+a componente em quadratura. O problema
+pede para mostrar que só essa segunda
+
+448
+00:27:51,460 --> 00:27:55,820
+parte recebe energia em média.
+A potência é força vezes velocidade:
+
+449
+00:27:55,860 --> 00:27:59,440
+derivando, o cosseno vira menos
+seno e o seno vira cosseno.
+
+450
+00:27:59,480 --> 00:28:03,680
+Distribuindo, aparece um termo com seno
+vezes cosseno e outro com cosseno ao
+
+451
+00:28:03,720 --> 00:28:07,620
+quadrado. Em uma volta inteira,
+seno vezes cosseno tem média zero,
+
+452
+00:28:07,660 --> 00:28:12,380
+e cosseno ao quadrado tem média meio.
+Então a potência média é meio vezes ω
+
+453
+00:28:12,420 --> 00:28:15,440
+vezes a força máxima vezes
+a componente em quadratura.
+
+454
+00:28:15,480 --> 00:28:19,140
+A parte em fase com a força tem a
+velocidade um quarto de volta fora de
+
+455
+00:28:19,180 --> 00:28:22,960
+passo, então recebe energia meia
+volta e devolve na outra meia:
+
+456
+00:28:23,000 --> 00:28:26,840
+é só um empréstimo. Já a parte em
+quadratura tem a velocidade em fase com a
+
+457
+00:28:26,880 --> 00:28:29,440
+força, que empurra sempre
+a favor do movimento,
+
+458
+00:28:29,480 --> 00:28:32,010
+como quem empurra um balanço
+de parque na hora certa.
+
+459
+00:28:32,060 --> 00:28:36,680
+E quanto vale essa componente? Ela é
+a amplitude vezes o seno do atraso,
+
+460
+00:28:36,720 --> 00:28:40,800
+e o triângulo dos ponteiros diz que esse
+seno é o lado do atrito sobre a força
+
+461
+00:28:40,840 --> 00:28:44,940
+máxima. Substituindo, a potência
+média vira meio vezes a constante de
+
+462
+00:28:44,980 --> 00:28:49,020
+amortecimento vezes ω ao quadrado
+vezes a amplitude ao quadrado:
+
+463
+00:28:49,060 --> 00:28:51,640
+exatamente a média do
+que o amortecedor queima.
+
+464
+00:28:51,680 --> 00:28:54,000
+O motor paga o atrito e mais nada.
+
+465
+00:28:54,040 --> 00:28:56,840
+Conferindo com os números
+do cartão: no ritmo próprio,
+
+466
+00:28:56,880 --> 00:29:01,160
+vinte radianos por segundo, a potência
+média é zero vírgula trinta e um watt;
+
+467
+00:29:01,200 --> 00:29:04,380
+no dobro da frequência,
+um vírgula quatro miliwatt,
+
+468
+00:29:04,420 --> 00:29:08,660
+mais de duzentas vezes menos. Já dá para
+sentir a resposta da pergunta do módulo
+
+469
+00:29:08,700 --> 00:29:12,980
+chegando. O fator de qualidade foi
+definido com o oscilador no ritmo próprio.
+
+470
+00:29:13,020 --> 00:29:15,540
+E se ele estiver sendo
+forçado fora do ritmo?
+
+471
+00:29:15,580 --> 00:29:20,400
+A mesma definição ainda faz sentido: dois
+π vezes a energia guardada sobre a energia
+
+472
+00:29:20,440 --> 00:29:25,320
+perdida em uma volta. A energia guardada
+média é a cinética média mais a potencial
+
+473
+00:29:25,360 --> 00:29:30,240
+média, cada uma com o fator um quarto,
+e soma em um quarto da massa vezes ω ao
+
+474
+00:29:30,280 --> 00:29:34,340
+quadrado mais ω zero ao quadrado,
+vezes a amplitude ao quadrado.
+
+475
+00:29:34,380 --> 00:29:37,580
+A perda em uma volta é a
+potência média vezes o período,
+
+476
+00:29:37,620 --> 00:29:42,560
+e o ω corta com o dois π: π vezes a
+constante de amortecimento vezes ω
+
+477
+00:29:42,600 --> 00:29:45,740
+vezes a amplitude ao quadrado.
+Dividindo uma pela outra,
+
+478
+00:29:45,780 --> 00:29:50,740
+a amplitude ao quadrado corta, o π corta,
+e sobra a massa vezes a soma dos quadrados
+
+479
+00:29:50,780 --> 00:29:54,900
+das frequências sobre duas vezes a
+constante de amortecimento vezes ω.
+
+480
+00:29:54,940 --> 00:29:59,480
+No ritmo próprio, a soma dos quadrados
+vira duas vezes ω zero ao quadrado,
+
+481
+00:29:59,520 --> 00:30:02,460
+e volta a definição de sempre.
+No dobro da frequência,
+
+482
+00:30:02,500 --> 00:30:07,300
+doze e meio. Conferindo: essa expressão
+é a média entre ω sobre ω zero e
+
+483
+00:30:07,340 --> 00:30:12,220
+ω zero sobre ω, vezes o fator de sempre,
+e essa média nunca é menor que um.
+
+484
+00:30:12,260 --> 00:30:15,960
+Então o fator de qualidade do forçado
+é mínimo justo na ressonância,
+
+485
+00:30:16,000 --> 00:30:19,480
+onde a fração da energia perdida
+por volta é a maior possível.
+
+486
+00:30:19,520 --> 00:30:23,180
+No gráfico, a curva faz um vale
+com o fundo bem na ressonância:
+
+487
+00:30:23,220 --> 00:30:26,740
+fora do ritmo o oscilador guarda
+energia e quase não perde,
+
+488
+00:30:26,780 --> 00:30:29,540
+mas também quase não
+recebe. Último exercício,
+
+489
+00:30:29,580 --> 00:30:32,760
+e ele abre com o desafio que
+ficou pendurado lá no começo.
+
+490
+00:30:32,800 --> 00:30:36,820
+Um diapasão de quatrocentos e quarenta
+hertz, fator de qualidade mil.
+
+491
+00:30:36,860 --> 00:30:41,380
+Bate nele. Quantas idas e voltas até a
+energia cair a trinta e sete por cento,
+
+492
+00:30:41,420 --> 00:30:45,640
+e quanto tempo isso dura? A frequência
+angular é dois π vezes quatrocentos e
+
+493
+00:30:45,680 --> 00:30:49,040
+quarenta: quase dois mil e
+oitocentos radianos por segundo.
+
+494
+00:30:49,080 --> 00:30:53,360
+A energia de um oscilador livre cai como
+uma exponencial com tempo característico
+
+495
+00:30:53,400 --> 00:30:57,720
+massa sobre constante de amortecimento,
+e, pela definição do fator de qualidade,
+
+496
+00:30:57,760 --> 00:31:00,640
+isso é o fator de qualidade
+sobre a frequência natural.
+
+497
+00:31:00,680 --> 00:31:03,520
+Mil sobre dois mil setecentos
+e sessenta e cinco:
+
+498
+00:31:03,560 --> 00:31:06,220
+zero vírgula trinta e
+seis segundo. Nesse tempo,
+
+499
+00:31:06,260 --> 00:31:09,320
+quantas idas e voltas?
+A frequência vezes o tempo:
+
+500
+00:31:09,360 --> 00:31:12,300
+cento e cinquenta e nove.
+E quanto tempo a gente ainda ouve?
+
+501
+00:31:12,340 --> 00:31:16,380
+Uma queda de sessenta decibéis é a
+energia caindo um milhão de vezes,
+
+502
+00:31:16,420 --> 00:31:20,200
+e isso leva o tempo característico
+vezes o logaritmo de um milhão:
+
+503
+00:31:20,240 --> 00:31:25,020
+cinco segundos. É mais ou menos o que um
+diapasão de verdade sustenta a nota na sua
+
+504
+00:31:25,060 --> 00:31:29,360
+mão, parecido com uma corda de violão
+que continua cantando segundos depois do
+
+505
+00:31:29,400 --> 00:31:34,040
+toque. Conferindo por outro caminho:
+o fator de qualidade sobre dois π dá os
+
+506
+00:31:34,080 --> 00:31:38,020
+mesmos cento e cinquenta e nove. É a
+mesma receita do primeiro exercício,
+
+507
+00:31:38,060 --> 00:31:40,870
+que dava sete e pouco para
+o fator de quarenta e sete.
+
+508
+00:31:40,960 --> 00:31:43,140
+Chegou a hora da pergunta do começo.
+
+509
+00:31:43,180 --> 00:31:47,120
+A largura do pico desse diapasão é
+a frequência dividida pelo fator de
+
+510
+00:31:47,160 --> 00:31:50,150
+qualidade: zero vírgula
+quarenta e quatro hertz,
+
+511
+00:31:50,200 --> 00:31:54,420
+menos de meio hertz. E repara que a
+largura em frequência angular vezes o
+
+512
+00:31:54,460 --> 00:31:59,200
+tempo característico dá um, sempre: quem
+demora a parar é exigente com o ritmo,
+
+513
+00:31:59,240 --> 00:32:01,440
+porque as duas coisas são o mesmo número.
+
+514
+00:32:01,480 --> 00:32:05,740
+Em hertz, sai um sobre dois π,
+que dá zero vírgula dezesseis.
+
+515
+00:32:05,780 --> 00:32:10,080
+Para medir o efeito do clipe, a
+amplitude comparada com a do ritmo exato,
+
+516
+00:32:10,120 --> 00:32:14,520
+escrita com o fator de qualidade e com a
+razão entre a frequência que chega e a do
+
+517
+00:32:14,560 --> 00:32:17,280
+diapasão. Com quatrocentos
+e trinta e nove hertz,
+
+518
+00:32:17,320 --> 00:32:21,500
+essa razão fica um pouco abaixo de um,
+um menos ela ao quadrado vale quatro
+
+519
+00:32:21,540 --> 00:32:24,540
+milésimos e meio, e o termo
+do atrito é minúsculo.
+
+520
+00:32:24,580 --> 00:32:29,200
+Pode ser o ritmo que cai um hertz ou o
+diapasão que desce um hertz com o clipe:
+
+521
+00:32:29,240 --> 00:32:32,820
+a distância é a mesma, e a
+conta muda só na terceira casa,
+
+522
+00:32:32,860 --> 00:32:35,500
+vinte e um vírgula quatro
+contra vinte e um e meio.
+
+523
+00:32:35,540 --> 00:32:38,560
+A conta dá vinte e um e
+meio por cento da amplitude.
+
+524
+00:32:38,600 --> 00:32:42,820
+E a energia, que vai com o quadrado,
+cai para menos de cinco por cento.
+
+525
+00:32:42,860 --> 00:32:46,720
+Um quarto de por cento de diferença
+na frequência e o segundo diapasão
+
+526
+00:32:46,760 --> 00:32:49,600
+praticamente não ouve o
+primeiro. Para comparar,
+
+527
+00:32:49,640 --> 00:32:53,680
+um oscilador com fator de qualidade
+dez nem percebe esse um hertz:
+
+528
+00:32:53,720 --> 00:32:58,560
+a resposta fica igual, até um fio acima,
+porque o pico dele fica um pouco abaixo da
+
+529
+00:32:58,600 --> 00:33:02,580
+frequência natural. Para sentir o
+contraste: com fator de qualidade dez,
+
+530
+00:33:02,620 --> 00:33:07,060
+a janela em quatrocentos e quarenta hertz
+teria quarenta e quatro hertz de largura,
+
+531
+00:33:07,100 --> 00:33:10,600
+quase dois semitons na música.
+Já o diapasão, com mil,
+
+532
+00:33:10,640 --> 00:33:13,000
+tem uma fresta menor que meio hertz.
+
+533
+00:33:13,040 --> 00:33:16,140
+É o princípio de um rádio
+separando uma emissora da vizinha,
+
+534
+00:33:16,180 --> 00:33:19,630
+ou de uma taça de cristal que
+só responde na nota exata.
+
+535
+00:33:19,680 --> 00:33:23,920
+É isso que o diapasão tem de especial:
+ele guarda tanta energia por volta,
+
+536
+00:33:23,960 --> 00:33:27,030
+e perde tão pouco, que só aceita um ritmo.
+
+537
+00:33:27,140 --> 00:33:30,120
+E conferindo pela forma
+aproximada perto do pico,
+
+538
+00:33:30,160 --> 00:33:34,900
+que mede o desvio em meias larguras:
+um hertz são quatro meias larguras e meia,
+
+539
+00:33:34,940 --> 00:33:37,490
+e dá os mesmos vinte
+e um e meio por cento.
+
+540
+00:33:37,560 --> 00:33:42,080
+Está respondida a pergunta do começo:
+a seletividade vem da largura da janela,
+
+541
+00:33:42,120 --> 00:33:45,020
+que é a frequência dividida
+pelo fator de qualidade.
+
+542
+00:33:45,060 --> 00:33:48,380
+Com mil, essa janela encolhe
+para menos de meio hertz,
+
+543
+00:33:48,420 --> 00:33:50,950
+e basta um clipe de papel para sair dela.
+
+544
+00:33:51,020 --> 00:33:53,630
+Olhando para a estrada
+inteira que a gente percorreu.
+
+545
+00:33:53,720 --> 00:33:57,520
+Escrever a equação e dizer quem
+é cada termo resolveu o rato,
+
+546
+00:33:57,560 --> 00:34:00,480
+o fator de qualidade dez,
+o cubo com o empuxo,
+
+547
+00:34:00,520 --> 00:34:04,240
+o atrito seco que nem é do modelo,
+e a mão que sacode a mola.
+
+548
+00:34:04,280 --> 00:34:08,100
+Comparar as taxas, e o fator de
+qualidade, decidiu se oscilava,
+
+549
+00:34:08,140 --> 00:34:12,460
+quanto a frequência caía, quanto tempo
+durava e quanto o pico subia quando o
+
+550
+00:34:12,500 --> 00:34:16,540
+atrito mudava. Separar o que morre
+do que fica explicou a gotinha,
+
+551
+00:34:16,580 --> 00:34:20,340
+a mão e o empurrão que se apaga.
+E a energia conferiu tudo:
+
+552
+00:34:20,380 --> 00:34:23,580
+abriu o primeiro exercício e
+o do fator de qualidade dez,
+
+553
+00:34:23,620 --> 00:34:26,640
+e no fim mostrou que o
+motor só paga o atrito.
+
+554
+00:34:26,680 --> 00:34:29,620
+E a pergunta do módulo tem
+uma resposta de uma linha:
+
+555
+00:34:29,660 --> 00:34:34,120
+a janela de um oscilador forçado tem a
+largura da frequência dividida pelo fator
+
+556
+00:34:34,160 --> 00:34:39,100
+de qualidade. Fora dela, a força passa
+metade do tempo contra a velocidade e
+
+557
+00:34:39,140 --> 00:34:43,820
+quase não entrega energia. Se agora você
+entende por que o segundo diapasão só
+
+558
+00:34:43,860 --> 00:34:47,000
+canta se for igualzinho,
+se inscreve no Parallax Lab,
+
+559
+00:34:47,040 --> 00:34:51,460
+ativa o sininho e manda para aquele amigo
+que vive dizendo que ressonância é só
+
+560
+00:34:51,500 --> 00:34:55,660
+"quando a frequência bate". E repara
+nesses dois pêndulos ligados por uma mola
+
+561
+00:34:55,700 --> 00:34:58,800
+fraquinha. Um começa
+balançando, o outro parado,
+
+562
+00:34:58,840 --> 00:35:01,920
+e, devagarinho, a energia
+passa de um para o outro.
+
+563
+00:35:01,960 --> 00:35:04,250
+E se dois osciladores estiverem ligados?
+
+564
+00:35:04,320 --> 00:35:07,400
+Isso a gente vai ver no módulo
+de osciladores acoplados.
+
+565
+00:35:07,440 --> 00:35:09,440
+Até a próxima!

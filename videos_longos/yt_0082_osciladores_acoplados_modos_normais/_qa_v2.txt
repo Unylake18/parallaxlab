@@ -1,0 +1,26 @@
+Q-PARADO · trechos ≥ 4 s sem nenhum pixel mudando (> 10/255 em ≥ 6 px); critério: nenhum ≥ 6 s, exceto leitura de álgebra ≤ 4 s e o CTA
+  nenhum
+  RESULTADO: 0 trecho(s) ≥ 6 s
+Q-SOMA · |modo1 + modo2 − soma| a cada 0,25 s (0–20 s): x₁ máx 3.11e-13 px, x₂ máx 3.02e-13 px (limite 1 px) → OK
+       soma vs fórmula 4cos4t + 2cos8t: 3.00e-06 cm
+Q-ESPIRA · comprimento mínimo das molas (u): meio 1.200, esq 1.101, dir 1.100; passo mínimo (px): meio 16.5 (8 espiras), esq 20.0, dir 20.0 (6 espiras), molécula 16.5 (8 espiras) → OK
+         espiras: meio 8 (≤ 12), pontas 6 (≤ 6), S2 κ fraca 8
+Q-CRISTA · [congela] PB2 198.20 janela dos painéis q congela em s = 72.1121 (t₀ = 124·π/2 − tb = 69.1121 s)
+       q₁ (540p, ajuste subpixel): 1ª crista em x = 58.74 px (chave começa em 60.0); 2ª crista em x = 247.88 px (chave termina em 248.5) → erros 1.26 e 0.62 px a 540p = 2.5 e 1.2 px a 1080p (limite 3 px) → OK
+       q₂: a chave de T₂ termina em 154.2 px (π/4 s · 2 u/s · 60 px/u); mesma janela (t₀ = n·π/2 − tb), crista de q₂ em t₀ + k·π/4
+Q-PAR · setas do par no still 1080p (linhas y = −1,35 e −1,65): extensões (np.int64(408), np.int64(694)) e (np.int64(386), np.int64(671)) → comprimentos 286 e 285 px (diferença 1 px; limite 1 px)
+Q-SOBRE-SETA · menor folga seta × rótulo por still (px a 1080p; limite 12):
+    14.4 px  20_B4-2_condicoes_iniciais  ("'x_{20} = 2\\\\ \\\\mathrm{cm}'")
+    14.4 px  21_B4-3_tres_bancadas  ("'x_{20} = 2\\\\ \\\\mathrm{cm}'")
+    14.4 px  22_B4-4_parabola  ("'x_{20} = 2\\\\ \\\\mathrm{cm}'")
+    14.4 px  23_B4-5_molecula  ("'x_{20} = 2\\\\ \\\\mathrm{cm}'")
+    15.9 px  08_B1-3_sistema  ("'- \\\\kappa ( x_2 - x_1 )'")
+    15.9 px  09_B1-4_acopladas  ("'- \\\\kappa ( x_2 - x_1 )'")
+    16.8 px  06_B1-1_montagem  ("'x_1'")
+    16.8 px  07_B1-2_forcas_bloco1  ("'- k x_1'")
+    16.8 px  07_B1-2_forcas_bloco1  ("'x_1'")
+    16.8 px  08_B1-3_sistema  ("'- k x_1'")
+    16.8 px  08_B1-3_sistema  ("'x_1'")
+    16.8 px  09_B1-4_acopladas  ("'- k x_1'")
+  RESULTADO: 0 ocorrência(s) < 12 px em 18 stills
+

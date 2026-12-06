@@ -1,0 +1,51 @@
+OK    1  força no bloco 1 = −k x₁ + κ(x₂ − x₁)  (mola da esquerda + mola do meio)
+OK    1b força no bloco 2 = −k x₂ − κ(x₂ − x₁)  (mola do meio puxa de volta + mola da direita)
+OK    1c mola do meio: força no 2 é a do 1 com sinal trocado (3ª lei)
+OK    1d segurando o bloco 2: m ẍ₁ = −(k + κ) x₁
+OK    1e √((k+κ)/m) = √40 = 6.325 rad/s (nem 4 nem 8)
+OK    2  soma: os termos κ se cancelam → −k(x₁ + x₂)
+OK    2b diferença: κ(x₂−x₁) − [−κ(x₂−x₁)] = 2κ(x₂−x₁) → −(k + 2κ)(x₁ − x₂)
+OK    2c 2κ(x₂ − x₁) = −2κ(x₁ − x₂) (passo do sinal)
+OK    2d q₁ = (x₁+x₂)/2, q₂ = (x₁−x₂)/2 ⇒ x₁ = q₁ + q₂ e x₂ = q₁ − q₂
+OK    2e dividindo a soma por 2: m q̈₁ = −k q₁
+OK    2f dividindo a diferença por 2: m q̈₂ = −(k + 2κ) q₂
+OK    2g ω₁ = √(k/m) = √(8/0,5) = √16 = 4 rad/s
+OK    2h ω₂ = √((k+2κ)/m) = √((8+24)/0,5) = √64 = 8 rad/s
+OK    2i ω₂ = 2 ω₁ exatamente ⇔ κ = 1,5 k
+OK    2j T₁ = 2π/4 = π/2 = 1.571 s ; T₂ = π/4 = 0.785 s
+OK    2k unidades: √((N/m)/kg) = √(kg·s⁻²/kg) = 1/s
+OK    2l conferência independente: (k+κ−mω²)² = κ² ⇒ ω² = k/m ou (k+2κ)/m
+OK    3  modo 1: x₁ = x₂ = A₁ cos(ω₁t + φ₁) resolve as duas equações
+OK    3b modo 1: deformação da mola do meio x₂ − x₁ ≡ 0 (é como se ela não existisse)
+OK    3c modo 2: x₁ = −x₂ = A₂ cos(ω₂t + φ₂) resolve as duas equações
+OK    3d modo 2: força no bloco 1 = −k x₁ − 2κ x₁ = −(k + 2κ) x₁
+OK    3e modo 2: o ponto do meio da mola do meio não se mexe ((x₁ + x₂)/2 = 0)
+OK    3f meia mola tem constante 2κ: deformação x₁ numa meia mola → força 2κ x₁ (= κ · 2x₁ da mola inteira)
+OK    3g frequência errada não serve: ω = 6 rad/s em fase NÃO resolve
+OK    3h proporção fixa: modo 1 x₂/x₁ = +1, modo 2 x₂/x₁ = −1
+OK    3i κ → 0: ω₂ → ω₁ (dois blocos independentes, mesmo ritmo)
+OK    3j κ → ∞: ω₂ → ∞ (modo 2 impossível) e ω₁ não muda (barra rígida 2m com duas molas: √(2k/2m))
+OK    3k ω₂ ≥ ω₁ sempre (a mola do meio só soma força)
+OK    4  solução geral x₁ = q₁ + q₂, x₂ = q₁ − q₂ resolve as duas equações (4 constantes)
+OK    4b quaisquer x₁₀, x₂₀, v₁₀, v₂₀ fixam as 4 constantes (solução única)
+OK    4c a₁ = (x₁₀ + x₂₀)/2 = q₁(0) ; a₂ = (x₁₀ − x₂₀)/2 = q₂(0)
+OK    4d soltos do repouso ⇒ b₁ = b₂ = 0 (fases zero)
+OK    4e gancho: q₁(0) = (6 + 2)/2 = 4 cm ; q₂(0) = (6 − 2)/2 = 2 cm
+OK    4f x₁ = 4 cos 4t + 2 cos 8t ; x₂ = 4 cos 4t − 2 cos 8t (cm) resolvem com m, k, κ
+OK    4g e começam em x₁ = 6, x₂ = 2, parados
+OK    4h vaivém torto: x₁ vai de -3 a 6 cm ; x₂ vai de −6 a 3 cm
+OK    4i e repete a cada T₁ = π/2 s (porque ω₂ = 2ω₁)
+OK    4j plano (x₁, x₂): trajetória é o arco de parábola q₂ = q₁²/4 − 2, com q₁ ∈ [−4, 4]
+OK    4k EDO numérica × fórmula, gancho em fase 6/6: erro máx 1.6e-10 cm
+OK    4k EDO numérica × fórmula, gancho oposição 6/−6: erro máx 3.4e-10 cm
+OK    4k EDO numérica × fórmula, gancho bagunça 6/2: erro máx 1.8e-10 cm
+OK    4l geometria: no modo 2 com 6 cm a mola do meio vai a 2,2 − 2·0,5 = 1,2 u (> 1 u); paredes a 1,6 − 0,5 = 1,1 u
+OK    5  sem paredes (k = 0): ω₁ = 0 (a molécula anda inteira) e ω₂ = √(2κ/m)
+OK    5b Ar₂: κ = 72U₀/R₀² = 0.829 N/m ; m = 6.631e-26 kg
+OK    5c um átomo preso: f = 5.627e+11 Hz (Sears: 5,63 × 10¹¹)
+OK    5d os dois soltos (modo em oposição): f = √2 × = 7.958e+11 Hz (Sears: 7,96 × 10¹¹)
+OK    6  prévia: κ = 1,0 N/m ⇒ ω₂ = √20 = 4.472 rad/s
+OK    6b prévia: em t = π/(ω₂ − ω₁) = 6.65 s o bloco 1 está quase parado (|x₁| ≤ 0.21 cm) e o 2 com ≈ 5.46 cm
+
+RESUMO  ω₁ 4,00 rad/s (T₁ 1.571 s) | ω₂ 8,00 rad/s (T₂ 0.785 s) | segurando o 2: 6.325 rad/s | gancho 6/2 → q₁ 4, q₂ 2, x₁ ∈ [−3, 6], x₂ ∈ [−6, 3] | Ar₂ 5.627e+11 → 7.958e+11 Hz | prévia ω₂ 4.472, troca em 6.65 s
+48/48 OK

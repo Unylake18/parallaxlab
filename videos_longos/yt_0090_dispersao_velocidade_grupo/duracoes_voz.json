@@ -1,0 +1,436 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_v3.wav)",
+ "total_s": 1055.68,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 55.78,
+   "gatilhos": [
+    [
+     "Alguém balança a ponta devagar e manda um trem de ondas compridas.",
+     6.0
+    ],
+    [
+     "Agora a mão balança rápido e manda um trem de ondas curtinhas.",
+     19.2
+    ],
+    [
+     "Olha o ponto amarelo: ele vai ultrapassando o meio do trem, chega lá na frente e a crista simplesmente some.",
+     27.74
+    ],
+    [
+     "E enquanto isso, lá atrás, nasce uma crista nova do nada.",
+     33.8
+    ],
+    [
+     "Então a crista fugiu do grupo.",
+     43.0
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 55.78,
+   "fim": 109.64,
+   "gatilhos": [
+    [
+     "Hoje o assunto é um dos mais bonitos de ondas: dispersão e velocidade de grupo.",
+     58.54
+    ],
+    [
+     "Primeiro, o que a gente já tem na mão: numa corda lisa, a velocidade da onda é a raiz da tensão sobre a massa por metro.",
+     70.94
+    ],
+    [
+     "Numa senoide, a crista anda com ômega sobre k: a frequência angular dividida pelo número de onda.",
+     84.66
+    ],
+    [
+     "E na corda lisa essa velocidade não depende de nada além da corda.",
+     95.46
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 109.64,
+   "fim": 139.35,
+   "gatilhos": [
+    [
+     "No ensino médio a gente aprende que a velocidade da onda é o comprimento de onda vezes a frequência,",
+     109.76
+    ],
+    [
+     "e que ela só depende do meio:",
+     115.08
+    ],
+    [
+     "Mas e se a velocidade depender do comprimento de onda?",
+     123.3
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 139.35,
+   "fim": 215.21,
+   "gatilhos": [
+    [
+     "Pega a mesma corda e faz uma troca: o fio fica levinho, e toda a massa vai para as contas.",
+     139.5
+    ],
+    [
+     "Uma conta de duzentos gramas a cada dez centímetros.",
+     150.26
+    ],
+    [
+     "Agora olha uma conta só, com as duas vizinhas.",
+     165.84
+    ],
+    [
+     "e a inclinação, olhando esse triângulo, é o desnível dividido pelo espaçamento.",
+     179.16
+    ],
+    [
+     "O fio da direita puxa com o desnível da direita, o fio da esquerda puxa com o desnível da esquerda,",
+     188.52
+    ],
+    [
+     "Junta tudo e sai a lei de Newton da conta:",
+     196.88
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 215.21,
+   "fim": 302.29,
+   "gatilhos": [
+    [
+     "Agora a gente testa se uma senoide consegue andar nessa cadeia.",
+     215.36
+    ],
+    [
+     "A conta da frente está um espaçamento adiante, então o ângulo dela ganha o número de onda vezes o espaçamento; a de trás perde o mesmo tanto.",
+     225.56
+    ],
+    [
+     "Somando as duas, a identidade da soma de cossenos dá duas vezes o cosseno do número de onda vezes o espaçamento, vezes a própria conta do meio.",
+     233.96
+    ],
+    [
+     "E a aceleração de um cosseno a gente conhece: é menos ômega ao quadrado vezes ele mesmo.",
+     246.94
+    ],
+    [
+     "Coloca tudo na equação da conta, o deslocamento aparece dos dois lados e cancela.",
+     254.52
+    ],
+    [
+     "Isola o ômega ao quadrado.",
+     265.66
+    ],
+    [
+     "Usa a identidade do arco metade para trocar um menos cosseno por duas vezes o seno ao quadrado da metade.",
+     274.9
+    ],
+    [
+     "E tira a raiz: ômega igual a duas vezes ômega zero vezes o seno do número de onda vezes o espaçamento, sobre dois.",
+     280.94
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 302.29,
+   "fim": 382.33,
+   "gatilhos": [
+    [
+     "Desenha isso num gráfico: para cada número de onda, a frequência que a cadeia aceita.",
+     302.42
+    ],
+    [
+     "Para a corda lisa, a relação de dispersão é uma reta: a frequência é a velocidade da corda vezes o número de onda.",
+     313.36
+    ],
+    [
+     "E ela tem um teto: a frequência não passa de duas vezes ômega zero, vinte radianos por segundo.",
+     328.32
+    ],
+    [
+     "Agora olha o começo do gráfico, com o comprimento de onda bem maior que o espaçamento.",
+     351.58
+    ],
+    [
+     "e a frequência fica ômega zero vezes o espaçamento vezes o número de onda. Esse ômega zero vezes o espaçamento, fazendo a conta, é exatamente a raiz da tensão sobre a massa por metro:",
+     359.28
+    ],
+    [
+     "Então a corda lisa é a cadeia vista de longe.",
+     373.32
+    ]
+   ]
+  },
+  "B1-4": {
+   "ini": 382.33,
+   "fim": 444.14,
+   "gatilhos": [
+    [
+     "A velocidade de fase é ômega sobre k, e no gráfico é a inclinação da reta que liga a origem ao ponto da curva.",
+     382.46
+    ],
+    [
+     "Com dois metros de comprimento de onda, a crista anda praticamente a um metro por segundo, igual à corda lisa.",
+     396.46
+    ],
+    [
+     "Com quarenta centímetros, quatro contas por comprimento de onda, ela cai para zero vírgula nove, um décimo mais devagar.",
+     402.58
+    ],
+    [
+     "E com vinte e cinco centímetros, duas contas e meia por onda, para zero vírgula sete seis.",
+     409.38
+    ],
+    [
+     "Isso é dispersão: a velocidade da onda depende do comprimento de onda.",
+     420.02
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 444.14,
+   "fim": 504.57,
+   "gatilhos": [
+    [
+     "Para entender um trem de ondas, a gente começa pelo trem mais simples que existe: duas senoides de comprimentos de onda quase iguais,",
+     444.26
+    ],
+    [
+     "A conta que mostra isso é a soma de cossenos virando produto:",
+     463.56
+    ],
+    [
+     "Aparecem a metade da diferença e a metade da soma dos ângulos.",
+     473.3
+    ],
+    [
+     "E o resultado é um produto de dois cossenos:",
+     485.36
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 504.57,
+   "fim": 568.57,
+   "gatilhos": [
+    [
+     "Para seguir uma crista, você gruda o olho onde a fase da portadora não muda,",
+     504.74
+    ],
+    [
+     "Para seguir o trem, você gruda o olho onde a fase da envoltória não muda, e sai outra coisa: a diferença das frequências dividida pela diferença dos números de onda.",
+     514.419
+    ],
+    [
+     "Quando as duas ondas ficam cada vez mais parecidas, essa razão vira uma derivada: a velocidade de grupo é a derivada de ômega em relação ao número de onda.",
+     538.8
+    ],
+    [
+     "Nas nossas duas ondas, as frequências saem da curva da cadeia, e a razão dá mais ou menos zero vírgula sete um metro por segundo.",
+     558.68
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 568.57,
+   "fim": 601.16,
+   "gatilhos": [
+    [
+     "No gráfico da relação de dispersão, as duas velocidades viram duas inclinações no mesmo ponto: a velocidade de fase é a inclinação da reta que vem da origem, a secante, e a velocidade de grupo é a inclinação da tangente.",
+     568.7
+    ],
+    [
+     "E na corda lisa a relação é uma reta que passa pela origem: a reta da origem e a tangente são a mesma reta.",
+     589.1
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 601.16,
+   "fim": 657.56,
+   "gatilhos": [
+    [
+     "Agora é só derivar a carteira de identidade da cadeia: a derivada do seno é o cosseno, e a regra da cadeia solta o fator do espaçamento sobre dois.",
+     601.32
+    ],
+    [
+     "Arrumando, ômega zero vezes o espaçamento é a velocidade da corda lisa, e a velocidade de grupo fica a velocidade da corda lisa vezes o cosseno do número de onda vezes o espaçamento, sobre dois.",
+     609.88
+    ],
+    [
+     "Para a nossa onda de quarenta centímetros, o ângulo dá pi sobre quatro, quarenta e cinco graus.",
+     630.7
+    ],
+    [
+     "E o cosseno de quarenta e cinco graus sai desse triângulo: raiz de dois sobre dois. A velocidade de grupo é zero vírgula sete um metro por segundo.",
+     636.26
+    ],
+    [
+     "Então a crista anda a zero vírgula nove, e o trem a zero vírgula sete um.",
+     649.0
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 657.56,
+   "fim": 710.31,
+   "gatilhos": [
+    [
+     "Volta o filme do começo, agora com os números.",
+     657.7
+    ],
+    [
+     "Agora imagina que você anda junto com o trem, olhando para ele,",
+     666.9
+    ],
+    [
+     "Para você, o trem está parado, e as cristas passam por dentro dele a zero vírgula dezenove metro por segundo, de trás para a frente.",
+     674.24
+    ],
+    [
+     "Cada crista nasce pequena na traseira, cresce no meio, onde a envoltória é alta, e morre na frente, onde a envoltória vai a zero.",
+     682.02
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 710.31,
+   "fim": 767.01,
+   "gatilhos": [
+    [
+     "E se a gente for até o teto, no ziguezague?",
+     710.42
+    ],
+    [
+     "No gráfico, é a tangente deitada no teto da curva: a frequência não muda mais quando o número de onda muda.",
+     728.9
+    ],
+    [
+     "E se a mão balançar mais rápido que o teto, a quatro hertz?",
+     735.06
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 767.01,
+   "fim": 833.05,
+   "gatilhos": [
+    [
+     "Agora vem a parte que dá o peso da velocidade de grupo: onde está a energia?",
+     767.2
+    ],
+    [
+     "E é por isso que o grupo é o que interessa: qualquer sinal que você manda é um grupo.",
+     800.52
+    ],
+    [
+     "E isso resolve um paradoxo famoso da luz:",
+     815.14
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 833.05,
+   "fim": 878.17,
+   "gatilhos": [
+    [
+     "Um trem de verdade não tem um comprimento de onda só: quanto mais curto o trem, mais comprimentos de onda vizinhos ele precisa misturar.",
+     833.18
+    ],
+    [
+     "Então, com o tempo, as partes mais rápidas vão na frente, as mais lentas ficam para trás, e o trem se espalha.",
+     848.36
+    ],
+    [
+     "Na corda lisa, embaixo, o mesmo trem anda e chega igualzinho, porque ali todo mundo anda junto.",
+     858.42
+    ],
+    [
+     "E isso tem consequência prática enorme:",
+     864.42
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 878.17,
+   "fim": 943.21,
+   "gatilhos": [
+    [
+     "Agora o exemplo mais famoso de dispersão: ondas na superfície de um lago fundo.",
+     878.32
+    ],
+    [
+     "Troca o comprimento de onda pelo número de onda,",
+     900.2
+    ],
+    [
+     "E multiplica pelo número de onda para ter a relação de dispersão: ômega igual à raiz da aceleração da gravidade vezes o número de onda.",
+     916.76
+    ],
+    [
+     "Deriva a raiz: sai a aceleração da gravidade sobre duas vezes a raiz.",
+     924.62
+    ],
+    [
+     "Simplificando, a velocidade de grupo é exatamente metade da velocidade de fase.",
+     934.38
+    ]
+   ]
+  },
+  "B5-2": {
+   "ini": 943.21,
+   "fim": 983.97,
+   "gatilhos": [
+    [
+     "Com ondas de um metro, a crista anda a um vírgula vinte e cinco metro por segundo,",
+     943.34
+    ],
+    [
+     "e o trem a zero vírgula seis dois.",
+     947.72
+    ],
+    [
+     "Da próxima vez que você jogar uma pedra num lago, presta atenção nisso.",
+     956.36
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 983.97,
+   "fim": 1028.53,
+   "gatilhos": [
+    [
+     "Resumindo. A crista anda com a velocidade de fase, ômega sobre k.",
+     984.1
+    ],
+    [
+     "O trem, que é onde estão a energia e o sinal, anda com a velocidade de grupo, a derivada de ômega em relação ao número de onda.",
+     993.94
+    ],
+    [
+     "Na corda de contas, Newton deu a relação de dispersão em forma de seno, e a velocidade de grupo é a da corda lisa vezes um cosseno: menor que a da crista, e zero no teto.",
+     1001.3
+    ],
+    [
+     "E na corda lisa a relação é uma reta, e as duas velocidades são uma só.",
+     1011.66
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 1028.53,
+   "fim": 1055.68,
+   "gatilhos": [
+    [
+     "Fica um desafio para os comentários: uma corda de contas com uma conta a cada cinco centímetros. Qual comprimento de onda faz o trem andar com metade da velocidade da corda lisa?",
+     1028.68
+    ]
+   ]
+  }
+ }
+}

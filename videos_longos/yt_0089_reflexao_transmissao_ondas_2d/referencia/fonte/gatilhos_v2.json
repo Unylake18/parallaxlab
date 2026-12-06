@@ -1,0 +1,614 @@
+[
+ {
+  "n": 1,
+  "ancora": "H1",
+  "negrito": "A da esquerda é uma corda de contas comum; a da direita tem um quarto da massa por metro, e as duas estão esticadas com a mesma tensão.",
+  "dispara": "H.1"
+ },
+ {
+  "n": 2,
+  "ancora": "H1",
+  "negrito": "Agora um pulso de cinco centímetros sai da esquerda e chega na emenda.",
+  "dispara": "H.p1"
+ },
+ {
+  "n": 3,
+  "ancora": "H1",
+  "negrito": "e mais alto: passa com quase sete centímetros, e o que volta tem menos de dois.",
+  "dispara": "H.2 + H.p2"
+ },
+ {
+  "n": 4,
+  "ancora": "H1",
+  "negrito": "Peraí: entrou um pulso de cinco centímetros e saiu um de quase sete?",
+  "dispara": "H.3"
+ },
+ {
+  "n": 5,
+  "ancora": "H1",
+  "negrito": "Então a pergunta deste vídeo é: quando a onda encontra uma mudança no caminho, quem decide o que volta e o que passa?",
+  "dispara": "H.4"
+ },
+ {
+  "n": 6,
+  "ancora": "A1",
+  "negrito": "Hoje a gente vai descobrir o que uma onda faz quando o meio muda: quando a corda troca de espessura, quando a água fica rasa, quando a onda sai de uma linha e se espalha num plano.",
+  "dispara": "A.1"
+ },
+ {
+  "n": 7,
+  "ancora": "A1",
+  "negrito": "A primeira: a velocidade de uma onda numa corda é a raiz da tensão sobre a massa por metro.",
+  "dispara": "A.2"
+ },
+ {
+  "n": 8,
+  "ancora": "A1",
+  "negrito": "A segunda: numa corda pode andar uma forma para a direita e outra para a esquerda ao mesmo tempo, e o deslocamento é a soma das duas.",
+  "dispara": "A.3 + A.p1"
+ },
+ {
+  "n": 9,
+  "ancora": "A1",
+  "negrito": "E a terceira: a nossa corda tem dois newtons de tensão e dois quilos por metro, e uma onda nela anda a um metro por segundo.",
+  "dispara": "A.4"
+ },
+ {
+  "n": 10,
+  "ancora": "R1",
+  "negrito": "No ensino médio aparecem três regras. Quando o pulso bate numa ponta presa, ele volta de cabeça para baixo.",
+  "dispara": "R.1"
+ },
+ {
+  "n": 11,
+  "ancora": "R1",
+  "negrito": "Quando a ponta está solta, ele volta de pé.",
+  "dispara": "R.2"
+ },
+ {
+  "n": 12,
+  "ancora": "R1",
+  "negrito": "E quando a onda passa de um meio para outro, a frequência fica e o comprimento de onda muda.",
+  "dispara": "R.3"
+ },
+ {
+  "n": 13,
+  "ancora": "R1",
+  "negrito": "Mas elas não dizem por quê, e não dizem quanto: quanto volta, quanto passa e para onde a onda vai.",
+  "dispara": "R.4"
+ },
+ {
+  "n": 14,
+  "ancora": "B1-1",
+  "negrito": "Começa pelo caso mais simples: a corda presa numa parede.",
+  "dispara": "B1-1.1"
+ },
+ {
+  "n": 15,
+  "ancora": "B1-1",
+  "negrito": "Do lado de cá, a solução geral da equação de onda é uma forma indo para a direita mais uma forma voltando.",
+  "dispara": "B1-1.2"
+ },
+ {
+  "n": 16,
+  "ancora": "B1-1",
+  "negrito": "Põe a posição da parede na solução geral: as duas parcelas têm de se cancelar o tempo todo.",
+  "dispara": "B1-1.3"
+ },
+ {
+  "n": 17,
+  "ancora": "B1-1",
+  "negrito": "Então a forma que volta é a forma que foi, com o sinal trocado e o argumento trocado.",
+  "dispara": "B1-1.4"
+ },
+ {
+  "n": 18,
+  "ancora": "B1-1",
+  "negrito": "Tem um jeito bonito de enxergar isso: imagina que a corda continua do outro lado da parede, uma corda de mentira, e nela vem vindo um pulso igual, só que invertido.",
+  "dispara": "B1-1.p1"
+ },
+ {
+  "n": 19,
+  "ancora": "B1-1",
+  "negrito": "Os dois chegam juntos na parede e se anulam bem ali, o tempo todo.",
+  "dispara": "B1-1.5 + B1-1.p2"
+ },
+ {
+  "n": 20,
+  "ancora": "B1-1",
+  "negrito": "Do lado de cá, o que sobra é o pulso de mentira, agora de verdade: voltando de cabeça para baixo.",
+  "dispara": "B1-1.6"
+ },
+ {
+  "n": 21,
+  "ancora": "B1-2",
+  "negrito": "Agora troca a parede por um anel levinho, que desliza sem atrito numa haste.",
+  "dispara": "B1-2.1"
+ },
+ {
+  "n": 22,
+  "ancora": "B1-2",
+  "negrito": "A força vertical que a corda faz no anel é a tensão vezes a inclinação da corda. Então, na ponta solta, a inclinação é zero.",
+  "dispara": "B1-2.2"
+ },
+ {
+  "n": 23,
+  "ancora": "B1-2",
+  "negrito": "Coloca a solução geral nessa condição: as derivadas das duas formas têm de se cancelar.",
+  "dispara": "B1-2.3"
+ },
+ {
+  "n": 24,
+  "ancora": "B1-2",
+  "negrito": "E quem resolve isso é a mesma forma espelhada, agora sem trocar o sinal.",
+  "dispara": "B1-2.4"
+ },
+ {
+  "n": 25,
+  "ancora": "B1-2",
+  "negrito": "Na corda de mentira o pulso vem de pé, os dois se somam no anel, e o anel sobe até o dobro da altura.",
+  "dispara": "B1-2.p1"
+ },
+ {
+  "n": 26,
+  "ancora": "B1-2",
+  "negrito": "E o que volta, volta de pé.",
+  "dispara": "B1-2.5"
+ },
+ {
+  "n": 27,
+  "ancora": "B2-1",
+  "negrito": "Agora o caso que interessa: a nossa corda emendada numa corda quatro vezes mais pesada, oito quilos por metro, com a mesma tensão.",
+  "dispara": "B2-1.1"
+ },
+ {
+  "n": 28,
+  "ancora": "B2-1",
+  "negrito": "Primeira condição: a corda não rasga.",
+  "dispara": "B2-1.2"
+ },
+ {
+  "n": 29,
+  "ancora": "B2-1",
+  "negrito": "Segunda: o nó da emenda é um ponto sem massa.",
+  "dispara": "B2-1.p1"
+ },
+ {
+  "n": 30,
+  "ancora": "B2-1",
+  "negrito": "A soma das forças verticais no nó tem de ser zero, pelo mesmo motivo do anel: massa zero, força resultante zero.",
+  "dispara": "B2-1.3"
+ },
+ {
+  "n": 31,
+  "ancora": "B2-1",
+  "negrito": "Como a tensão é a mesma dos dois lados, ela sai, e sobra que as inclinações são iguais.",
+  "dispara": "B2-1.4"
+ },
+ {
+  "n": 32,
+  "ancora": "B2-1",
+  "negrito": "Em português: na emenda a corda é inteira e não faz bico.",
+  "dispara": "B2-1.5"
+ },
+ {
+  "n": 33,
+  "ancora": "B2-2",
+  "negrito": "Antes de resolver a emenda, vale olhar para a mão que sacode uma corda bem comprida.",
+  "dispara": "B2-2.p1"
+ },
+ {
+  "n": 34,
+  "ancora": "B2-2",
+  "negrito": "A mão segura a ponta, então ela faz a força vertical que o resto da corda faria ali: menos a tensão vezes a inclinação.",
+  "dispara": "B2-2.1"
+ },
+ {
+  "n": 35,
+  "ancora": "B2-2",
+  "negrito": "Para uma onda que só vai para a direita, a regra da cadeia amarra as duas derivadas,",
+  "dispara": "B2-2.2"
+ },
+ {
+  "n": 36,
+  "ancora": "B2-2",
+  "negrito": "e a inclinação vira menos a velocidade da conta sobre a velocidade da onda.",
+  "dispara": "B2-2.3"
+ },
+ {
+  "n": 37,
+  "ancora": "B2-2",
+  "negrito": "Substitui, e a força da mão sai proporcional à velocidade da mão.",
+  "dispara": "B2-2.4"
+ },
+ {
+  "n": 38,
+  "ancora": "B2-2",
+  "negrito": "Essa constante é a impedância da corda, que na tela aparece como Z: a tensão sobre a velocidade da onda, que é a raiz da tensão vezes a massa por metro.",
+  "dispara": "B2-2.5"
+ },
+ {
+  "n": 39,
+  "ancora": "B2-2",
+  "negrito": "Na nossa corda, dois quilos por segundo; na pesada, quatro.",
+  "dispara": "B2-2.6"
+ },
+ {
+  "n": 40,
+  "ancora": "B2-3",
+  "negrito": "Agora manda uma onda harmônica pela corda da esquerda, meia batida por segundo.",
+  "dispara": "B2-3.p1"
+ },
+ {
+  "n": 41,
+  "ancora": "B2-3",
+  "negrito": "O nó da emenda sobe e desce. E ele é um ponto só: tem um movimento só, com uma frequência só.",
+  "dispara": "B2-3.1"
+ },
+ {
+  "n": 42,
+  "ancora": "B2-3",
+  "negrito": "Então as três ondas, a que chega, a que volta e a que passa, têm a mesma frequência.",
+  "dispara": "B2-3.2"
+ },
+ {
+  "n": 43,
+  "ancora": "B2-3",
+  "negrito": "Na corda pesada a velocidade cai pela metade: meio metro por segundo.",
+  "dispara": "B2-3.3"
+ },
+ {
+  "n": 44,
+  "ancora": "B2-3",
+  "negrito": "Mesma frequência com metade da velocidade: o comprimento de onda cai pela metade, de dois metros para um.",
+  "dispara": "B2-3.4"
+ },
+ {
+  "n": 45,
+  "ancora": "B2-3",
+  "negrito": "E o número de onda, que é ômega sobre a velocidade da onda, dobra.",
+  "dispara": "B2-3.5"
+ },
+ {
+  "n": 46,
+  "ancora": "B2-4",
+  "negrito": "Do lado esquerdo andam duas ondas: a que chega e a que volta, andando para trás.",
+  "dispara": "B2-4.1 + B2-4.p1"
+ },
+ {
+  "n": 47,
+  "ancora": "B2-4",
+  "negrito": "Do lado direito, só a que passa.",
+  "dispara": "B2-4.2"
+ },
+ {
+  "n": 48,
+  "ancora": "B2-4",
+  "negrito": "Primeira condição, bem na emenda: aparece o mesmo cosseno nas três, e ele sai da conta.",
+  "dispara": "B2-4.3"
+ },
+ {
+  "n": 49,
+  "ancora": "B2-4",
+  "negrito": "Segunda condição: deriva na posição e olha de novo bem na emenda. Agora quem sai é o seno, e cada amplitude ganha o número de onda do seu lado.",
+  "dispara": "B2-4.4"
+ },
+ {
+  "n": 50,
+  "ancora": "B2-4",
+  "negrito": "Agora o pulo do gato: multiplica tudo pela tensão sobre ômega. A tensão vezes o número de onda, sobre ômega, é a tensão sobre a velocidade da onda, e isso é a impedância.",
+  "dispara": "B2-4.5"
+ },
+ {
+  "n": 51,
+  "ancora": "B2-4",
+  "negrito": "Troca a amplitude que passa pela soma da primeira condição e junta de um lado quem tem a amplitude que volta.",
+  "dispara": "B2-4.6"
+ },
+ {
+  "n": 52,
+  "ancora": "B2-4",
+  "negrito": "O coeficiente de reflexão é a impedância daqui menos a de lá, sobre a soma das duas.",
+  "dispara": "B2-4.7"
+ },
+ {
+  "n": 53,
+  "ancora": "B2-4",
+  "negrito": "E o de transmissão é um mais o de reflexão: duas vezes a impedância daqui sobre a soma.",
+  "dispara": "B2-4.8"
+ },
+ {
+  "n": 54,
+  "ancora": "B2-5",
+  "negrito": "Na emenda com a corda pesada, a impedância de lá é o dobro da nossa: o numerador fica negativo, e o coeficiente de reflexão dá menos um terço.",
+  "dispara": "B2-5.1 + B2-5.p1"
+ },
+ {
+  "n": 55,
+  "ancora": "B2-5",
+  "negrito": "E a transmissão fica em dois terços.",
+  "dispara": "B2-5.2"
+ },
+ {
+  "n": 56,
+  "ancora": "B2-5",
+  "negrito": "Agora a emenda do começo do vídeo, com a corda leve: impedância de um quilo por segundo.",
+  "dispara": "B2-5.3 + B2-5.p2"
+ },
+ {
+  "n": 57,
+  "ancora": "B2-5",
+  "negrito": "Reflexão de mais um terço, de pé; transmissão de quatro terços.",
+  "dispara": "B2-5.4"
+ },
+ {
+  "n": 58,
+  "ancora": "B2-5",
+  "negrito": "Quatro terços de cinco centímetros é quase sete: a conta confirma o que a gente viu.",
+  "dispara": "B2-5.5"
+ },
+ {
+  "n": 59,
+  "ancora": "B2-5",
+  "negrito": "E os extremos? Se a corda de lá for infinitamente pesada, a reflexão vai a menos um e nada passa: é a parede.",
+  "dispara": "B2-5.6"
+ },
+ {
+  "n": 60,
+  "ancora": "B2-5",
+  "negrito": "Se ela não pesar nada, a reflexão vai a mais um e a ponta sobe ao dobro: é o anel solto.",
+  "dispara": "B2-5.7"
+ },
+ {
+  "n": 61,
+  "ancora": "B2-6",
+  "negrito": "Falta resolver o mistério do começo, e para isso entra a potência: força vezes velocidade. A mão empurra com a impedância vezes a velocidade dela e anda com essa velocidade; então a potência é a impedância vezes a velocidade ao quadrado.",
+  "dispara": "B2-6.1"
+ },
+ {
+  "n": 62,
+  "ancora": "B2-6",
+  "negrito": "Numa onda harmônica, a velocidade da conta é ômega vezes a amplitude vezes um seno, e a média do seno ao quadrado num período é meio.",
+  "dispara": "B2-6.2"
+ },
+ {
+  "n": 63,
+  "ancora": "B2-6",
+  "negrito": "Na nossa corda, uns vinte e cinco miliwatts.",
+  "dispara": "B2-6.3"
+ },
+ {
+  "n": 64,
+  "ancora": "B2-6",
+  "negrito": "Repara: a potência vai com a amplitude ao quadrado, mas também com a impedância.",
+  "dispara": "B2-6.4"
+ },
+ {
+  "n": 65,
+  "ancora": "B2-6",
+  "negrito": "Na emenda com a corda leve: o que volta leva o quadrado de um terço, um nono da potência. O que passa é mais alto, mas anda numa corda com metade da impedância, e leva oito nonos. Somando, a potência inteira.",
+  "dispara": "B2-6.5 + B2-6.p1"
+ },
+ {
+  "n": 66,
+  "ancora": "B2-6",
+  "negrito": "E isso vale para qualquer par de cordas: a conta fecha em um, sempre.",
+  "dispara": "B2-6.6"
+ },
+ {
+  "n": 67,
+  "ancora": "B3-1",
+  "negrito": "Agora sai da corda e vai para a água: uma cuba de ondas, uma bandeja rasa com uma pontinha batendo na superfície cinco vezes por segundo.",
+  "dispara": "B3-1.1 + B3-1.p1"
+ },
+ {
+  "n": 68,
+  "ancora": "B3-1",
+  "negrito": "Sobe a câmera e olha de cima: as cristas viram círculos.",
+  "dispara": "B3-1.p2"
+ },
+ {
+  "n": 69,
+  "ancora": "B3-1",
+  "negrito": "Uma crista inteira, todos os pontos que estão na mesma fase no mesmo instante, se chama frente de onda.",
+  "dispara": "B3-1.2"
+ },
+ {
+  "n": 70,
+  "ancora": "B3-1",
+  "negrito": "E a direção em que a onda anda é sempre perpendicular à frente: é o raio.",
+  "dispara": "B3-1.3"
+ },
+ {
+  "n": 71,
+  "ancora": "B3-1",
+  "negrito": "Nessa cuba, com cinco batidas por segundo, a onda anda a trinta centímetros por segundo, e as cristas ficam a seis centímetros uma da outra.",
+  "dispara": "B3-1.4"
+ },
+ {
+  "n": 72,
+  "ancora": "B3-1",
+  "negrito": "Uma pontinha faz frentes circulares; uma régua comprida batendo na água faz frentes retas, a onda plana.",
+  "dispara": "B3-1.5 + B3-1.p3"
+ },
+ {
+  "n": 73,
+  "ancora": "B3-2",
+  "negrito": "A pontinha empurra a mesma potência para a água o tempo todo, e numa água ideal ninguém rouba energia no caminho.",
+  "dispara": "B3-2.p1"
+ },
+ {
+  "n": 74,
+  "ancora": "B3-2",
+  "negrito": "Então a potência que atravessa um círculo pequeno é a mesma que atravessa qualquer círculo maior: a intensidade, que aqui é potência por metro de frente, vezes o comprimento da circunferência, dois pi vezes o raio.",
+  "dispara": "B3-2.1"
+ },
+ {
+  "n": 75,
+  "ancora": "B3-2",
+  "negrito": "Dobra o raio, a frente fica com o dobro do comprimento, e a intensidade cai pela metade.",
+  "dispara": "B3-2.2"
+ },
+ {
+  "n": 76,
+  "ancora": "B3-2",
+  "negrito": "No espaço, com um alto-falante, a frente é uma esfera, e a área dela é quatro pi vezes o raio ao quadrado.",
+  "dispara": "B3-2.3 + B3-2.p2"
+ },
+ {
+  "n": 77,
+  "ancora": "B3-2",
+  "negrito": "Dobra a distância e a mesma potência se espalha por quatro vezes mais área: a intensidade cai para um quarto.",
+  "dispara": "B3-2.4"
+ },
+ {
+  "n": 78,
+  "ancora": "B3-2",
+  "negrito": "A conta pede a raiz de vinte e cinco, que é cinco: cinco vezes mais longe, setenta e cinco metros.",
+  "dispara": "B3-2.5"
+ },
+ {
+  "n": 79,
+  "ancora": "B3-2",
+  "negrito": "E a amplitude, que vai com a raiz da intensidade, cai com um sobre a distância.",
+  "dispara": "B3-2.6"
+ },
+ {
+  "n": 80,
+  "ancora": "B3-3",
+  "negrito": "Agora a régua manda frentes retas contra uma parede, chegando de lado.",
+  "dispara": "B3-3.p1"
+ },
+ {
+  "n": 81,
+  "ancora": "B3-3",
+  "negrito": "O ângulo que importa é o téta, medido do raio até a normal, a linha perpendicular à parede.",
+  "dispara": "B3-3.1"
+ },
+ {
+  "n": 82,
+  "ancora": "B3-3",
+  "negrito": "Olha o pé de cada crista correndo pela parede: eles batem com um espaçamento fixo, o comprimento de onda sobre seno de téta.",
+  "dispara": "B3-3.2"
+ },
+ {
+  "n": 83,
+  "ancora": "B3-3",
+  "negrito": "A onda refletida nasce desses mesmos pés, na mesma água, com o mesmo comprimento de onda.",
+  "dispara": "B3-3.3"
+ },
+ {
+  "n": 84,
+  "ancora": "B3-3",
+  "negrito": "Então o passo dela na parede tem de ser o mesmo, e o único jeito é o ângulo de saída ser igual ao de chegada.",
+  "dispara": "B3-3.4"
+ },
+ {
+  "n": 85,
+  "ancora": "B3-4",
+  "negrito": "Agora coloca uma placa de vidro no fundo da cuba: em cima dela a água fica rasa, e onda em água rasa anda mais devagar.",
+  "dispara": "B3-4.1 + B3-4.p1"
+ },
+ {
+  "n": 86,
+  "ancora": "B3-4",
+  "negrito": "A frequência vem da régua, não muda. Com metade da velocidade, as cristas ficam com metade do espaçamento: três centímetros.",
+  "dispara": "B3-4.2"
+ },
+ {
+  "n": 87,
+  "ancora": "B3-4",
+  "negrito": "E agora o mesmo raciocínio da parede: na fronteira, as cristas de cima e as de baixo têm de bater nos mesmos pés.",
+  "dispara": "B3-4.3 + B3-4.p2"
+ },
+ {
+  "n": 88,
+  "ancora": "B3-4",
+  "negrito": "Então os senos dos ângulos ficam na mesma razão dos comprimentos de onda, que é a razão das velocidades.",
+  "dispara": "B3-4.4"
+ },
+ {
+  "n": 89,
+  "ancora": "B3-4",
+  "negrito": "Chegando a trinta graus: o seno de trinta é meio, e a razão das velocidades corta pela metade de novo; lá embaixo o seno fica em um quarto.",
+  "dispara": "B3-4.5"
+ },
+ {
+  "n": 90,
+  "ancora": "B3-4",
+  "negrito": "E o ângulo cujo seno é um quarto fica perto de catorze graus.",
+  "dispara": "B3-4.6"
+ },
+ {
+  "n": 91,
+  "ancora": "B3-5",
+  "negrito": "Por último, duas pontinhas batendo juntas, no mesmo ritmo, a doze centímetros uma da outra: dois comprimentos de onda.",
+  "dispara": "B3-5.1 + B3-5.p1"
+ },
+ {
+  "n": 92,
+  "ancora": "B3-5",
+  "negrito": "Para cada ponto da água, o que importa é a diferença de caminho: quanto mais longe ele está de uma fonte do que da outra.",
+  "dispara": "B3-5.2 + B3-5.p2"
+ },
+ {
+  "n": 93,
+  "ancora": "B3-5",
+  "negrito": "Se a diferença for um número inteiro de comprimentos de onda, crista chega com crista e a água sobe em dobro.",
+  "dispara": "B3-5.3"
+ },
+ {
+  "n": 94,
+  "ancora": "B3-5",
+  "negrito": "Se sobrar meio comprimento de onda, crista chega com vale e as duas se anulam: a água fica parada.",
+  "dispara": "B3-5.4"
+ },
+ {
+  "n": 95,
+  "ancora": "B3-5",
+  "negrito": "Esse ponto aqui está a quinze centímetros de uma fonte e a dezoito da outra: três centímetros de diferença, meio comprimento de onda, água parada.",
+  "dispara": "B3-5.5"
+ },
+ {
+  "n": 96,
+  "ancora": "B3-5",
+  "negrito": "E como a diferença de caminho nunca passa da distância entre as fontes, cabem só quatro dessas linhas.",
+  "dispara": "B3-5.6 + B3-5.p3"
+ },
+ {
+  "n": 97,
+  "ancora": "S1",
+  "negrito": "Na corda, são as duas condições da emenda: não rasgar e não fazer bico. Delas saem os coeficientes, e só a impedância de cada lado manda.",
+  "dispara": "S.1"
+ },
+ {
+  "n": 98,
+  "ancora": "S1",
+  "negrito": "No plano, a mesma ideia de casar as cristas na fronteira dá a lei da reflexão e a lei de Snell.",
+  "dispara": "S.2"
+ },
+ {
+  "n": 99,
+  "ancora": "S1",
+  "negrito": "E quando a onda só se espalha, a energia que não some faz a intensidade cair com o quadrado da distância; quando duas ondas se cruzam, a diferença de caminho decide onde a água para.",
+  "dispara": "S.3"
+ },
+ {
+  "n": 100,
+  "ancora": "S1",
+  "negrito": "Duas regras: casar na fronteira e conservar a energia.",
+  "dispara": "S.4"
+ },
+ {
+  "n": 101,
+  "ancora": "S2",
+  "negrito": "No próximo vídeo, uma coisa estranha que acontece em água funda: joga uma pedra no lago e repara no grupo de ondas que sai.",
+  "dispara": "S2.1"
+ },
+ {
+  "n": 102,
+  "ancora": "S2",
+  "negrito": "Quer dizer que a onda tem duas velocidades?",
+  "dispara": "S2.2"
+ }
+]

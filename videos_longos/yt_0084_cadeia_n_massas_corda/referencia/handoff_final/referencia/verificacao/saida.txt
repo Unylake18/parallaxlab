@@ -1,0 +1,106 @@
+OK    B1-1 linha 1: -k x1 - κ(x1 - x2) = -(k+κ)x1 + κ x2
+OK    B1-1 linha 2: -k x2 - κ(x2 - x1)
+OK    B1-3 det = (k+κ-mω²)² - κ²
+OK    B1-3 raízes ω = √(k/m) e √((k+2κ)/m)
+OK    B1-3 K numérica = [[20,-12],[-12,20]] N/m
+OK    B1-3 (20 - ω²/2)² = 144 → ω² = 16 ou 64
+OK    B1-2 M⁻¹K = [[40,-24],[-24,40]] s⁻²
+OK    B1-4 (1,1) autovetor de 16
+OK    B1-4 (1,-1) autovetor de 64
+OK    B1-4 ω²=16: K - ω²M = [[12,-12],[-12,12]]
+OK    B1-4 ω²=64: K - ω²M = [[-12,-12],[-12,-12]]
+OK    B1-2 em (1,0) a = (-40, 24): não paralela a x
+OK    B1 ω₁ = 4 rad/s, ω₂ = 8 rad/s
+OK    B2-1 F_j = (F_T/a)(y_{j+1} - 2y_j + y_{j-1})
+OK    B2-1 = (2F_T/a)[média das vizinhas - y_j]
+OK    B2-1 sen θ / tg θ → 1 (erro < 1 % até θ ≈ 8°)
+OK    B2 N=3: a = 0,25 m, m = μa = 0,50 kg
+OK    B2 ω₀² = F_T/(m a) = 16 s⁻² → ω₀ = 4 rad/s
+OK    B2-3 cofatores: c(c²-1) - (-1)(-c - 0)·(-1)… = c³ - 2c
+OK    B2-3 c(c² - 1) - c = c(c² - 2)
+OK    B2-3 raízes c = 0, ±√2
+OK    B2-2 autovalores de tridiag(2,-1) = 2-√2, 2, 2+√2
+OK    B2-3 ω = 3,06; 5,66; 7,39 rad/s
+OK    B2-4 tridiag·[1, sqrt(2), 1] = 2 - sqrt(2)·v
+OK    B2-4 tridiag·[1, 0, -1] = 2·v
+OK    B2-4 tridiag·[1, -sqrt(2), 1] = sqrt(2) + 2·v
+OK    B2-4 com c = sqrt(2): v = (1, c, 1·sinal) satisfaz D3·v = 0
+OK    B2-4 com c = 0: v = (1, c, 1·sinal) satisfaz D3·v = 0
+OK    B2-4 com c = -sqrt(2): v = (1, c, 1·sinal) satisfaz D3·v = 0
+OK    B2-4 v1·v2 = 0
+OK    B2-4 v1·v3 = 0
+OK    B2-4 v2·v3 = 0
+OK    B2-5 meio puxado: α₁ = √2/4, α₂ = 0, α₃ = -√2/4
+OK    B2-5 soma reconstrói (0,1,0)
+OK    B2-5 razão ω₃/ω₁ = 1 + √2 = 2,414 (não inteira)
+OK    B2-5 razão ω₂/ω₁ = 1,848
+OK    B2-5 EDO (RK, 10 s) = soma dos modos no meio (erro < 1e-7 m)
+OK    B2-5 EDO = soma dos modos nas pontas
+OK    B2-5 contas 1 e 3 sempre iguais (modo 2 ausente)
+OK    B3-2 sen((j+1)φ) + sen((j-1)φ) = 2 sen(jφ) cos φ
+OK    B3-2 ω² = 2ω₀²(1 - cos φ)
+OK    B3-2 1 - cos φ = 2 sen²(φ/2)
+OK    B3-2 ω = 2ω₀ sen(φ/2)
+OK    B3-1 c = 2 - ω²/ω₀² = 2 cos φ
+OK    B3-1 N=3, n=1: (sen(jnπ/4)) ∝ [1, sqrt(2), 1]
+OK    B3-1 N=3, n=2: (sen(jnπ/4)) ∝ [1, 0, -1]
+OK    B3-1 N=3, n=3: (sen(jnπ/4)) ∝ [1, -sqrt(2), 1]
+OK    B3-4 N=3 pela fórmula: 3,06; 5,66; 7,39
+OK    B3-4 N=2: autovalores numéricos = 4 sen²(nπ/2(N+1))
+OK    B3-3 N=2: senos amostrados ortogonais
+OK    B3-4 N=3: autovalores numéricos = 4 sen²(nπ/2(N+1))
+OK    B3-3 N=3: senos amostrados ortogonais
+OK    B3-4 N=5: autovalores numéricos = 4 sen²(nπ/2(N+1))
+OK    B3-3 N=5: senos amostrados ortogonais
+OK    B3-4 N=10: autovalores numéricos = 4 sen²(nπ/2(N+1))
+OK    B3-3 N=10: senos amostrados ortogonais
+OK    B3-3 n = N+1 zera todas as contas (N=3)
+OK    B3-3 n = 5 (N=3) dá -(modo 3) nas contas
+OK    B3-4 teto 2ω₀ nunca alcançado (N=3: 7,39 < 8)
+OK    B3-4 modo n=N alterna sinal de vizinho para vizinho (N=10)
+OK    B4 v = √(F_T/μ) = 1,0 m/s
+OK    B4-1 ω₀ = (N+1)·v/L (N=7 → 8 rad/s)
+OK    H1 N=1: ω₁ = 2.8284
+OK    H1 N=2: ω₁ = 3.0
+OK    H1 N=3: ω₁ = 3.0615
+OK    H1 N=7: ω₁ = 3.1214
+OK    H1 N=15: ω₁ = 3.1365
+OK    H1 N=47: ω₁ = 3.141
+OK    H1 N=47: T₁ = 2,000 s (2π/ω₁)
+OK    H1 N=1: T₁ = 2,22 s
+OK    H1 N=3: T₁ = 2,05 s; T₂ = 1,11 s; T₃ = 0,85 s
+OK    H1 N=47: T₂ = 1,001 s; T₃ = 0,668 s
+OK    B4-2 sen u ≈ u - u³/6
+OK    B4-2 ω₀·a = √(F_T a/m) = √(F_T/μ)
+OK    B4-2 lim N→∞ ω_n = nπ/L √(F_T/μ)
+OK    B4-2 f_n = ω_n/2π = n/(2L) √(F_T/μ)
+OK    B4-2 forma: sen(jφ_n) = sen(nπ x_j / L) com x_j = j a
+OK    B4-4 erro relativo ≈ n²π²/(24(N+1)²) (N=3, n=1: 2,6 %)
+OK    B4-1 N=3: erro do 1º modo ≈ 2.55 %
+OK    B4-1 N=7: erro do 1º modo ≈ 0.64 %
+OK    B4-1 N=15: erro do 1º modo ≈ 0.16 %
+OK    B4-1 N=47: erro do 1º modo ≈ 0.02 %
+OK    B4-1 N=47: erro do 3º modo 0,16 %
+OK    B4-1 N=3: erro do 3º modo 22 %
+OK    B4-3 F_T = 4 μ L² f₁² = 1600 N
+OK    B4-3 v = √(1600/0,040) = 200 m/s
+OK    B4-3 f₁ = 200/(2·5) = 20 Hz; f₂ = 40; f₃ = 60
+OK    B4-4 cristal: f_max = 2v/(2πa) ≈ 5 THz (v 5 km/s, a 0,3 nm)
+OK    B4-4 corda de 65 cm: ~2,6 bilhões de átomos em fila; erro ~1e-19
+OK    S2 desafio N=4: ω₁ = 10 sen 18° = 3,09 rad/s
+OK    v2 B1-3.5 20 - 0,5ω² = ±12 → 0,5ω² = 8 ou 32
+OK    v2 B1-2 ω² = autovalores de M⁻¹K = {16, 64}
+OK    v2 B1-2 seta da aceleração em (1,0): |a| = 0,65·√(40²+24²)/40 = 0,76 u (cabe no plano ±1,8)
+OK    v2 B2-3.5 16(2-√2) = 9,37 → 3,06; 32 → 5,66; 16(2+√2) = 54,6 → 7,39
+OK    v2 B2-3 2π/ω₁(N=3) = 2,05 s (liga ao gancho)
+OK    v2 H1 razões 2,05 : 1,11 : 0,85 e 2,00 : 1,00 : 0,668
+OK    v2 B4-1.2 m a = μa² = μL²/(N+1)² e ω₀ = (N+1)√(F_T/μL²)
+OK    v2 B4-1.2 com o fio (F_T 2 N, μ 2 kg/m, L 1 m): √(F_T/μL²) = 1,0 rad/s
+OK    v2 B4-4.1 sen u ≈ u - u³/6 → 1 - sen u/u ≈ u²/6
+OK    v2 B4-4.1 com u = π/2(N+1): u²/6 = π²/24(N+1)²
+OK    v2 B4-3.4 40,0 g/m = 0,0400 kg/m; √40.000 = 200
+OK    v2 B4-3 v = 200 m/s > metade da velocidade do som no ar (343/2)
+OK    v2 B4-3 sen(nπx/L) zera em x = 0 e x = L (nós nas pontas)
+OK    v2 B3-4 N = 10 com ω₀ = 4: ω₁₀ = 8 sen(10π/22) = 7,92 < 8 (teto)
+
+104/104 OK

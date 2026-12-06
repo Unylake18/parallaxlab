@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "ancora": "H1",
+  "negrito": "Toda batida da mão é trabalho: ela empurra a corda para cima e para baixo, e esse medidor aqui do lado conta a energia que ela já entregou.",
+  "dispara": "H.1"
+ },
+ {
+  "n": 2,
+  "ancora": "H1",
+  "negrito": "Congela a imagem e desenha, embaixo de cada conta, a energia daquele pedacinho de corda.",
+  "dispara": "H.2"
+ },
+ {
+  "n": 3,
+  "ancora": "H1",
+  "negrito": "Olha a conta no topo da crista: energia zero.",
+  "dispara": "H.3"
+ },
+ {
+  "n": 4,
+  "ancora": "H1",
+  "negrito": "Volta o filme: as barras andam junto com a onda,",
+  "dispara": "H.p1"
+ },
+ {
+  "n": 5,
+  "ancora": "H1",
+  "negrito": "quem leva a energia numa onda?",
+  "dispara": "H.4"
+ },
+ {
+  "n": 6,
+  "ancora": "A1",
+  "negrito": "Hoje a gente vai descobrir de onde vem a energia que uma onda carrega, e quanta energia ela carrega.",
+  "dispara": "A.1"
+ },
+ {
+  "n": 7,
+  "ancora": "A1",
+  "negrito": "A onda da nossa corda é uma senoide que anda: a amplitude vezes o cosseno de k x menos ômega t.",
+  "dispara": "A.2"
+ },
+ {
+  "n": 8,
+  "ancora": "A1",
+  "negrito": "A corda é a de sempre: dois newtons de tensão, dois quilos por metro, e a onda andando a um metro por segundo.",
+  "dispara": "A.3"
+ },
+ {
+  "n": 9,
+  "ancora": "A1",
+  "negrito": "E a mão bate meio hertz, com cinco centímetros de amplitude, o que deixa as cristas a dois metros uma da outra.",
+  "dispara": "A.4"
+ },
+ {
+  "n": 10,
+  "ancora": "R1",
+  "negrito": "No ensino médio aparece uma frase certíssima: a onda transporta energia, mas não transporta matéria.",
+  "dispara": "R.1"
+ },
+ {
+  "n": 11,
+  "ancora": "R1",
+  "negrito": "Hoje a gente transforma essa frase em conta:",
+  "dispara": "R.2"
+ },
+ {
+  "n": 12,
+  "ancora": "B1-1",
+  "negrito": "Ele puxa. A tensão puxa ao longo do fio, e como aqui a corda está subindo, o puxão aponta para trás e para baixo.",
+  "dispara": "B1-1.p1"
+ },
+ {
+  "n": 13,
+  "ancora": "B1-1",
+  "negrito": "A parte que importa é a vertical: menos a tensão vezes o seno do ângulo téta.",
+  "dispara": "B1-1.1"
+ },
+ {
+  "n": 14,
+  "ancora": "B1-1",
+  "negrito": "Para inclinações pequenas, o seno é praticamente a tangente, e a tangente é a inclinação da corda.",
+  "dispara": "B1-1.p2 + B1-1.2"
+ },
+ {
+  "n": 15,
+  "ancora": "B1-1",
+  "negrito": "Então a força vertical é menos a tensão vezes a inclinação.",
+  "dispara": "B1-1.3"
+ },
+ {
+  "n": 16,
+  "ancora": "B1-1",
+  "negrito": "Na inclinação de zero vírgula vinte, o erro dessa troca é de dois por cento,",
+  "dispara": "B1-1.4"
+ },
+ {
+  "n": 17,
+  "ancora": "B1-2",
+  "negrito": "Agora lembra de mecânica: potência é força vezes velocidade.",
+  "dispara": "B1-2.1"
+ },
+ {
+  "n": 18,
+  "ancora": "B1-2",
+  "negrito": "No ponto x, quem anda é a conta, para cima e para baixo, com a velocidade da conta: a derivada parcial de y em relação a t.",
+  "dispara": "B1-2.2 + B1-2.p1"
+ },
+ {
+  "n": 19,
+  "ancora": "B1-2",
+  "negrito": "Multiplica pela força vertical e sai a potência que atravessa o ponto x: menos a tensão, vezes a inclinação da corda, vezes a velocidade da conta.",
+  "dispara": "B1-2.3"
+ },
+ {
+  "n": 20,
+  "ancora": "B1-2",
+  "negrito": "E ela já conta uma coisa: se a corda não está inclinada ali, ou se a conta está parada, não passa energia nenhuma.",
+  "dispara": "B1-2.4"
+ },
+ {
+  "n": 21,
+  "ancora": "B1-3",
+  "negrito": "E vale para qualquer onda que anda para a direita: uma forma que só depende de x menos v t.",
+  "dispara": "B1-3.1 + B1-3.p1"
+ },
+ {
+  "n": 22,
+  "ancora": "B1-3",
+  "negrito": "Pela regra da cadeia, derivar no tempo puxa um menos v para fora, e derivar no espaço puxa só um.",
+  "dispara": "B1-3.2"
+ },
+ {
+  "n": 23,
+  "ancora": "B1-3",
+  "negrito": "Então a velocidade da conta é menos v vezes a inclinação.",
+  "dispara": "B1-3.3"
+ },
+ {
+  "n": 24,
+  "ancora": "B1-3",
+  "negrito": "Coloca isso na potência e os dois sinais de menos se cancelam: a tensão, vezes a velocidade da onda, vezes a inclinação ao quadrado.",
+  "dispara": "B1-3.4"
+ },
+ {
+  "n": 25,
+  "ancora": "B1-3",
+  "negrito": "Nesse pulso, cada rampa tem inclinação zero vírgula vinte: passam oito centésimos de watt enquanto a rampa atravessa o ponto,",
+  "dispara": "B1-3.5"
+ },
+ {
+  "n": 26,
+  "ancora": "B2-1",
+  "negrito": "A massa dele é a massa por metro vezes o comprimento.",
+  "dispara": "B2-1.1"
+ },
+ {
+  "n": 27,
+  "ancora": "B2-1",
+  "negrito": "E ele se mexe com a velocidade da conta, então tem energia cinética: meio, massa, velocidade ao quadrado.",
+  "dispara": "B2-1.2"
+ },
+ {
+  "n": 28,
+  "ancora": "B2-1",
+  "negrito": "Divide pelo comprimento e você tem a energia cinética por metro de corda: meio, a massa por metro, vezes a velocidade da conta ao quadrado.",
+  "dispara": "B2-1.3 + B2-1.p1"
+ },
+ {
+  "n": 29,
+  "ancora": "B2-2",
+  "negrito": "Quando a corda inclina, o pedaço fica mais comprido do que era deitado: é a hipotenusa de um triângulo.",
+  "dispara": "B2-2.1 + B2-2.p1"
+ },
+ {
+  "n": 30,
+  "ancora": "B2-2",
+  "negrito": "Põe o delta x em evidência e aparece a inclinação da corda dentro da raiz.",
+  "dispara": "B2-2.2"
+ },
+ {
+  "n": 31,
+  "ancora": "B2-2",
+  "negrito": "Para inclinação pequena, a raiz de um mais um numerozinho é um mais a metade dele.",
+  "dispara": "B2-2.3"
+ },
+ {
+  "n": 32,
+  "ancora": "B2-2",
+  "negrito": "Esticar esse pedaço contra a tensão custa trabalho: a tensão vezes quanto ele cresceu.",
+  "dispara": "B2-2.4"
+ },
+ {
+  "n": 33,
+  "ancora": "B2-2",
+  "negrito": "Então a energia potencial por metro é meio, a tensão, vezes a inclinação ao quadrado.",
+  "dispara": "B2-2.5"
+ },
+ {
+  "n": 34,
+  "ancora": "B2-2",
+  "negrito": "Com inclinação de zero vírgula vinte, o pedaço cresce só dois por cento,",
+  "dispara": "B2-2.6"
+ },
+ {
+  "n": 35,
+  "ancora": "B2-3",
+  "negrito": "Na onda que anda, a inclinação é a velocidade da conta dividida por menos v; troca isso na energia potencial.",
+  "dispara": "B2-3.1"
+ },
+ {
+  "n": 36,
+  "ancora": "B2-3",
+  "negrito": "E a tensão sobre v ao quadrado é exatamente a massa por metro, porque v ao quadrado é a tensão sobre a massa por metro.",
+  "dispara": "B2-3.2 + B2-3.p1"
+ },
+ {
+  "n": 37,
+  "ancora": "B2-3",
+  "negrito": "Então a energia por metro é a massa por metro vezes a velocidade da conta ao quadrado.",
+  "dispara": "B2-3.3"
+ },
+ {
+  "n": 38,
+  "ancora": "B2-3",
+  "negrito": "E a potência fica a velocidade da onda vezes a energia por metro.",
+  "dispara": "B2-3.4"
+ },
+ {
+  "n": 39,
+  "ancora": "B2-3",
+  "negrito": "Agora o gancho se resolve. Na crista, a conta está parada e a corda ali está deitada, sem esticão: as duas energias são zero.",
+  "dispara": "B2-3.p2"
+ },
+ {
+  "n": 40,
+  "ancora": "B2-4",
+  "negrito": "Pega um pedaço de corda: o que entra pela esquerda, menos o que sai pela direita, é o quanto a energia dele aumenta.",
+  "dispara": "B2-4.1 + B2-4.p1"
+ },
+ {
+  "n": 41,
+  "ancora": "B2-4",
+  "negrito": "Em fórmula: a diferença entre a potência que entra e a que sai, vezes o tempo, é o quanto a energia por metro mudou, vezes o comprimento do pedaço.",
+  "dispara": "B2-4.2"
+ },
+ {
+  "n": 42,
+  "ancora": "B2-4",
+  "negrito": "Divide pelos dois deltas e faz eles irem a zero: a energia por metro varia no tempo o contrário do quanto a potência varia no espaço.",
+  "dispara": "B2-4.3"
+ },
+ {
+  "n": 43,
+  "ancora": "B2-4",
+  "negrito": "E na onda que anda, a conta fecha sozinha: como a potência é v vezes a energia por metro, os dois lados dão o mesmo.",
+  "dispara": "B2-4.4"
+ },
+ {
+  "n": 44,
+  "ancora": "B3-1",
+  "negrito": "É a nossa velha conhecida, a amplitude vezes um cosseno que anda.",
+  "dispara": "B3-1.1"
+ },
+ {
+  "n": 45,
+  "ancora": "B3-1",
+  "negrito": "Deriva nas duas variáveis e nas duas aparece um seno: na de x vem o k com um sinal de menos, na de t vem o ômega.",
+  "dispara": "B3-1.2"
+ },
+ {
+  "n": 46,
+  "ancora": "B3-1",
+  "negrito": "Coloca as duas na potência: os dois sinais de menos se cancelam, e os dois senos viram um seno ao quadrado.",
+  "dispara": "B3-1.3"
+ },
+ {
+  "n": 47,
+  "ancora": "B3-1",
+  "negrito": "Agora um truque que vale guardar: a tensão é a massa por metro vezes v ao quadrado, e k é ômega sobre v, então um v vai embora.",
+  "dispara": "B3-1.4"
+ },
+ {
+  "n": 48,
+  "ancora": "B3-1",
+  "negrito": "E sai a potência instantânea da senoide: o que estava espalhado vira uma fórmula só, com ômega ao quadrado e a amplitude ao quadrado na frente do seno ao quadrado.",
+  "dispara": "B3-1.5"
+ },
+ {
+  "n": 49,
+  "ancora": "B3-2",
+  "negrito": "Olha a potência que a mão entrega ao longo do tempo: sobe, desce, mas nunca fica negativa.",
+  "dispara": "B3-2.1 + B3-2.p1"
+ },
+ {
+  "n": 50,
+  "ancora": "B3-2",
+  "negrito": "O pico é a mesma fórmula com o seno ao quadrado valendo um: é o máximo que a mão chega a entregar num instante.",
+  "dispara": "B3-2.2"
+ },
+ {
+  "n": 51,
+  "ancora": "B3-2",
+  "negrito": "Seno ao quadrado mais cosseno ao quadrado dá um, sempre; então as médias também somam um.",
+  "dispara": "B3-2.3"
+ },
+ {
+  "n": 52,
+  "ancora": "B3-2",
+  "negrito": "E o cosseno ao quadrado é o mesmo desenho do seno ao quadrado, só que atrasado um quarto de período: as médias são iguais, e cada uma vale meio.",
+  "dispara": "B3-2.4 + B3-2.p2"
+ },
+ {
+  "n": 53,
+  "ancora": "B3-2",
+  "negrito": "Então a potência média é metade do pico: entra só um fator meio na frente da mesma fórmula.",
+  "dispara": "B3-2.5"
+ },
+ {
+  "n": 54,
+  "ancora": "B3-3",
+  "negrito": "A massa por metro vezes a velocidade dá dois quilos por segundo.",
+  "dispara": "B3-3.1"
+ },
+ {
+  "n": 55,
+  "ancora": "B3-3",
+  "negrito": "Ômega ao quadrado vezes a amplitude ao quadrado: pi ao quadrado vezes cinco centímetros ao quadrado, uns dois centésimos e meio.",
+  "dispara": "B3-3.2"
+ },
+ {
+  "n": 56,
+  "ancora": "B3-3",
+  "negrito": "Multiplicando, o pico é de uns quarenta e nove miliwatts, e a média é a metade: uns vinte e cinco miliwatts.",
+  "dispara": "B3-3.3"
+ },
+ {
+  "n": 57,
+  "ancora": "B3-3",
+  "negrito": "E a energia guardada por metro de corda, na média, é de uns vinte e cinco milijoules.",
+  "dispara": "B3-3.4"
+ },
+ {
+  "n": 58,
+  "ancora": "B3-3",
+  "negrito": "Agora repara que coisa bonita: numa batida, a mão entrega uns quarenta e nove milijoules, e é exatamente a energia que cabe num comprimento de onda.",
+  "dispara": "B3-3.5 + B3-3.p1"
+ },
+ {
+  "n": 59,
+  "ancora": "B3-4",
+  "negrito": "Como a massa por metro vezes a velocidade é a raiz da massa por metro vezes a tensão, a fórmula mostra as alavancas da potência.",
+  "dispara": "B3-4.1"
+ },
+ {
+  "n": 60,
+  "ancora": "B3-4",
+  "negrito": "Dobra a amplitude: a potência fica quatro vezes maior.",
+  "dispara": "B3-4.2a + B3-4.p1"
+ },
+ {
+  "n": 61,
+  "ancora": "B3-4",
+  "negrito": "Dobra a frequência, mesma coisa: quatro vezes.",
+  "dispara": "B3-4.2b + B3-4.p2"
+ },
+ {
+  "n": 62,
+  "ancora": "B3-4",
+  "negrito": "E se quadruplicar a tensão? A onda anda duas vezes mais rápido, e a potência só dobra.",
+  "dispara": "B3-4.3 + B3-4.p3"
+ },
+ {
+  "n": 63,
+  "ancora": "B3-4",
+  "negrito": "Um desafio: quatro cordas iguais, todas a dez hertz, com tensões e amplitudes diferentes. Qual leva mais potência?",
+  "dispara": "B3-4.p4"
+ },
+ {
+  "n": 64,
+  "ancora": "B3-4",
+  "negrito": "Com a frequência igual, compara a raiz da tensão vezes a amplitude ao quadrado.",
+  "dispara": "B3-4.4"
+ },
+ {
+  "n": 65,
+  "ancora": "B3-4",
+  "negrito": "Ganha a terceira, a de amplitude quatro vezes maior, com dezesseis vezes a primeira; depois a quarta, a segunda, e por último a primeira.",
+  "dispara": "B3-4.5"
+ },
+ {
+  "n": 66,
+  "ancora": "B4-1",
+  "negrito": "Agora um caso do dia a dia: alguém sacudindo a ponta de um varal duas vezes por segundo, com sete centímetros e meio de amplitude.",
+  "dispara": "B4-1.p1"
+ },
+ {
+  "n": 67,
+  "ancora": "B4-1",
+  "negrito": "Divide a tensão pela massa por metro e tira a raiz: a onda anda a doze metros por segundo.",
+  "dispara": "B4-1.1"
+ },
+ {
+  "n": 68,
+  "ancora": "B4-1",
+  "negrito": "A massa por metro vezes a velocidade dá três quilos por segundo, e ômega é quatro pi.",
+  "dispara": "B4-1.2"
+ },
+ {
+  "n": 69,
+  "ancora": "B4-1",
+  "negrito": "Montando a fórmula, o pico de potência fica em dois vírgula sessenta e seis watts.",
+  "dispara": "B4-1.3"
+ },
+ {
+  "n": 70,
+  "ancora": "B4-1",
+  "negrito": "E a média, a metade: pouco mais de um watt, um vírgula trinta e três watts.",
+  "dispara": "B4-1.4"
+ },
+ {
+  "n": 71,
+  "ancora": "B4-1",
+  "negrito": "E quando a pessoa cansa e a amplitude cai para um décimo? A potência cai para um centésimo: treze miliwatts.",
+  "dispara": "B4-1.5 + B4-1.p2"
+ },
+ {
+  "n": 72,
+  "ancora": "B5-1",
+  "negrito": "Numa corda, a energia passa por um ponto, e a potência média é tudo o que a gente precisa:",
+  "dispara": "B5-1.1"
+ },
+ {
+  "n": 73,
+  "ancora": "B5-1",
+  "negrito": "Mas o som, por exemplo, anda pelo ar em três dimensões, e aí a energia atravessa uma área. A intensidade é a potência média dividida pela área que ela atravessa: watts por metro quadrado.",
+  "dispara": "B5-1.2 + B5-1.p1"
+ },
+ {
+  "n": 74,
+  "ancora": "B5-1",
+  "negrito": "Pensa num som preso dentro de um tubo de dois centímetros quadrados, levando um miliwatt.",
+  "dispara": "B5-1.3"
+ },
+ {
+  "n": 75,
+  "ancora": "B5-1",
+  "negrito": "Divide um pelo outro: cinco watts por metro quadrado.",
+  "dispara": "B5-1.4"
+ },
+ {
+  "n": 76,
+  "ancora": "B5-1",
+  "negrito": "E a regra de ouro continua: em toda onda mecânica, a intensidade cresce com a amplitude ao quadrado e com a frequência ao quadrado.",
+  "dispara": "B5-1.5"
+ },
+ {
+  "n": 77,
+  "ancora": "S1",
+  "negrito": "A energia atravessa um ponto da corda porque o lado esquerdo puxa o direito, e esse lado se mexe: potência é força vezes velocidade.",
+  "dispara": "S.1"
+ },
+ {
+  "n": 78,
+  "ancora": "S1",
+  "negrito": "Na onda que anda, a energia de movimento e a energia de esticão são iguais, e a energia por metro sai andando com a velocidade da onda.",
+  "dispara": "S.2"
+ },
+ {
+  "n": 79,
+  "ancora": "S1",
+  "negrito": "E na senoide, a potência média é a metade do pico, e cresce com o quadrado da amplitude e o quadrado da frequência; num meio de três dimensões, divide pela área e vira intensidade.",
+  "dispara": "S.3"
+ },
+ {
+  "n": 80,
+  "ancora": "S2",
+  "negrito": "E fica a pergunta: o que acontece com essa energia quando a corda muda, quando uma corda fina emenda numa grossa?",
+  "dispara": "S2.1"
+ }
+]

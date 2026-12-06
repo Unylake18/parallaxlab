@@ -1,0 +1,26 @@
+p='sec_b3.py'
+s=open(p,encoding='utf-8').read()
+s=s.replace('''        rma = linha([("@P ", WH), ("@NA MÃO ", WH), ("(x=0)", WH)], size=24, tsize=15.6) if False else None
+        rma = rot_m([P_, (r"\ \mathrm{NA\ M\tilde{A}O}\ (x=0)", WH)], -5.9, 1.02, size=22, ha="left")
+''','''        rma = linha([P_, ("@ NA MÃO ", WH), ("(x=0)", WH)], size=24, tsize=15.6)
+        poe_em(rma, -6.4, 0.95, "left")
+        rma._coluna = False
+''')
+s=s.replace('''        d = P3(0, SLOT_Y - L5.get_center()[1] - 0.0 + 0.0 - (poe(L5.copy(), SLOT_Y).get_center()[1] - SLOT_Y), 0)
+''','')
+s=s.replace('''        L5a = Fm([("@UMA BATIDA: ", WH)] if False else [("\\mathrm{UMA\\ BATIDA:}\\ ", WH), PMED_, (r"\cdot", WH), ("T", VEL), (r"=0{,}0493\,\mathrm{J}", WH)])
+''','')
+s=s.replace('''            m.add_updater(up)
+            up(m)
+            m.set_opacity(0)
+            m._yy = yy''','''            m.add_updater(up)
+            up(m)
+            m._yy = yy''')
+s=s.replace('''        self.play(*[Create(f[0]) for f in fio], run_time=1.0)
+        for f in fio:
+            f[0].set_stroke(STEEL, 2.2, 1.0)
+        self.add(*[f[0] for f in fio])
+''','''        self.play(*[FadeIn(f[0]) for f in fio], run_time=1.0)
+        self.add(*[f[0] for f in fio])
+''')
+open(p,'w',encoding='utf-8').write(s)

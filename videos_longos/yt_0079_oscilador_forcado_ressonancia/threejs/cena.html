@@ -1,0 +1,918 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
+<body><script type="module">
+// yt_0079 · FÍSICA II · EP. 07 (kit portado do yt_0078) · Camada Three.js HD (aparatos ortográficos PBR + espiral de fase 3D em perspectiva).
+// Câmera ortográfica = quadro Manim 16 × 9 u (origem no centro, 1 u = 120 px a 1080p).
+// Sem sombra projetada, brilho estourado, reflexo no piso, respingo ou partícula.
+import * as THREE from 'three';
+import { RoomEnvironment } from './RoomEnvironment.js';
+import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
+
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1); r.setClearColor(0x000000, 0);
+r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.ACESFilmicToneMapping;
+r.toneMappingExposure = 1.05;
+r.autoClear = false;
+document.body.appendChild(r.domElement);
+
+const cam = new THREE.OrthographicCamera(-8, 8, 4.5, -4.5, 0.1, 100);
+cam.position.set(0, 0, 30); cam.lookAt(0, 0, 0);
+const pcam = new THREE.OrthographicCamera(-8, 8, 4.5, -4.5, 0.1, 400);   // v2 (A3): espiral em câmera ORTOGRÁFICA (1 u = 120 px), com deslocamento de tela ox
+
+const pm = new THREE.PMREMGenerator(r);
+const env = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+const C = (h) => new THREE.Color(h);
+
+const LIQ_COR = {
+  'ÁGUA': '#6EC6FF', 'AGUA': '#6EC6FF',
+  'ÓLEO': '#F2D16B', 'OLEO': '#F2D16B',
+  'MEL': '#C97A2B',
+};
+
+const MAT = {
+  aco:      () => new THREE.MeshStandardMaterial({ color: C('#9AA8BA'), metalness: .76, roughness: .28, envMap: env, envMapIntensity: .9 }),
+  acoclaro: () => new THREE.MeshStandardMaterial({ color: C('#C8D4E2'), metalness: .72, roughness: .24, envMap: env, envMapIntensity: .95 }),
+  acoesc:   () => new THREE.MeshStandardMaterial({ color: C('#4E5A6A'), metalness: .78, roughness: .32, envMap: env, envMapIntensity: .85 }),
+  trilho:   () => new THREE.MeshStandardMaterial({ color: C('#627082'), metalness: .72, roughness: .36, envMap: env, envMapIntensity: .8 }),
+  bloco:    () => new THREE.MeshStandardMaterial({ color: C('#232D3B'), metalness: .45, roughness: .42, envMap: env, envMapIntensity: .75 }),
+  borda_m:  () => new THREE.MeshStandardMaterial({ color: C('#FF7EB6'), metalness: .25, roughness: .35, envMap: env, envMapIntensity: .6 }),
+  molak:    () => new THREE.MeshStandardMaterial({ color: C('#9CC7FF'), metalness: .65, roughness: .26, envMap: env, envMapIntensity: .95 }),
+  mola_aco: () => new THREE.MeshStandardMaterial({ color: C('#93A5BC'), metalness: .74, roughness: .28, envMap: env, envMapIntensity: .9 }),
+  vidro:    () => new THREE.MeshPhysicalMaterial({ color: C('#D6EFF7'), metalness: 0.05, roughness: .12, transmission: 0, transparent: true, opacity: .18, envMap: env, envMapIntensity: .9, side: THREE.DoubleSide, depthWrite: false }),
+  vidro_b:  () => new THREE.MeshStandardMaterial({ color: C('#8FA7BA'), metalness: .5, roughness: .28, envMap: env, envMapIntensity: .7 }),
+  vedacao:  () => new THREE.MeshStandardMaterial({ color: C('#1A222C'), metalness: .1, roughness: .75 }),
+  furo:     () => new THREE.MeshBasicMaterial({ color: C('#081A22') }),
+  turq:     () => new THREE.MeshStandardMaterial({ color: C('#2EE6D0'), metalness: .2, roughness: .38, envMap: env, envMapIntensity: .6 }),
+  heat:     () => new THREE.MeshStandardMaterial({ color: C('#FF5A36'), metalness: .2, roughness: .42, envMap: env, envMapIntensity: .5 }),
+  carro:    () => new THREE.MeshStandardMaterial({ color: C('#1E303E'), metalness: .52, roughness: .36, envMap: env, envMapIntensity: .85 }),
+  carro_ln: () => new THREE.MeshStandardMaterial({ color: C('#7A8FA6'), metalness: .65, roughness: .3, envMap: env, envMapIntensity: .85 }),
+  vidro_c:  () => new THREE.MeshStandardMaterial({ color: C('#0C1C26'), metalness: .2, roughness: .2, transparent: true, opacity: .82, envMap: env, envMapIntensity: .6 }),
+  pneu:     () => new THREE.MeshStandardMaterial({ color: C('#151C24'), metalness: .08, roughness: .72 }),
+  geo:      () => new THREE.MeshStandardMaterial({ color: C('#B8C4DA'), metalness: .3, roughness: .45, envMap: env, envMapIntensity: .6 }),
+  vel:      () => new THREE.MeshStandardMaterial({ color: C('#9C8CFF'), metalness: .25, roughness: .4, envMap: env, envMapIntensity: .6 }),
+};
+
+function matLiq(liq, op = 0.38) {
+  const cor = LIQ_COR[liq] || liq || '#C9A24A';
+  return new THREE.MeshStandardMaterial({
+    color: C(cor), emissive: C(cor), emissiveIntensity: 0.22,
+    metalness: 0.0, roughness: 0.45,
+    transparent: true, opacity: op, envMap: env, envMapIntensity: 0.12, depthWrite: false,
+  });
+}
+
+let raiz = null;
+let PTS = {};
+function add(g, par = raiz) { par.add(g); return g; }
+
+function cil(a, b, rad, mat, seg = 24, rad2) {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), L = d.length();
+  if (L < 1e-5) return new THREE.Group();
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(rad2 ?? rad, rad, L, seg), mat);
+  m.position.copy(A.clone().add(B).multiplyScalar(.5));
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  return m;
+}
+
+function heliceMesh(A, B, n = 9, R = 0.14, fio = 0.022, mat = null) {
+  const d = B.clone().sub(A), L = d.length();
+  if (L < 0.05) return new THREE.Group();
+  const u = d.clone().normalize();
+  const nn = new THREE.Vector3(-u.y, u.x, 0).normalize();
+  const zz = new THREE.Vector3(0, 0, 1);
+  const e = Math.min(0.06, L * 0.12);
+  const P = [A.clone()];
+  const steps = Math.max(180, n * 36);
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const ph = t * n * 2 * Math.PI;
+    const w = Math.min(1, Math.min(t, 1 - t) * 14);
+    P.push(A.clone()
+      .addScaledVector(u, e + (L - 2 * e) * t)
+      .addScaledVector(nn, R * w * Math.sin(ph))
+      .addScaledVector(zz, R * w * Math.cos(ph)));
+  }
+  P.push(B.clone());
+  const geo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), steps, fio, 8, false);
+  return new THREE.Mesh(geo, mat || MAT.mola_aco());
+}
+
+// ── 1. BANCADA DE LABORATÓRIO COM AMORTECEDOR EM CORTE 3D ─────────────────────────────────
+function bancada_a(o) {
+  const g = new THREE.Group();
+  const piso = o.piso;
+  const parede = o.parede ?? -7.4;
+  const eq = o.eq ?? -4.6;
+  const d = o.d ?? 0.0;
+  const s = o.s ?? 0.8;
+  const cil0 = o.cil0 ?? (eq + 1.1);
+  const cil1 = o.cil1 ?? (eq + 2.7);
+  const comAmort = o.com_amort !== false;
+  const slide = o.amort_slide ?? 0.0;          // 0 = encaixado; >0 = deslizado para a direita (A1)
+  const yc = piso + s / 2;
+  const bx = eq + d - s / 2;
+  const xfim = o.xfim ?? (comAmort ? cil1 + 0.44 : eq + 2.4);
+
+  // Parede esquerda chanfrada + flange de ancoragem
+  const hpar = s * 1.65;
+  const par = new THREE.Mesh(new RoundedBoxGeometry(0.18, hpar, 0.72, 3, 0.025), MAT.acoesc());
+  par.position.set(parede - 0.09, piso + hpar / 2 - 0.03, 0);
+  g.add(par);
+  // Conector da mola na parede
+  const conP = new THREE.Mesh(new THREE.CylinderGeometry(0.055 * (s / 0.8), 0.055 * (s / 0.8), 0.07, 16), MAT.aco());
+  conP.rotation.z = Math.PI / 2; conP.position.set(parede + 0.03, yc, 0); g.add(conP);
+
+  // Trilho / piso metálico fresado (fica logo abaixo de y = piso)
+  const tr0 = o.trilho0 ?? (parede - 0.18);   // v2: o trilho pode começar antes do suporte móvel (S2)
+  const lenP = Math.max(1.0, xfim - tr0);
+  const tr = new THREE.Mesh(new RoundedBoxGeometry(lenP, 0.085, 0.78, 2, 0.015), MAT.trilho());
+  tr.position.set(tr0 + lenP / 2, piso - 0.045, 0);
+  g.add(tr);
+  const friso = new THREE.Mesh(new THREE.BoxGeometry(lenP - 0.04, 0.014, 0.80), MAT.aco());
+  friso.position.set(tr0 + lenP / 2, piso - 0.008, 0);
+  g.add(friso);
+
+  // Mola helicoidal 3D (azul-gelo sutil se k_cor='k', senão aço claro)
+  const mMat = o.mola_k ? MAT.molak() : MAT.mola_aco();
+  const rMola = 0.14 * (s / 0.8);
+  const fioMola = 0.022 * Math.sqrt(s / 0.8);
+  g.add(heliceMesh(new THREE.Vector3(parede + 0.04, yc, 0), new THREE.Vector3(bx, yc, 0), 9, rMola, fioMola, mMat));
+
+  // Bloco chanfrado + moldura rosa (identidade de massa)
+  const bl = new THREE.Mesh(new RoundedBoxGeometry(s, s, s * 0.72, 4, 0.055 * (s / 0.8)), MAT.bloco());
+  bl.position.set(eq + d, yc, 0);
+  g.add(bl);
+  // Aro rosa frontal (quatro filetes em volta da face frontal, sem tampar o 'm' central)
+  const bw = 0.028 * Math.sqrt(s / 0.8), zb = s * 0.365;
+  const fmat = MAT.borda_m();
+  const hseg = s - 0.07 * (s / 0.8);
+  for (const sy of [-1, 1]) {
+    const b1 = new THREE.Mesh(new THREE.BoxGeometry(hseg, bw, 0.016), fmat);
+    b1.position.set(eq + d, yc + sy * (s / 2 - bw * 0.65), zb); g.add(b1);
+  }
+  for (const sx of [-1, 1]) {
+    const b2 = new THREE.Mesh(new THREE.BoxGeometry(bw, hseg, 0.016), fmat);
+    b2.position.set(eq + d + sx * (s / 2 - bw * 0.65), yc, zb); g.add(b2);
+  }
+
+  // Trava retrátil opcional (H1 antes de soltar)
+  if (o.trava && o.trava > 0.01) {
+    const xTr = eq + d + s / 2 + 0.055;
+    const hTr = (s * 0.72) * o.trava;
+    const pin = new THREE.Mesh(new RoundedBoxGeometry(0.06, hTr, 0.22, 2, 0.012), MAT.turq());
+    pin.position.set(xTr, piso + hTr / 2, 0.12);
+    g.add(pin);
+  }
+
+  // Amortecedor hidráulico em corte 3D
+  if (comAmort) {
+    const ag = new THREE.Group();
+    const lc = cil1 - cil0;
+    const Rc = s * 0.45;
+    const xc = (cil0 + cil1) / 2;
+    const xp = cil0 + (o.pist_off ?? 0.45) + d;
+    const rHaste = 0.028 * Math.sqrt(s / 0.8);
+
+    // Suporte direito do cilindro
+    const sup = new THREE.Mesh(new RoundedBoxGeometry(0.14, hpar, 0.66, 3, 0.02), MAT.acoesc());   // v2: mesma altura da parede esquerda
+    sup.position.set(cil1 + 0.32, piso + hpar / 2 - 0.03, 0);
+    ag.add(sup);
+    // Haste traseira de fixação do cilindro ao suporte
+    ag.add(cil([cil1, yc, 0], [cil1 + 0.26, yc, 0], rHaste * 1.15, MAT.aco(), 16));
+
+    // Haste do pistão (do bloco até o pistão)
+    const xBdir = bx + s;
+    ag.add(cil([xBdir - slide, yc, 0], [xp, yc, 0], rHaste, MAT.acoclaro(), 18));
+
+    // Pistão interno com 3 furos/orifícios de passagem
+    const pThick = Math.max(0.09, 0.12 * (s / 0.8));
+    const pRad = Rc * 0.89;
+    const pist = new THREE.Mesh(new THREE.CylinderGeometry(pRad, pRad, pThick, 32), MAT.acoclaro());
+    pist.rotation.z = Math.PI / 2;
+    pist.position.set(xp, yc, 0);
+    ag.add(pist);
+    // Anel central de vedação do pistão
+    const oring = new THREE.Mesh(new THREE.TorusGeometry(pRad * 0.99, 0.012 * (s / 0.8), 10, 32), MAT.vedacao());
+    oring.rotation.y = Math.PI / 2; oring.position.set(xp, yc, 0); ag.add(oring);
+    // Três orifícios visíveis em corte na frente do pistão
+    const rFuro = 0.032 * (s / 0.8);
+    for (const fy of [-0.52, 0.0, 0.52]) {
+      const f = new THREE.Mesh(new THREE.BoxGeometry(pThick + 0.015, rFuro * 1.65, pRad * 0.35), matLiq(o.liq, 0.85));
+      f.position.set(xp, yc + fy * pRad, pRad * 0.78);
+      ag.add(f);
+      const bk = new THREE.Mesh(new THREE.BoxGeometry(pThick + 0.02, rFuro * 1.0, 0.02), MAT.furo());
+      bk.position.set(xp, yc + fy * pRad, pRad * 0.98);
+      ag.add(bk);
+    }
+
+    // Tampas metálicas (esquerda com bucha da haste, direita fechada)
+    const tW = 0.055;
+    const tL = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 1.05, Rc * 1.05, tW, 32), MAT.acoesc());
+    tL.rotation.z = Math.PI / 2; tL.position.set(cil0, yc, 0); ag.add(tL);
+    const bucha = new THREE.Mesh(new THREE.CylinderGeometry(rHaste * 2.1, rHaste * 2.1, 0.08, 20), MAT.aco());
+    bucha.rotation.z = Math.PI / 2; bucha.position.set(cil0 - 0.03, yc, 0); ag.add(bucha);
+    const tR = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 1.05, Rc * 1.05, tW, 32), MAT.acoesc());
+    tR.rotation.z = Math.PI / 2; tR.position.set(cil1, yc, 0); ag.add(tR);
+
+    // Fluido interno translúcido (35 % opacidade, sem respingo)
+    const flu = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 0.93, Rc * 0.93, lc - tW, 32), matLiq(o.liq, o.liq_op ?? 0.35));
+    flu.rotation.z = Math.PI / 2; flu.position.set(xc, yc, 0); flu.renderOrder = 2;
+    ag.add(flu);
+
+    // Cilindro externo de vidro borossilicato (aberto nas tampas) + filetes de borda superior/inferior
+    const vid = new THREE.Mesh(new THREE.CylinderGeometry(Rc, Rc, lc, 36, 1, true), MAT.vidro());
+    vid.rotation.z = Math.PI / 2; vid.position.set(xc, yc, 0); vid.renderOrder = 4;
+    ag.add(vid);
+    for (const sy of [-1, 1]) {
+      const bord = cil([cil0, yc + sy * Rc, 0], [cil1, yc + sy * Rc, 0], 0.014 * Math.sqrt(s / 0.8), MAT.vidro_b(), 10);
+      ag.add(bord);
+    }
+
+    ag.position.x = slide;
+    if (o.amort_op !== undefined && o.amort_op < 0.999) alfa(ag, o.amort_op);
+    g.add(ag);
+  }
+  add(g);
+}
+
+// ── 2. ZOOM DO PISTÃO EM CORTE (B1-1) ─────────────────────────────────────────────────────
+function pistao_zoom(o) {
+  const g = new THREE.Group();
+  const x0 = o.x0 ?? -6.6, x1 = o.x1 ?? -2.5;
+  const y0 = o.y0 ?? -0.3, y1 = o.y1 ?? 1.9;
+  const yc = (y0 + y1) / 2, Hc = y1 - y0, Lc = x1 - x0;
+  const xc = (x0 + x1) / 2;
+  const xp = xc + (o.dp ?? 0.0);
+
+  // Paredes internas / tampa de vidro em corte longitudinal
+  const wallT = 0.075;
+  for (const yy of [y0, y1]) {
+    const w = new THREE.Mesh(new RoundedBoxGeometry(Lc, wallT, 0.32, 2, 0.015), MAT.acoesc());
+    w.position.set(xc, yy, 0); g.add(w);
+  }
+  for (const xx of [x0, x1]) {
+    const w = new THREE.Mesh(new RoundedBoxGeometry(wallT, Hc + wallT, 0.32, 2, 0.015), MAT.acoesc());
+    w.position.set(xx, yc, 0); g.add(w);
+  }
+  // Bucha esquerda
+  const buc = new THREE.Mesh(new RoundedBoxGeometry(0.14, 0.28, 0.36, 2, 0.02), MAT.aco());
+  buc.position.set(x0, yc, 0); g.add(buc);
+
+  // Haste do pistão
+  const hLen = Math.max(0.2, xp - (x0 - 0.22));
+  const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.065, hLen, 20), MAT.acoclaro());
+  haste.rotation.z = Math.PI / 2;
+  haste.position.set(x0 - 0.22 + hLen / 2, yc, 0);
+  g.add(haste);
+
+  // Pistão em corte: 4 blocos empilhados deixando 3 canais reais abertos (em y = 0.27, 0.87, 1.47)
+  const pW = 0.34, pD = 0.34;
+  const furos = o.furos ?? [0.27, 0.87, 1.47];
+  const fH = 0.16;
+  const ybot = y0 + wallT * 0.55, ytop = y1 - wallT * 0.55;
+  const cuts = [ybot];
+  for (const fy of furos) { cuts.push(fy - fH / 2, fy + fH / 2); }
+  cuts.push(ytop);
+  for (let i = 0; i < cuts.length; i += 2) {
+    const a = cuts[i], b = cuts[i + 1], hh = b - a;
+    if (hh > 0.02) {
+      const seg = new THREE.Mesh(new RoundedBoxGeometry(pW, hh, pD, 3, 0.02), MAT.acoclaro());
+      seg.position.set(xp, (a + b) / 2, 0.04);
+      g.add(seg);
+    }
+  }
+  // Anéis de vedação no topo e base do pistão
+  for (const yy of [ybot + 0.02, ytop - 0.02]) {
+    const v = new THREE.Mesh(new THREE.BoxGeometry(pW * 0.55, 0.045, pD + 0.02), MAT.vedacao());
+    v.position.set(xp, yy, 0.04); g.add(v);
+  }
+
+  // Fluido (óleo translúcido) preenchendo a câmara inteira
+  const flu = new THREE.Mesh(new THREE.BoxGeometry(Lc - wallT, Hc - wallT, 0.26), matLiq(o.liq || 'ÓLEO', 0.32));
+  flu.position.set(xc, yc, -0.02); flu.renderOrder = 2;
+  g.add(flu);
+  // Vidro frontal bem sutil
+  const vid = new THREE.Mesh(new THREE.BoxGeometry(Lc - wallT, Hc - wallT, 0.02), MAT.vidro());
+  vid.position.set(xc, yc, 0.22); vid.renderOrder = 5;
+  g.add(vid);
+
+  add(g);
+}
+
+// ── 3. BALANÇA DE TAXAS (B1-2) ────────────────────────────────────────────────────────────
+function balanca_taxas(o) {
+  const g = new THREE.Group();
+  const cx = o.cx ?? -4.4, y = o.y ?? 0.9, span = o.span ?? 1.2;
+  // Base e coluna
+  const base = new THREE.Mesh(new RoundedBoxGeometry(0.9, 0.08, 0.36, 2, 0.02), MAT.acoesc());
+  base.position.set(cx, y - 0.62, 0); g.add(base);
+  g.add(cil([cx, y - 0.6, 0], [cx, y, 0], 0.036, MAT.aco(), 18));
+  const piv = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.14, 24), MAT.acoclaro());
+  piv.rotation.x = Math.PI / 2; piv.position.set(cx, y, 0.04); g.add(piv);
+  // Travessa horizontal parada
+  g.add(cil([cx - span, y, 0], [cx + span, y, 0], 0.032, MAT.acoclaro(), 18));
+  // Dois pratos suspensos (com folga vertical limpa para ω₀ e γ sobre os pratos)
+  for (const sx of [-1, 1]) {
+    const px = cx + sx * span;
+    const pmat = sx < 0 ? MAT.vel() : MAT.heat();
+    const prato = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.36, 0.055, 32), MAT.aco());
+    prato.position.set(px, y - 0.44, 0); g.add(prato);
+    const aro = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.018, 10, 32), pmat);
+    aro.rotation.x = Math.PI / 2; aro.position.set(px, y - 0.41, 0); g.add(aro);
+    g.add(cil([px, y, 0], [px - 0.42, y - 0.42, 0], 0.011, MAT.geo(), 10));
+    g.add(cil([px, y, 0], [px + 0.42, y - 0.42, 0], 0.011, MAT.geo(), 10));
+  }
+  add(g);
+}
+
+// ── 4. CARRO COM SUSPENSÃO EM CORTE TRANSPARENTE (B4-4) ───────────────────────────────────
+function carro_susp(o) {
+  const g = new THREE.Group();
+  const x0 = o.x0 ?? -6.2;        // esquerda da carroceria
+  const y0 = o.y0 ?? -0.4;        // base da carroceria em repouso
+  const dy = o.dy ?? 0.0;         // deslocamento vertical da carroceria
+  const pitch = (o.pitch ?? 0.0) * Math.PI / 180;
+  const yrL = o.yrL ?? 0.0;       // elevação da roda traseira (lombada)
+  const yrR = o.yrR ?? 0.0;       // elevação da roda dianteira (lombada)
+  const giro = o.giro ?? 0.0;     // ângulo de rotação das rodas (rad)
+  const yEstr = o.y_estr ?? -2.0;
+  const S = o.s ?? 1.0;           // v2: escala do carro (o chão e as lombadas ficam em escala 1)
+  const LH = o.lh ?? 0.24, LW = o.lw ?? 0.55;   // v2: altura e meia-largura da lombada
+  const cg = new THREE.Group();   // v2: tudo que é carro (rodas, suspensão, carroceria) escala em torno de (cx, yEstr)
+
+  // Estrada limpa + lombada(s)
+  const est = new THREE.Mesh(new THREE.BoxGeometry(8.0, 0.06, 1.1), MAT.acoesc());
+  est.position.set(-3.5, yEstr - 0.03, -0.1); g.add(est);
+  const lombadas = o.lombadas ?? [-3.5];
+  for (const xl of lombadas) {
+    const sh = new THREE.Shape();
+    sh.moveTo(-LW, 0);
+    for (let i = 0; i <= 32; i++) {
+      const t = -LW + 2 * LW * i / 32;
+      const h = LH * Math.cos(Math.PI * t / (2 * LW)) ** 2;
+      sh.lineTo(t, h);
+    }
+    sh.lineTo(LW, 0);
+    const lm = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.9, bevelEnabled: false }), MAT.trilho());
+    lm.position.set(xl, yEstr, -0.55);
+    g.add(lm);
+  }
+
+  // Rodas + suspensão
+  const Rr = 0.38;
+  const xrL = x0 + 0.9, xrR = x0 + 3.7;
+  const yRodaBase = yEstr + Rr;
+  const cxBody = x0 + 2.3;
+
+  const rodas = [[xrL, yRodaBase + yrL], [xrR, yRodaBase + yrR]];
+  for (const [xr, yr] of rodas) {
+    // Pneu + aro + raios
+    const rg = new THREE.Group();
+    const pneu = new THREE.Mesh(new THREE.TorusGeometry(Rr * 0.82, Rr * 0.22, 16, 40), MAT.pneu());
+    rg.add(pneu);
+    const aro = new THREE.Mesh(new THREE.TorusGeometry(Rr * 0.56, 0.03, 12, 32), MAT.acoclaro());
+    rg.add(aro);
+    const cubo = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.14, 20), MAT.aco());
+    cubo.rotation.x = Math.PI / 2; rg.add(cubo);
+    for (let k = 0; k < 5; k++) {
+      const a = k * 2 * Math.PI / 5;
+      rg.add(cil([0, 0, 0.03], [Rr * 0.55 * Math.cos(a), Rr * 0.55 * Math.sin(a), 0.03], 0.018, MAT.aco(), 10));
+    }
+    rg.rotation.z = giro;
+    rg.position.set(xr, yr, 0.18);
+    cg.add(rg);
+
+    // Ponto de fixação na carroceria (com dy e pitch)
+    const yBot = yr + 0.04;
+    const yTop = Math.max(yBot + 0.22, y0 + dy + (xr - cxBody) * Math.sin(pitch) + 0.50);   // v2: topo = teto do arco da roda
+    // Mola helicoidal azul-gelo (à esquerda do cubo)
+    cg.add(heliceMesh(new THREE.Vector3(xr - 0.13, yBot, 0.02), new THREE.Vector3(xr - 0.13, yTop, 0.02), 4, 0.085, 0.022, MAT.molak()));
+    // Amortecedor telescópico HEAT + aço (à direita do cubo)
+    const span = Math.max(0.25, yTop - yBot);
+    const camH = Math.min(0.48, span * 0.58);
+    const camM = new THREE.Mesh(new THREE.CylinderGeometry(0.072, 0.072, camH, 20), MAT.heat());
+    camM.position.set(xr + 0.13, yBot + camH / 2 + 0.04, 0.02); cg.add(camM);
+    const capT = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.04, 20), MAT.acoesc());
+    capT.position.set(xr + 0.13, yBot + camH + 0.04, 0.02); cg.add(capT);
+    cg.add(cil([xr + 0.13, yBot + camH, 0.02], [xr + 0.13, yTop, 0.02], 0.028, MAT.acoclaro(), 14));
+  }
+
+  // Carroceria aerodinâmica translúcida/estilizada (atrás da suspensão para leitura cristalina!)
+  const bg = new THREE.Group();
+  const body = new THREE.Shape();
+  body.moveTo(-2.30, 0.05);
+  body.lineTo(-2.30, 0.56);
+  body.quadraticCurveTo(-2.22, 0.72, -1.78, 0.74);
+  body.lineTo(-1.26, 0.78);
+  body.lineTo(-0.76, 1.26);
+  body.lineTo(0.76, 1.26);
+  body.lineTo(1.32, 0.76);
+  body.lineTo(2.05, 0.68);
+  body.quadraticCurveTo(2.34, 0.60, 2.34, 0.34);
+  body.lineTo(2.34, 0.08);
+  body.lineTo(1.92, 0.05);
+  // Recorte arco de roda dianteira
+  body.absarc(1.40, 0.05, 0.48, 0, Math.PI, false);
+  body.lineTo(-0.92, 0.05);
+  // Recorte arco de roda traseira
+  body.absarc(-1.40, 0.05, 0.48, 0, Math.PI, false);
+  body.lineTo(-2.30, 0.05);
+
+  const bMesh = new THREE.Mesh(
+    new THREE.ExtrudeGeometry(body, { depth: 0.45, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.035, bevelSegments: 3 }),
+    MAT.carro()
+  );
+  bMesh.position.z = -0.32;
+  bg.add(bMesh);
+
+  // Friso de contorno metálico na linha de cintura + janelas
+  const win = new THREE.Shape();
+  win.moveTo(-1.12, 0.80); win.lineTo(-0.70, 1.18); win.lineTo(0.68, 1.18); win.lineTo(1.16, 0.80); win.closePath();
+  const wMesh = new THREE.Mesh(new THREE.ExtrudeGeometry(win, { depth: 0.04, bevelEnabled: false }), MAT.vidro_c());
+  wMesh.position.z = 0.14; bg.add(wMesh);
+  const pilar = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.40, 0.06), MAT.carro_ln());
+  pilar.position.set(-0.02, 0.99, 0.16); bg.add(pilar);
+
+  const linhaC = new THREE.Mesh(new RoundedBoxGeometry(4.45, 0.035, 0.04, 2, 0.01), MAT.carro_ln());
+  linhaC.position.set(0.02, 0.66, 0.16); bg.add(linhaC);
+
+  bg.position.set(cxBody, y0 + dy, 0);
+  bg.rotation.z = pitch;
+  cg.add(bg);
+  cg.scale.set(S, S, S);
+  cg.position.set(cxBody * (1 - S), yEstr * (1 - S), 0);
+  g.add(cg);
+  add(g);
+}
+
+// ── 5. MOTOR COM VOLANTE E BIELA ARTICULADA (S2) ──────────────────────────────────────────
+function motor_biela(o) {
+  const g = new THREE.Group();
+  const mx = o.mx ?? 3.6, my = o.my ?? -0.6;
+  const R = o.R ?? 0.55;
+  const rCrank = o.r_crank ?? 0.36;
+  const ang = o.ang ?? 0.0;
+  const xAlvo = o.x_alvo ?? 1.5;
+
+  // Base do motor
+  const base = new THREE.Mesh(new RoundedBoxGeometry(1.15, 0.22, 0.72, 3, 0.03), MAT.acoesc());
+  base.position.set(mx, my - R - 0.16, -0.05); g.add(base);
+  const pedestal = new THREE.Mesh(new RoundedBoxGeometry(0.45, R + 0.15, 0.5, 3, 0.03), MAT.acoesc());
+  pedestal.position.set(mx, my - R / 2 - 0.04, -0.18); g.add(pedestal);
+
+  // Volante circular + anel metálico + cubo
+  const vol = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.14, 48), o.esq ? MAT.vel() : MAT.bloco());   // v2: disco violeta
+  vol.rotation.x = Math.PI / 2; vol.position.set(mx, my, -0.04); g.add(vol);
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(R, 0.038, 12, 56), MAT.aco());
+  aro.position.set(mx, my, 0.02); g.add(aro);
+  const cubo = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.22, 24), MAT.acoclaro());
+  cubo.rotation.x = Math.PI / 2; cubo.position.set(mx, my, 0.02); g.add(cubo);
+
+  // Braço/pino excêntrico
+  const px = mx + rCrank * Math.cos(ang), py = my + rCrank * Math.sin(ang);
+  g.add(cil([mx, my, 0.07], [px, py, 0.07], 0.032, MAT.aco(), 14));
+  const pino = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.058, 0.18, 20), MAT.turq());
+  pino.rotation.x = Math.PI / 2; pino.position.set(px, py, 0.11); g.add(pino);
+
+  // Biela articulada até o acoplador na haste do amortecedor
+  g.add(cil([px, py, 0.14], [xAlvo, my, 0.14], 0.036, MAT.acoclaro(), 16));
+  const acop = new THREE.Mesh(new THREE.CylinderGeometry(0.062, 0.062, 0.18, 20), MAT.aco());
+  acop.rotation.x = Math.PI / 2; acop.position.set(xAlvo, my, 0.10); g.add(acop);
+  // Haste ligando o acoplador ao cilindro (x = 0.9..xAlvo)
+  if (o.x_cil !== undefined && !o.esq) {
+    g.add(cil([o.x_cil, my, 0.0], [xAlvo, my, 0.0], 0.028, MAT.acoclaro(), 16));
+  }
+  add(g);
+}
+
+// ── 6. ESPIRAL DE FASE 3D EM PERSPECTIVA (P3D / B5-1) ─────────────────────────────────────
+// Sistema 3D: X = (t - t_mid) * st, Y = x(t) * sa (VERTICAL), Z = (v(t)/w0) * sa (HORIZONTAL na vista de frente).
+// Material MeshBasicMaterial (sem luz, sem sombra, sem brilho, sem reflexo, sem partícula — handoff §3).
+function espiral3d(o) {
+  const G = new THREE.Group();
+  const st = o.st ?? 0.75;      // 8 s → 6,0 u
+  const sa = o.sa ?? 18.0;      // 0,10 m → 1,80 u
+  const tMid = o.t_mid ?? 4.0;
+  const T8 = o.T ?? 8.0;
+  const rTubo = o.r_tubo ?? (0.015 * 0.10 * sa);   // 1,5 % da amplitude (~0,027 u)
+
+  const pt3 = (t, x, vw) => new THREE.Vector3((t - tMid) * st, x * sa, vw * sa);
+  const x0w = (0 - tMid) * st;
+  const x1w = (T8 + 0.55 - tMid) * st;
+  const aLim = 0.125 * sa;
+
+  // Eixos finos: t branco, x laranja, v/w0 violeta
+  const addEixo = (p0, p1, cor, rad = 0.014, op = 0.9) => {
+    const m = cil(p0, p1, rad, new THREE.MeshBasicMaterial({ color: C(cor), transparent: op < 1, opacity: op }), 12);
+    G.add(m);
+    // Ponteira cônica limpa na ponta positiva
+    const A = new THREE.Vector3(...p0), B = new THREE.Vector3(...p1), dir = B.clone().sub(A).normalize();
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(rad * 3.0, rad * 8.5, 16), new THREE.MeshBasicMaterial({ color: C(cor), transparent: op < 1, opacity: op }));
+    cone.position.copy(B);
+    cone.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+    G.add(cone);
+  };
+  addEixo([x0w - 0.15, 0, 0], [x1w, 0, 0], '#F5F7FF', 0.013, 0.85);
+  addEixo([x0w, -aLim, 0], [x0w, aLim, 0], '#D2823A', 0.014, 0.90);
+  addEixo([x0w, 0, -aLim], [x0w, 0, aLim], '#9C8CFF', 0.014, 0.90);
+
+  const PV = {
+    origem: new THREE.Vector3(x0w, 0, 0),
+    eixo_t: new THREE.Vector3(x1w + 0.14, 0, 0),
+    eixo_x: new THREE.Vector3(x0w, aLim + 0.14, 0),
+    eixo_v: new THREE.Vector3(x0w, 0, aLim + 0.14),
+  };
+
+  // Hélice fantasma do MHS (GEO 30 %)
+  if (o.fantasma && o.fantasma_pts && o.fantasma_pts.length > 2) {
+    const P = o.fantasma_pts.map(([t, x, vw]) => pt3(t, x, vw));
+    const cur = new THREE.CatmullRomCurve3(P);
+    const geo = new THREE.TubeGeometry(cur, Math.min(900, P.length * 2), rTubo * 0.52, 8, false);
+    const mat = new THREE.MeshBasicMaterial({ color: C('#B8C4DA'), transparent: true, opacity: (o.fantasma_op ?? 0.30), depthWrite: false });
+    G.add(new THREE.Mesh(geo, mat));
+  }
+
+  // Tubos principais (subcrítico, crítico, supercrítico)
+  for (const tb of (o.tubos || [])) {
+    const pts = tb.pts;
+    if (!pts || pts.length < 2) continue;
+    const P = pts.map(([t, x, vw]) => pt3(t, x, vw));
+    const cur = new THREE.CatmullRomCurve3(P);
+    const segs = Math.max(24, Math.min(1400, Math.round(P.length * 1.6)));
+    const rad = tb.r ?? rTubo;
+    const op = tb.op ?? 1.0;
+    const mat = new THREE.MeshBasicMaterial({ color: C(tb.cor), transparent: op < 1, opacity: op });
+    G.add(new THREE.Mesh(new THREE.TubeGeometry(cur, segs, rad, 12, false), mat));
+    // Esfera de fechamento limpa na ponta atual
+    const tip = P[P.length - 1];
+    if (tb.ponta !== false) {
+      const sph = new THREE.Mesh(new THREE.SphereGeometry(rad * 1.45, 16, 12), mat);
+      sph.position.copy(tip); G.add(sph);
+    }
+    if (tb.nome) PV[tb.nome] = tip.clone();
+  }
+
+  // Pontos extras pedidos para projeção (ex.: conferência de alinhamento)
+  if (o.probes) {
+    for (const [k, [t, x, vw]] of Object.entries(o.probes)) {
+      PV[k] = pt3(t, x, vw);
+    }
+  }
+
+  G.position.set(o.ox || 0, o.oy || 0, o.oz || 0);
+  raiz.add(G);
+
+  // Projetar todos os pontos em pixels da tela (0..W, 0..H)
+  for (const [k, v] of Object.entries(PV)) {
+    const p = v.clone().add(G.position).project(pcam);
+    PTS[k] = [+((p.x + 1) / 2 * W).toFixed(3), +((1 - p.y) / 2 * H).toFixed(3)];
+  }
+}
+
+// ═══════════════════════════════ yt_0079 ═══════════════════════════════════════════════════
+// ── 7. MOTOR COM JUGO ESCOCÊS sob o suporte móvel (X_s = D cos ωt exato) ─────────────────────
+function motor_jugo(o) {
+  const g = new THREE.Group();
+  const piso = o.piso, cx = o.cx ?? -7.49, cy = piso - (o.dy ?? 0.85);
+  const R = o.R ?? 0.40, rp = o.rp ?? 0.17, ang = o.ang ?? 0.0;
+  const xs = cx + rp * Math.cos(ang);           // pino = eixo do jugo = centro da placa do suporte
+  const ys = cy + rp * Math.sin(ang);
+  // base e mancal
+  const base = new THREE.Mesh(new RoundedBoxGeometry(0.86, 0.12, 0.6, 2, 0.02), MAT.acoesc());
+  base.position.set(cx, cy - R - 0.12, -0.2); g.add(base);
+  const ped = new THREE.Mesh(new RoundedBoxGeometry(0.26, R + 0.08, 0.36, 2, 0.02), MAT.acoesc());
+  ped.position.set(cx, cy - R / 2 - 0.06, -0.32); g.add(ped);
+  // disco violeta + aro + cubo + furos que giram (o giro se vê)
+  const vol = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.12, 56), MAT.vel());
+  vol.rotation.x = Math.PI / 2; vol.position.set(cx, cy, -0.12); g.add(vol);
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(R, 0.03, 12, 56), MAT.aco());
+  aro.position.set(cx, cy, -0.05); g.add(aro);
+  const cubo = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.2, 20), MAT.acoclaro());
+  cubo.rotation.x = Math.PI / 2; cubo.position.set(cx, cy, -0.04); g.add(cubo);
+  for (let i = 0; i < 3; i++) {
+    const a = ang + Math.PI + (i - 1) * 0.9;
+    const f = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.13, 16), MAT.furo());
+    f.rotation.x = Math.PI / 2; f.position.set(cx + 0.27 * Math.cos(a), cy + 0.27 * Math.sin(a), -0.05); g.add(f);
+  }
+  g.add(cil([cx, cy, 0.0], [xs, ys, 0.0], 0.026, MAT.aco(), 12));
+  const pino = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.26, 20), MAT.turq());
+  pino.rotation.x = Math.PI / 2; pino.position.set(xs, ys, 0.06); g.add(pino);
+  // jugo: moldura com rasgo vertical em volta do pino, haste até a placa do suporte
+  const hj = 0.30, wj = 0.075;
+  for (const sx of [-1, 1]) {
+    const tr = new THREE.Mesh(new RoundedBoxGeometry(0.035, 2 * hj + 0.07, 0.1, 2, 0.01), MAT.acoclaro());
+    tr.position.set(xs + sx * wj, cy, 0.1); g.add(tr);
+  }
+  for (const sy of [-1, 1]) {
+    const tp = new THREE.Mesh(new RoundedBoxGeometry(2 * wj + 0.035, 0.035, 0.1, 2, 0.01), MAT.acoclaro());
+    tp.position.set(xs, cy + sy * hj, 0.1); g.add(tp);
+  }
+  g.add(cil([xs, cy + hj, 0.1], [xs, piso + 0.02, 0.1], 0.03, MAT.acoclaro(), 14));
+  // guia fixa no piso por onde a haste do jugo desliza
+  const gu = new THREE.Mesh(new RoundedBoxGeometry(0.62, 0.07, 0.3, 2, 0.015), MAT.trilho());
+  gu.position.set(cx, piso - 0.2, 0.0); g.add(gu);
+  add(g);
+}
+
+// ── 8. MÁQUINA DE LAVAR DE FRENTE (B5-1) ─────────────────────────────────────────────────────
+function maquina(o) {
+  const g = new THREE.Group();
+  const sc = o.sc ?? 1.0;
+  const cx = o.cx ?? -4.5, cy = o.cy ?? -0.4, W_ = o.w ?? 3.0, H_ = o.h ?? 3.4;
+  const dx = o.dx ?? 0, dy = o.dy ?? 0, rz = o.rz ?? 0, ang = o.ang ?? 0;
+  const chao = cy - H_ / 2 - 0.42;
+  // chão (faixa) e molas da suspensão sob o gabinete
+  const pis = new THREE.Mesh(new RoundedBoxGeometry(W_ + 1.0, 0.07, 1.0, 2, 0.015), MAT.trilho());
+  pis.position.set(cx, chao - 0.035, 0); g.add(pis);
+  const caixa = new THREE.Group();
+  for (const sx of [-1, 1]) {
+    const xm = cx + sx * (W_ / 2 - 0.45);
+    const ybot = chao, ytop = cy - H_ / 2 + dy + sx * rz * (W_ / 2 - 0.45);
+    g.add(heliceMesh(new THREE.Vector3(xm + dx * 0.5, ybot, 0), new THREE.Vector3(xm + dx, ytop, 0), 6, 0.13, 0.022, MAT.molak()));
+  }
+  const corpo = new THREE.Mesh(new RoundedBoxGeometry(W_, H_, 1.2, 4, 0.12),
+    new THREE.MeshStandardMaterial({ color: C('#C9D3DF'), metalness: .25, roughness: .42, envMap: env, envMapIntensity: .75 }));
+  caixa.add(corpo);
+  const painel = new THREE.Mesh(new RoundedBoxGeometry(W_ - 0.2, 0.42, 0.06, 2, 0.03), MAT.acoesc());
+  painel.position.set(0, H_ / 2 - 0.34, 0.6); caixa.add(painel);
+  const bot = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.08, 24), MAT.aco());
+  bot.rotation.x = Math.PI / 2; bot.position.set(W_ / 2 - 0.45, H_ / 2 - 0.34, 0.66); caixa.add(bot);
+  const disp = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.16, 0.02), new THREE.MeshBasicMaterial({ color: C('#081A22') }));
+  disp.position.set(-0.35, H_ / 2 - 0.34, 0.64); caixa.add(disp);
+  // porta: aro, vidro escuro, tambor com furos e a toalha embolada (gira com o tambor)
+  const yp = -0.22, Rp = 0.98;
+  const aroP = new THREE.Mesh(new THREE.TorusGeometry(Rp, 0.09, 16, 64), MAT.aco());
+  aroP.position.set(0, yp, 0.62); caixa.add(aroP);
+  const vid = new THREE.Mesh(new THREE.CircleGeometry(Rp - 0.05, 64), new THREE.MeshBasicMaterial({ color: C('#0B1822') }));
+  vid.position.set(0, yp, 0.605); caixa.add(vid);
+  const tamb = new THREE.Group(); tamb.position.set(0, yp, 0.61); tamb.rotation.z = ang; caixa.add(tamb);
+  for (let i = 0; i < 18; i++) {
+    const a = i * 2 * Math.PI / 18, rr = 0.62 + 0.18 * (i % 2);
+    const f = new THREE.Mesh(new THREE.CircleGeometry(0.035, 12), new THREE.MeshBasicMaterial({ color: C('#33485A') }));
+    f.position.set(rr * Math.cos(a), rr * Math.sin(a), 0.002); tamb.add(f);
+  }
+  for (let i = 0; i < 3; i++) {
+    const a = i * 2 * Math.PI / 3;
+    const pa = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.07, 0.02), new THREE.MeshBasicMaterial({ color: C('#4A6072') }));
+    pa.position.set(0.8 * Math.cos(a), 0.8 * Math.sin(a), 0.003); pa.rotation.z = a; tamb.add(pa);
+  }
+  const toal = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16),
+    new THREE.MeshStandardMaterial({ color: C('#2EE6D0'), metalness: 0, roughness: .8, envMap: env, envMapIntensity: .3 }));
+  toal.scale.set(1.25, 0.8, 0.3); toal.position.set(0, -0.62, 0.02); tamb.add(toal);
+  caixa.position.set(cx + dx, cy + dy, 0); caixa.rotation.z = rz;
+  g.add(caixa);
+  const Wg = new THREE.Group(); Wg.add(g); Wg.scale.setScalar(sc);
+  Wg.position.set(cx * (1 - sc), cy * (1 - sc), 0);
+  add(Wg);
+}
+
+// ── 9. BALANÇO COM A MÃO QUE EMPURRA (B3-4) ──────────────────────────────────────────────────
+function balanco(o) {
+  const g = new THREE.Group();
+  const px = o.px ?? 5.0, py = o.py ?? 1.6, L = o.L ?? 2.0, th = o.th ?? 0, mao = o.mao ?? 0;
+  const pe = o.pe ?? (py - L - 0.75), hw = o.hw ?? 0.95;
+  // pórtico em A (final: largura e base vindas do spec; alvo = 4 u de largura)
+  for (const sz of [-1, 1]) {
+    g.add(cil([px - hw, pe, sz * 0.35], [px, py + 0.06, sz * 0.35], 0.04, MAT.acoesc(), 12));
+    g.add(cil([px + hw, pe, sz * 0.35], [px, py + 0.06, sz * 0.35], 0.04, MAT.acoesc(), 12));
+  }
+  if (o.hw) g.add(cil([px - hw * 0.92, pe, 0], [px + hw * 0.92, pe, 0], 0.03, MAT.acoesc(), 10));   // base do pórtico
+  g.add(cil([px, py + 0.06, -0.45], [px, py + 0.06, 0.45], 0.05, MAT.aco(), 16));
+  // cordas e assento girando em torno do pivô
+  const sx = Math.sin(th), cy_ = Math.cos(th);
+  const sp = [px + L * sx, py - L * cy_];
+  for (const sz of [-0.2, 0.2]) g.add(cil([px, py, sz], [sp[0], sp[1], sz], 0.024, MAT.acoclaro(), 8));
+  const ass = new THREE.Mesh(new RoundedBoxGeometry(0.62, 0.07, 0.5, 2, 0.02), MAT.bloco());
+  ass.position.set(sp[0], sp[1], 0); ass.rotation.z = th; g.add(ass);
+  // criança (cabeça + tronco + pernas), presa ao assento
+  const cri = new THREE.Group();
+  const pele = new THREE.MeshStandardMaterial({ color: C('#E8B79A'), roughness: .7, metalness: 0, envMap: env, envMapIntensity: .3 });
+  const roupa = new THREE.MeshStandardMaterial({ color: C('#FF7EB6'), roughness: .6, metalness: .05, envMap: env, envMapIntensity: .4 });
+  const tron = new THREE.Mesh(new THREE.CapsuleGeometry(0.17, 0.34, 6, 12), roupa); tron.position.set(0, 0.36, 0.2); cri.add(tron);
+  const cab = new THREE.Mesh(new THREE.SphereGeometry(0.16, 20, 14), pele); cab.position.set(0, 0.78, 0.2); cri.add(cab);
+  const per = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.3, 4, 10), MAT.acoesc());
+  per.position.set(0.18, 0.0, 0); per.rotation.z = 1.2; cri.add(per);
+  const per2 = new THREE.Mesh(new THREE.CapsuleGeometry(0.055, 0.26, 4, 10), MAT.acoesc());
+  per2.position.set(0.36, -0.18, 0); cri.add(per2);
+  cri.position.set(sp[0], sp[1] + 0.03, 0); cri.rotation.z = th; g.add(cri);
+  // braço do adulto à esquerda: estende quando empurra
+  if (mao > 0.01) {
+    const alvo = [sp[0] - 0.24, sp[1] + 0.4];
+    const xe = alvo[0] - 0.25 * (1 - mao), ye = alvo[1];
+    g.add(cil([xe - 0.85, ye + 0.22, 0.45], [xe, ye, 0.45], 0.075, MAT.geo(), 14));
+    const pal = new THREE.Mesh(new THREE.SphereGeometry(0.1, 16, 12), pele); pal.position.set(xe, ye, 0.45); g.add(pal);
+  }
+  add(g);
+}
+
+// ── 10. ÍCONES ORTOGRÁFICOS (B5-3) ──────────────────────────────────────────────────────────
+function icone(o) {
+  const g0 = new THREE.Group(); const g = g0;
+  const cx = o.cx, cy = o.cy, f = o.fase ?? 0, vib = o.vib ?? 0;
+  if (o.k === 'carro') {
+    const dyv = 0.035 * vib * Math.sin(f);
+    const corpo = new THREE.Mesh(new RoundedBoxGeometry(2.0, 0.46, 0.8, 3, 0.12), new THREE.MeshStandardMaterial({ color: C('#3E6A8C'), metalness: .45, roughness: .35, envMap: env, envMapIntensity: .9 }));
+    corpo.position.set(cx, cy - 0.05 + dyv, 0); g.add(corpo);
+    const cab = new THREE.Mesh(new RoundedBoxGeometry(1.05, 0.42, 0.7, 3, 0.12), new THREE.MeshStandardMaterial({ color: C('#9FC3DA'), metalness: .3, roughness: .2, envMap: env, envMapIntensity: .8 }));
+    cab.position.set(cx - 0.1, cy + 0.34 + dyv, 0); g.add(cab);
+    const fri = new THREE.Mesh(new RoundedBoxGeometry(1.95, 0.05, 0.82, 2, 0.02), MAT.carro_ln());
+    fri.position.set(cx, cy + 0.06 + dyv, 0); g.add(fri);
+    for (const sx of [-0.62, 0.62]) {
+      const pn = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.3, 28), MAT.pneu());
+      pn.rotation.x = Math.PI / 2; pn.position.set(cx + sx, cy - 0.3, 0.2); g.add(pn);
+      const ar = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.32, 20), MAT.acoclaro());
+      ar.rotation.x = Math.PI / 2; ar.position.set(cx + sx, cy - 0.3, 0.21); g.add(ar);
+    }
+    const far = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.1, 0.5), MAT.turq());
+    far.position.set(cx + 1.0, cy + dyv, 0); g.add(far);
+  } else if (o.k === 'falante') {
+    const cx_ = new THREE.Mesh(new RoundedBoxGeometry(1.25, 1.6, 0.7, 3, 0.06), MAT.bloco());
+    cx_.position.set(cx, cy + 0.05, 0); g.add(cx_);
+    const ex = 0.05 * vib * Math.sin(f);
+    for (const [yy, rr] of [[0.28, 0.42], [-0.5, 0.17]]) {
+      const ar = new THREE.Mesh(new THREE.TorusGeometry(rr, 0.035, 12, 40), MAT.aco());
+      ar.position.set(cx, cy + yy, 0.36); g.add(ar);
+      const cone = new THREE.Mesh(new THREE.CircleGeometry(rr - 0.03, 40), new THREE.MeshBasicMaterial({ color: C('#16222E') }));
+      cone.position.set(cx, cy + yy, 0.355); cone.scale.setScalar(1 + (yy > 0 ? ex : 0)); g.add(cone);
+      const cap = new THREE.Mesh(new THREE.SphereGeometry(rr * 0.3, 20, 12), MAT.acoesc());
+      cap.scale.set(1, 1, 0.4); cap.position.set(cx, cy + yy, 0.37 + (yy > 0 ? ex : 0)); g.add(cap);
+    }
+  } else if (o.k === 'radio') {
+    const cx_ = new THREE.Mesh(new RoundedBoxGeometry(2.0, 1.15, 0.6, 3, 0.12), MAT.carro());
+    cx_.position.set(cx, cy, 0); g.add(cx_);
+    const jan = new THREE.Mesh(new RoundedBoxGeometry(1.2, 0.3, 0.04, 2, 0.04), new THREE.MeshBasicMaterial({ color: C('#0B1822') }));
+    jan.position.set(cx - 0.25, cy + 0.27, 0.31); g.add(jan);
+    for (let i = 0; i < 9; i++) {
+      const tk = new THREE.Mesh(new THREE.BoxGeometry(0.014, i % 2 ? 0.08 : 0.14, 0.01), MAT.geo());
+      tk.position.set(cx - 0.75 + i * 0.125, cy + 0.3, 0.335); g.add(tk);
+    }
+    const ag = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.26, 0.01), MAT.heat());
+    ag.position.set(cx - 0.75 + (o.dial ?? 0.5) * 1.0, cy + 0.27, 0.34); g.add(ag);
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) {
+      const fu = new THREE.Mesh(new THREE.CircleGeometry(0.045, 12), new THREE.MeshBasicMaterial({ color: C('#0B1822') }));
+      fu.position.set(cx - 0.7 + i * 0.2, cy - 0.12 - j * 0.16, 0.305); g.add(fu);
+    }
+    const kn = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.19, 0.12, 28), MAT.acoclaro());
+    kn.rotation.x = Math.PI / 2; kn.position.set(cx + 0.62, cy - 0.2, 0.34); g.add(kn);
+    const ant = cil([cx + 0.7, cy + 0.57, -0.1], [cx + 1.0, cy + 1.25, -0.1], 0.018, MAT.aco(), 8); g.add(ant);
+  } else if (o.k === 'ponte') {
+    const dq = new THREE.Mesh(new RoundedBoxGeometry(2.4, 0.14, 0.7, 2, 0.03), MAT.acoesc());
+    const yd = cy - 0.25 + 0.06 * vib * Math.sin(f);
+    dq.position.set(cx, yd, 0); g.add(dq);
+    for (const sx of [-1.0, 1.0]) {
+      const pl = new THREE.Mesh(new RoundedBoxGeometry(0.16, 0.85, 0.5, 2, 0.02), MAT.trilho());
+      pl.position.set(cx + sx, cy - 0.75, 0); g.add(pl);
+    }
+    const pts = []; for (let i = 0; i <= 24; i++) { const u = i / 24; pts.push(new THREE.Vector3(cx - 1.2 + 2.4 * u, yd + 0.07 + 0.38 * Math.sin(Math.PI * u), 0.3)); }
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.02, 8, false), MAT.aco()));
+    const farda = new THREE.MeshStandardMaterial({ color: C('#5C7A4A'), roughness: .6, metalness: .05, envMap: env, envMapIntensity: .4 });
+    for (let i = 0; i < 6; i++) {
+      const ph = f + (o.passo_igual ? 0 : i * 1.7);
+      const sd = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.2, 4, 8), farda);
+      sd.position.set(cx - 0.85 + i * 0.32, yd + 0.27 + 0.07 * Math.abs(Math.sin(ph)), 0.05); g.add(sd);
+      const cb = new THREE.Mesh(new THREE.SphereGeometry(0.055, 12, 8), farda);
+      cb.position.set(cx - 0.85 + i * 0.32, yd + 0.48 + 0.07 * Math.abs(Math.sin(ph)), 0.05); g.add(cb);
+    }
+  }
+  const sc = o.sc ?? 1.0; g0.scale.setScalar(sc); g0.position.set(o.cx * (1 - sc), o.cy * (1 - sc), 0);
+  add(g0);
+}
+
+// ── 11. TAÇA DE CRISTAL EM PERSPECTIVA (B5-2) ────────────────────────────────────────────────
+// Eixo da taça = Y. Perfil r(y); bojo deforma r(φ, y, t) = R(y)[1 + ε s(y) cos 2φ cos Ωt].
+const TACA_PERFIL = [[0.0, 0.0], [0.92, 0.0], [0.94, 0.03], [0.9, 0.07], [0.5, 0.11], [0.14, 0.22], [0.07, 0.45],
+  [0.06, 1.2], [0.065, 1.85], [0.12, 2.02], [0.45, 2.2], [0.9, 2.55], [1.2, 3.0], [1.33, 3.5], [1.34, 3.95], [1.3, 4.3], [1.27, 4.45]];
+const Y_HASTE = 1.95, Y_BORDA = 4.45;
+function taca_r(y) {
+  const P = TACA_PERFIL;
+  for (let i = 1; i < P.length; i++) if (y <= P[i][1]) {
+    const u = (y - P[i - 1][1]) / Math.max(1e-6, P[i][1] - P[i - 1][1]);
+    return P[i - 1][0] + u * (P[i][0] - P[i - 1][0]);
+  }
+  return P[P.length - 1][0];
+}
+function taca_s(y) { return y <= Y_HASTE ? 0 : Math.pow((y - Y_HASTE) / (Y_BORDA - Y_HASTE), 2); }
+function taca_pt(phi, y, k) {   // k = ε cos Ωt
+  const r_ = taca_r(y) * (1 + k * taca_s(y) * Math.cos(2 * phi));
+  return new THREE.Vector3(r_ * Math.cos(phi), y, r_ * Math.sin(phi));
+}
+function taca(o) {
+  const g = new THREE.Group();
+  const k = o.k ?? 0;
+  // superfície fina com borda de silhueta (fresnel): sem luz, sem reflexo, sem brilho
+  const NU = 96, ys = [];
+  for (let i = 0; i < 90; i++) ys.push(Y_BORDA * Math.pow(i / 89, 0.9));
+  const pos = [], idx = [];
+  for (let j = 0; j < ys.length; j++) for (let i = 0; i <= NU; i++) { const p = taca_pt(2 * Math.PI * i / NU, ys[j], k); pos.push(p.x, p.y, p.z); }
+  for (let j = 0; j < ys.length - 1; j++) for (let i = 0; i < NU; i++) {
+    const a = j * (NU + 1) + i, b = a + NU + 1;
+    idx.push(a, b, a + 1, b, b + 1, a + 1);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx); geo.computeVertexNormals();
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { cor: { value: C('#CFE6F0') }, base: { value: 0.16 }, borda: { value: 0.85 } },
+    vertexShader: 'varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }',
+    fragmentShader: 'uniform vec3 cor; uniform float base; uniform float borda; varying vec3 vN; varying vec3 vV; void main(){ float f = 1.0-abs(dot(normalize(vN),normalize(vV))); float a = base + borda*pow(f,3.0); gl_FragColor = vec4(cor, min(0.95,a)); }',
+    transparent: true, depthWrite: false, side: THREE.DoubleSide,
+  });
+  const malha = new THREE.Mesh(geo, mat); malha.renderOrder = 3; g.add(malha);
+  // borda da taça (linha fina viva) e aro da base
+  const anel = (y, raio_k, cor, rad) => {
+    const P = []; for (let i = 0; i <= 160; i++) P.push(taca_pt(2 * Math.PI * i / 160, y, raio_k));
+    return new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P, true), 320, rad, 8, true), new THREE.MeshBasicMaterial({ color: C(cor) }));
+  };
+  g.add(anel(Y_BORDA, k, '#EAF6FB', 0.018));
+  g.add(anel(Y_BORDA, 0, '#B8C4DA', 0.008));   // anel em repouso (referência)
+  g.add(anel(0.03, 0, '#BFD8E2', 0.012));
+  // trinca: linha branca fina que nasce NA borda (frente, φ = 90°) e desce 30 % do bojo; sem partícula
+  if (o.trinca) {
+    const P = [], y1 = Y_BORDA - 0.3 * (Y_BORDA - Y_HASTE), n = 24;
+    const zz = [0, .012, -.01, .014, -.008, .01, -.012, .006, 0, -.006, .004];
+    for (let i = 0; i <= n; i++) {
+      const u = i / n, y = Y_BORDA - u * (Y_BORDA - y1) * o.trinca;
+      const kk = Math.min(9, Math.floor(u * 10)), uu = u * 10 - kk;
+      const phi = Math.PI / 2 + zz[kk] + (zz[kk + 1] - zz[kk]) * uu;
+      const p = taca_pt(phi, y, k); p.multiplyScalar(1.006); p.y = y; P.push(p);
+    }
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), 60, 0.011, 6, false), new THREE.MeshBasicMaterial({ color: C('#FFFFFF') })));
+  }
+  raiz.add(g);
+  const PV = { centro: new THREE.Vector3(0, Y_BORDA, 0), phi0: taca_pt(0, Y_BORDA, k), phi90: taca_pt(Math.PI / 2, Y_BORDA, k) };
+  for (const [kk, v] of Object.entries(PV)) {
+    const p = v.clone().project(tcam);
+    PTS[kk] = [+((p.x + 1) / 2 * W).toFixed(3), +((1 - p.y) / 2 * H).toFixed(3)];
+  }
+}
+
+const tcam = new THREE.PerspectiveCamera(25, W / H, 0.1, 400);
+
+const F = { bancada_a, pistao_zoom, balanca_taxas, carro_susp, motor_biela, espiral3d, motor_jugo, maquina, balanco, icone, taca };
+
+const cena = new THREE.Scene();
+cena.add(new THREE.HemisphereLight(0xd8ecff, 0x0a1a22, 0.72));
+const dl = new THREE.DirectionalLight(0xffffff, 1.85); dl.position.set(-5, 7, 10); cena.add(dl);
+const dl2 = new THREE.DirectionalLight(0x9fe8ff, 0.45); dl2.position.set(6, -2, 6); cena.add(dl2);
+
+function alfa(g, a) {
+  g.traverse(m => {
+    if (m.material) {
+      const t = m.material;
+      if (t.transmission) t.transmission = 0;
+      t.transparent = true;
+      t.opacity = (t.opacity ?? 1) * a;
+      if (a < 0.99) t.depthWrite = false;
+    }
+  });
+}
+function limpa(g) {
+  g.traverse(m => {
+    if (m.geometry) m.geometry.dispose();
+    if (m.material) m.material.dispose();
+  });
+}
+
+window.montar = (spec) => {
+  if (raiz) { cena.remove(raiz); limpa(raiz); }
+  PTS = {}; r.clear();
+  const tudo = new THREE.Group(); cena.add(tudo);
+  for (const persp of [true, false]) {
+    const ob = spec.objs.filter(o => (o.t === 'espiral3d' || o.t === 'taca') === persp);
+    if (!ob.length) continue;
+    const passo = new THREE.Group(); tudo.add(passo);
+    let camP = pcam;
+    for (const o of ob) {
+      if (o.t === 'taca' && o.cam) {
+        camP = tcam;
+        tcam.fov = o.cam.fov; tcam.aspect = W / H; tcam.up.set(...o.cam.up);
+        tcam.position.set(...o.cam.pos); tcam.lookAt(...o.cam.alvo);
+        tcam.setViewOffset(W, H, -o.cam.sx_px * W / 1920, -o.cam.sy_px * H / 1080, W, H);
+        tcam.updateProjectionMatrix(); tcam.updateMatrixWorld();
+      } else if (o.cam) {
+        const oxs = o.cam.ox || 0, oys = o.cam.oy || 0, hz = o.cam.zoom || 1;
+        pcam.left = (-8 - oxs) / hz; pcam.right = (8 - oxs) / hz; pcam.top = (4.5 - oys) / hz; pcam.bottom = (-4.5 - oys) / hz;
+        pcam.updateProjectionMatrix();
+        pcam.up.set(0, 1, 0);
+        pcam.position.set(...o.cam.pos);
+        pcam.lookAt(...o.cam.alvo);
+        pcam.updateMatrixWorld();
+      }
+      raiz = new THREE.Group(); passo.add(raiz);
+      F[o.t](o);
+      if (o.alpha !== undefined && o.alpha < 1) alfa(raiz, o.alpha);
+    }
+    r.clearDepth();
+    r.render(cena, persp ? camP : cam);
+    passo.visible = false;
+  }
+  raiz = tudo;
+  return PTS;
+};
+window.montarPng = (spec) => {
+  const pts = window.montar(spec);
+  return { pts, png: r.domElement.toDataURL('image/png') };
+};
+window.cenaPronta = true;
+</script></body></html>

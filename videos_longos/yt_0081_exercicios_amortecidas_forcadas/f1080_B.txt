@@ -1,0 +1,19 @@
+[fila] PE3 in√≠cio 03:14:02
+[ERRO manim PE3] exit=1
+Traceback (most recent call last):
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\render_lote1080.py", line 61, in <module>
+    print((U / f"log1080_{lote}.txt").read_text(encoding="utf-8", errors="replace")[-1200:])
+  File "C:\Users\Pichau\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 57: character maps to <undefined>
+[fila] PE3 fim 04:42:48 exit=0
+[fila] PE1 in√≠cio 04:42:48
+[render] PE1 seco 340.0s ∑ 3d 115.8s ∑ manim 4109.4s ∑ total 4565.2s
+[fila] PE1 fim 05:58:54 exit=0
+[fila] PE2 in√≠cio 05:58:54
+[render] PE2 seco 280.6s ∑ 3d 174.8s ∑ manim 4436.1s ∑ total 4891.5s
+[fila] PE2 fim 07:20:26 exit=0
+[fila] PH in√≠cio 07:20:26
+[render] PH seco 67.8s ∑ 3d 59.7s ∑ manim 506.2s ∑ total 633.7s
+[fila] PH fim 07:31:01 exit=0

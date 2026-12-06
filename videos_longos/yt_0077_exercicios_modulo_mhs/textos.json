@@ -1,0 +1,392 @@
+{
+ "04": {
+  "col": [
+   "«X|A»=7{,}40\\,cm  \\cdot  «V|\\omega»=4{,}16\\,rad/s  \\cdot  «P|\\varphi»=-2{,}42\\,rad",
+   "«V|T»=2\\pi/«V|\\omega»=2\\pi/4{,}16=1{,}51\\,s",
+   "«V|\\omega^2»=«K|k»/«M|m»  \\Rightarrow  «K|k»=«M|m»«V|\\omega^2»",
+   "«K|k»=1{,}50\\cdot(4{,}16)^2=1{,}50\\cdot17{,}3=26{,}0\\,N/m",
+   "«V|v_{\\text{máx}}»=«X|A»«V|\\omega»=0{,}0740\\cdot4{,}16=0{,}308\\,m/s",
+   "«F|F_{\\text{máx}}»=«K|k»«X|A»=26{,}0\\cdot0{,}0740=1{,}92\\,N",
+   "✓ «M|m»«A|a_{\\text{máx}}»=«M|m»«X|A»«V|\\omega^2»=1{,}50\\cdot0{,}0740\\cdot17{,}3=1{,}92\\,N"
+  ],
+  "size": 24,
+  "dados": [
+   "«M|m»=1{,}50\\,kg",
+   "«X|x»(t)=(«X|7{,}40\\,cm»)\\cos[(«V|4{,}16\\,rad/s»)t-«P|2{,}42»]"
+  ]
+ },
+ "05": {
+  "col": [
+   "t=1{,}00\\,s:\\ «V|\\omega»t+«P|\\varphi»=4{,}16-2{,}42=«P|1{,}74\\,rad»\\approx«P|99{,}7°»",
+   "«X|x»=7{,}40\\cdot\\cos(1{,}74)=7{,}40\\cdot(-0{,}168)=-1{,}25\\,cm",
+   "«V|v»=-«X|A»«V|\\omega»\\,\\mathrm{sen}(1{,}74)=-30{,}8\\cdot0{,}986=-30{,}3\\,cm/s",
+   "«A|a»=-«V|\\omega^2»«X|x»=-17{,}3\\cdot(-1{,}25)=+21{,}6\\,\\mathrm{cm/s^2}",
+   "«F|F»=«M|m»«A|a»=1{,}50\\cdot0{,}216=+0{,}324\\,N",
+   "«X|x»<0,\\ «V|v»<0,\\ «A|a»>0:\\ ‹INDO PARA A ESQUERDA, FREANDO›",
+   "✓ ‹PONTEIRO NO 2º QUADRANTE, GIRANDO PARA A ESQUERDA›"
+  ],
+  "size": 24,
+  "dados": null
+ },
+ "06": {
+  "col": [
+   "«X|x»=«X|A»\\cos«P|\\theta»,\\ \\ «X|x»‹ PARA CIMA A PARTIR DO EQUILÍBRIO›",
+   "‹EMBARQUE: ›10\\,cm\\leq«X|x»\\leq20\\,cm",
+   "\\cos«P|\\theta»\\geq10/20=1/2\\Rightarrow-60°\\leq«P|\\theta»\\leq60°",
+   "‹ARCO DE 120° = 1/3 DA VOLTA›",
+   "#\\Delta t=«V|T»/3=3{,}5/3=1{,}17\\,s‹  POR CICLO›",
+   "✓ 1{,}17\\,s‹ PARA PULAR, ›2{,}33\\,s‹ ESPERANDO›"
+  ],
+  "size": 24,
+  "dados": [
+   "«X|A»=20\\,cm\\ \\cdot\\ «V|T»=3{,}5\\,s\\ \\cdot\\ ‹NO TOPO, CONVÉS = CAIS›",
+   "‹EMBARCA SE O CONVÉS ESTIVER A ATÉ 10 cm DO CAIS›"
+  ]
+ },
+ "07": {
+  "col": [
+   "‹NO BLOQUINHO, NA HORIZONTAL, SÓ O ATRITO: ›«F|f»=«M|m»«A|a»",
+   "‹NÃO ESCORREGA ›\\Leftrightarrow |«F|f»|\\leq\\mu_e«M|m»«A|g»\\Leftrightarrow|«A|a»|\\leq\\mu_e«A|g»",
+   "‹JUNTOS: ›«V|\\omega^2»=«K|k»/(«M|M»+«M|m»),\\ \\ |«A|a»|_{\\text{máx}}=«V|\\omega^2»«X|A»",
+   "«V|\\omega^2»«X|A»\\leq\\mu_e«A|g»\\Rightarrow«X|A_{\\text{máx}}»=\\mu_e«A|g»/«V|\\omega^2»=\\mu_e«A|g»(«M|M»+«M|m»)/«K|k»",
+   "«V|\\omega^2»=200/0{,}50=400\\,s^{-2}\\ \\ («V|\\omega»=20\\,rad/s)",
+   "#«X|A_{\\text{máx}}»=0{,}40\\cdot9{,}8/400=0{,}0098\\,m\\approx1{,}0\\,cm",
+   "✓ ‹ESCORREGA PRIMEIRO NOS EXTREMOS, NUNCA NO CENTRO›"
+  ],
+  "size": 24,
+  "dados": [
+   "«M|M»=0{,}40\\,kg\\ \\cdot\\ «M|m»=0{,}10\\,kg\\ \\cdot\\ «K|k»=200\\,N/m\\ \\cdot\\ \\mu_e=0{,}40"
+  ]
+ },
+ "08": {
+  "col": [
+   "‹NA ESFERA: ›«F|N»-«M|m»«A|g»=«M|m»«A|a»",
+   "‹SOLTA ›\\Leftrightarrow«F|N»=0\\Leftrightarrow«A|a»=-«A|g»",
+   "«V|\\omega^2»=«K|k»/(«M|M»+«M|m»)=185/1{,}775=104{,}2\\,s^{-2}",
+   "«A|a»=-«V|\\omega^2»«X|y»=-«A|g»\\Rightarrow«X|y»=«A|g»/«V|\\omega^2»=9{,}8/104{,}2=0{,}094\\,m",
+   "0{,}094\\,m<«X|A»=0{,}150\\,m:\\ ‹SOLTA ANTES DO TOPO›",
+   "#‹ACIMA DE −A: ›0{,}150+0{,}094=0{,}244\\,m",
+   "✓ ‹NO CENTRO ›«A|a»=0‹ E ›«F|N»=«M|m»«A|g»:\\ ‹LÁ ELA NÃO SOLTA›"
+  ],
+  "size": 22,
+  "dados": [
+   "«M|M»=1{,}50\\,kg\\ ‹(BANDEJA)›\\ \\cdot\\ «M|m»=0{,}275\\,kg\\ ‹(ESFERA)›\\ \\cdot\\ «K|k»=185\\,N/m",
+   "‹EMPURRADA ›«X|15{,}0\\,cm»‹ ABAIXO DO EQUILÍBRIO (EM −A) E SOLTA DO REPOUSO›"
+  ]
+ },
+ "09": {
+  "col": [
+   "«X|y»=-«X|A»\\cos«V|\\omega»t\\ \\ ‹(SAI DO PONTO MAIS BAIXO, DO REPOUSO)›",
+   "-0{,}150\\cos«V|\\omega»t=0{,}094\\Rightarrow\\cos«V|\\omega»t=-0{,}627",
+   "«V|\\omega»t=«P|2{,}249\\,rad»=«P|128{,}8°»",
+   "#«V|\\omega»=\\sqrt{104{,}2}=10{,}21\\,rad/s\\Rightarrow t=2{,}249/10{,}21=0{,}220\\,s",
+   "«V|v»=«V|\\omega»\\sqrt{«X|A»^2-«X|y»^2}=10{,}21\\cdot\\sqrt{0{,}0225-0{,}00884}",
+   "#«V|v»=1{,}19\\,m/s,\\ ‹PARA CIMA›",
+   "✓ «V|v»=«X|A»«V|\\omega»\\,\\mathrm{sen}\\,«V|\\omega»t=0{,}150\\cdot10{,}21\\cdot0{,}778=1{,}19\\,m/s",
+   "‹DEPOIS, SOZINHA: SOBE MAIS ›«V|v»^2/(2«A|g»)=0{,}073\\,m"
+  ],
+  "size": 22,
+  "dados": [
+   "«X|A»=0{,}150\\,m\\ \\cdot\\ «V|\\omega^2»=104{,}2\\,s^{-2}\\ \\cdot\\ ‹SOLTA EM ›«X|y»=0{,}094\\,m"
+  ]
+ },
+ "10": {
+  "col": [
+   "‹QUEDA: ›«V|v»=\\sqrt{2«A|g»«G|h»}=\\sqrt{2\\cdot9{,}8\\cdot0{,}40}=2{,}80\\,m/s",
+   "‹GRUDA: ›«M|m_c»«V|v»=(«M|m_c»+«M|m_p»)«V|V»",
+   "«V|V»=2{,}2\\cdot2{,}80/2{,}4=2{,}57\\,m/s",
+   "«KC|K»:\\ 8{,}62\\,J\\rightarrow7{,}91\\,J\\ \\ ‹(0,72 J VIRAM CALOR E SOM)›"
+  ],
+  "size": 24,
+  "dados": [
+   "«K|k»=400\\,N/m\\ \\cdot\\ «M|m_p»=0{,}200\\,kg\\ ‹(PRATO)›",
+   "«M|m_c»=2{,}2\\,kg\\ ‹(CARNE)›\\ \\cdot\\ «G|h»=0{,}40\\,m ‹(ALTURA DA QUEDA)›"
+  ]
+ },
+ "11": {
+  "col": [
+   "«X|y»‹ PARA BAIXO, A PARTIR DO NOVO EQUILÍBRIO›",
+   "«K|k»«X|\\Delta»=«M|m_c»«A|g»\\Rightarrow«X|\\Delta»=2{,}2\\cdot9{,}8/400=0{,}0539\\,m",
+   "‹LARGADA: ›«X|y_0»=-0{,}0539\\,m,\\ \\ «V|v_0»=+2{,}57\\,m/s",
+   "«V|\\omega»=\\sqrt{«K|k»/(«M|m_c»+«M|m_p»)}=\\sqrt{400/2{,}4}=12{,}9\\,rad/s",
+   "«V|v_0»/«V|\\omega»=2{,}57/12{,}9=0{,}199\\,m",
+   "#«X|A»=\\sqrt{«X|y_0»^2+(«V|v_0»/«V|\\omega»)^2}=\\sqrt{0{,}00291+0{,}0395}=0{,}206\\,m",
+   "#«V|T»=2\\pi/«V|\\omega»=2\\pi/12{,}9=0{,}487\\,s",
+   "✓ \\frac{1}{2}(2{,}4)(2{,}57)^2+\\frac{1}{2}(400)(0{,}0539)^2=\\frac{1}{2}(400)(0{,}206)^2\\approx8{,}49\\,J"
+  ],
+  "size": 22,
+  "dados": [
+   "«K|k»=400\\,N/m\\ \\cdot\\ «M|m_c»+«M|m_p»=2{,}4\\,kg\\ \\cdot\\ «V|V»=2{,}57\\,m/s\\ ‹(PARA BAIXO)›"
+  ]
+ },
+ "12": {
+  "col": [
+   "‹DESCE ›«X|y»‹ A PARTIR DO EQUILÍBRIO›",
+   "‹MOLA DE CIMA: ESTICA MAIS ›«X|y»\\Rightarrow-«K|k_1»«X|y»",
+   "‹MOLA DE BAIXO: COMPRIME MAIS ›«X|y»\\Rightarrow-«K|k_2»«X|y»",
+   "#«F|F»=-(«K|k_1»+«K|k_2»)«X|y»\\Rightarrow«K|k_a»=«K|k_1»+«K|k_2»",
+   "«V|\\omega_a»=\\sqrt{(«K|k_1»+«K|k_2»)/«M|m»}=\\sqrt{400/1{,}00}=20\\,rad/s",
+   "✓ ‹O PESO SÓ MUDA O EQUILÍBRIO, NÃO O ›«V|\\omega»"
+  ],
+  "size": 24,
+  "dados": [
+   "«K|k_1»=100\\,N/m\\ \\cdot\\ «K|k_2»=300\\,N/m\\ \\cdot\\ «M|m»=1{,}00\\,kg"
+  ]
+ },
+ "13": {
+  "col": [
+   "‹A MESMA FORÇA PASSA PELAS DUAS: ›«F|F»=«K|k_1»«X|y_1»=«K|k_2»«X|y_2»",
+   "«X|y»=«X|y_1»+«X|y_2»=«F|F»/«K|k_1»+«F|F»/«K|k_2»",
+   "#1/«K|k_b»=1/«K|k_1»+1/«K|k_2»\\Rightarrow«K|k_b»=«K|k_1»«K|k_2»/(«K|k_1»+«K|k_2»)",
+   "«K|k_b»=100\\cdot300/400=75\\,N/m;\\ \\ «V|\\omega_b»=\\sqrt{75}=8{,}66\\,rad/s",
+   "‹MOLA CORTADA AO MEIO: DUAS METADES EM SÉRIE DÃO ›«K|k»",
+   "«K|k_{\\text{meia}}»\\cdot«K|k_{\\text{meia}}»/(2«K|k_{\\text{meia}}»)=«K|k»\\Rightarrow«K|k_{\\text{meia}}»=2«K|k»",
+   "✓ ‹COM MEIA MOLA, ›«V|f»‹ FICA ›\\sqrt{2}‹ VEZES MAIOR›"
+  ],
+  "size": 24,
+  "dados": [
+   "«K|k_1»=100\\,N/m\\ \\cdot\\ «K|k_2»=300\\,N/m\\ \\cdot\\ «M|m»=1{,}00\\,kg"
+  ]
+ },
+ "14": {
+  "col": [
+   "‹EQUILÍBRIO: ›\\rho«A|g»«G|V_0»=«M|M»«A|g»\\Rightarrow«M|M»=\\rho«G|V_0»",
+   "‹AFUNDA ›«X|y»‹: EMPUXO EXTRA ›«F|\\rho gAy»‹, PARA CIMA›",
+   "«F|F»=-(«K|\\rho gA»)«X|y»\\Rightarrow«K|k_{\\mathrm{ef}}»=«K|\\rho gA»",
+   "#«V|\\omega^2»=«K|k_{\\mathrm{ef}}»/«M|M»=\\rho«A|g»«G|A»/(\\rho«G|V_0»)=«A|g»«G|A»/«G|V_0»",
+   "«V|\\omega^2»=9{,}8\\cdot0{,}50\\cdot10^{-4}/(60\\cdot10^{-6})=8{,}17\\,s^{-2}",
+   "#«V|\\omega»=2{,}86\\,rad/s\\Rightarrow«V|T»=2\\pi/«V|\\omega»=2{,}20\\,s",
+   "✓ \\mathrm{(m/s^2)\\cdot m^2/m^3=1/s^2}",
+   "‹LÍQUIDO MAIS DENSO ›\\Rightarrow«G|V_0»‹ MENOR ›\\Rightarrow«V|T»‹ MENOR›"
+  ],
+  "size": 22,
+  "dados": [
+   "«G|A»=0{,}50\\,\\mathrm{cm}^2\\ ‹(SEÇÃO DA HASTE)›\\ \\cdot\\ «G|V_0»=60\\,\\mathrm{cm}^3\\ ‹(SUBMERSO NO EQUILÍBRIO)›",
+   "\\rho‹: DENSIDADE DO LÍQUIDO  ·  ›«M|M»‹: MASSA DO DENSÍMETRO›"
+  ]
+ },
+ "15": {
+  "col": [
+   "E=«U|U_0»+«KC|K_0»=0{,}140+0{,}060=0{,}200\\,J",
+   "‹NA PONTA ›«KC|K»=0:\\ \\frac{1}{2}«K|k»«X|A»^2=E\\Rightarrow«X|A»=\\sqrt{2E/«K|k»}=0{,}200\\,m",
+   "«U|U»(«X|A»/2)=\\frac{1}{2}«K|k»(«X|A»/2)^2=E/4=0{,}050\\,J",
+   "«KC|K»=«U|U»\\Rightarrow«U|U»=E/2\\Rightarrow«X|x»=\\pm«X|A»/\\sqrt{2}=\\pm0{,}141\\,m",
+   "«X|x_0»=-\\sqrt{2«U|U_0»/«K|k»}=-0{,}167\\,m;\\ «V|v_0»=+\\sqrt{2«KC|K_0»/«M|m»}=+0{,}775\\,m/s",
+   "\\cos«P|\\varphi»=«X|x_0»/«X|A»=-0{,}837;\\ \\ \\mathrm{sen}«P|\\varphi»=-«V|v_0»/(«V|\\omega»«X|A»)=-0{,}548",
+   "#\\cos<0,\\ \\mathrm{sen}<0\\Rightarrow‹3º QUADRANTE: ›«P|\\varphi»=-2{,}56\\,rad\\approx-147°",
+   "⚠ \\mathrm{tg}^{-1}(-«V|v_0»/(«V|\\omega»«X|x_0»))=+0{,}58\\,rad:\\ ‹ERRA POR ›\\pi"
+  ],
+  "size": 21,
+  "dados": [
+   "«M|m»=0{,}200\\,kg\\ \\cdot\\ «K|k»=10{,}0\\,N/m\\ («V|\\omega»=7{,}07\\,rad/s)",
+   "«U|U_0»=0{,}140\\,J\\ \\cdot\\ «KC|K_0»=0{,}060\\,J\\ \\cdot\\ «X|x_0»<0,\\ «V|v_0»>0"
+  ]
+ },
+ "16": {
+  "col": [
+   "t=«V|T»/4\\Rightarrow«V|\\omega»t=\\pi/2:\\ «X|x»=«X|A»\\cos(\\pi/2+«P|\\varphi»)=-«X|A»\\,\\mathrm{sen}«P|\\varphi»",
+   "«U|U»=\\frac{1}{2}«K|k»«X|A»^2\\mathrm{sen}^2«P|\\varphi»,\\ \\ «KC|K»=E-«U|U»=\\frac{1}{2}«K|k»«X|A»^2\\cos^2«P|\\varphi»",
+   "«KC|K»=3«U|U»\\Rightarrow\\cos^2«P|\\varphi»=3\\,\\mathrm{sen}^2«P|\\varphi»\\Rightarrow\\mathrm{tg}^2«P|\\varphi»=1/3",
+   "\\mathrm{tg}«P|\\varphi»=\\pm1/\\sqrt{3}\\Rightarrow«P|\\varphi»=\\pm\\pi/6\\ ‹ OU ›\\ «P|\\varphi»=\\pm5\\pi/6",
+   "#«P|\\varphi»=\\pm\\pi/6+n\\pi:\\ ‹QUATRO RESPOSTAS›",
+   "\\mathrm{sen}^2«P|\\varphi»=1/4\\Rightarrow«U|U»=E/4,\\ \\ «KC|K»=3E/4",
+   "✓ ‹NO CÍRCULO: GIRA 90° E A SOMBRA CAI EM ›«X|x»=\\pm«X|A»/2"
+  ],
+  "size": 22,
+  "dados": null
+ },
+ "17": {
+  "col": [
+   "«V|\\omega»=\\sqrt{«K|k»/«M|m»}=\\sqrt{100/0{,}010}=100\\,rad/s",
+   "«V|v_0»/«V|\\omega»=\\sqrt{3}/100\\,m=\\sqrt{3}\\,cm",
+   "«X|A»=\\sqrt{«X|x_0»^2+(«V|v_0»/«V|\\omega»)^2}=\\sqrt{1+3}\\,cm=2\\,cm",
+   "«X2|2»:\\ \\cos«P|\\varphi_2»=1/2,\\ \\mathrm{sen}«P|\\varphi_2»=-\\sqrt{3}/2\\Rightarrow«P|\\varphi_2»=-\\pi/3",
+   "«X1|1»:\\ \\cos«P|\\varphi_1»=-1/2,\\ \\mathrm{sen}«P|\\varphi_1»=+\\sqrt{3}/2\\Rightarrow«P|\\varphi_1»=2\\pi/3=«P|\\varphi_2»+\\pi",
+   "#«X2|x_2»=0{,}02\\cos(100t-\\pi/3)=-«X1|x_1»\\ \\ (\\mathrm{m})",
+   "✓ ‹UMA É O ESPELHO DA OUTRA›"
+  ],
+  "size": 22,
+  "dados": [
+   "«M|m»=10\\,g\\ \\cdot\\ «K|k»=100\\,N/m",
+   "«M|1»: «X|x»=-1\\,cm,\\ «V|v»=-\\sqrt{3}\\,m/s\\ \\cdot\\ «M|2»: «X|x»=+1\\,cm,\\ «V|v»=+\\sqrt{3}\\,m/s"
+  ]
+ },
+ "18": {
+  "col": [
+   "‹BATEM QUANDO ›«X1|x_1»=«X2|x_2»\\Leftrightarrow«X2|x_2»=0",
+   "100t-\\pi/3=\\pi/2\\Rightarrow t=(5\\pi/6)/100=\\pi/120\\,s",
+   "#t\\approx0{,}0262\\,s\\approx26\\,ms",
+   "‹PELO CÍRCULO: ›(150°/360°)\\cdot«V|T»=(5/12)(2\\pi/100)=\\pi/120\\,s",
+   "#E=2\\cdot\\frac{1}{2}«K|k»«X|A»^2=100\\cdot(0{,}02)^2=0{,}04\\,J",
+   "✓ ‹NA LARGADA: ›2\\cdot(\\frac{1}{2}\\cdot0{,}010\\cdot3+\\frac{1}{2}\\cdot100\\cdot0{,}0001)=0{,}04\\,J"
+  ],
+  "size": 22,
+  "dados": null
+ },
+ "19": {
+  "col": [
+   "‹SINO (PÊNDULO FÍSICO): ›«V|T»=2\\pi\\sqrt{«M|I»/(«M|M»«A|g»«G|d»)}",
+   "‹BADALO (PÊNDULO SIMPLES): ›«V|T»=2\\pi\\sqrt{«G|L»/«A|g»}",
+   "‹SILÊNCIO ›\\Leftrightarrow‹ MESMO ›«V|T»\\Leftrightarrow«G|L»/«A|g»=«M|I»/(«M|M»«A|g»«G|d»)",
+   "#«G|L»=«M|I»/(«M|M»«G|d»)=18{,}0/(34{,}0\\cdot0{,}60)=18{,}0/20{,}4=0{,}882\\,m",
+   "«V|T»=2\\pi\\sqrt{0{,}882/9{,}8}=1{,}88\\,s",
+   "«G|L»‹ = COMPRIMENTO EQUIVALENTE DO SINO›",
+   "✓ ‹A MASSA DO BADALO NÃO ENTRA; ›\\mathrm{kg\\cdot m^2/(kg\\cdot m)=m}"
+  ],
+  "size": 22,
+  "dados": [
+   "«M|M»=34{,}0\\,kg\\ \\cdot\\ «M|I»=18{,}0\\,\\mathrm{kg\\cdot m^2}\\ ‹(EM TORNO DO EIXO)›\\ \\cdot\\ «G|d»=0{,}60\\,m",
+   "‹BADALO: BOLA DE 1,8 kg NUMA HASTE LEVE DE COMPRIMENTO ›«G|L»"
+  ]
+ },
+ "20": {
+  "col": [
+   "‹PESO: ›«F|\\tau»=-«M|m»«A|g»«G|l»\\,\\mathrm{sen}\\,«P|\\theta»\\approx-«M|m»«A|g»«G|l»«P|\\theta»",
+   "‹MOLA NO MEIO: ESTICA ›(«G|l»/2)«P|\\theta»‹,  BRAÇO ›«G|l»/2",
+   "«F|\\tau_{\\text{mola}}»=-«K|k»(«G|l»«P|\\theta»/2)(«G|l»/2)=-(«K|k»«G|l»^2/4)«P|\\theta»",
+   "«M|m»«G|l»^2«V|\\ddot{\\theta}»=-(«M|m»«A|g»«G|l»+«K|k»«G|l»^2/4)«P|\\theta»",
+   "#«V|\\omega^2»=(«M|m»«A|g»«G|l»+«K|k»«G|l»^2/4)/(«M|m»«G|l»^2)=«A|g»/«G|l»+«K|k»/(4«M|m»)",
+   "«V|\\omega^2»=9{,}8/1{,}0+20/(4\\cdot0{,}50)=9{,}8+10=19{,}8\\,s^{-2}",
+   "#«V|T»=2\\pi/\\sqrt{19{,}8}=1{,}41\\,s\\ \\ ‹(SEM MOLA: 2,01 s)›",
+   "✓ «K|k»\\rightarrow0:\\ «V|\\omega^2»=«A|g»/«G|l»;\\ \\ «A|g»\\rightarrow0:\\ «V|\\omega^2»=«K|k»/(4«M|m»)"
+  ],
+  "size": 21,
+  "dados": [
+   "«G|l»=1{,}0\\,m\\ ‹(HASTE LEVE)›\\ \\cdot\\ «M|m»=0{,}50\\,kg\\ \\cdot\\ «K|k»=20\\,N/m",
+   "‹MOLA PRESA NO MEIO DA HASTE, RELAXADA NA VERTICAL›"
+  ]
+ },
+ "21": {
+  "col": [
+   "«M|I»=«M|M»«G|l»^2/12+«M|M»«G|s»^2\\ \\ ‹(EIXOS PARALELOS)›",
+   "«V|T»=2\\pi\\sqrt{«M|I»/(«M|M»«A|g»«G|s»)}=2\\pi\\sqrt{(«G|l»^2/12+«G|s»^2)/(«A|g»«G|s»)}",
+   "«V|T»‹ MÍNIMO ›\\Leftrightarrow f(«G|s»)=«G|l»^2/(12«G|s»)+«G|s»‹ MÍNIMO›",
+   "f'(«G|s»)=-«G|l»^2/(12«G|s»^2)+1=0\\Rightarrow«G|s»^2=«G|l»^2/12",
+   "«G|s^{*}»=«G|l»/(2\\sqrt{3})‹ = RAIO DE GIRAÇÃO›",
+   "#«V|T_{\\text{mín}}»=2\\pi\\sqrt{2«G|s^{*}»/«A|g»}=2\\pi\\sqrt{«G|l»/(\\sqrt{3}«A|g»)}",
+   "«G|l»=1{,}00\\,m:\\ «G|s^{*}»=0{,}289\\,m,\\ «V|T_{\\text{mín}}»=1{,}52\\,s\\ ‹(PELA PONTA: 1,64 s)›",
+   "✓ «G|s»\\rightarrow0:\\ «V|T»\\rightarrow\\infty;\\ \\ f''(«G|s»)>0:\\ ‹É MÍNIMO›"
+  ],
+  "size": 22,
+  "dados": null
+ },
+ "22": {
+  "col": [
+   "‹CM DE CADA BRAÇO: ›«G|l»/2‹ DO VÉRTICE, A 30° DA VERTICAL›",
+   "«G|d»=(«G|l»/2)\\cos30°=\\sqrt{3}«G|l»/4",
+   "«M|I_O»=2\\cdot(«M|m»«G|l»^2/3)=(2/3)«M|m»«G|l»^2",
+   "«M|I_O»/(2«M|m»«A|g»«G|d»)=(2/3)«M|m»«G|l»^2/(\\sqrt{3}«M|m»«A|g»«G|l»/2)=4«G|l»/(3\\sqrt{3}«A|g»)",
+   "#«V|T»=2\\pi\\sqrt{4«G|l»/(3\\sqrt{3}«A|g»)}=(4\\pi/3)\\sqrt{\\sqrt{3}«G|l»/«A|g»}",
+   "«G|l»=0{,}50\\,m:\\ «V|T»=(4\\pi/3)\\sqrt{\\sqrt{3}\\cdot0{,}50/9{,}8}=1{,}25\\,s",
+   "«G|l_{\\mathrm{eq}}»=«M|I_O»/(2«M|m»«G|d»)=4«G|l»/(3\\sqrt{3})\\approx0{,}770«G|l»=0{,}385\\,m",
+   "✓ «G|l_{\\mathrm{eq}}»=0{,}770«G|l»>«G|d»=0{,}433«G|l»,\\ ‹COMO NO SINO›"
+  ],
+  "size": 21,
+  "dados": [
+   "‹ARAME EM V, 60° ENTRE OS BRAÇOS · CADA BRAÇO: MASSA ›«M|m»‹, COMPRIMENTO ›«G|l»",
+   "‹PENDURADO PELO VÉRTICE  ·  ›«G|l»=0{,}50\\,m"
+  ]
+ },
+ "23": {
+  "col": [
+   "E=a(«V|\\dot{q}»^2+«V|\\omega^2»«X|q»^2),\\ \\ a\\ ‹E ›«V|\\omega»‹ CONSTANTES›",
+   "dE/dt=a(2«V|\\dot{q}»«A|\\ddot{q}»+2«V|\\omega^2»«X|q»«V|\\dot{q}»)",
+   "=2a«V|\\dot{q}»(«A|\\ddot{q}»+«V|\\omega^2»«X|q»)=0",
+   "#«V|\\dot{q}»\\neq0\\Rightarrow«A|\\ddot{q}»=-«V|\\omega^2»«X|q»:\\ ‹MHS COM ESSE ›«V|\\omega»",
+   "‹RECEITA: ›«V|\\omega^2»=‹(COEFICIENTE DE ›«X|q»^2‹)/(COEFICIENTE DE ›«V|\\dot{q}»^2‹)›",
+   "✓ ‹MASSA–MOLA: ›E=\\frac{1}{2}«M|m»«V|\\dot{x}»^2+\\frac{1}{2}«K|k»«X|x»^2\\Rightarrow«V|\\omega^2»=«K|k»/«M|m»"
+  ],
+  "size": 24,
+  "dados": null
+ },
+ "24": {
+  "col": [
+   "‹PEDAÇO A DISTÂNCIA ›«G|l»‹ DA PAREDE: ›«V|v_l»=«V|v»\\cdot«G|l»/«G|L»",
+   "«M|dm»=(«M|M»/«G|L»)\\,d«G|l»",
+   "«KC|K_{\\text{mola}}»=\\int_0^{L}\\frac{1}{2}(«M|M»/«G|L»)(«V|v»«G|l»/«G|L»)^2d«G|l»=(«M|M»«V|v»^2/2«G|L»^3)\\cdot«G|L»^3/3",
+   "#«KC|K_{\\text{mola}}»=\\frac{1}{2}(«M|M»/3)«V|v»^2",
+   "E=\\frac{1}{2}(«M|m»+«M|M»/3)«V|v»^2+\\frac{1}{2}«K|k»«X|x»^2\\Rightarrow«V|\\omega^2»=«K|k»/(«M|m»+«M|M»/3)",
+   "#«V|\\omega»=\\sqrt{160/(0{,}40+0{,}04)}=\\sqrt{364}=19{,}07\\,rad/s",
+   "‹SEM MASSA NA MOLA: ›«V|\\omega»=\\sqrt{160/0{,}40}=20{,}0\\,rad/s",
+   "✓ «M|M»\\rightarrow0:\\ ‹VOLTA ›«K|k»/«M|m»;\\ \\ ‹AQUI, 4,7 % MAIS LENTO›"
+  ],
+  "size": 21,
+  "dados": [
+   "«K|k»=160\\,N/m\\ \\cdot\\ «M|m»=0{,}40\\,kg\\ ‹(BLOCO)›\\ \\cdot\\ «M|M»=0{,}12\\,kg\\ ‹(MOLA)›",
+   "‹MOLA UNIFORME DE COMPRIMENTO ›«G|L»‹, QUE ESTICA POR IGUAL›"
+  ]
+ },
+ "25": {
+  "col": [
+   "‹CENTRO: CÍRCULO DE RAIO ›«G|R-r»\\Rightarrow«V|v»=(«G|R-r»)«V|\\dot{\\theta}»",
+   "‹ROLA SEM DESLIZAR: ›«V|\\Omega»=«V|v»/«G|r»;\\ \\ «M|I»=(2/5)«M|m»«G|r»^2",
+   "«KC|K»=\\frac{1}{2}«M|m»«V|v»^2+\\frac{1}{2}«M|I»«V|\\Omega»^2=\\frac{1}{2}«M|m»«V|v»^2+\\frac{1}{5}«M|m»«V|v»^2=\\frac{7}{10}«M|m»«V|v»^2",
+   "«U|U»=«M|m»«A|g»(«G|R-r»)(1-\\cos«P|\\theta»)\\approx\\frac{1}{2}«M|m»«A|g»(«G|R-r»)«P|\\theta»^2",
+   "E\\approx\\frac{7}{10}«M|m»(«G|R-r»)^2«V|\\dot{\\theta}»^2+\\frac{1}{2}«M|m»«A|g»(«G|R-r»)«P|\\theta»^2",
+   "#«V|\\omega^2»=\\frac{1}{2}«M|m»«A|g»(«G|R-r»)\\div\\frac{7}{10}«M|m»(«G|R-r»)^2=\\frac{5}{7}«A|g»/(«G|R-r»)\\approx5«A|g»/7«G|R»",
+   "«V|T_{\\text{rola}}»/«V|T_{\\text{desliza}}»=\\sqrt{7/5}\\approx1{,}18\\ \\ («G|R»=0{,}50\\,m:\\ 1{,}68\\,s\\times1{,}42\\,s)",
+   "✓ ‹O 2/5 VEM DO GIRO: PARTE DA ENERGIA VAI PARA A ROTAÇÃO›"
+  ],
+  "size": 21,
+  "dados": [
+   "‹ROLA SEM DESLIZAR · BOLINHA MACIÇA: ›«M|I»=(2/5)«M|m»«G|r»^2\\ \\cdot\\ «G|r»\\ll«G|R»"
+  ]
+ },
+ "26": {
+  "col": [
+   "‹EQUILÍBRIO: ›«U|U'»(«G|r_0»)=e^2/(4\\pi\\varepsilon_0«G|r_0»^2)-10B/«G|r_0»^{11}=0",
+   "B=e^2«G|r_0»^9/(40\\pi\\varepsilon_0)",
+   "«K|k»=«U|U''»(«G|r_0»)=-2e^2/(4\\pi\\varepsilon_0«G|r_0»^3)+110B/«G|r_0»^{12}",
+   "=-2e^2/(4\\pi\\varepsilon_0«G|r_0»^3)+11e^2/(4\\pi\\varepsilon_0«G|r_0»^3)=9e^2/(4\\pi\\varepsilon_0«G|r_0»^3)",
+   "#«K|k»=9\\cdot9\\cdot10^9\\cdot(1{,}6\\cdot10^{-19})^2/(1{,}28\\cdot10^{-10})^3\\approx989\\,N/m",
+   "«M|\\mu»=«M|m_{\\mathrm{H}}»«M|m_{\\mathrm{Cl}}»/(«M|m_{\\mathrm{H}}»+«M|m_{\\mathrm{Cl}}»)=(35/36)\\,u=1{,}61\\cdot10^{-27}\\,kg",
+   "#«V|f»=(1/2\\pi)\\sqrt{«K|k»/«M|\\mu»}\\approx1{,}24\\cdot10^{14}\\,Hz",
+   "✓ ‹INFRAVERMELHO; MEDIDO ›\\approx8{,}7\\cdot10^{13}\\,Hz‹: A ORDEM BATE›"
+  ],
+  "size": 21,
+  "dados": [
+   "«U|U»(«G|r»)=-e^2/(4\\pi\\varepsilon_0«G|r»)+B/«G|r»^{10}\\ \\cdot\\ «G|r_0»=1{,}28\\,\\text{\\AA}\\ \\cdot\\ 1/(4\\pi\\varepsilon_0)=9\\cdot10^9\\,\\mathrm{N\\,m^2/C^2}",
+   "e=1{,}6\\cdot10^{-19}\\,C\\ \\cdot\\ ‹H: 1 u, Cl: 35 u›\\ (1\\,u=1{,}66\\cdot10^{-27}\\,kg)"
+  ]
+ },
+ "27": {
+  "col": [
+   "«X1|x_1»=\\cos(«V|\\omega»t-\\pi/6),\\ \\ «X2|x_2»=\\mathrm{sen}\\,«V|\\omega»t=\\cos(«V|\\omega»t-\\pi/2)",
+   "‹PONTEIROS: 1 EM ›«P|-30°»‹ E 1 EM ›«P|-90°»",
+   "‹HORIZONTAL: ›\\cos(-30°)+\\cos(-90°)=\\sqrt{3}/2+0=\\sqrt{3}/2",
+   "‹VERTICAL: ›\\mathrm{sen}(-30°)+\\mathrm{sen}(-90°)=-1/2-1=-3/2",
+   "\\sqrt{3/4+9/4}=\\sqrt{3};\\ \\mathrm{tg}=-\\sqrt{3}‹ NO 4º QUADRANTE ›\\Rightarrow«P|-60°»",
+   "#«X1|x_1»+«X2|x_2»=\\sqrt{3}\\cos(«V|\\omega»t-\\pi/3)",
+   "✓ ‹LEI DOS COSSENOS: ›«X|A»^2=1+1+2\\cos60°=3"
+  ],
+  "size": 22,
+  "dados": null
+ },
+ "28": {
+  "col": [
+   "\\cos a+\\cos b=2\\cos((a-b)/2)\\cos((a+b)/2)",
+   "‹O ENVELOPE PULSA COM ›«V|f_{\\text{bat}}»=|«V|f_1»-«V|f_2»|",
+   "|«V|f»-440|=3\\Rightarrow«V|f»=437\\,Hz‹ OU ›443\\,Hz",
+   "‹APERTAR A CORDA ›\\Rightarrow«V|f»‹ SOBE›",
+   "437\\rightarrow438:\\ «V|f_{\\text{bat}}»=2\\,Hz;\\ \\ 443\\rightarrow444:\\ «V|f_{\\text{bat}}»=4\\,Hz",
+   "#‹OUVIU 4 Hz ›\\Rightarrow‹ ERA 443 Hz›",
+   "✓ ‹PARA AFINAR: AFROUXAR ATÉ O BATIMENTO SUMIR›"
+  ],
+  "size": 24,
+  "dados": null
+ },
+ "29": {
+  "col": [
+   "\\mathrm{(b)}\\ «X1|x»=«X|A»\\,\\mathrm{sen}\\,«V|\\omega»t,\\ \\ «X2|y»=«X|A»\\cos2«V|\\omega»t",
+   "‹ARCO DUPLO: ›\\cos2\\alpha=1-2\\,\\mathrm{sen}^2\\alpha",
+   "«X2|y»=«X|A»(1-2\\,\\mathrm{sen}^2«V|\\omega»t)=«X|A»-2«X|A»\\,\\mathrm{sen}^2«V|\\omega»t",
+   "#\\mathrm{sen}\\,«V|\\omega»t=«X1|x»/«X|A»\\Rightarrow«X2|y»=«X|A»-2«X1|x»^2/«X|A»",
+   "‹PARÁBOLA: VÉRTICE ›(0,«X|A»)‹, PONTAS ›(\\pm«X|A»,-«X|A»)‹, VAI E VOLTA›",
+   "\\mathrm{(a)}\\ «X1|x»=«X|A»\\cos«V|\\omega»t,\\ «X2|y»=«X|A»\\,\\mathrm{sen}2«V|\\omega»t=2«X|A»\\,\\mathrm{sen}«V|\\omega»t\\cos«V|\\omega»t",
+   "#«X2|y»^2=4«X1|x»^2(1-«X1|x»^2/«X|A»^2):\\ ‹O “8” DEITADO›",
+   "✓ ‹MESMA RAZÃO 1:2, FASES DIFERENTES, DESENHOS DIFERENTES›"
+  ],
+  "size": 21,
+  "dados": null
+ }
+}

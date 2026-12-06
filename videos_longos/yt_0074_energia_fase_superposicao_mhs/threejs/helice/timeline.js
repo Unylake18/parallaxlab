@@ -1,0 +1,1 @@
+window.TL = {"fps": 30, "T": 5.325, "A": 1.2, "P": 2.4, "voltas": 4, "ox": -3.0, "oy": -1.0, "zw": -3.7, "piso_y": -3.0, "s_mov": 2.3, "s_rot": 13.8, "s_obl": 16.8, "s_obl_fim": 19.8, "s_stop": 22.8, "s_fim": 23.6, "el_obl": 25.0, "az_obl": 35.0, "q_obl_meio": 549, "q_stop": 684, "n_quadros": 768};

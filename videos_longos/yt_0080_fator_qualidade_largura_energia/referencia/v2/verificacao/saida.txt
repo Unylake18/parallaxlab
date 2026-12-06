@@ -1,0 +1,82 @@
+OK    1  dE/dt = F v − b v² (usando m ẍ = F − b ẋ − k x)
+OK    2  <cos²ωt> = ½
+OK    2b <sen²(ωt − δ)> = ½
+OK    2c <sen ωt cos ωt> = 0
+OK    3  <F v> = ½ F0 ω A sen δ (fator de potência)
+OK    3b <b v²> = ½ b ω² A²
+OK    4  sen δ = b ω A / F0 (cateto do atrito / hipotenusa)
+OK    4b <F v> = <b v²>: o motor só paga o atrito
+OK    5  <P>(ω) = F0² b ω² / 2[(k − mω²)² + (bω)²]
+OK    5b dividindo por ω²: <P> = F0² b / 2[(k/ω − mω)² + b²]
+OK    6  k/ω − mω = 0 ⇔ ω = √(k/m)
+OK    6b P_máx = F0²/(2b)
+OK    6c dP/dω = 0 só em ω0 (pico exato, sem desvio)
+OK    7  ω+ = (b + √(b² + 4mk))/2m é a raiz positiva de mω² − bω − k
+OK    7b ω− = (−b + √(b² + 4mk))/2m é a raiz positiva de mω² + bω − k
+OK    7c P(ω±) = P_máx/2
+OK    7d LARGURA: ω+ − ω− = b/m (exato, qualquer atrito)
+OK    7e ω+ · ω− = k/m = ω0² (ω0 é a média geométrica)
+OK    7f forma do Three.js: ω± = √(ω0² + (b/2m)²) ± b/2m
+OK    8  amplitude da velocidade em ω± = máx/√2 (71 %)
+OK    9  em ω0: F v − b v² = 0 em TODO instante
+OK    9b em ω0: E(t) = ½ k A² constante
+OK    10 <E> = ¼ m (ω² + ω0²) A² (Moysés 4.5.16)
+OK    11 Q = 2π E / (energia perdida por ciclo) = m ω0 / b
+OK    11b Q = √(k m)/b (k = m ω0²)
+OK    12 Q = A(ω0)/A(0) (fator de amplificação)
+OK    13 Q = ω0/Δω = ω0/(b/m)
+OK    14 Q(ω) = ½(ω/ω0 + ω0/ω)(mω0/b) (Moysés 4.5.19); em ω0 vale Q
+OK    15 τ_E = m/b: envoltória da energia livre e^{−2γt} = e^{−bt/m}
+OK    15b Δω · τ_E = 1 (largura × tempo de decaimento)
+OK    15c Q = ω0 τ_E
+OK    16 crítico b = 2√(km) ⇒ Q = ½
+OK    16b pico de A some em b = √(2km) ⇒ Q = 1/√2
+OK    16c ω_d = ω0 √(1 − 1/4Q²)
+OK    16d ω_pico(A) = ω0 √(1 − 1/2Q²)
+OK    17 k/ω − mω = m(ω0 − ω)(ω0 + ω)/ω
+OK    17b lorentziana = F0² b / 2[4m²(ω − ω0)² + b²]
+OK    18 Q do RLC = (1/R)√(L/C)
+OK    N1 ω0 = √40 = 6,325 rad/s
+OK    N2 água (b 0,40): Q = 7,91
+OK    N3 ar (b 0,10): Q = 31,6
+OK    N4 água, D 2 cm: F0 0,40 N, A(ω0) = 15,8 cm = Q × 2 cm
+OK    N5 água: P_máx = 0,40²/(2·0,40) = 0,20 W
+OK    N6 água: E guardada = ½·20·0,158² = 0,25 J
+OK    N7 água: perda por ciclo = 0,20 W × 0,993 s = 0,199 J
+OK    N8 água: 2π · 0,25/0,199 = 7,91 = Q
+OK    N9 água: Δω = 0,80 rad/s; ω− = 5,937, ω+ = 6,737; produto 40
+OK    N10 ar: Δω = 0,20 rad/s; ω− = 6,225, ω+ = 6,425
+OK    N11 água: ω0/Δω = 6,325/0,80 = 7,91
+OK    N12 τ_E: água 1,25 s, ar 5,0 s; Δω·τ_E = 1
+OK    G1 gancho D 0,5 cm, no ritmo: água 3,95 cm, ar 15,8 cm (4×)
+OK    G2 gancho, ritmo 5 % abaixo: água 3,23 cm (82 %), ar 4,90 cm (31 %)
+OK    G3 EDO completa, água, 0,95 ω0: amplitude estacionária = 3.23 cm
+OK    G3 EDO completa, ar, 0,95 ω0: amplitude estacionária = 4.90 cm
+OK    G4 livre, água: depois de 8 idas e voltas sobra 4 % (pico simulado 0.41 cm de 10)
+OK    G4 livre, ar: depois de 8 idas e voltas sobra 45 % (pico simulado 4.52 cm de 10)
+     tabela 'quando apropriado' (livre): Q | perda real no 1º ciclo | 2π/Q | ω_d/ω0 | ω_pico/ω0
+       0.50 |    nan | 12.566 | 0.0000 | 0.0000
+       0.71 |  1.000 |  8.886 | 0.7071 | 0.0000
+       1.00 |  0.999 |  6.283 | 0.8660 | 0.7071
+       2.00 |  0.961 |  3.142 | 0.9682 | 0.9354
+       7.91 |  0.549 |  0.795 | 0.9980 | 0.9960
+      31.62 |  0.180 |  0.199 | 0.9999 | 0.9997
+     100.00 |  0.061 |  0.063 | 1.0000 | 1.0000
+OK    Q1 água (Q 7,9): perde 55 % no 1º ciclo livre, enquanto 2π/Q = 79 %
+OK    Q2 ar (Q 31,6): perde 18,0 % no 1º ciclo, 2π/Q = 19,9 %
+OK    Q3 água: ω_d 0,2 % e ω_pico 0,4 % abaixo de ω0 (Q 7,9)
+OK    Q4 depois de Q idas e voltas livres a amplitude cai a ≈ e^−π = 4 % (água: 7,9 voltas)
+     lorentziana × exata na meia potência, água: erro 3.2 %
+OK    L1 lorentziana boa perto do pico (água: erro < 7 % na meia potência)
+     lorentziana × exata na meia potência, ar: erro 0.8 %
+OK    L1 lorentziana boa perto do pico (ar: erro < 7 % na meia potência)
+OK    R1 rádio AM: 1.000 kHz com canais a 10 kHz ⇒ Q ≳ 1.000/10 = 100
+OK    R1b sintonia Q 50: vizinha a 10 kHz entra com 50 % da potência
+OK    R1b sintonia Q 200: vizinha a 10 kHz entra com 6 % da potência
+OK    R2 rádio FM: 100 MHz com canais a 200 kHz ⇒ Q ≳ 500
+OK    R3 quartzo: 32.768 Hz = 2^15
+OK    R4 crítico (suspensão do carro): Q = ½; tempo τ_E·ω0 = ½
+OK    U  unidades: b/m em 1/s; Q = √(km)/b adimensional ((N/m·kg)^½ / (kg/s) = 1)
+
+RESUMO  água Q 7.906 | ar Q 31.623 | A(ω0) água 15.81 cm | E 0.250 J | P_máx 0.200 W | perda/ciclo 0.1987 J | ω− 5.937 ω+ 6.737 | ar ω− 6.2253 ω+ 6.4253
+69/69 OK

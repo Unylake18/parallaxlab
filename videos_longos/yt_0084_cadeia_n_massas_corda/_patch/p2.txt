@@ -1,0 +1,36 @@
+        fr = Fm([r"\mathrm{sen}(j\varphi+\varphi)+\mathrm{sen}(j\varphi-\varphi)=2\cos\varphi\times\mathrm{sen}(j\varphi)"], size=26, caneta=False)
+        fr.move_to(P3(-4.0, 2.3))
+        fr._coluna = False
+        xm = -7.0 + JPHI * sx
+        hA, hB = 1.2 * math.sin(JPHI - PHI), 1.2 * math.sin(JPHI + PHI)
+        hS = 2 * math.cos(PHI) * 1.2 * math.sin(JPHI)
+        bA = seg((xm + 0.2, -1.0), (xm + 0.2, -1.0 + hA), X1, 4.0)
+        bB = seg((xm + 0.2, -1.0 + hA), (xm + 0.2, -1.0 + hA + hB), X1, 4.0)
+        junta = seg((xm + 0.12, -1.0 + hA), (xm + 0.28, -1.0 + hA), WH, 2.0)
+        alvo_m = DashedLine(P3(xm + 0.45, -1.0), P3(xm + 0.45, -1.0 + hS), dash_length=0.1, stroke_width=3.0, color=X1)
+        leg_s = txt("SOMA DAS VIZINHAS", 12.0, X1, up=False)
+        leg_s._mini_cartao = True
+        leg_s._coluna = False
+        leg_s.move_to(P3(xm + 0.6 + leg_s.width / 2, -1.0 + hS + 0.15))
+        self.play(TransformFromCopy(bars[0], bA), TransformFromCopy(bars[2], bB), run_time=1.2)
+        self.play(Create(junta), run_time=0.3)
+        self.play(Create(alvo_m), run_time=0.6)
+        self.pena(leg_s, fr, ritmo=0.5)
+        # o seno amostrado "respira" (0,62 + 0,38 cos w1 t, sempre positivo): nenhuma curva desce até a faixa dos rótulos
+        t1 = self.tc()
+        w1 = float(wn(1, 3, 4.0))
+        vivos = [sen, *bars, bA, bB, junta, alvo_m]
+        base = [m.copy() for m in vivos]
+        d0 = [d_.get_center().copy() for d_ in dots]
+        mot = VMobject()
+
+        def balanca(_m):
+            k = 0.62 + 0.38 * math.cos(w1 * (self.tc() - t1))
+            for m, b0 in zip(vivos, base):
+                m.become(b0.copy().stretch(k, 1, about_point=P3(0, -1.0)))
+            for d_, c0 in zip(dots, d0):
+                d_.move_to(P3(c0[0], -1.0 + k * (c0[1] + 1.0)))
+            leg_s.move_to(P3(xm + 0.6 + leg_s.width / 2, -1.0 + k * hS + 0.15))
+        mot.add_updater(balanca)
+        self.add(mot)
+        print(f"[solta] {self.lote} {self._aid} {self.t:.2f} B3-2 seno amostrado respira com 0,62 + 0,38 cos(w1 t), w1 = {w1:.4f} rad/s")

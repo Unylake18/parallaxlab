@@ -1,0 +1,51 @@
+OK    2  linearidade: L[xh+xp] = L[xh]+L[xp]
+OK    3  C = F0/(k - m w^2)
+OK    3b C = (F0/m)/(w0^2-w^2) com k = m w0^2
+OK    4  limite lento: C -> F0/k
+OK    4b limite rápido: C*w^2 -> -F0/m
+OK    5  repouso sem atrito resolve a EDO
+OK    5b x(0)=0, v(0)=0
+OK    5c forma do Moysés (4.3.18)
+OK    6  limite w->w0: t sen(w0 t)/(2 w0)
+OK    6b ressonância sem atrito resolve a EDO
+OK    7  estacionário: coef. de cos(wt) zera
+OK    7b estacionário: coef. de sen(wt) zera
+OK    7c sen(atraso) = b w/raiz(...) > 0: atraso entre 0 e pi
+OK    8  x' é o ponteiro adiantado 90°
+OK    8b x'' é o ponteiro adiantado 180°
+OK    9  A(0) = F0/k
+OK    9b A(w0) = F0/(b w0)
+OK    9c b -> 0 recupera |C| (comparando quadrados)
+OK    10 dD/dw = 0 em w = sqrt(k/m - b^2/2m^2)
+OK    10b d²D/dw² > 0 no pico (k=20,m=.5,b=.4)
+OK    10c pico some se b^2 >= 2km
+OK    10d velocidade máxima em w0 exatamente
+   w0 = 6.3246 rad/s, T0 = 0.9935 s, f0 = 1.0066 Hz, F0 = 0.40 N, b/2m = 0.40 1/s
+   w =  2.000: A =  2.220 cm, atraso =   2.54 graus
+   w =  6.325: A = 15.811 cm, atraso =  90.00 graus
+   w = 15.000: A =  0.432 cm, atraso = 176.29 graus
+OK    11 w0 = 6,32 rad/s e T0 = 0,99 s
+OK    11b lento (2 rad/s): 2,22 cm, 2,5°
+OK    11c ressonância: 15,8 cm, 90°
+OK    11d rápido (15 rad/s): 0,43 cm, 176°
+OK    11e pico em 6.299 rad/s (0,4 % abaixo), A_max = 15.84 cm
+OK    11f sem pico: b = raiz(2km) = 4,47 kg/s
+   família do Sears b = 0.2·raiz(km) = 0.63 kg/s: pico 5.03·F0/k em w/w0 = 0.990
+   família do Sears b = 0.4·raiz(km) = 1.26 kg/s: pico 2.55·F0/k em w/w0 = 0.959
+   família do Sears b = 0.7·raiz(km) = 2.21 kg/s: pico 1.53·F0/k em w/w0 = 0.869
+   família do Sears b = 1.0·raiz(km) = 3.16 kg/s: pico 1.15·F0/k em w/w0 = 0.707
+   família do Sears b = 2.0·raiz(km) = 6.32 kg/s: pico 1.00·F0/k em w/w0 = 0.002
+OK    12 três condições iniciais, mesmo estacionário depois de 20 s (erro máx 0.033 mm)
+   ressonância a partir do repouso: picos 4.1, 7.9, 10.5, 12.2, 13.4, 14.2 cm …; erro máx do envelope 1-e^(-bt/2m): 0.08 cm
+OK    12b envelope (F0/b w0)(1 - e^{-bt/2m}) dentro de 0,3 cm
+OK    12c inclinação inicial F0/(2 m w0) = 6,3 cm/s
+   transiente após  2.5 s: e^(-b t/2m) = 36.8 %
+   transiente após    5 s: e^(-b t/2m) = 13.5 %
+   transiente após   10 s: e^(-b t/2m) = 1.8 %
+OK    13 batimento sem atrito: período 2π/(w0-w) = 4.74 s
+OK    13b amplitude máxima do batimento = 2F0/m|w0²-w²| = 10.67 cm
+OK    13c com atrito, o batimento morre: depois de 25 s sobra só o estacionário (5.15 cm)
+OK    14 potência média = (1/2) F0 w A sen(atraso) ≥ 0
+OK    15 1200 rpm = 20 Hz = 126 rad/s
+
+36/36 OK

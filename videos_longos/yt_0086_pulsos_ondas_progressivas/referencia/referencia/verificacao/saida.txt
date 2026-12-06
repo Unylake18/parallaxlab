@@ -1,0 +1,57 @@
+OK   C1 v(2,0 N; 2,0 kg/m) = 1,0 m/s
+OK   C1 v(8,0 N; 2,0 kg/m) = 2,0 m/s
+OK   C1 v(2,0 N; 8,0 kg/m) = 0,50 m/s
+OK   C1 travessia de 4,0 m a 1,0 m/s = 4,0 s
+OK   C2 pico em t = 1,5 s está em x = 2,0 m (alvo 02 H1)
+OK   C2 pico em t = 2,0 s está em x = 2,5 m (y = 0,15 m)
+OK   C2 meia altura: y(2,8 m; 2,0 s) = 0,075 m
+OK   C2 y(2,2 m; 2,0 s) = 0,075 m (simétrico)
+OK   C2 t = 1,0 s: pico em x = 1,5 m e y(1,8 m; 1,0 s) = A/2
+OK   C2 filme da conta em x = 1,0 m: pico em t = 0,5 s
+OK   C2 inclinação máxima = 9A/(8√3 b) = 0,325
+OK   C2 inclinação na frente (s = x0 + b/√3) é negativa (−0,325)
+OK   C2 velocidade máxima da conta = v·0,325 = 0,325 m/s
+OK   C3 y(x + vΔt, t + Δt) = y(x, t)
+OK   C3 f(x + vt): y(x − vΔt, t + Δt) = y(x, t) (anda para a esquerda)
+OK   C3 x − vt = c ⇒ dx/dt = v
+OK   C4 e^{-x²}e^{-t²} não se repete deslocado (diferença ≠ 0)
+OK   C5 f(x - vt) = h(t - x/v) com h(τ) = f(-vτ)
+OK   C6 velocidade de subida da mão = 0,30 m/s
+OK   C6 velocidade de descida = 0,15 m/s (metade)
+OK   C6 em t = 2,0 s: frente em x = 2,0 m
+OK   C6 em t = 2,0 s: pico (0,15 m) em x = 1,5 m
+OK   C6 em t = 2,0 s: cauda em x = 0,5 m
+OK   C6 rampa da frente 0,5 m, inclinação −0,30
+OK   C6 rampa de trás 1,0 m, inclinação +0,15
+OK   C7 ∂y/∂t = −v f'(x − vt)
+OK   C7 v_y = −v ∂y/∂x
+OK   C7 f(x + vt): v_y = +v ∂y/∂x
+OK   C7 bancada: frente −0,30 ⇒ v_y = +0,30 m/s (= subida da mão)
+OK   C7 bancada: trás +0,15 ⇒ v_y = −0,15 m/s (= descida da mão)
+OK   C7 longitudinal u>0 para +x: frente comprime (∂u/∂x < 0) e trás rarefaz (∂u/∂x > 0)
+OK   C8 expoentes a = 1/2, b = −1/2 (kg, m e s fecham)
+OK   C9 F_y = F_T v_y / v
+OK   C9 força da mão (-F_T, +F_y) tem mesma inclinação da rampa (−v_y/v)
+OK   C9 impulso = momento ⇒ v² = F_T/μ ⇒ v = √(F_T/μ)
+OK   C9 v não depende de v_y (a mão some)
+OK   C9 tensão fora do equilíbrio √(F_T² + F_y²) ≈ F_T: inclinação 0,30 ⇒ +4,4 %
+OK   C10 F_T = 20,0·9,80 = 196 N
+OK   C10 μ = 2,00/80,0 = 0,0250 kg/m
+OK   C10 v = √(196/0,0250) = √7840 = 88,5 m/s
+OK   C10 tempo até o topo = 80,0/88,5 = 0,904 s
+OK   C11 (v'/v)² = 0,955² = 0,912
+OK   C11 1 − (2/3)/r = 0,912 ⇒ r = 7,57 (ferro, ≈ 7,6 g/cm³)
+OK   C12 μ = 2/20 = 0,100 kg/m
+OK   C12 v = √(10/0,100) = √100 = 10,0 m/s
+OK   C12 em t = 1,7 s: frente em x = 17 m
+OK   C12 em t = 1,7 s: pico de 10 cm em x = 12 m
+OK   C12 em t = 1,7 s: cauda em x = 2,0 m
+OK   C12 rampa da frente 5 m, inclinação −0,020 ⇒ v_y = +0,20 m/s
+OK   C12 rampa de trás 10 m, inclinação +0,010 ⇒ v_y = −0,10 m/s
+OK   C12 em t = 1,7 s o pulso ainda não chegou ao poste (17 m < 20 m)
+OK   C12 frente chega ao poste em t = 2,0 s
+OK   C13 d = Δt/(1/v_S − 1/v_P) = 10/(0,2857 − 0,1667) = 84 km
+OK   C13 conferindo: 84/3,5 − 84/6 = 24 − 14 = 10 s
+OK   C14 tempo × 3 ⇒ v ÷ 3 ⇒ F_T ÷ 9
+
+55/55 OK

@@ -1,0 +1,211 @@
+    def b42(self):
+        self.an("B4-2")
+        ph = ValueTracker(0.0)
+        t0m = self.tc()
+        bmv = lambda: b_marc(self.tc() - t0m, ph.get_value())       # noqa: E731  (b do marcador: o mesmo parâmetro b da fala)
+        self.add(ph)
+        ap = Ap(self, lambda: [o_cord2(ph.get_value(), bmv())])
+        tl = []
+
+        def log_tl(m):
+            q = round(self.tc() * FPS)
+            if ap.al.get_value() > 0.001 and (not tl or tl[-1]["q"] != q):
+                tl.append({"q": q, "ph": round(ph.get_value(), 5), "bm": round(bmv(), 4),
+                           "pts_px": {k: [round(a_, 3) for a_ in px(p)] for k, p in pontos2(ph.get_value(), bmv()).items()}})
+        lg = Mobject()
+        lg.add_updater(log_tl)
+        self.add(lg)
+        pt = lambda nome: pontos2(ph.get_value(), bmv())[nome]      # noqa: E731
+        opx = lambda: op2(ph.get_value())                           # noqa: E731
+
+        def preso(m, nome, dx, dy, chave, ancora="c"):
+            def up(mm):
+                p = pt(nome)
+                if ancora == "l":
+                    mm.move_to(P3(p[0] + dx + mm.width / 2, p[1] + dy))
+                elif ancora == "r":
+                    mm.move_to(P3(p[0] + dx - mm.width / 2, p[1] + dy))
+                else:
+                    mm.move_to(P3(p[0] + dx, p[1] + dy))
+                mm.set_opacity(ap.al.get_value() * min(1.0, opx()[chave]))
+            m.add_updater(up)
+            up(m)
+            return m
+        rw = preso(Fm([(r"\omega/\omega_0", VEL)], size=22, caneta=False), "eixo_w", 0.5, 0.0, "ax_w")
+        rp = preso(Fm([(PMT, KC)], size=22, caneta=False), "eixo_p", 0.0, 0.28, "ax_p")
+        rb = Fm([b_], size=22, caneta=False)
+
+        def up_rb(mm):
+            p = pt("eixo_b")
+            php = ph.get_value()
+            f = min(1.0, max(0.0, php - 1.0))
+            g = max(0.0, 1.0 - php)                      # de frente: à esquerda do eixo, acima do tick 0,1
+            mm.move_to(P3(p[0] + 0.3 * (1 - f) * (1 - g) - 0.8 * g, p[1] + 0.3 * f + 0.05 * g))
+            mm.set_opacity(ap.al.get_value())
+        rb.add_updater(up_rb)
+        up_rb(rb)
+        # valores de b no eixo (laranja-vermelho, 14 px): de frente 2,0…0,1 à esquerda do eixo; de lado 0,1…1,0 sob o eixo
+        ticks = VGroup()
+        for b_v in (2.0, 1.2, 0.8, 0.4, 0.2, 0.1):
+            t_ = tx(f"{b_v:.1f}".replace(".", ","), 0, 0, size=13, cor=HEAT, minimo=17.0)
+            preso(t_, f"tkf_{b_v}", -0.2, 0.0, "tk_f", "r")
+            ticks.add(t_)
+        for b_v in (0.1, 0.2, 0.4, 0.6, 0.8, 1.0):
+            t_ = tx(f"{b_v:.1f}".replace(".", ","), 0, 0, size=13, cor=HEAT, minimo=17.0)
+            preso(t_, f"tkl_{b_v}", 0.0, -0.3, "tk_l")
+            ticks.add(t_)
+        # rótulos de frente: ÁGUA e AR (≥ 0,15 u da curva, ligados por fio fino), 0,80 W à esquerda do pico do ar
+        lar = linha([("@AR", AR_C), b_, "=", ("0{,}10", HEAT)], size=22, tsize=15.5)
+        lag = linha([("@ÁGUA", KC), b_, "=", ("0{,}40", HEAT)], size=22, tsize=15.5)
+        lar._coluna = lag._coluna = False
+        preso(lar, "pico_ar", 0.55, -0.55, "prof", "l")
+        preso(lag, "pico_agua", 0.9, 0.3, "prof", "l")
+        fio_ag = Line(P3(0, 0, 0), P3(1, 0, 0), stroke_width=1.2, color=KC)
+        fio_ag.add_updater(lambda m: (m.put_start_and_end_on(P3(pt("pico_agua")[0] + 0.08, pt("pico_agua")[1] + 0.04), P3(pt("pico_agua")[0] + 0.85, pt("pico_agua")[1] + 0.3)),
+                                      m.set_stroke(KC, 1.2, ap.al.get_value() * opx()["prof"])))
+        l80 = tx("0,80 W", 0, 0, size=13, cor=GEO, minimo=17.0)
+        preso(l80, "pico_ar", -0.45, 0.0, "prof", "r")
+        fio80 = Line(P3(0, 0, 0), P3(1, 0, 0), stroke_width=1.2, color=GEO)
+        fio80.add_updater(lambda m: (m.put_start_and_end_on(P3(pt("pico_ar")[0] - 0.4, pt("pico_ar")[1]), P3(pt("pico_ar")[0] - 0.1, pt("pico_ar")[1])),
+                                     m.set_stroke(GEO, 1.2, ap.al.get_value() * opx()["prof"])))
+        # rótulo do marcador (cinza claro, 16 px), colado ao marcador de cada vista
+        lmk = tx("b = 2,00", 0, 0, size=15, cor="#D0D8E8", minimo=17.0)
+        ult = {"s": None}
+
+        def up_mk(mm):
+            php = ph.get_value()
+            b = bmv()
+            if 0.5 <= php < 1.5:
+                s_ = f"b = {b:.2f} · ⟨P⟩ = {c2_Y(C2_F0 ** 2 / (2 * b)) * C2_PT / 3:.2f} W".replace(".", ",")
+            else:
+                s_ = f"b = {b:.2f}".replace(".", ",")
+            if s_ != ult["s"]:
+                ult["s"] = s_
+                mm.become(tx(s_, 0, 0, size=15, cor="#D0D8E8" if php < 1.5 else WH, minimo=17.0))
+                mm._esc = True
+            if php < 0.5:
+                p = pt("mk_end"); mm.move_to(P3(p[0] + 0.25 + mm.width / 2, p[1]))
+            elif php < 1.5:
+                p = pt("mk_crest"); mm.move_to(P3(p[0] + 0.3 + mm.width / 2, p[1] + 0.4))
+            else:
+                p = pt("mk_wm"); mm.move_to(P3(-6.15 - mm.width / 2, p[1]))       # à esquerda do eixo b
+            mm.set_opacity(ap.al.get_value() * 0.95)
+        lmk.add_updater(up_mk)
+        self.add(rw, rp, rb, lmk, ticks, fio_ag, fio80, l80)
+        self.titulo("A CORDILHEIRA DA RESSONÂNCIA", rt=0.7, extra=(ap.ver(), self.semret_op.animate.set_value(1.0), *E(lar, lag, ritmo=0.4)))
+        self.add(lar, lag)
+        rot_vista = {"v": None}
+
+        def vista(txt_, extra=()):
+            novo = tx(txt_, -6.8, 3.05, size=15, cor=GEO, ha="left")
+            anims = [caneta(pend_txt(novo), ritmo=0.45)]
+            if rot_vista["v"] is not None:
+                anims.append(FadeOut(rot_vista["v"]))
+            self.play(*anims, *extra, run_time=0.8)
+            if rot_vista["v"] is not None:
+                self.remove(rot_vista["v"])
+            rot_vista["v"] = novo
+
+        def gira(para, extra=()):
+            self.play(ph.animate.set_value(para), *extra, run_time=3.0, rate_func=linear)
+            print(f"[3d-parada] B4-2 {['frente', 'lado', 'cima'][int(para)]} em {self.t:.2f} s")
+
+        # Gatilho 0 (B4-2.p1): de frente
+        self.b()
+        vista("DE FRENTE")
+        self.ate_t(self.tb() - 1.3)
+        self.marca("21_B4-2_frente")
+
+        # Gatilho 1 (B4-2.p2): de lado
+        self.b()
+        self.play(FadeOut(lar), FadeOut(lag), FadeOut(fio_ag), FadeOut(fio80), FadeOut(l80), run_time=0.4)
+        self.remove(lar, lag, fio_ag, fio80, l80)
+        gira(1.0)
+        # rótulos ligados por fio fino (≤ pontos da crista em b = 0,10 e 0,40); uma só seta para as linhas ω ≠ ω₀
+        c01, c04 = pontos2(1.0, 0.5)["crest_01"], pontos2(1.0, 0.5)["crest_04"]
+        cam1 = cam2(1.0)
+        pw = proj2(c2_X(0.9), c2_Y(c2_pm(0.9 * C2_W0, 0.6)), c2_Z(0.6), 1.0)
+        l_ar = linha([("@b", AR_C), "=", ("0{,}10", HEAT), ("@(ar)", AR_C)], size=20, tsize=14.5)
+        poe_em(l_ar, c01[0] + 0.55, c01[1] + 0.35, "left")
+        l_ag = linha([("@b", KC), "=", ("0{,}40", HEAT), ("@(água)", KC)], size=20, tsize=14.5)
+        poe_em(l_ag, c04[0] + 0.9, c04[1] + 1.4, "left")
+        l_om = linha([(W, VEL), r"\neq", (W_0, VEL)], size=20)
+        poe_em(l_om, pw[0] + 0.9, pw[1] + 1.0, "left")
+        lcr = linha([("@CRISTA", WH), r"\propto", "1/", b_], size=24, tsize=17.2)
+        poe_em(lcr, -1.5, -2.0, "left")
+        for l_ in (l_ar, l_ag, l_om, lcr):
+            l_._coluna = False
+        fios = VGroup(Line(P3(c01[0] + 0.05, c01[1] + 0.03), P3(l_ar.get_left()[0] - 0.05, l_ar.get_center()[1] - 0.02), stroke_width=1.0, color=AR_C),
+                      Line(P3(c04[0] + 0.05, c04[1] + 0.03), P3(l_ag.get_left()[0] - 0.05, l_ag.get_bottom()[1] + 0.02), stroke_width=1.0, color=KC),
+                      Line(P3(pw[0], pw[1] + 0.03), P3(l_om.get_left()[0] - 0.05, l_om.get_bottom()[1] + 0.02), stroke_width=1.0, color=DIM))
+        vista("DE LADO", extra=(*E(l_ar, l_ag, l_om, lcr, ritmo=0.45), *[Create(f_) for f_ in fios]))
+        self.ate_t(self.tb() - 1.3)
+        self.marca("22_B4-2_lado")
+
+        # Gatilho 2 (B4-2.p3): de cima — réguas Δω nascem da crista para fora
+        self.b()
+        self.play(FadeOut(l_ar), FadeOut(l_ag), FadeOut(l_om), FadeOut(lcr), FadeOut(fios), run_time=0.4)
+        self.remove(l_ar, l_ag, l_om, lcr, fios)
+        vista_de_cima = tx("DE CIMA", -6.8, 3.05, size=15, cor=GEO, ha="left")
+        gira(2.0, extra=(caneta(pend_txt(vista_de_cima), ritmo=0.45), FadeOut(rot_vista["v"])))
+        self.remove(rot_vista["v"])
+        rot_vista["v"] = vista_de_cima
+        pts = pontos2(2.0, 1.0)
+        gg = ValueTracker(0.0)
+        reguas, rlabs = VGroup(), VGroup()
+        for bq in (1.5, 0.6):
+            c0, a0, a1 = pts[f"cr_{bq}"], pts[f"wm_{bq}"], pts[f"wp_{bq}"]
+            sd = SetaViva(lambda c0=c0, a1=a1: ((c0[0], c0[1]), (c0[0] + (a1[0] - c0[0]) * max(0.02, gg.get_value()), c0[1])), WH, w=2.2, ponta=0.14, larg=0.11)
+            se = SetaViva(lambda c0=c0, a0=a0: ((c0[0], c0[1]), (c0[0] + (a0[0] - c0[0]) * max(0.02, gg.get_value()), c0[1])), WH, w=2.2, ponta=0.14, larg=0.11)
+            reguas.add(sd, se)
+            lab = linha([(DW, VEL), "=", (f"{bq / M:.1f}".replace(".", "{,}"), VEL), (r"\,\mathrm{rad/s}", VEL), (r"\;(", WH), b_, "=", (f"{bq:.1f}".replace(".", "{,}"), HEAT), (")", WH)], size=20)
+            # fora do V e das curvas de nível: depois do maior entre o V e a curva de nível 0,05 W
+            s2 = C2_F0 ** 2 * bq / (2 * 0.05) - bq * bq
+            sx_ = math.sqrt(max(0.0, s2)); rr_ = math.sqrt(sx_ * sx_ + 4 * C2_M * C2_K)
+            xc = c2_X((sx_ + rr_) / (2 * C2_M) / C2_W0) if s2 > 0 else 0.0
+            xv = c2_X(c2_wpm(bq)[1] / C2_W0)
+            xl = -3.0 + max(xc, xv) + 0.3
+            poe_em(lab, xl, a1[1] - 0.06, "left")
+            lab._coluna = False
+            rlabs.add(lab)
+        # rótulos 0,05 · 0,20 · 0,80 W sobre as próprias curvas de nível (12 px, cinza, junto ao topo de cada contorno)
+        lniv = VGroup()
+        for L_, b_top in ((0.05, 1.55), (0.20, 0.40), (0.80, 0.10)):
+            pc_ = proj2(0.0, 0.0, c2_Z(b_top), 2.0)
+            t_ = tx(f"{L_:.2f} W".replace(".", ","), 0, 0, size=11, cor=GEO, minimo=17.0, ha="left")
+            t_.move_to(P3(pc_[0] + 0.12 + t_.width / 2, pc_[1] + 0.2))
+            lniv.add(t_)
+        self.add(reguas)
+        self.play(gg.animate(rate_func=smooth).set_value(1.0), *E(rlabs, lniv, ritmo=0.3), run_time=0.8)
+        for r in reguas:
+            r.clear_updaters()
+        y = LIN
+
+        # Gatilho 3 (B4-2.1)
+        self.b()
+        l1 = col(0, [(r"\omega_\pm", VEL), "=", RZ([(r"\omega_0^2", VEL), "+", "(", b_, "/2", m_, ")^2"]), r"\pm", b_, "/2", m_])
+        self.esc(l1)
+        self.degrau("B4-2.1", "ω± = √(ω₀² + (b/2m)²) ± b/2m")
+
+        # Gatilho 4 (B4-2.2)
+        self.b()
+        l2 = col(1, [(r"\omega_+", VEL), "-", (r"\omega_-", VEL), "=", b_, "/", m_])
+        self.esc(l2)
+        self.play(Create(mold_de(l2)), run_time=0.5)
+        self.degrau("B4-2.2", "ω₊ − ω₋ = b/m")
+        self.ate_t(self.alvo / FPS - 1.6)
+        self.marca("23_B4-2_de_cima")
+        if os.environ.get("SO_AUDITORIA") == "1":
+            (AQUI / "threejs" / "timeline.json").write_text(json.dumps(
+                {"fps": FPS, "lote": "PB4", "ancora": "B4-2", "fonte": "k80_cord2.pontos2 (mesma projeção do cena.html/cordilheira2)",
+                 "quadros": tl}, ensure_ascii=False), encoding="utf-8")
+        self._fecha(antes=0.45)
+        sai_ = [m for m in self.snap()]
+        for m in sai_:
+            for x in m.get_family():
+                x.clear_updaters()
+        self.play(*[FadeOut(m) for m in sai_], ap.some(), self.semret_op.animate.set_value(0.0), run_time=0.4)
+        self.remove(*sai_)
+        ap.tira()
+        self.wait(1 / FPS)
+

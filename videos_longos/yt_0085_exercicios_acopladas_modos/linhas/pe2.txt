@@ -1,0 +1,66 @@
+// E4-1
+«X1|q_1(0)»=(5+0)/2=2{,}5\,cm\ ;\ «X2|q_2(0)»=(5-0)/2=2{,}5\,cm
+~‹G|PARADOS› \Rightarrow ‹G|COSSENO›
+«V|\omega_1»=\sqrt{«A|g»/«G|l»}=\sqrt{19{,}6}=4{,}43\ ;\ «V|\omega_2»=\sqrt{19{,}6+2\cdot0{,}20/0{,}25}
+~=\sqrt{21{,}2}=4{,}60\,rad/s
+«X1|x_1»=«X1|q_1»+«X2|q_2»=2{,}5(\cos«V|\omega_1»t+\cos«V|\omega_2»t)
+~«X2|x_2»=«X1|q_1»-«X2|q_2»=2{,}5(\cos«V|\omega_1»t-\cos«V|\omega_2»t)
+\cos a+\cos b=2\cos\tfrac{a+b}{2}\cos\tfrac{a-b}{2}
+~\cos a-\cos b=-2\,\mathrm{sen}\,\tfrac{a+b}{2}\,\mathrm{sen}\,\tfrac{a-b}{2}
+#«X1|x_1»=5\cos(«V|\Delta\omega»t/2)\cos«V|\bar{\omega}»t\ ;\ «X2|x_2»=5\,\mathrm{sen}(«V|\Delta\omega»t/2)\,\mathrm{sen}\,«V|\bar{\omega}»t
+~«V|\bar{\omega}»=(«V|\omega_1»+«V|\omega_2»)/2=4{,}52\,rad/s\ ;\ «V|\Delta\omega»=«V|\omega_2»-«V|\omega_1»=0{,}177\,rad/s
+✓ t=0:\ «X1|x_1»=5\cdot1\cdot1=5\,cm\ ;\ «X2|x_2»=5\cdot0=0
+// E4-2
+«X1|x_1»\ ‹G|PARA QUANDO› \cos(«V|\Delta\omega»t/2)=0\Rightarrow«V|\Delta\omega»t/2=\pi/2\Rightarrow t=\pi/«V|\Delta\omega»
+#t=\pi/0{,}177=17{,}7\,s
+‹G|UM BALANÇO:› 2\pi/«V|\bar{\omega}»=2\pi/4{,}52=1{,}39\,s\Rightarrow17{,}7/1{,}39\approx13\ ‹G|BALANÇOS›
+E_1\approx E\cos^2(«V|\Delta\omega»t/2)\ ;\ E_2\approx E\,\mathrm{sen}^2(«V|\Delta\omega»t/2)
+~E=\tfrac{1}{2}«K|k_g»«X|A^2»=\tfrac{1}{2}\cdot4{,}9\cdot(0{,}05)^2=6{,}1\,mJ
+‹G|MOLA FRACA:› «V|\omega_2»=«V|\omega_1»\sqrt{1+2«K|\kappa»/«M|m»«V|\omega_1^2»}\approx«V|\omega_1»(1+«K|\kappa»/«M|m»«V|\omega_1^2»)
+~\Rightarrow«V|\Delta\omega»\approx(«K|\kappa»/«M|m»)/«V|\omega_1»=0{,}8/4{,}43=0{,}181\,rad/s
+✓ ‹G|ATALHO ERRA 2 % ; A ENERGIA VAI E VOLTA EM› 2\pi/«V|\Delta\omega»=35{,}5\,s
+~‹G|BATIMENTO:› «V|f»=«V|f_2»-«V|f_1»=1/35{,}5=0{,}028\,Hz
+// E5-1
+«X1|\ddot{x}_1»=-(«A|g»/«G|l_1»+c)«X1|x_1»+c«X2|x_2»\ ;\ «X2|\ddot{x}_2»=-(«A|g»/«G|l_2»+c)«X2|x_2»+c«X1|x_1»
+«V|\Omega_1^2»=19{,}6+0{,}8=20{,}4\ ;\ «V|\Omega_2^2»=9{,}8/0{,}544+0{,}8=18{,}0+0{,}8=18{,}8\,s^{-2}
+«X|x»=(«X1|A_1»;\,«X2|A_2»)\cos«V|\omega»t\ \Rightarrow
+~\begin{bmatrix}«V|\Omega_1^2»-«V|\omega^2»&-c\\-c&«V|\Omega_2^2»-«V|\omega^2»\end{bmatrix}\begin{bmatrix}«X1|A_1»\\«X2|A_2»\end{bmatrix}=0
+\det=(«V|\Omega_1^2»-«V|\omega^2»)(«V|\Omega_2^2»-«V|\omega^2»)-c^2=0
+«V|\omega^2»=(«V|\Omega_1^2»+«V|\Omega_2^2»)/2\pm\sqrt{(\Delta/2)^2+c^2}
+~=19{,}6\pm\sqrt{0{,}64+0{,}64}=19{,}6\pm1{,}13
+#\Delta=«V|\Omega_1^2»-«V|\Omega_2^2»=1{,}6\,s^{-2}\ \Rightarrow\ «V|\omega»=4{,}30\ ‹G|E› 4{,}55\,rad/s
+\mathrm{tg}\,2«P|\theta»=2c/\Delta=1{,}6/1{,}6=1\ \Rightarrow\ «P|\theta»=22{,}5^\circ
+✓ \Delta=0\ ‹G|(IGUAIS)›\Rightarrow\mathrm{tg}\,2«P|\theta»=\infty\Rightarrow«P|\theta»=45^\circ:
+~‹G|VOLTAM AS DIAGONAIS›
+// E5-2
+(«X|A»;0)=«X|A»\cos«P|\theta»\,(\cos«P|\theta»;-\mathrm{sen}\,«P|\theta»)+«X|A»\,\mathrm{sen}\,«P|\theta»\,(\mathrm{sen}\,«P|\theta»;\cos«P|\theta»)
+~‹G|RÁPIDO› (\cos«P|\theta»;-\mathrm{sen}\,«P|\theta»)\ \cdot\ ‹G|LENTO› (\mathrm{sen}\,«P|\theta»;\cos«P|\theta»)
+«X2|x_2»=«X|A»\,\mathrm{sen}\,«P|\theta»\cos«P|\theta»(\cos«V|\omega_L»t-\cos«V|\omega_R»t)
+~=(«X|A»/2)\,\mathrm{sen}\,2«P|\theta»(\cos«V|\omega_L»t-\cos«V|\omega_R»t)
+‹G|MÁXIMO QUANDO OS COSSENOS SE OPÕEM:›
+~(«X|A»/2)\,\mathrm{sen}\,2«P|\theta»\cdot2=«X|A»\,\mathrm{sen}\,2«P|\theta»=«X|A»\,\mathrm{sen}\,45^\circ=0{,}71\,«X|A»
+#⚠ ‹G|ENERGIA› \propto ‹G|AMPLITUDE›^2\ \Rightarrow\ (0{,}71)^2=0{,}50:\ ‹G|SÓ METADE PASSA›
+‹G|FRAÇÃO› =\mathrm{sen}^2\,2«P|\theta»=4c^2/(\Delta^2+4c^2)\ ;\ \Delta=2c\Rightarrow4c^2/8c^2=\tfrac{1}{2}
+✓ ‹G|SIMULAÇÃO: 50 % ; E A MEIA TROCA EM› \pi/(4{,}55-4{,}30)=12{,}3\,s
+// E6-1
+«M|m»«X1|\ddot{z}_1»=-«K|k»«X1|z_1»-«K|k»(«X1|z_1»-«X2|z_2»)=-2«K|k»«X1|z_1»+«K|k»«X2|z_2»
+«M|m»«X2|\ddot{z}_2»=-«K|k»(«X2|z_2»-«X1|z_1»)=«K|k»«X1|z_1»-«K|k»«X2|z_2»
+~‹G|(O PESO SAI:› «X|z» ‹G|MEDIDO DO EQUILÍBRIO)›
+«X|q»=\alpha«X1|z_1»+\beta«X2|z_2»\ \Rightarrow\ «X|\ddot{q}»=\alpha«X1|\ddot{z}_1»+\beta«X2|\ddot{z}_2»
+~=K[(-2\alpha+\beta)«X1|z_1»+(\alpha-\beta)«X2|z_2»]
+‹G|QUERO UM MHS:› «X|\ddot{q}»=-«V|\omega^2»«X|q»=-«V|\omega^2»(\alpha«X1|z_1»+\beta«X2|z_2»)
+-2\alpha+\beta=-s\,\alpha\ ;\ \alpha-\beta=-s\,\beta\ ,\quad s=«V|\omega^2»/K
+\beta=(2-s)\alpha
+~\Rightarrow\ \alpha=(1-s)\beta=(1-s)(2-s)\alpha
+#~\Rightarrow\ s^2-3s+1=0
+// E6-2
+s=(3\mp\sqrt{5})/2=0{,}382\ ‹G|OU› 2{,}618
+\Phi=(1+\sqrt{5})/2=1{,}618\ ‹G|(RAZÃO ÁUREA):›\ \ 0{,}382=1/\Phi^2\ ;\ 2{,}618=\Phi^2
+#«V|\omega»=\sqrt{sK}:\ «V|\omega_1»=4/\Phi=2{,}47\ ;\ «V|\omega_2»=4\Phi=6{,}47\,rad/s
+‹G|LENTO:› \beta/\alpha=2-0{,}382=1{,}618=\Phi\ \Rightarrow\ ‹G|FORMA› (1;\Phi)
+~‹G|A DE BAIXO ANDA› \Phi ‹G|VEZES MAIS›
+‹G|RÁPIDO:› \beta/\alpha=2-2{,}618=-0{,}618=-1/\Phi\ \Rightarrow\ ‹G|FORMA› (1;-1/\Phi)
+~‹G|EM OPOSIÇÃO›
+«K|\begin{bmatrix}2&-1\\-1&1\end{bmatrix}»\begin{bmatrix}1\\\Phi\end{bmatrix}=\begin{bmatrix}2-\Phi\\\Phi-1\end{bmatrix}=\dfrac{1}{\Phi^2}\begin{bmatrix}1\\\Phi\end{bmatrix}
+~‹G|A MATRIZ SÓ ESCALA (NÃO GIRA)›
+✓ (1;\Phi)\cdot(1;-1/\Phi)=1-1=0:\ ‹G|MODOS PERPENDICULARES›

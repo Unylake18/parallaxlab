@@ -1,0 +1,327 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
+<body><script type="module">
+// yt_0085 · FÍSICA II · EP. 13 · v2 (kit único: mola de 8 voltas, bloco #0B2A36 com chanfro, parede 0,2 u, teto sem hachura 3D) · camada Three.js ORTOGRÁFICA dos aparatos (bancada de três molas, carrinhos no trilho,
+// pêndulos acoplados, massas penduradas, fio de contas, corda de piano, moléculas).
+// Câmera ortográfica fixa, vista levemente de cima (6°, igual no vídeo todo); o plano z = 0 cai EXATAMENTE no quadro
+// Manim 16 × 9 u (1 u = 120 px a 1080p): o frustum vertical é 4,5·cos 6°, então (x, y, 0) → (960 + 120x, 540 − 120y).
+// Materiais Lambert (difuso puro) sob uma luz ambiente fixa e uma direcional fixa: profundidade só por tom.
+// Sem sombra projetada, sem brilho especular, sem reflexo, sem câmera em movimento.
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
+
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1); r.setClearColor(0x000000, 0);
+r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.NoToneMapping;
+document.body.appendChild(r.domElement);
+
+const INC = 6 * Math.PI / 180;                     // inclinação fixa da vista (≤ 8°)
+const cam = new THREE.OrthographicCamera(-8, 8, 4.5 * Math.cos(INC), -4.5 * Math.cos(INC), 0.1, 100);
+cam.position.set(0, 30 * Math.sin(INC), 30 * Math.cos(INC)); cam.up.set(0, 1, 0); cam.lookAt(0, 0, 0);
+cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+
+const C = (h) => new THREE.Color(h);
+const L = (h, e = 0) => new THREE.MeshLambertMaterial({ color: C(h), emissive: C(h), emissiveIntensity: e });
+const MAT = {
+  aco:     () => L('#8E9AAC', 0.10),     // aço claro (piso, trilho, fio)
+  acoesc:  () => L('#5C6878', 0.10),     // paredes e teto
+  mola:    () => L('#7A8696', 0.18),     // mola da parede (aço)
+  molak:   () => L('#9CC7FF', 0.22),     // mola do meio (azul-gelo)
+  bloco:   () => L('#0F3344', 0.10),      // v3: Lambert real (tom do painel; superior mais claro, lateral mais escura), aro rosa
+  esfera:  () => L('#1E5A73', 0.06),      // v3: esfera com gradiente Lambert (luz de cima à esquerda)
+  borda:   () => L('#FF7EB6', 0.55),     // aresta rosa (identidade de massa)
+  haste:   () => L('#C8D2E0', 0.30),
+  turq:    () => L('#2EE6D0', 0.55),
+  roda:    () => L('#1A222C', 0.20),
+  cabo:    () => L('#8A6A4A', 0.20),
+  feltro:  () => L('#C9B79A', 0.25),
+  hach:    () => L('#6F7C8E', 0.15),
+};
+
+let raiz = null, PTS = {};
+function add(g, par = raiz) { par.add(g); return g; }
+function proj(x, y, z = 0) {
+  const v = new THREE.Vector3(x, y, z).project(cam);
+  return [+(((v.x + 1) / 2) * 1920).toFixed(2), +(((1 - v.y) / 2) * 1080).toFixed(2)];
+}
+function escala(g, o) {
+  if (!o.esc || Math.abs(o.esc - 1) < 1e-6) return;
+  g.scale.set(o.esc, o.esc, o.esc);
+  g.position.set((o.ox ?? 0) * (1 - o.esc), (o.oy ?? 0) * (1 - o.esc), 0);
+}
+function cil(a, b, rad, mat, seg = 16, rad2) {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), Ln = d.length();
+  if (Ln < 1e-5) return new THREE.Group();
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(rad2 ?? rad, rad, Ln, seg), mat);
+  m.position.copy(A.clone().add(B).multiplyScalar(.5));
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  return m;
+}
+// mola helicoidal (tubo), extremos A e B, n espiras, raio R, fio, ponta reta e
+function helice(A, B, n = 9, R = 0.14, fio = 0.022, mat = null, e = null) {
+  const d = B.clone().sub(A), Ln = d.length();
+  if (Ln < 0.04) return new THREE.Group();
+  const u = d.clone().normalize();
+  const nn = new THREE.Vector3(-u.y, u.x, 0).normalize();
+  const zz = new THREE.Vector3(0, 0, 1);
+  const ee = e !== null ? Math.min(e, Ln * 0.25) : Math.min(0.07, Ln * 0.12);
+  // mola muito comprimida: o fio afina até 40 % do passo, para as espiras não virarem um bloco maciço
+  fio = Math.max(0.006, Math.min(fio, 0.4 * (Ln - 2 * ee) / n));
+  const P = [A.clone()];
+  const steps = Math.max(160, n * 32);
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps, ph = t * n * 2 * Math.PI, w = Math.min(1, Math.min(t, 1 - t) * 12);
+    P.push(A.clone().addScaledVector(u, ee + (Ln - 2 * ee) * t).addScaledVector(nn, R * w * Math.sin(ph)).addScaledVector(zz, R * w * Math.cos(ph)));
+  }
+  P.push(B.clone());
+  return new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), steps, fio, 8, false), mat || MAT.mola());
+}
+// aro rosa em volta da face frontal de um bloco w × h centrado em (x, y), frente em z
+function aro(g, x, y, w, h, z, mat = MAT.borda(), bw = 0.03) {
+  for (const sy of [-1, 1]) { const b = new THREE.Mesh(new THREE.BoxGeometry(w - 0.05, bw, 0.014), mat); b.position.set(x, y + sy * (h / 2 - bw * 0.75), z); g.add(b); }
+  for (const sx of [-1, 1]) { const b = new THREE.Mesh(new THREE.BoxGeometry(bw, h - 0.05, 0.014), mat); b.position.set(x + sx * (w / 2 - bw * 0.75), y, z); g.add(b); }
+}
+// a face frontal (z = 0,35 s) é que tem de cair no ponto do Manim: o corpo sobe zf·tg(6°) (vista de cima)
+const TGI = Math.tan(INC);
+// v3 · kit de volume: a face frontal fica EXATAMENTE no plano z = 0 (alinhamento com o Manim); a profundidade (0,25 u) é
+// oblíqua: a face de trás desloca (+0,18; +0,18) em x e y, mostrando a face superior (clara) e a lateral direita (escura).
+const OBL = 0.72;
+function bloco(g, x, y, s, nome) {
+  const dz = 0.25, f = 0.0;
+  const geo = new THREE.BoxGeometry(s, s, dz); geo.translate(0, 0, -dz / 2);
+  geo.applyMatrix4(new THREE.Matrix4().set(1, 0, -OBL, 0, 0, 1, -OBL, 0, 0, 0, 1, 0, 0, 0, 0, 1));
+  const bl = new THREE.Mesh(geo, MAT.bloco());
+  bl.position.set(x, y, 0); g.add(bl);
+  const ox = OBL * dz, h = s / 2, bw = 0.02;
+  // arestas oblíquas rosa (finas) + aro rosa da face frontal
+  const ar = MAT.borda();
+  for (const [a, b] of [[[-h, h, 0], [-h + ox, h + ox, -dz]], [[h, h, 0], [h + ox, h + ox, -dz]], [[h, -h, 0], [h + ox, -h + ox, -dz]],
+                        [[-h + ox, h + ox, -dz], [h + ox, h + ox, -dz]], [[h + ox, h + ox, -dz], [h + ox, -h + ox, -dz]]]) {
+    g.add(cil([x + a[0], y + a[1], a[2] + 0.004], [x + b[0], y + b[1], b[2] + 0.004], bw * 0.55, ar, 6));
+  }
+  aro(g, x, y, s, s, 0.012, ar, 0.032 * Math.sqrt(s));
+  if (nome) PTS[nome] = proj(x, y);
+}
+function bola(g, x, y, R, nome, mat = MAT.esfera()) {
+  const b = new THREE.Mesh(new THREE.SphereGeometry(R, 48, 32), mat);
+  b.position.set(x, y, 0); g.add(b);
+  const ar = new THREE.Mesh(new THREE.TorusGeometry(R * 0.93, Math.max(0.016, R * 0.085), 10, 48), MAT.borda());
+  ar.position.set(x, y, R * 0.36); g.add(ar);
+  if (nome) PTS[nome] = proj(x, y);
+}
+function parede(g, x, lado, y0, h, d = 0.7) {
+  const p = new THREE.Mesh(new RoundedBoxGeometry(0.2, h, d, 3, 0.025), MAT.acoesc());
+  p.position.set(x + lado * 0.1, y0 + h / 2, 0); g.add(p);
+  // filete de borda na face interna
+  const f = new THREE.Mesh(new THREE.BoxGeometry(0.02, h - 0.06, 0.02), MAT.aco());
+  f.position.set(x + lado * 0.01, y0 + h / 2, d / 2 - 0.02); g.add(f);
+}
+function hachura(g, x0, x1, y, para_cima = true, z = 0.2) {
+  const m = MAT.hach();
+  for (let xx = x0 + 0.08; xx < x1 - 0.02; xx += 0.19) {
+    const hb = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.2, 0.02), m);
+    hb.position.set(xx + 0.05, y + (para_cima ? 0.15 : -0.15), z); hb.rotation.z = para_cima ? -0.62 : 0.62; g.add(hb);
+  }
+}
+
+// ── 1. LINHA: bancada de três molas, carrinho na parede, par de carrinhos ───────────────────────
+// o = {piso, tr:[x0,x1], paredes:[[x, lado, h]], blocos:[[x, s, rodas]], molas:[[xa, xb, tipo('aco'|'k'), esp, raio, fio]], hach}
+function linha(o) {
+  const g = new THREE.Group();
+  const piso = o.piso;
+  if (o.tr) {
+    const [a, b] = o.tr, Ln = b - a;
+    const tr = new THREE.Mesh(new RoundedBoxGeometry(Ln, 0.08, 0.8, 2, 0.015), MAT.aco());
+    tr.position.set((a + b) / 2, piso - 0.04, 0); g.add(tr);
+    const fr = new THREE.Mesh(new THREE.BoxGeometry(Ln - 0.03, 0.012, 0.82), MAT.acoesc());
+    fr.position.set((a + b) / 2, piso - 0.09, 0); g.add(fr);
+    if (o.trilho_ar) {          // trilho de ar: furinhos discretos na face superior
+      for (let xx = a + 0.15; xx < b - 0.1; xx += 0.3) {
+        const f = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.01, 8), MAT.acoesc());
+        f.position.set(xx, piso + 0.002, 0.25); g.add(f);
+      }
+    }
+    if (o.hach) hachura(g, a, b, piso - 0.1, false, 0.3);
+  }
+  for (const [x, lado, h] of (o.paredes || [])) parede(g, x, lado, piso - 0.08, h);
+  const yb = {};
+  (o.blocos || []).forEach(([x, s, rodas], i) => {
+    const y = piso + s / 2 + (rodas ? 0.1 : 0);
+    if (rodas) {
+      for (const sx of [-1, 1]) {
+        const rd = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.12, 18), MAT.roda());
+        rd.rotation.x = Math.PI / 2; rd.position.set(x + sx * s * 0.28, piso + 0.07, 0.22); g.add(rd);
+        const cb = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.13, 10), MAT.aco());
+        cb.rotation.x = Math.PI / 2; cb.position.set(x + sx * s * 0.28, piso + 0.07, 0.225); g.add(cb);
+      }
+    }
+    bloco(g, x, y, s, 'b' + i);
+    yb[i] = y;
+  });
+  for (const [xa, xb, tipo, esp, R, fio, yy] of (o.molas || [])) {
+    const y = yy ?? (piso + (o.blocos?.[0]?.[1] ?? 0.8) / 2 + (o.blocos?.[0]?.[2] ? 0.1 : 0));
+    g.add(helice(new THREE.Vector3(xa, y, 0), new THREE.Vector3(xb, y, 0), esp ?? 9, R ?? 0.15, fio ?? 0.024, tipo === 'k' ? MAT.molak() : MAT.mola(), 0.06));
+    for (const xx of [xa, xb]) {
+      const cn = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.05, 12), MAT.aco());
+      cn.rotation.z = Math.PI / 2; cn.position.set(xx, y, 0); g.add(cn);
+    }
+  }
+  escala(g, o);
+  add(g);
+}
+
+// ── 2. PÊNDULOS ACOPLADOS ────────────────────────────────────────────────────────────────────────
+// o = {ty, t0, t1, piv:[x1,x2], L:[L1,L2], dx:[d1,d2] (deslocamento horizontal da bola, u), r, mola:'k'|'fina'|null}
+function pendulos(o) {
+  const g = new THREE.Group();
+  const ty = o.ty, R = o.r ?? 0.25;
+  const t0 = o.t0 ?? (o.piv[0] - 1.2), t1 = o.t1 ?? (o.piv[1] + 1.2);
+  const tb = new THREE.Mesh(new RoundedBoxGeometry(t1 - t0, 0.1, 0.6, 2, 0.02), MAT.acoesc());
+  tb.position.set((t0 + t1) / 2, ty + 0.05, -0.1); g.add(tb);
+  // v2: a hachura do teto é do Manim
+  const bs = [];
+  o.piv.forEach((px, i) => {
+    const Ln = o.L[i], dx = Math.max(-0.95 * Ln, Math.min(0.95 * Ln, o.dx[i]));
+    const bx = px + dx, by = ty - Math.sqrt(Ln * Ln - dx * dx);
+    const pv = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.16, 18), MAT.aco());
+    pv.rotation.x = Math.PI / 2; pv.position.set(px, ty, 0.05); g.add(pv);
+    // v3: o fio termina na superfície da esfera (nunca visível dentro da bola)
+    const ddx = bx - px, ddy = by - ty, dd = Math.hypot(ddx, ddy), kf = Math.max(0, (dd - R * 0.96) / dd);
+    g.add(cil([px, ty, -0.02], [px + ddx * kf, ty + ddy * kf, -0.02], 0.022, MAT.haste(), 12));
+    bola(g, bx, by, R, 'p' + i);
+    bs.push(new THREE.Vector3(bx, by, 0));
+  });
+  if (o.mola) {
+    const u = bs[1].clone().sub(bs[0]).normalize();
+    const A = bs[0].clone().addScaledVector(u, R * 0.98), B = bs[1].clone().addScaledVector(u, -R * 0.98);
+    const fina = o.mola === 'fina';
+    g.add(helice(A, B, 8, 0.13, fina ? 0.012 : 0.022, MAT.molak(), 0.05));
+  }
+  escala(g, o);
+  add(g);
+}
+
+// ── 3. MASSAS PENDURADAS ─────────────────────────────────────────────────────────────────────────
+// o = {ty, t0, t1, x, y1, y2 (centros dos blocos), s, esp}
+function penduradas(o) {
+  const g = new THREE.Group();
+  const s = o.s ?? 0.6, x = o.x, ty = o.ty;
+  const t0 = o.t0 ?? (x - 1.2), t1 = o.t1 ?? (x + 1.2);
+  const tb = new THREE.Mesh(new RoundedBoxGeometry(t1 - t0, 0.1, 0.6, 2, 0.02), MAT.acoesc());
+  tb.position.set((t0 + t1) / 2, ty + 0.05, -0.1); g.add(tb);
+  // v2: a hachura do teto é do Manim
+  const R = o.rm ?? 0.17, fio = o.fio ?? 0.022, n = o.esp ?? 10;
+  g.add(cil([x, ty, 0], [x, ty - 0.08, 0], 0.03, MAT.aco(), 12));
+  g.add(helice(new THREE.Vector3(x, ty - 0.06, 0), new THREE.Vector3(x, o.y1 + s / 2 + 0.02, 0), n, R, fio, MAT.mola(), 0.08));
+  g.add(helice(new THREE.Vector3(x, o.y1 - s / 2 - 0.02, 0), new THREE.Vector3(x, o.y2 + s / 2 + 0.02, 0), n, R, fio, MAT.mola(), 0.08));
+  bloco(g, x, o.y1, s, 'b0');
+  bloco(g, x, o.y2, s, 'b1');
+  escala(g, o);
+  add(g);
+}
+
+// ── 4. FIO DE CONTAS ─────────────────────────────────────────────────────────────────────────────
+// o = {x0, x1, y, ys:[...], r, realce (índice do segmento entre a conta k e k+1, −1 = nenhum), paredes, hp, fio}
+function contas(o) {
+  const g = new THREE.Group();
+  const N = o.ys.length, x0 = o.x0, x1 = o.x1, y = o.y, R = o.r ?? 0.13, hp = o.hp ?? 0.8;
+  if (o.paredes !== false) { parede(g, x0, -1, y - hp, 2 * hp, 0.55); parede(g, x1, 1, y - hp, 2 * hp, 0.55); }
+  const pts = [[x0, y]];
+  for (let j = 0; j < N; j++) pts.push([x0 + (j + 1) * (x1 - x0) / (N + 1), y + o.ys[j]]);
+  pts.push([x1, y]);
+  const fio = o.fio ?? 0.018;
+  for (let k = 0; k < pts.length - 1; k++) {
+    const rl = (o.realce ?? -1) >= 0 && k === o.realce + 1;
+    g.add(cil([pts[k][0], pts[k][1], 0], [pts[k + 1][0], pts[k + 1][1], 0], rl ? fio * 2.0 : fio, rl ? MAT.turq() : MAT.aco(), 10));
+  }
+  for (let j = 0; j < N; j++) bola(g, pts[j + 1][0], pts[j + 1][1], R, 'c' + j);
+  escala(g, o);
+  add(g);
+}
+
+// ── 5. CORDA DE PIANO ENTRE DOIS CAVALETES ───────────────────────────────────────────────────────
+// o = {x0, x1, y (topo dos cavaletes), ys:[forma da corda em M pontos internos, u], h (altura do cavalete)}
+function piano(o) {
+  const g = new THREE.Group();
+  const x0 = o.x0, x1 = o.x1, y = o.y, h = o.h ?? 0.55;
+  for (const xc of [x0, x1]) {
+    const sh = new THREE.Shape();
+    sh.moveTo(-0.3, -h); sh.lineTo(0.3, -h); sh.lineTo(0.0, 0.0); sh.lineTo(-0.3, -h);
+    const ge = new THREE.ExtrudeGeometry(sh, { depth: 0.5, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 });
+    const m = new THREE.Mesh(ge, MAT.aco()); m.position.set(xc, y - 0.03, -0.25); g.add(m);
+  }
+  const bs = new THREE.Mesh(new RoundedBoxGeometry(x1 - x0 + 1.2, 0.08, 0.7, 2, 0.015), MAT.acoesc());
+  bs.position.set((x0 + x1) / 2, y - h - 0.07, -0.05); g.add(bs);
+  const M = o.ys.length, P = [new THREE.Vector3(x0, y, 0)];
+  for (let j = 0; j < M; j++) P.push(new THREE.Vector3(x0 + (j + 1) * (x1 - x0) / (M + 1), y + o.ys[j], 0));
+  P.push(new THREE.Vector3(x1, y, 0));
+  g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), 160, o.fio ?? 0.035, 10, false), MAT.haste()));
+  for (const xc of [x0, x1]) { const p = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 10), MAT.acoesc()); p.position.set(xc, y, 0); g.add(p); }
+  escala(g, o);
+  add(g);
+}
+
+// ── 6. MOLÉCULA (bolinhas com borda rosa; ligações em mola de aço fina) ──────────────────────────
+// o = {at:[[x, y, r]], lig:[[i, j]], esp, fio}
+function molecula(o) {
+  const g = new THREE.Group();
+  o.at.forEach(([x, y, R], i) => bola(g, x, y, R, 'a' + i));
+  for (const [i, j] of (o.lig || [])) {
+    const A = new THREE.Vector3(o.at[i][0], o.at[i][1], 0), B = new THREE.Vector3(o.at[j][0], o.at[j][1], 0);
+    const u = B.clone().sub(A).normalize();
+    g.add(helice(A.clone().addScaledVector(u, o.at[i][2] * 0.95), B.clone().addScaledVector(u, -o.at[j][2] * 0.95), o.esp ?? 7, o.rm ?? 0.09, o.fio ?? 0.016, MAT.mola(), 0.04));
+  }
+  escala(g, o);
+  add(g);
+}
+
+// ── 7. MARTELINHO (pivô px, py; ang = rotação do cabo) ───────────────────────────────────────────
+function martelo(o) {
+  const g = new THREE.Group();
+  const s = o.s ?? 1.0, Ln = 1.0 * s;
+  const gg = new THREE.Group();
+  gg.add(cil([0, 0, 0.2], [0, -Ln, 0.2], 0.032 * s, MAT.cabo(), 12));
+  const hd = new THREE.Mesh(new THREE.CylinderGeometry(0.12 * s, 0.12 * s, 0.32 * s, 24), o.feltro ? MAT.feltro() : MAT.roda());
+  hd.rotation.z = Math.PI / 2; hd.position.set(0, -Ln, 0.2); gg.add(hd);
+  gg.position.set(o.px, o.py, 0); gg.rotation.z = o.ang ?? 0;
+  g.add(gg);
+  add(g);
+}
+
+const F = { linha, pendulos, penduradas, contas, piano, molecula, martelo };
+const cena = new THREE.Scene();
+cena.add(new THREE.AmbientLight(0xffffff, 1.15));
+const dl = new THREE.DirectionalLight(0xffffff, 1.75); dl.position.set(-3, 9, 6); cena.add(dl);
+
+function alfa(g, a) {
+  g.traverse(m => {
+    if (m.material) { const t = m.material; t.transparent = true; t.opacity = (t.opacity ?? 1) * a; if (a < 0.99) t.depthWrite = false; }
+  });
+}
+function limpa(g) {
+  g.traverse(m => { if (m.geometry) m.geometry.dispose(); if (m.material) m.material.dispose(); });
+}
+window.montar = (spec) => {
+  if (raiz) { cena.remove(raiz); limpa(raiz); }
+  PTS = {}; r.clear();
+  const tudo = new THREE.Group(); cena.add(tudo);
+  spec.objs.forEach((o, k) => {
+    raiz = new THREE.Group(); tudo.add(raiz);
+    const antes = PTS; PTS = {};
+    F[o.t](o);
+    if (o.alpha !== undefined && o.alpha < 1) alfa(raiz, o.alpha);
+    for (const [kk, v] of Object.entries(PTS)) antes[(o.id ?? k) + ':' + kk] = v;
+    PTS = antes;
+  });
+  r.render(cena, cam);
+  raiz = tudo;
+  return PTS;
+};
+window.montarPng = (spec) => {
+  const pts = window.montar(spec);
+  return { pts, png: r.domElement.toDataURL('image/png') };
+};
+window.cenaPronta = true;
+</script></body></html>

@@ -1,0 +1,578 @@
+[
+ {
+  "n": 1,
+  "ancora": "H1",
+  "negrito": "Alguém dá um tranco na ponta, e um pulso em forma de triângulo sai correndo pela corda.",
+  "dispara": "H.1"
+ },
+ {
+  "n": 2,
+  "ancora": "H1",
+  "negrito": "Agora congela a imagem e desenha, em cada conta, a seta da aceleração.",
+  "dispara": "H.2"
+ },
+ {
+  "n": 3,
+  "ancora": "H1",
+  "negrito": "Olha as rampas: aceleração zero.",
+  "dispara": "H.3"
+ },
+ {
+  "n": 4,
+  "ancora": "H1",
+  "negrito": "Volta o filme, e as setas andam junto com as quinas.",
+  "dispara": "H.p1"
+ },
+ {
+  "n": 5,
+  "ancora": "H1",
+  "negrito": "quem acelera numa onda?",
+  "dispara": "H.4"
+ },
+ {
+  "n": 6,
+  "ancora": "A1",
+  "negrito": "Hoje a gente vai deduzir a equação de onda: a equação que manda em tudo o que ondula numa corda,",
+  "dispara": "A.1"
+ },
+ {
+  "n": 7,
+  "ancora": "A1",
+  "negrito": "A primeira: numa onda, quem anda é a forma, não a corda.",
+  "dispara": "A.2"
+ },
+ {
+  "n": 8,
+  "ancora": "A1",
+  "negrito": "A segunda: a nossa corda tem dois newtons de tensão e dois quilos por metro, e uma onda nela anda a um metro por segundo.",
+  "dispara": "A.3"
+ },
+ {
+  "n": 9,
+  "ancora": "R1",
+  "negrito": "No ensino médio aparecem duas fórmulas: a velocidade da onda é o comprimento de onda vezes a frequência,",
+  "dispara": "R.1"
+ },
+ {
+  "n": 10,
+  "ancora": "R1",
+  "negrito": "e numa corda ela é a raiz da tensão sobre a massa por metro.",
+  "dispara": "R.2"
+ },
+ {
+  "n": 11,
+  "ancora": "R1",
+  "negrito": "Hoje a gente faz as duas aparecerem sozinhas,",
+  "dispara": "R.3"
+ },
+ {
+  "n": 12,
+  "ancora": "B1-1",
+  "negrito": "Para falar de onda, o deslocamento precisa de duas variáveis: onde na corda, que é o x, e quando, que é o t.",
+  "dispara": "B1-1.1"
+ },
+ {
+  "n": 13,
+  "ancora": "B1-1",
+  "negrito": "Então faz assim: tira uma foto da corda a cada instante e empilha as fotos uma atrás da outra, com o tempo indo para o fundo.",
+  "dispara": "B1-1.2 + B1-1.p1"
+ },
+ {
+  "n": 14,
+  "ancora": "B1-1",
+  "negrito": "Olha a crista desse terreno: é uma reta inclinada no chão.",
+  "dispara": "B1-1.3"
+ },
+ {
+  "n": 15,
+  "ancora": "B1-1",
+  "negrito": "E se a mão ficar balançando, o terreno vira uma sequência de cristas paralelas,",
+  "dispara": "B1-1.4 + B1-1.p2"
+ },
+ {
+  "n": 16,
+  "ancora": "B1-2",
+  "negrito": "Corta o terreno num instante fixo:",
+  "dispara": "B1-2.1"
+ },
+ {
+  "n": 17,
+  "ancora": "B1-2",
+  "negrito": "Corta agora num x fixo:",
+  "dispara": "B1-2.2"
+ },
+ {
+  "n": 18,
+  "ancora": "B1-2",
+  "negrito": "Esse d arredondado é a derivada parcial:",
+  "dispara": "B1-2.3 + B1-2.p1"
+ },
+ {
+  "n": 19,
+  "ancora": "B1-3",
+  "negrito": "Deriva de novo no tempo e você tem a aceleração da conta,",
+  "dispara": "B1-3.1"
+ },
+ {
+  "n": 20,
+  "ancora": "B1-3",
+  "negrito": "E deriva de novo no espaço: a derivada segunda em x mede quanto a inclinação muda de um ponto para o outro.",
+  "dispara": "B1-3.2"
+ },
+ {
+  "n": 21,
+  "ancora": "B1-3",
+  "negrito": "E num trecho reto a inclinação não muda, então a curvatura é zero.",
+  "dispara": "B1-3.3"
+ },
+ {
+  "n": 22,
+  "ancora": "B2-1",
+  "negrito": "A mão segura a ponta da corda e faz um movimento harmônico simples: a amplitude vezes o cosseno de ômega t.",
+  "dispara": "B2-1.1"
+ },
+ {
+  "n": 23,
+  "ancora": "B2-1",
+  "negrito": "Olha uma conta a um metro da mão: ela faz exatamente o mesmo movimento, só que atrasada.",
+  "dispara": "B2-1.p1 + B2-1.2"
+ },
+ {
+  "n": 24,
+  "ancora": "B2-1",
+  "negrito": "Então a conta no ponto x faz o que a mão fazia no instante t menos x sobre v.",
+  "dispara": "B2-1.3"
+ },
+ {
+  "n": 25,
+  "ancora": "B2-1",
+  "negrito": "Distribui o ômega,",
+  "dispara": "B2-1.4"
+ },
+ {
+  "n": 26,
+  "ancora": "B2-1",
+  "negrito": "Chama ômega sobre v de k, o número de onda.",
+  "dispara": "B2-1.5"
+ },
+ {
+  "n": 27,
+  "ancora": "B2-2",
+  "negrito": "No espaço: andando um comprimento de onda, a fase dá uma volta completa, dois pi; então lâmbda é dois pi sobre k.",
+  "dispara": "B2-2.1"
+ },
+ {
+  "n": 28,
+  "ancora": "B2-2",
+  "negrito": "No tempo: esperando um período, também dois pi; então o período é dois pi sobre ômega, um sobre a frequência.",
+  "dispara": "B2-2.2"
+ },
+ {
+  "n": 29,
+  "ancora": "B2-2",
+  "negrito": "E a velocidade, ômega sobre k, vira o comprimento de onda sobre o período.",
+  "dispara": "B2-2.3"
+ },
+ {
+  "n": 30,
+  "ancora": "B2-2",
+  "negrito": "Uma crista anda um comprimento de onda a cada período: velocidade é lâmbda vezes f,",
+  "dispara": "B2-2.4"
+ },
+ {
+  "n": 31,
+  "ancora": "B2-2",
+  "negrito": "Na nossa corda, a mão bate meio hertz: uma subida e uma descida a cada dois segundos. Com a onda andando um metro por segundo, cada crista vem dois metros atrás da outra,",
+  "dispara": "B2-2.5"
+ },
+ {
+  "n": 32,
+  "ancora": "B2-3",
+  "negrito": "Agora a mesma mão, no mesmo ritmo, numa corda esticada com quatro vezes mais tensão.",
+  "dispara": "B2-3.p1 + B2-3.1"
+ },
+ {
+  "n": 33,
+  "ancora": "B2-3",
+  "negrito": "A frequência continua meio hertz, porque quem bate é a mão, e o comprimento de onda dobra: quatro metros.",
+  "dispara": "B2-3.2"
+ },
+ {
+  "n": 34,
+  "ancora": "B2-3",
+  "negrito": "A frequência é da fonte, a velocidade é do meio, e o comprimento de onda é a consequência.",
+  "dispara": "B2-3.3"
+ },
+ {
+  "n": 35,
+  "ancora": "B2-4",
+  "negrito": "Tudo o que está dentro do cosseno tem nome: é a fase,",
+  "dispara": "B2-4.1"
+ },
+ {
+  "n": 36,
+  "ancora": "B2-4",
+  "negrito": "Gruda o olho numa crista: ali a fase não muda. Então k vezes o quanto ela andou menos ômega vezes o tempo que passou dá zero,",
+  "dispara": "B2-4.2"
+ },
+ {
+  "n": 37,
+  "ancora": "B2-4",
+  "negrito": "e a crista anda com ômega sobre k:",
+  "dispara": "B2-4.3"
+ },
+ {
+  "n": 38,
+  "ancora": "B2-4",
+  "negrito": "E a fase serve para comparar duas contas: a diferença de fase é k vezes a distância entre elas.",
+  "dispara": "B2-4.4"
+ },
+ {
+  "n": 39,
+  "ancora": "B2-4",
+  "negrito": "E meio metro na nossa corda dá pi sobre dois:",
+  "dispara": "B2-4.5"
+ },
+ {
+  "n": 40,
+  "ancora": "B2-5",
+  "negrito": "Um exemplo com números: alguém sacode a ponta de um varal duas vezes por segundo, com sete centímetros e meio de amplitude, e a onda corre a doze metros por segundo.",
+  "dispara": "B2-5.p1"
+ },
+ {
+  "n": 41,
+  "ancora": "B2-5",
+  "negrito": "O comprimento de onda é a velocidade sobre a frequência: seis metros.",
+  "dispara": "B2-5.1"
+ },
+ {
+  "n": 42,
+  "ancora": "B2-5",
+  "negrito": "Daí saem o número de onda e o ômega, cada um com o seu dois pi.",
+  "dispara": "B2-5.2"
+ },
+ {
+  "n": 43,
+  "ancora": "B2-5",
+  "negrito": "A função de onda fica montada,",
+  "dispara": "B2-5.3"
+ },
+ {
+  "n": 44,
+  "ancora": "B2-5",
+  "negrito": "E olha a conta a três metros da mão: três metros é meio comprimento de onda, então k x dá exatamente pi.",
+  "dispara": "B2-5.4"
+ },
+ {
+  "n": 45,
+  "ancora": "B2-5",
+  "negrito": "O cosseno de pi menos ômega t é menos o cosseno de ômega t:",
+  "dispara": "B2-5.5"
+ },
+ {
+  "n": 46,
+  "ancora": "B3-1",
+  "negrito": "Pega um pedaço da corda de comprimento delta x: a massa dele é a massa por metro vezes delta x.",
+  "dispara": "B3-1.1"
+ },
+ {
+  "n": 47,
+  "ancora": "B3-1",
+  "negrito": "As únicas forças são as do resto da corda puxando as duas pontas,",
+  "dispara": "B3-1.p0"
+ },
+ {
+  "n": 48,
+  "ancora": "B3-1",
+  "negrito": "Com inclinação pequena, a corda quase não estica, e a tensão tem o mesmo tamanho dos dois lados.",
+  "dispara": "B3-1.2"
+ },
+ {
+  "n": 49,
+  "ancora": "B3-1",
+  "negrito": "Olha o triângulo na ponta: a parte vertical da força é a tensão vezes o seno de téta, e para ângulo pequeno o seno é quase a tangente, que é cateto vertical sobre cateto horizontal: a inclinação da corda.",
+  "dispara": "B3-1.p1 + B3-1.3"
+ },
+ {
+  "n": 50,
+  "ancora": "B3-1",
+  "negrito": "Já a parte horizontal é a tensão vezes o cosseno, quase a tensão inteira, e ela cancela dos dois lados.",
+  "dispara": "B3-1.4"
+ },
+ {
+  "n": 51,
+  "ancora": "B3-1",
+  "negrito": "Na rampa do triângulo do começo, a inclinação é zero vírgula dois: trocar seno por tangente erra só dois por cento.",
+  "dispara": "B3-1.5"
+ },
+ {
+  "n": 52,
+  "ancora": "B3-2",
+  "negrito": "Na ponta da esquerda, o resto da corda puxa para trás, então a parte vertical vem com sinal de menos: menos a tensão vezes a inclinação em x.",
+  "dispara": "B3-2.1"
+ },
+ {
+  "n": 53,
+  "ancora": "B3-2",
+  "negrito": "Na ponta da direita, mais a tensão vezes a inclinação em x mais delta x.",
+  "dispara": "B3-2.2"
+ },
+ {
+  "n": 54,
+  "ancora": "B3-2",
+  "negrito": "Somando, a força vertical é a tensão vezes a diferença entre as duas inclinações.",
+  "dispara": "B3-2.3"
+ },
+ {
+  "n": 55,
+  "ancora": "B3-3",
+  "negrito": "Segunda lei: massa vezes aceleração igual à força. De um lado, a massa do pedaço vezes a aceleração dele; do outro, a tensão vezes a diferença das inclinações.",
+  "dispara": "B3-3.1"
+ },
+ {
+  "n": 56,
+  "ancora": "B3-3",
+  "negrito": "Divide tudo por delta x,",
+  "dispara": "B3-3.2"
+ },
+ {
+  "n": 57,
+  "ancora": "B3-3",
+  "negrito": "E agora encolhe o pedaço,",
+  "dispara": "B3-3.p1"
+ },
+ {
+  "n": 58,
+  "ancora": "B3-3",
+  "negrito": "A diferença das inclinações dividida pela distância entre elas é exatamente a definição da derivada da inclinação:",
+  "dispara": "B3-3.3"
+ },
+ {
+  "n": 59,
+  "ancora": "B3-3",
+  "negrito": "Sobra a massa por metro vezes a aceleração igual à tensão vezes a curvatura.",
+  "dispara": "B3-3.4"
+ },
+ {
+  "n": 60,
+  "ancora": "B3-3",
+  "negrito": "Passa a massa por metro para o outro lado, e está aí a equação de onda: a aceleração de cada ponto da corda é a tensão sobre a massa por metro, vezes a curvatura da corda ali.",
+  "dispara": "B3-3.5"
+ },
+ {
+  "n": 61,
+  "ancora": "B3-3",
+  "negrito": "E repara na unidade: newton por quilo por metro dá metro ao quadrado por segundo ao quadrado.",
+  "dispara": "B3-3.6"
+ },
+ {
+  "n": 62,
+  "ancora": "B3-4",
+  "negrito": "Agora a pergunta do começo. Nas rampas a corda é reta, a curvatura é zero, então a aceleração é zero,",
+  "dispara": "B3-4.1"
+ },
+ {
+  "n": 63,
+  "ancora": "B3-4",
+  "negrito": "No bico, a inclinação vira de subida para descida num trechinho de poucos centímetros:",
+  "dispara": "B3-4.2"
+ },
+ {
+  "n": 64,
+  "ancora": "B3-4",
+  "negrito": "Multiplica pela tensão sobre a massa por metro, que aqui dá um, e a aceleração sai oito metros por segundo ao quadrado, para baixo:",
+  "dispara": "B3-4.3"
+ },
+ {
+  "n": 65,
+  "ancora": "B3-4",
+  "negrito": "Nas quinas da base, metade disso, para cima.",
+  "dispara": "B3-4.4"
+ },
+ {
+  "n": 66,
+  "ancora": "B3-5",
+  "negrito": "Cada conta é puxada pelos dois pedaços de fio dos lados, cada um com tensão sobre a distância vezes a diferença de altura.",
+  "dispara": "B3-5.1"
+ },
+ {
+  "n": 67,
+  "ancora": "B3-5",
+  "negrito": "Com a massa de cada conta igual à massa por metro vezes a distância, sobra a tensão sobre a massa por metro, vezes uma diferença da diferença.",
+  "dispara": "B3-5.2"
+ },
+ {
+  "n": 68,
+  "ancora": "B3-5",
+  "negrito": "Quando as contas ficam coladas, essa diferença da diferença dividida pela distância ao quadrado é a curvatura.",
+  "dispara": "B3-5.3"
+ },
+ {
+  "n": 69,
+  "ancora": "B4-1",
+  "negrito": "Chama x menos v t de u. Derivando u no tempo sai menos v; no espaço sai um.",
+  "dispara": "B4-1.1"
+ },
+ {
+  "n": 70,
+  "ancora": "B4-1",
+  "negrito": "Pela regra da cadeia, cada derivada no tempo puxa um menos v para fora; na segunda, os dois sinais de menos se cancelam e sobra v ao quadrado vezes a curvatura da forma.",
+  "dispara": "B4-1.2"
+ },
+ {
+  "n": 71,
+  "ancora": "B4-1",
+  "negrito": "No espaço não aparece nada: sobra só a curvatura da forma.",
+  "dispara": "B4-1.3"
+ },
+ {
+  "n": 72,
+  "ancora": "B4-1",
+  "negrito": "Coloca as duas na equação de onda:",
+  "dispara": "B4-1.4"
+ },
+ {
+  "n": 73,
+  "ancora": "B4-2",
+  "negrito": "Para isso valer com qualquer forma, o v ao quadrado tem que ser a tensão sobre a massa por metro. A velocidade da onda é a raiz da tensão sobre a massa por metro:",
+  "dispara": "B4-2.1"
+ },
+ {
+  "n": 74,
+  "ancora": "B4-2",
+  "negrito": "Na nossa corda, um metro por segundo,",
+  "dispara": "B4-2.2"
+ },
+ {
+  "n": 75,
+  "ancora": "B4-2",
+  "negrito": "E com x mais v t a conta é a mesma, porque o sinal some no quadrado:",
+  "dispara": "B4-2.3 + B4-2.p1"
+ },
+ {
+  "n": 76,
+  "ancora": "B4-2",
+  "negrito": "Qualquer forma, nos dois sentidos, sempre com a mesma velocidade.",
+  "dispara": "B4-2.4"
+ },
+ {
+  "n": 77,
+  "ancora": "B4-3",
+  "negrito": "E a senoide, que é a onda da mão.",
+  "dispara": "B4-3.1"
+ },
+ {
+  "n": 78,
+  "ancora": "B4-3",
+  "negrito": "Derivando duas vezes no tempo, o cosseno volta com menos ômega ao quadrado: a aceleração de cada conta é menos ômega ao quadrado vezes o deslocamento.",
+  "dispara": "B4-3.2"
+ },
+ {
+  "n": 79,
+  "ancora": "B4-3",
+  "negrito": "Derivando duas vezes no espaço, volta com menos k ao quadrado.",
+  "dispara": "B4-3.3"
+ },
+ {
+  "n": 80,
+  "ancora": "B4-3",
+  "negrito": "Na equação de onda, o deslocamento cancela dos dois lados e sobra ômega sobre k igual à raiz da tensão sobre a massa por metro:",
+  "dispara": "B4-3.4"
+ },
+ {
+  "n": 81,
+  "ancora": "B4-3",
+  "negrito": "E não confunde as duas velocidades: a conta mais rápida da nossa corda anda a dezesseis centímetros por segundo, seis vezes mais devagar que a onda.",
+  "dispara": "B4-3.5"
+ },
+ {
+  "n": 82,
+  "ancora": "B4-4",
+  "negrito": "Agora uma aplicação: uma corda de dois quilos e oitenta metros desce pelo poço de uma mina, esticada por uma caixa de minério de vinte quilos.",
+  "dispara": "B4-4.p1"
+ },
+ {
+  "n": 83,
+  "ancora": "B4-4",
+  "negrito": "A tensão é o peso da caixa: cento e noventa e seis newtons.",
+  "dispara": "B4-4.1"
+ },
+ {
+  "n": 84,
+  "ancora": "B4-4",
+  "negrito": "A massa por metro é a massa da corda sobre o comprimento,",
+  "dispara": "B4-4.2"
+ },
+ {
+  "n": 85,
+  "ancora": "B4-4",
+  "negrito": "e a raiz da tensão sobre a massa por metro dá oitenta e oito e meio metros por segundo:",
+  "dispara": "B4-4.3"
+ },
+ {
+  "n": 86,
+  "ancora": "B4-4",
+  "negrito": "Sacudindo duas vezes por segundo, cada comprimento de onda tem uns quarenta e quatro metros,",
+  "dispara": "B4-4.4"
+ },
+ {
+  "n": 87,
+  "ancora": "B4-4",
+  "negrito": "e cabem um vírgula oito comprimentos de onda na corda.",
+  "dispara": "B4-4.5"
+ },
+ {
+  "n": 88,
+  "ancora": "B5-1",
+  "negrito": "E a equação ainda prevê uma coisa que ninguém adivinha. Puxa a corda pelo meio, num triângulo, e segura parada.",
+  "dispara": "B5-1.1"
+ },
+ {
+  "n": 89,
+  "ancora": "B5-1",
+  "negrito": "Solta. Ele se divide em dois triângulos com a metade da altura, um correndo para cada lado.",
+  "dispara": "B5-1.p1"
+ },
+ {
+  "n": 90,
+  "ancora": "B5-1",
+  "negrito": "A solução é a média de duas cópias da forma inicial, uma indo para a direita e outra para a esquerda.",
+  "dispara": "B5-1.2"
+ },
+ {
+  "n": 91,
+  "ancora": "B5-1",
+  "negrito": "No instante zero as duas velocidades se cancelam,",
+  "dispara": "B5-1.3"
+ },
+ {
+  "n": 92,
+  "ancora": "B5-1",
+  "negrito": "E em três décimos de segundo os dois já se separaram:",
+  "dispara": "B5-1.4"
+ },
+ {
+  "n": 93,
+  "ancora": "S1",
+  "negrito": "Uma onda é um terreno de duas variáveis: derivar no tempo conta a história de uma conta, derivar no espaço descreve a foto da corda.",
+  "dispara": "S.1"
+ },
+ {
+  "n": 94,
+  "ancora": "S1",
+  "negrito": "Newton num pedacinho de corda diz que a aceleração é a tensão sobre a massa por metro vezes a curvatura:",
+  "dispara": "S.2"
+ },
+ {
+  "n": 95,
+  "ancora": "S1",
+  "negrito": "Daí sai que qualquer forma anda sem deformar, com a raiz da tensão sobre a massa por metro, e que na senoide o comprimento de onda e o período se amarram por essa mesma velocidade.",
+  "dispara": "S.3"
+ },
+ {
+  "n": 96,
+  "ancora": "S2",
+  "negrito": "E fica uma pergunta: a mão faz força, gasta energia, e a energia vai embora pela corda. Mas nenhuma conta sai do lugar. Quem leva essa energia?",
+  "dispara": "S2.1"
+ }
+]

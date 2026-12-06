@@ -1,0 +1,86 @@
+OK    theta'' = -(g/L) sen theta (massa cancela)
+OK    massa não aparece em theta''
+OK    tração ⟂ velocidade (não tem componente tangencial)
+OK    sen θ = θ − θ³/6 + θ⁵/120
+      5°: θ = 0.0873 rad, sen θ = 0.0872, erro = 0.13 %
+OK    erro em 5° ≈ 0.13 %
+     10°: θ = 0.1745 rad, sen θ = 0.1736, erro = 0.51 %
+OK    erro em 10° ≈ 0.51 %
+     15°: θ = 0.2618 rad, sen θ = 0.2588, erro = 1.15 %
+OK    erro em 15° ≈ 1.15 %
+     20°: θ = 0.3491 rad, sen θ = 0.3420, erro = 2.06 %
+OK    erro em 20° ≈ 2.06 %
+     30°: θ = 0.5236 rad, sen θ = 0.5000, erro = 4.72 %
+OK    erro em 30° ≈ 4.72 %
+     45°: θ = 0.7854 rad, sen θ = 0.7071, erro = 11.07 %
+OK    erro em 45° ≈ 11.07 %
+OK    theta0 cos(√(g/L) t) resolve θ'' = −(g/L) θ
+OK    T = 2π√(L/g)
+OK    [√(L/g)] = s
+     pêndulo de segundos (T = 2,0 s): L = 0.9929 m
+OK    L do pêndulo de segundos ≈ 0,993 m
+     L = 1,00 m: T = 2.007 s
+OK    L = 1,00 m ⇒ T ≈ 2,01 s
+OK    4× o comprimento ⇒ 2× o período
+     Lua: T = 4.94 s
+OK    Lua ⇒ T ≈ 4,94 s
+     θ0 =  5°: T/T0 exato = 1.00048; série 1+θ²/16 = 1.00048; +11θ⁴/3072 = 1.00048
+     θ0 = 10°: T/T0 exato = 1.00191; série 1+θ²/16 = 1.00190; +11θ⁴/3072 = 1.00191
+     θ0 = 15°: T/T0 exato = 1.00430; série 1+θ²/16 = 1.00428; +11θ⁴/3072 = 1.00430
+     θ0 = 30°: T/T0 exato = 1.01741; série 1+θ²/16 = 1.01713; +11θ⁴/3072 = 1.01740
+     θ0 = 45°: T/T0 exato = 1.03997; série 1+θ²/16 = 1.03855; +11θ⁴/3072 = 1.03992
+     θ0 = 60°: T/T0 exato = 1.07318; série 1+θ²/16 = 1.06854; +11θ⁴/3072 = 1.07285
+     θ0 = 70°: T/T0 exato = 1.10214; série 1+θ²/16 = 1.09329; +11θ⁴/3072 = 1.10127
+     θ0 = 90°: T/T0 exato = 1.18034; série 1+θ²/16 = 1.15421; +11θ⁴/3072 = 1.17601
+OK    EDO completa confere T/T0 em 10° (num 1.00191 × elíptica 1.00191)
+OK    EDO completa confere T/T0 em 70° (num 1.10214 × elíptica 1.10214)
+OK    10° ⇒ T só 0,19 % maior
+OK    70° ⇒ T ≈ 10 % maior
+     razão 70°/10° = 1.1000; oposição de fase após ≈ 5.0 oscilações do de 10°
+OK    oposição de fase depois de ~5 oscilações
+OK    série em sen²(θ0/2) ⇒ 1 + θ0²/16 + 11θ0⁴/3072
+OK    série 2 termos em 70°: erro < 1 %
+OK    θ'' = −(m g d / I) sen θ
+OK    pêndulo simples como caso: I = mL², d = L ⇒ 2π√(L/g)
+OK    régua pela ponta: T = 2π√(2L/3g)
+     régua de 1,00 m: T = 1.639 s (pêndulo simples de 1 m: 2.007 s)
+OK    régua de 1 m ⇒ T ≈ 1,64 s
+OK    comprimento equivalente da régua = 2L/3 ≈ 0,667 m
+OK    Steiner: mL²/12 + m(L/2)² = mL²/3
+OK    T(d) mínimo em d = √(I_cm/m)
+     régua: d ótimo = 0.289 m; T mínimo = 1.525 s
+OK    régua: T mínimo ≈ 1,53 s em d ≈ 0,289 m
+     perna de 0,90 m: T = 1.55 s; passo (meio período) = 0.78 s
+OK    perna 0,90 m ⇒ T ≈ 1,55 s
+OK    θ'' = −(κ/I) θ, sem aproximação de ângulo
+OK    θ0 cos(√(κ/I) t) resolve
+OK    [√(I/κ)] = s (κ em N·m/rad)
+     disco 2,0 kg, R = 0,10 m: I = 0.0100 kg·m²; T = 2,0 s ⇒ κ = 0.0987 N·m/rad
+OK    I do disco = 0,010 kg·m²
+OK    κ ≈ 0,0987 N·m/rad
+     corpo novo com T = 3,0 s: I = 0.0225 kg·m²
+OK    I2 = I1 (T2/T1)² = 0,0225 kg·m²
+OK    razão: I2/I1 = (T2/T1)² simbólico
+OK    síntese: mola k/m, simples g/L, físico mgd/I, torção κ/I
+OK    integral da energia confere a elíptica em 10° (1.00191)
+OK    integral da energia confere a elíptica em 70° (1.10214)
+OK    dθ/dt = ±√((2g/L)(cos θ − cos θ0))
+OK    cos θ − cos θ0 ≈ ½(θ0² − θ²)
+OK    ∫ dθ/√(θ0² − θ²) de −θ0 a θ0 = π
+OK    √(L/2g)·√2·π = π√(L/g) ⇒ T = 2π√(L/g)
+     1+θ0²/16 = 1,01 em θ0 = 0.40 rad = 22.9°
+OK    correção de 1 % em θ0 ≈ 0,4 rad ≈ 23°
+OK    Sears: 15° dá menos de 0,5 %
+OK    Sears: 0,1 rad ⇒ sen = 0,0998 (0,2 %)
+OK    F_T no ponto mais baixo = mg(3 − 2cos θ0) > mg
+OK    régua: s_C = 1/6 m e I_C = M/9
+OK    régua pendurada em C: comprimento equivalente volta a 2/3 m (reciprocidade)
+OK    raio de giração: k² = l·s (2/3 · 1/2 = 1/3)
+     T. rex: T = 2.89 s; v = 1.39 m/s = 5.0 km/h
+OK    T. rex: T ≈ 2,9 s e v ≈ 1,4 m/s ≈ 5,0 km/h
+OK    barra × pêndulo simples de mesmo L: razão √(2/3) ≈ 0,816
+OK    tubo em U: z'' = −(2g/l) z
+     tubo em U com 0,50 m de líquido: T = 1.004 s
+OK    0,50 m de coluna ⇒ T ≈ 1,00 s (pêndulo de 0,25 m)
+
+58/58 OK

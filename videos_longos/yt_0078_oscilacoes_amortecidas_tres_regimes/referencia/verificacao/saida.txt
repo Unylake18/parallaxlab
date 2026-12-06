@@ -1,0 +1,55 @@
+OK  dividir por m: γ = b/2m, ω0² = k/m
+OK  dE/dt = −b v²
+OK  e^{rt} ⇒ r² + 2γr + ω0² = 0
+OK  raízes −γ ± √(γ² − ω0²)
+OK  soma das raízes = −2γ, produto = ω0²
+OK  subcrítico A e^{−γt} cos(ωd t + φ) resolve
+OK  subcrítico com x0, v0 (Moysés 4.1.13) resolve
+OK    x(0) = x0
+OK    v(0) = v0
+OK  ωd² + γ² = ω0² (quarto de círculo)
+OK  γ → 0 volta ao MHS
+OK  crítico (x0 + (v0 + γx0)t)e^{−γt} resolve com γ = ω0
+OK    x(0), v(0)
+OK  limite β→0 de (e^{βt} − e^{−βt})/2β = t (Moysés)
+OK  subcrítico → crítico quando ωd → 0
+OK  supercrítico C1 e^{r1 t} + C2 e^{r2 t} resolve
+OK    C1 = (v0 + (γ+β)x0)/2β, C2 = −(v0 + (γ−β)x0)/2β
+OK  γ ≫ ω0: r1 ≈ −ω0²/2γ (mais mel, mais lento)
+   ω0 = 6.3246 rad/s, T0 = 0.9935 s, b_c = 6.3246 kg/s
+OK  ω0 = 6,32 rad/s, T0 = 0,99 s
+OK  b crítico = 2√(km) = 6,32 kg/s ⇒ γ = ω0
+OK  água: γ = 0,40 s⁻¹; mel: γ = 25 s⁻¹
+OK  água: ωd = 6,312 rad/s (−0,2 %), Td = 0,9955 s  [6.3119, -0.200 %]
+OK  mel: β = 24,19; r1 = −0,813 s⁻¹ (τ 1,23 s), r2 = −49,19 s⁻¹  [r1=-0.8132, 1/|r1|=1.230]
+OK  mel: aproximação ω0²/2γ = 0,80 s⁻¹ (erro 1,6 %)
+   tempo até ficar a menos de 1 mm: {'água': np.float64(11.484), 'óleo': np.float64(1.05), 'mel': np.float64(5.683)}
+OK  água leva ~11,5 s para ficar dentro de 1 mm  [11.48]
+OK  óleo (crítico) ~1,05 s  [1.050]
+OK  mel ~5,7 s  [5.68]
+OK  crítico é o mais rápido dos três
+OK  crítico analítico: (1 + ω0t)e^{−ω0t} = 0,01 ⇒ t = 1,05 s  [1.0496]
+OK  crítico (x0>0, v0=0) nunca cruza o zero
+OK  supercrítico nunca cruza o zero
+OK  água cruza o zero primeiro (Td/4 + correção ≈ 0,25 s)  [0.259]
+   ζ ótimo para faixa de 1 %: 0.826, tempo 0.663 s (crítico 1.050 s)
+OK  ótimo com faixa de 1 % é ζ ≈ 0,83 (passa 1 % e volta), mais rápido que o crítico  [ζ=0.826]
+OK  ζ = 0,7 também ganha do crítico  [1.040]
+OK  sobrepasso de ζ≈0,83 ≈ 1 %  [0.99 %]
+OK  amplitude cai a 1/e em τ = 1/γ = 2,5 s (água)
+OK  energia média cai como e^{−2γt} (5 s: e^{−4} = 0,0183)  [0.01832]
+OK  energia cai na metade do tempo da amplitude: τ_E = 1/2γ = 1,25 s
+OK  E0 = ½ k x0² = 0,10 J
+OK  potência dissipada −b v² ≤ 0 e zera nos pontos de volta
+OK  δ = γ Td = 0,398 ⇒ cada pico 67 % do anterior  [0.3982, 0.6715]
+OK  razão entre picos na simulação = e^{−γTd}  [0.6715]
+OK  amplitude cai à metade em ln2/δ = 1,74 período (Moysés P.3)  [1.741]
+OK  carro: ω0 = 5,64 rad/s, T0 = 1,11 s  [5.641]
+OK  carro: b crítico = 2√(km) = 1,24·10⁴ kg/s  [12410]
+OK  subcrítico: raízes sobre o círculo |r| = ω0
+OK  crítico: raiz dupla em −ω0
+OK  supercrítico: raízes reais, produto ω0² (uma vai para 0, outra para −∞)
+OK  unidades: [b] = kg/s, [γ] = 1/s, [bv²] = W
+OK  espiral: raio (x, (v+γx)/ωd) = x0·√(1+(γ/ωd)²)·e^{−γt}
+
+50/50 OK

@@ -1,0 +1,532 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_final.wav v1.1)",
+ "total_s": 1229.2,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 39.84,
+   "gatilhos": [
+    [
+     "Mesmo bloco, mesma mola, e os três puxados exatamente os mesmos dez centímetros.",
+     1.82
+    ],
+    [
+     "A única diferença é o líquido",
+     7.42
+    ],
+    [
+     "Agora solta os três juntos.",
+     14.0
+    ],
+    [
+     "Então, qual deles para primeiro?",
+     24.92
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 39.84,
+   "fim": 67.85,
+   "gatilhos": [
+    [
+     "Hoje o assunto é o fim de toda oscilação: como ela para, e de quantos jeitos diferentes.",
+     41.84
+    ],
+    [
+     "Aquela equação do movimento harmônico simples está aí na tela: só a mola puxando o bloco de volta, sem perda nenhuma.",
+     51.8
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 67.85,
+   "fim": 98.33,
+   "gatilhos": [
+    [
+     "Com atrito, a amplitude vai diminuindo.",
+     71.18
+    ],
+    [
+     "Como o atrito trabalha contra o movimento, a energia mecânica não se conserva",
+     73.6
+    ],
+    [
+     "E o amortecedor do carro existe para a suspensão não ficar balançando",
+     79.32
+    ],
+    [
+     "E por que existem três jeitos completamente diferentes de parar, sendo que um deles é o que os engenheiros escolhem de propósito?",
+     91.56
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 98.33,
+   "fim": 167.03,
+   "gatilhos": [
+    [
+     "Dentro do cilindro tem um líquido, e o pistão tem uns furinhos.",
+     101.64
+    ],
+    [
+     "a força do amortecedor é proporcional à velocidade, com um sinal de menos na frente.",
+     112.48
+    ],
+    [
+     "Esse sinal de menos diz que ela aponta sempre contra o movimento:",
+     117.28
+    ],
+    [
+     "A constante de amortecimento mede o quanto o líquido segura.",
+     132.4
+    ],
+    [
+     "E a unidade sai direto da fórmula: força dividida por velocidade",
+     139.1
+    ],
+    [
+     "Esse modelo linear vale para fluido viscoso e velocidade pequena",
+     145.98
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 167.03,
+   "fim": 239.74,
+   "gatilhos": [
+    [
+     "Massa vezes aceleração igual à força da mola, que puxa para o equilíbrio, somada à força do amortecedor, que vai contra a velocidade.",
+     171.54
+    ],
+    [
+     "Divide a equação inteira pela massa",
+     179.48
+    ],
+    [
+     "A constante de amortecimento dividida por duas vezes a massa a gente chama de gama, a taxa de amortecimento.",
+     187.18
+    ],
+    [
+     "E a constante da mola sobre a massa você já conhece: é ômega zero ao quadrado",
+     200.22
+    ],
+    [
+     "Pronto, essa é a equação do oscilador amortecido",
+     208.82
+    ],
+    [
+     "gama e ômega zero têm exatamente a mesma unidade, um por segundo.",
+     221.16
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 239.74,
+   "fim": 309.62,
+   "gatilhos": [
+    [
+     "A energia mecânica total você já conhece: energia cinética do bloco mais energia potencial elástica da mola.",
+     242.24
+    ],
+    [
+     "Deriva no tempo, aplicando a regra da cadeia em cada termo",
+     248.92
+    ],
+    [
+     "A velocidade aparece multiplicando os dois termos, então coloca a velocidade em evidência.",
+     255.1
+    ],
+    [
+     "E o que sobrou dentro do parêntese acabou de sair da segunda lei de Newton:",
+     260.16
+    ],
+    [
+     "Resultado: a energia cai a uma taxa igual à constante de amortecimento vezes a velocidade ao quadrado.",
+     268.76
+    ],
+    [
+     "E olha o gráfico em cima: a energia não desce numa rampa lisa, ela desce em escada.",
+     294.02
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 309.62,
+   "fim": 368.83,
+   "gatilhos": [
+    [
+     "E quem faz isso melhor do que ninguém é a exponencial",
+     318.0
+    ],
+    [
+     "A grande vantagem da exponencial é que cada derivada só derruba essa taxa para fora:",
+     325.82
+    ],
+    [
+     "Substitui a posição e as duas derivadas na equação do movimento.",
+     334.42
+    ],
+    [
+     "Como a exponencial aparece em todos os termos, coloca ela em evidência.",
+     338.22
+    ],
+    [
+     "E uma exponencial nunca é zero, em instante nenhum, então quem tem que zerar é o parêntese.",
+     342.24
+    ],
+    [
+     "Ela tem nome: equação característica.",
+     353.94
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 368.83,
+   "fim": 439.7,
+   "gatilhos": [
+    [
+     "Aplica Bhaskara direto nessa equação do segundo grau.",
+     368.94
+    ],
+    [
+     "O quatro sai da raiz como dois, e aí o numerador inteiro tem um dois que cancela com o dois de baixo.",
+     376.86
+    ],
+    [
+     "E agora a física inteira depende do sinal do que está lá dentro da raiz: gama ao quadrado menos ômega zero ao quadrado.",
+     391.0
+    ],
+    [
+     "Três sinais possíveis, três regimes completamente diferentes.",
+     401.16
+    ],
+    [
+     "Voltando para os parâmetros da bancada, esse empate acontece quando a constante de amortecimento vale duas vezes a raiz do produto da constante da mola pela massa.",
+     428.08
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 439.7,
+   "fim": 506.38,
+   "gatilhos": [
+    [
+     "o freio é fraco, gama é menor que ômega zero, então o que fica dentro da raiz é negativo.",
+     441.96
+    ],
+    [
+     "Raiz de número negativo traz a unidade imaginária:",
+     447.58
+    ],
+    [
+     "Essa frequência amortecida é a raiz de ômega zero ao quadrado menos gama ao quadrado.",
+     456.44
+    ],
+    [
+     "E aqui entra a fórmula de Euler: a exponencial de um ângulo imaginário vira cosseno mais a unidade imaginária vezes seno.",
+     464.38
+    ],
+    [
+     "Juntando as duas, a posição é um cosseno de verdade, multiplicado por uma exponencial decrescente",
+     478.7
+    ],
+    [
+     "Essas duas curvas tracejadas que abraçam o gráfico são a envoltória.",
+     488.54
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 506.38,
+   "fim": 567.24,
+   "gatilhos": [
+    [
+     "o freio não só derruba a amplitude, ele também deixa a oscilação mais lenta.",
+     509.72
+    ],
+    [
+     "E olha que geometria bonita sai daquela raiz: a frequência amortecida ao quadrado mais gama ao quadrado dá exatamente ômega zero ao quadrado.",
+     517.74
+    ],
+    [
+     "Com os números da nossa bancada com água, a frequência cai só um fiozinho:",
+     535.62
+    ],
+    [
+     "A diferença é de apenas dois décimos de por cento.",
+     544.3
+    ],
+    [
+     "Mas quando gama encosta em ômega zero, a frequência amortecida despenca até zero.",
+     555.14
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 567.24,
+   "fim": 626.17,
+   "gatilhos": [
+    [
+     "Para encaixar isso sem sofrimento, vale escrever a mesma solução separando cosseno e seno",
+     574.02
+    ],
+    [
+     "No instante inicial, a exponencial vale um, o cosseno vale um e o seno some: o primeiro coeficiente é direto a posição inicial.",
+     580.9
+    ],
+    [
+     "Agora deriva a posição e olha de novo o começo do movimento:",
+     588.7
+    ],
+    [
+     "Isolando o segundo coeficiente, ele junta a velocidade inicial com o empurrão extra do amortecimento, dividido pela frequência amortecida.",
+     597.96
+    ],
+    [
+     "Pronto, a fórmula geral para qualquer partida.",
+     605.6
+    ]
+   ]
+  },
+  "B3-4": {
+   "ini": 626.17,
+   "fim": 681.34,
+   "gatilhos": [
+    [
+     "A envoltória da amplitude cai exponencialmente, com gama vezes o tempo no expoente.",
+     628.94
+    ],
+    [
+     "Esse tempo característico é um sobre gama:",
+     639.98
+    ],
+    [
+     "Na bancada da água, essa divisão dá dois segundos e meio.",
+     648.66
+    ],
+    [
+     "Para amortecimento fraco, olhando a média em cada ciclo, a energia vai com o quadrado da amplitude, então o expoente dobra.",
+     653.54
+    ],
+    [
+     "Por isso a energia some duas vezes mais depressa: em um segundo e vinte e cinco.",
+     660.6
+    ]
+   ]
+  },
+  "B3-5": {
+   "ini": 681.34,
+   "fim": 746.05,
+   "gatilhos": [
+    [
+     "De um pico ao seguinte passa exatamente um período amortecido, então cada altura é a anterior multiplicada pelo mesmo fator exponencial.",
+     688.34
+    ],
+    [
+     "Tirando o logaritmo da razão entre dois picos seguidos, nasce o decremento logarítmico, chamado de delta:",
+     696.6
+    ],
+    [
+     "Na nossa água, a taxa de amortecimento vezes o período dá um decremento de quase zero vírgula quatro.",
+     708.98
+    ],
+    [
+     "Jogando esse valor na exponencial, a razão entre picos sai direto:",
+     715.02
+    ],
+    [
+     "Com o logaritmo de dois, a amplitude cai pela metade em menos de duas oscilações.",
+     724.66
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 746.05,
+   "fim": 821.01,
+   "gatilhos": [
+    [
+     "aqui o freio vence a disputa, gama é maior que ômega zero, e a raiz da diferença dos quadrados, que a gente chama de beta, é um número real, sempre menor que gama.",
+     749.06
+    ],
+    [
+     "Por isso as duas raízes continuam negativas:",
+     759.24
+    ],
+    [
+     "A solução vira a soma de duas exponenciais decrescentes",
+     768.46
+    ],
+    [
+     "No mel, a taxa de amortecimento é quase quatro vezes a frequência natural, então beta fica coladinho em gama",
+     779.2
+    ],
+    [
+     "Olha o abismo entre as duas raízes:",
+     787.46
+    ],
+    [
+     "E quando o freio é muito forte, essa taxa lenta encolhe para ômega zero ao quadrado sobre duas vezes gama.",
+     805.4
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 821.01,
+   "fim": 889.44,
+   "gatilhos": [
+    [
+     "Beta zera e as duas raízes viram uma só, menos gama.",
+     822.88
+    ],
+    [
+     "E quando beta vai para zero, essa razão converge exatamente para o próprio tempo.",
+     848.3
+    ],
+    [
+     "Então o tempo vezes a exponencial também resolve a equação, e a solução geral do crítico é uma função do primeiro grau multiplicada pela exponencial.",
+     853.26
+    ],
+    [
+     "Ajustando os dois coeficientes pela posição e pela velocidade iniciais, exatamente como fizemos antes, a fórmula fecha bonita aí na tela.",
+     862.28
+    ],
+    [
+     "Com os números do óleo, solto parado de dez centímetros, dá para ver os dois fatores em ação:",
+     870.78
+    ]
+   ]
+  },
+  "B4-3": {
+   "ini": 889.44,
+   "fim": 957.77,
+   "gatilhos": [
+    [
+     "Primeiro, combinar o que significa parar: entrar de vez numa faixa bem estreita, de um milímetro em volta do equilíbrio.",
+     892.66
+    ],
+    [
+     "Para o óleo, dá para resolver na mão: a curva igual a um centésimo do deslocamento inicial crava pouco mais de um segundo.",
+     899.4
+    ],
+    [
+     "E olha o placar da corrida: óleo em um vírgula zero cinco segundo, mel em quase seis, e água em onze e meio!",
+     906.38
+    ],
+    [
+     "Solto parado, o amortecimento crítico é o mais rápido de todos entre os que nunca passam do zero.",
+     929.12
+    ],
+    [
+     "Se você aceitar que o bloco passe um único milímetro do zero e volte, dá para ser ainda mais rápido: com oitenta e três por cento do crítico, ele estaciona em dois terços de segundo.",
+     943.9
+    ]
+   ]
+  },
+  "B4-4": {
+   "ini": 957.77,
+   "fim": 1026.35,
+   "gatilhos": [
+    [
+     "Imagina um carro com motorista, mil e cem quilos, apoiado numa suspensão equivalente a uma mola de trinta e cinco mil newtons por metro.",
+     960.92
+    ],
+    [
+     "Calculando a frequência natural dessa suspensão, ela oscilaria um pouco menos de uma vez por segundo",
+     968.66
+    ],
+    [
+     "Jogando massa e mola na fórmula do crítico, o projeto pede uma constante de amortecimento na casa dos doze mil e quatrocentos quilogramas por segundo.",
+     977.94
+    ],
+    [
+     "Amortecedor gasto vira subcrítico: você passa a lombada e a carroceria fica quicando.",
+     985.98
+    ],
+    [
+     "Por isso o amortecedor de carro é projetado no crítico ou um pouquinho abaixo, exatamente como a gente acabou de ver na corrida.",
+     1002.68
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 1026.35,
+   "fim": 1084.98,
+   "gatilhos": [
+    [
+     "Olhando de lado, a curva é exatamente aquele gráfico da posição no tempo que você já domina.",
+     1035.14
+    ],
+    [
+     "Agora gira a câmera noventa graus e olha bem de frente, ao longo do eixo do tempo.",
+     1040.22
+    ],
+    [
+     "O subcrítico vira uma espiral, mergulhando para o centro.",
+     1050.5
+    ],
+    [
+     "Já o crítico e o supercrítico não dão volta nenhuma: mergulham direto para o centro",
+     1059.12
+    ],
+    [
+     "Afasta a câmera e o desenho inteiro se revela: um funil.",
+     1067.58
+    ]
+   ]
+  },
+  "B5-2": {
+   "ini": 1084.98,
+   "fim": 1153.98,
+   "gatilhos": [
+    [
+     "Desenha as duas raízes da equação característica num plano: na horizontal a parte real, que diz quão rápido apaga; na vertical a parte imaginária, que diz quão rápido oscila.",
+     1087.76
+    ],
+    [
+     "Aumenta o freio, e elas caminham sobre um círculo de raio igual à frequência natural",
+     1104.46
+    ],
+    [
+     "No amortecimento crítico, as duas raízes colidem no eixo real.",
+     1111.14
+    ],
+    [
+     "Só que o produto dessas duas raízes continua travado em ômega zero ao quadrado",
+     1122.6
+    ],
+    [
+     "E uma raiz colada no zero significa uma exponencial que quase não decai: é o mel.",
+     1131.96
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 1153.98,
+   "fim": 1194.87,
+   "gatilhos": [
+    [
+     "Uma força de freio proporcional à velocidade produz uma única equação, controlada pela disputa entre duas taxas: a do amortecimento e a da mola.",
+     1155.7
+    ],
+    [
+     "O sinal do discriminante decide o destino do movimento, separando os três regimes.",
+     1164.1
+    ],
+    [
+     "Freio fraco oscila dentro de uma envoltória exponencial, um pouco mais lento que sem freio; no empate, o crítico volta o mais rápido possível sem cruzar o zero; e freio demais escorre cada vez mais devagar.",
+     1168.76
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 1194.87,
+   "fim": 1229.2,
+   "gatilhos": [
+    [
+     "Mas e se alguém continuar empurrando esse bloco, num ritmo fixo, para sempre?",
+     1211.02
+    ]
+   ]
+  }
+ }
+}

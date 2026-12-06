@@ -1,0 +1,506 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_final.wav v1.2)",
+ "total_s": 1298.4,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 52.62,
+   "gatilhos": [
+    [
+     "Um eu solto de dez graus, o outro de setenta.",
+     12.64
+    ],
+    [
+     "Uma, duas, três... e na quinta, um está indo enquanto o outro volta.",
+     23.62
+    ],
+    [
+     "um com uma bola de aço e o outro com uma bola de madeira",
+     37.48
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 52.62,
+   "fim": 75.28,
+   "gatilhos": [
+    [
+     "Hoje é dia de pêndulo: o simples, o físico e o de torção.",
+     54.4
+    ],
+    [
+     "uma força que puxa de volta na proporção do afastamento, aceleração igual a menos ômega ao quadrado vezes a posição, e o resultado é o movimento harmônico simples.",
+     60.34
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 75.28,
+   "fim": 108.61,
+   "gatilhos": [
+    [
+     "o período é dois pi raiz do comprimento do fio sobre a aceleração da gravidade.",
+     78.22
+    ],
+    [
+     "A primeira: o período não depende da massa.",
+     84.86
+    ],
+    [
+     "A segunda: não depende da amplitude",
+     90.08
+    ],
+    [
+     "Então hoje a pergunta tem duas partes: de onde essa fórmula sai, e até onde ela vale.",
+     103.46
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 108.61,
+   "fim": 148.05,
+   "gatilhos": [
+    [
+     "o ângulo téta que o fio faz com a vertical, medido em radiano.",
+     116.4
+    ],
+    [
+     "o arco é o comprimento do fio vezes o ângulo téta.",
+     127.7
+    ],
+    [
+     "o fio não tem massa e não estica, a bolinha é um ponto, e não tem ar nem atrito no pivô.",
+     139.26
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 148.05,
+   "fim": 196.68,
+   "gatilhos": [
+    [
+     "a tração está sempre em cima do fio, e o fio é sempre perpendicular ao caminho da bolinha.",
+     155.72
+    ],
+    [
+     "Uma ao longo do fio, o peso vezes o cosseno de téta",
+     176.16
+    ],
+    [
+     "a força tangencial é menos o peso vezes o seno de téta.",
+     182.76
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 196.68,
+   "fim": 267.15,
+   "gatilhos": [
+    [
+     "massa vezes a aceleração tangencial é a força tangencial.",
+     200.26
+    ],
+    [
+     "A aceleração ao longo do arco é a derivada segunda do arco",
+     205.52
+    ],
+    [
+     "Coloca as duas coisas na equação:",
+     214.42
+    ],
+    [
+     "Agora corta a massa dos dois lados e passa o comprimento do fio dividindo:",
+     222.36
+    ],
+    [
+     "A massa cancelou.",
+     239.46
+    ]
+   ]
+  },
+  "B1-4": {
+   "ini": 267.15,
+   "fim": 309.09,
+   "gatilhos": [
+    [
+     "a tração menos a parte do peso ao longo do fio é igual à massa vezes a aceleração centrípeta.",
+     275.42
+    ],
+    [
+     "no ponto mais baixo, a tração é maior que o peso.",
+     287.3
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 309.09,
+   "fim": 366.81,
+   "gatilhos": [
+    [
+     "e o seno não é uma reta. Então, a rigor, o pêndulo não faz movimento harmônico simples.",
+     317.44
+    ],
+    [
+     "o seno escrito como uma série: téta, menos téta ao cubo sobre seis, mais téta à quinta sobre cento e vinte",
+     329.06
+    ],
+    [
+     "Em cinco graus, um décimo de por cento; em dez, meio por cento; em quinze, pouco mais de um por cento.",
+     348.04
+    ],
+    [
+     "Em trinta graus o erro já passa de quatro por cento, e em quarenta e cinco chega a onze.",
+     357.48
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 366.81,
+   "fim": 459.24,
+   "gatilhos": [
+    [
+     "téta bem menor que um radiano, e o seno de téta vira o próprio téta.",
+     368.88
+    ],
+    [
+     "A equação fica: a derivada segunda de téta é menos a gravidade sobre o comprimento do fio, vezes téta.",
+     375.2
+    ],
+    [
+     "Ômega ao quadrado é a gravidade sobre o comprimento do fio, e o ângulo é a amplitude angular vezes o cosseno de ômega vezes o tempo mais phi.",
+     388.74
+    ],
+    [
+     "E o período é dois pi sobre ômega: dois pi raiz do comprimento do fio sobre a gravidade.",
+     402.62
+    ],
+    [
+     "metro sobre metro por segundo ao quadrado, o metro cancela e sobra segundo.",
+     417.84
+    ],
+    [
+     "a \"constante da mola\" do pêndulo é o peso sobre o comprimento do fio.",
+     436.96
+    ],
+    [
+     "Esse ômega é constante, é o ritmo do vaivém. A velocidade angular do fio, a derivada de téta, muda o tempo todo:",
+     447.18
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 459.24,
+   "fim": 515.0195,
+   "gatilhos": [
+    [
+     "Substitui na fórmula.",
+     463.48
+    ],
+    [
+     "A raiz dá zero vírgula trinta e dois segundos, vezes dois pi, e o período fica em dois vírgula zero zero sete segundos.",
+     468.2
+    ],
+    [
+     "Quer dobrar o período? Não basta dobrar o fio, tem que quadruplicar.",
+     489.26
+    ],
+    [
+     "Leva o mesmo pêndulo para a Lua, e ele demora quase cinco segundos por ciclo.",
+     507.46
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 515.0195,
+   "fim": 555.37,
+   "gatilhos": [
+    [
+     "Para qualquer ângulo positivo, o seno fica abaixo da reta.",
+     518.12
+    ],
+    [
+     "a força que puxa a bolinha de volta é menor do que seria num movimento harmônico simples perfeito.",
+     528.84
+    ],
+    [
+     "então a volta demora mais: o período cresce com a amplitude.",
+     540.22
+    ],
+    [
+     "Não depende da amplitude, desde que o ângulo seja pequeno.",
+     550.18
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 555.37,
+   "fim": 664.42,
+   "gatilhos": [
+    [
+     "A energia da bolinha é a cinética, um meio da massa vezes o quadrado do comprimento vezes o quadrado da velocidade angular, mais a potencial gravitacional, peso vezes a altura que ela subiu.",
+     560.9
+    ],
+    [
+     "Isola a velocidade angular:",
+     582.44
+    ],
+    [
+     "o tempo de ir de uma ponta à outra, meio período, é a soma de cada pedacinho de ângulo dividido pela velocidade naquele ponto.",
+     596.46
+    ],
+    [
+     "Usando a série do cosseno, a diferença dos cossenos vira metade da diferença dos quadrados.",
+     615.3
+    ],
+    [
+     "A raiz de dois cancela com a de baixo, e o que sobra é uma integral clássica: dá o arco-seno.",
+     625.94
+    ],
+    [
+     "Substitui os limites: arco-seno de um menos arco-seno de menos um, pi sobre dois mais pi sobre dois, dá pi.",
+     634.2
+    ],
+    [
+     "Aí essa integral não tem primitiva entre as funções que a gente conhece: é o que se chama de integral elíptica.",
+     652.7
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 664.42,
+   "fim": 729.44,
+   "gatilhos": [
+    [
+     "o período do ensino médio vezes um mais a amplitude ao quadrado sobre dezesseis, mais um termo menor ainda, e assim vai.",
+     668.02
+    ],
+    [
+     "Em dez graus a correção é de dois décimos de por cento.",
+     689.18
+    ],
+    [
+     "Em uns vinte e três graus ela chega a um por cento.",
+     695.18
+    ],
+    [
+     "E em setenta graus, o período fica dez por cento maior.",
+     702.5
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 729.44,
+   "fim": 801.3,
+   "gatilhos": [
+    [
+     "faz um torque: menos o peso vezes essa distância vezes o seno de téta.",
+     750.34
+    ],
+    [
+     "momento de inércia vezes aceleração angular igual ao torque.",
+     758.1
+    ],
+    [
+     "Ângulo pequeno de novo, o seno vira téta",
+     765.0
+    ],
+    [
+     "Ômega ao quadrado é o peso vezes a distância, dividido pelo momento de inércia.",
+     771.26
+    ],
+    [
+     "E o período é dois pi raiz do momento de inércia sobre o peso vezes a distância.",
+     782.92
+    ],
+    [
+     "Uma bolinha num fio tem momento de inércia massa vezes comprimento ao quadrado, e a distância é o próprio comprimento:",
+     790.26
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 801.3,
+   "fim": 862.68,
+   "gatilhos": [
+    [
+     "soma a massa vezes o quadrado da metade da régua, e dá um terço da massa vezes o comprimento ao quadrado.",
+     813.82
+    ],
+    [
+     "A distância do pivô ao centro de massa é metade da régua.",
+     823.16
+    ],
+    [
+     "Coloca tudo na fórmula: a massa cancela de novo, e sobra dois pi raiz de dois terços do comprimento sobre a gravidade.",
+     829.32
+    ],
+    [
+     "para um metro, um vírgula sessenta e quatro segundos.",
+     838.98
+    ],
+    [
+     "E um pêndulo simples do mesmo tamanho leva dois vírgula zero um.",
+     844.46
+    ]
+   ]
+  },
+  "B4-3": {
+   "ini": 862.68,
+   "fim": 948.7,
+   "gatilhos": [
+    [
+     "o comprimento equivalente, momento de inércia sobre massa vezes distância.",
+     870.64
+    ],
+    [
+     "Para a régua, um terço sobre um meio: dois terços do comprimento, sessenta e sete centímetros.",
+     878.42
+    ],
+    [
+     "é o centro de oscilação.",
+     894.14
+    ],
+    [
+     "pendura ela justamente pelo centro de oscilação. A distância até o centro de massa agora é dois terços menos meio, um sexto de metro.",
+     903.36
+    ],
+    [
+     "O momento de inércia nesse novo ponto sai do teorema dos eixos paralelos, um nono da massa, e o comprimento equivalente dá de novo dois terços.",
+     914.18
+    ],
+    [
+     "O período é o mesmo pendurando pelo pivô ou pelo centro de oscilação.",
+     926.1
+    ]
+   ]
+  },
+  "B4-4": {
+   "ini": 948.7,
+   "fim": 1012.89,
+   "gatilhos": [
+    [
+     "Modelo mais simples: a perna é uma régua pendurada pela ponta.",
+     958.1
+    ],
+    [
+     "Um tiranossauro com perna de uns três metros: o período dá perto de três segundos.",
+     964.52
+    ],
+    [
+     "Quatro metros a cada ciclo de três segundos: um vírgula quatro metro por segundo, uns cinco quilômetros por hora.",
+     974.42
+    ],
+    [
+     "o ritmo cai com a raiz do comprimento da perna.",
+     984.48
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 1012.89,
+   "fim": 1093.18,
+   "gatilhos": [
+    [
+     "para torção pequena o torque é proporcional ao ângulo, com sinal trocado: menos a constante de torção vezes téta.",
+     1028.5
+    ],
+    [
+     "Essa constante de torção depende do fio: fio longo e fino torce fácil; curto e grosso é duro.",
+     1037.079
+    ],
+    [
+     "momento de inércia vezes aceleração angular igual ao torque",
+     1048.46
+    ],
+    [
+     "Ômega é raiz da constante de torção sobre o momento de inércia, e o período é dois pi raiz do momento de inércia sobre a constante de torção.",
+     1056.02
+    ],
+    [
+     "Não tem seno nenhum nessa conta: a lei do fio já nasce linear.",
+     1069.94
+    ],
+    [
+     "Confere a unidade: quilograma metro quadrado sobre newton metro, e sobra segundo.",
+     1081.96
+    ]
+   ]
+  },
+  "B5-2": {
+   "ini": 1093.18,
+   "fim": 1168.14,
+   "gatilhos": [
+    [
+     "o momento de inércia é meia massa vezes raio ao quadrado, um centésimo de quilograma metro quadrado.",
+     1096.9
+    ],
+    [
+     "Isola a constante de torção na fórmula do período: dá quase um décimo de newton metro por radiano.",
+     1104.8
+    ],
+    [
+     "Como o período vai com a raiz do momento de inércia, a razão dos períodos ao quadrado dá a razão dos momentos de inércia: zero vírgula zero dois dois cinco.",
+     1118.98
+    ],
+    [
+     "E o relógio mecânico de pulso é um pêndulo de torção:",
+     1141.0
+    ],
+    [
+     "E como um fio fino torce com quase nada, a balança de torção mede forças minúsculas:",
+     1154.94
+    ]
+   ]
+  },
+  "B5-3": {
+   "ini": 1168.14,
+   "fim": 1226.31,
+   "gatilhos": [
+    [
+     "o desnível, o dobro desse deslocamento, é uma coluna de água sobrando, cujo peso puxa tudo de volta.",
+     1178.76
+    ],
+    [
+     "Massa da coluna toda vezes a aceleração é igual a menos o peso da sobra.",
+     1189.18
+    ],
+    [
+     "A densidade e a seção cancelam: ômega ao quadrado é duas vezes a gravidade sobre o comprimento da coluna.",
+     1201.14
+    ],
+    [
+     "Meio metro de água no tubo balança com um segundo de período.",
+     1211.16
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 1226.31,
+   "fim": 1264.82,
+   "gatilhos": [
+    [
+     "ômega ao quadrado é quem puxa de volta dividido por quem resiste.",
+     1236.62
+    ],
+    [
+     "A mola sobre a massa, a gravidade sobre o fio, o peso vezes a distância sobre o momento de inércia, o fio torcido sobre o disco, a gravidade sobre a coluna de água.",
+     1243.42
+    ],
+    [
+     "desvio pequeno.",
+     1256.8
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 1264.82,
+   "fim": 1298.4,
+   "gatilhos": [
+    [
+     "empurra de leve, e ela também faz movimento harmônico simples.",
+     1283.5
+    ]
+   ]
+  }
+ }
+}

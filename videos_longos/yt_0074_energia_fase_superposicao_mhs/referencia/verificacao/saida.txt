@@ -1,0 +1,79 @@
+OK    U = ∫0^x k s ds = ½ k x²
+OK    trabalho da mola W = −∫ k s ds = −ΔU
+OK    K = ½ m A² ω² sen²(ωt+φ)
+OK    K = ½ k A² sen² (usando m ω² = k)
+OK    U = ½ k A² cos²
+OK    E = K + U = ½ k A²
+OK    dE/dt = v·(m a + k x)
+OK    dE/dt = 0 na solução (com ω² = k/m)
+OK    v(x)² = ω²(A² − x²) a partir da energia
+OK    v² = ω²(A² − x²) na solução
+OK    sen² θ = (1 − cos 2θ)/2
+OK    média de K num período = E/2
+OK    média de U num período = E/2
+OK    E = ½·200·0,020² = 0,040 J
+OK    v_max = √(2E/m) = 0,40 m/s
+OK    x = A/2: U = 0,010 J = E/4
+OK    x = A/2: K = 0,030 J
+OK    x = A/2: v = √0,12 ≈ 0,346 m/s = (√3/2)·0,40
+OK    K = U em x = A/√2 ≈ 1,41 cm
+OK    ½kx0² + ½mv0² = ½kA² ⇒ A² = x0² + v0²/ω² (com m = k/ω²)
+OK    v0/ω = 0,40/20 = 0,020 m
+OK    A² = 0,000225 + 0,000400 = 0,000625
+OK    A = 0,025 m
+OK    E da largada = 0,0225 + 0,0400 = 0,0625 J = ½·200·0,025²
+OK    A > x0 quando v0 ≠ 0
+OK    Moysés (3.2.25): x0 cos ωt + (v0/ω) sen ωt resolve e tem x(0)=x0, v(0)=v0
+OK    E = ½ m ω² A² (∝ A² e ω²)
+OK    x(0) = A cos φ, v(0) = −Aω sen φ
+OK    tan φ = −v0/(ω x0)
+OK    cos φ = 0,015/0,025 = 0,6
+OK    sen φ = −0,020/0,025 = −0,8
+OK    φ = −0,927 rad ≈ −53,1° (4º quadrante)
+OK    tan φ = −0,40/(20·0,015) = −4/3
+OK    armadilha: atan(−4/3) + π = 2,214 rad daria x0 < 0
+OK    x(t) = 0,025 cos(20t − 0,927) reproduz x0 = 0,015 e v0 = 0,40
+OK    projeção de Q no eixo x = A cos(ωt+φ)
+OK    |v_Q| = ωA (MCU)
+OK    projeção de v_Q = −ωA sen(ωt+φ) = v
+OK    a_Q centrípeta: a_Q = −ω² Q, |a_Q| = ω²A
+OK    projeção de a_Q = −ω² x = a
+OK    sombra do pino da roda (gancho do EP. 01): R cos ωt
+OK    (x, −v/ω) = (A cos θ, A sen θ) = Q
+OK    x² + (v/ω)² = A² (círculo de raio A)
+OK    E = ½k[x² + (v/ω)²]: raio² ∝ energia
+OK    no plano (x, v) é elipse de semieixos A e ωA
+OK    ponto (x, v/ω) gira no sentido horário
+OK    x2 = A cos(ωt+φ+Δφ): Δφ = π/2 ⇒ x2 adiantado T/4
+OK    Δφ = π ⇒ x2 = −x1 (oposição)
+OK    linearidade: x1'' = −ω²x1, x2'' = −ω²x2 ⇒ (x1+x2)'' = −ω²(x1+x2)
+OK    soma = Xc cos ωt − Yc sen ωt (componentes do fasor)
+OK    A² = Xc² + Yc² = A1² + A2² + 2A1A2 cos(φ2 − φ1)
+OK    A cos(ωt+φ) = A cosφ cos ωt − A senφ sen ωt ⇒ A cosφ = Xc, A senφ = Yc ⇒ tan φ = Yc/Xc
+OK    3 cm + 4 cm, Δφ = 0 ⇒ 7 cm
+OK    3 cm + 4 cm, Δφ = π/2 ⇒ 5 cm
+OK    3 cm + 4 cm, Δφ = π ⇒ 1 cm
+OK    Δφ = π/2: fase da resultante tan φ = 4/3 ⇒ 53,1° (com φ1 = 0)
+OK    Δφ = 2π/3: 3 e 4 ⇒ √13 ≈ 3,61 cm
+OK    mesma soma é MHS de mesma ω (numérico)
+OK    cos a + cos b = 2 cos((a−b)/2) cos((a+b)/2)
+OK    439 + 441 Hz (Moysés): portadora 440 Hz
+OK    envelope cos(2π·1·t): 1 Hz
+OK    |envelope| pulsa 2 vezes por segundo: f_bat = |f1 − f2| = 2 Hz
+OK    |cos(πΔf t)| tem período 1/Δf
+OK    amplitudes diferentes: envelope entre |A1−A2| e A1+A2 (3 e 4 ⇒ 1 a 7)
+OK    x²/A² + y²/B² − 2xy cosδ/(AB) = sen²δ
+OK    δ = 0: reta y = (B/A)x
+OK    δ = π: reta y = −(B/A)x
+OK    δ = π/2: x²/A² + y²/B² = 1 (elipse nos eixos)
+OK    A = B, δ = −π/2: x² + y² = A², anti-horário = MCU
+OK    δ = +π/2 gira no sentido horário
+OK    1:2 com δ = 0: x = cos t, y = cos 2t ⇒ y = 2x² − 1 (parábola)
+OK    1:2: num ciclo da figura, 2 toques no topo e 1 na borda direita
+OK    3:2: curva fecha em t = 2π (mmc dos períodos 2π/3 e π)
+OK    razão irracional (1 : √2) não fecha: cos(√2·2π) ≠ 1
+OK    P.3: ω = 100, A = 0,02, φ = −π/3, colisão π/120 s, E = 0,04 J
+OK    P.17: K = 3U após τ/4 ⇒ sen²φ = 1/4 ⇒ φ = ±π/6 ± π
+OK    P.24: cos(ωt − π/6) + sen ωt = √3 cos(ωt − π/3)
+
+77/77 OK

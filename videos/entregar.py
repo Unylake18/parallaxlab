@@ -36,7 +36,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = Path(os.environ.get("PARALLAX_ENTREGAS", ROOT / "entregas"))
 REGISTRO = json.loads((ROOT / "videos" / "entregas_registro.json").read_text(encoding="utf-8"))
 SERIES = {"POR TRÁS DA FÓRMULA": "Por Trás da Fórmula", "DA EQUAÇÃO AO FENÔMENO": "Da Equação ao Fenômeno",
-          "EXERCÍCIO RESOLVIDO": "Exercício Resolvido", "ABSURDO CALCULÁVEL": "Absurdo Calculável", "CÁLCULO III": "Cálculo III"}
+          "EXERCÍCIO RESOLVIDO": "Exercício Resolvido", "ABSURDO CALCULÁVEL": "Absurdo Calculável", "CÁLCULO III": "Cálculo III", "FÍSICA II": "Física II"}
 IMG = {".png", ".jpg", ".jpeg", ".webp"}
 
 

@@ -1,0 +1,82 @@
+OK   B1 ∂y/∂t = ωA sen(kx − ωt + φ) (velocidade da conta)
+OK   B1 ∂y/∂x = −kA sen(kx − ωt + φ) (inclinação da foto)
+OK   B2-1 A cos(ω(t − x/v)) = A cos(kx − ωt) com k = ω/v
+OK   B2-2 kλ = 2π ⇒ λ = 2π/k
+OK   B2-2 v = ω/k = (2π/T)/(2π/λ) = λ/T = λf
+OK   B2 bancada v = √(2,0/2,0) = 1,0 m/s
+OK   B2 ω = 2π·0,50 = π rad/s ≈ 3,14
+OK   B2 T = 1/f = 2,0 s
+OK   B2 λ = v/f = 1,0/0,50 = 2,0 m
+OK   B2 k = 2π/λ = π rad/m ≈ 3,14 rad/m
+OK   B2-3 F_T = 8,0 N: v = √(8,0/2,0) = 2,0 m/s
+OK   B2-3 λ = 2,0/0,50 = 4,0 m (dobra com f fixa)
+OK   B2-3 k = 2π/4,0 = π/2 rad/m ≈ 1,57
+OK   B2-4 d(kx − ωt + φ)/dt = 0 ⇒ dx/dt = ω/k (velocidade de fase)
+OK   B2-4 Δφ = kΔx; Δx = λ/2 ⇒ π (oposição); Δx = λ ⇒ 2π (em fase)
+OK   B2-4 bancada: contas a 0,50 m ⇒ Δφ = π·0,50 = π/2 (quarto de ciclo)
+OK   B2-5 varal λ = 12,0/2,00 = 6,00 m
+OK   B2-5 varal k = 2π/6,00 = 1,05 rad/m
+OK   B2-5 varal ω = 2π·2,00 = 12,6 rad/s
+OK   B2-5 varal T = 0,500 s
+OK   B2-5 varal k·3,00 = π
+OK   B2-5 varal y(3,00 m, t) = A cos(π − ωt) = −A cos(ωt)
+OK   B3-1 máx. da senoide kA = π·0,050: tg θ = 0.157; sen θ = 0.1551 (erro 1.2 %); cos θ = 0.9879
+OK   B3-1 rampa do pulso do gancho: tg θ = 0.2; sen θ = 0.1961 (erro 1.9 %); cos θ = 0.9806
+OK   B3 kA = π·0,050 = 0,157
+OK   B3-3 lim Δx→0 [y'(x+Δx) − y'(x)]/Δx = y'' para y = x**4 + 3*x**2
+OK   B3-3 lim Δx→0 [y'(x+Δx) − y'(x)]/Δx = y'' para y = sin(3*x)
+OK   B3-3 lim Δx→0 [y'(x+Δx) − y'(x)]/Δx = y'' para y = exp(-x**2)
+OK   B3-4 μΔx·a = F_T·Δx·y'' ⇔ a = (F_T/μ) y''
+OK   B3-4 unidade de F_T/μ: N/(kg/m) = (kg·m/s²)·(m/kg) = m²/s²
+OK   B3-5 (y(x+a) − 2y(x) + y(x−a))/a² → y'' para y = sin(2*x)
+OK   B3-5 (y(x+a) − 2y(x) + y(x−a))/a² → y'' para y = x**4
+OK   B3-5 (y(x+a) − 2y(x) + y(x−a))/a² → y'' para y = exp(x)
+OK   B3-5 (F_T/a)/(μa) = (F_T/μ)·1/a²
+OK   H1 inclinação das rampas = 0,060/0,30 = 0,20
+OK   H1 velocidade da conta na rampa |v_y| = v·0,20 = 0,20 m/s
+OK   H1 aceleração na rampa reta = v²·0 = 0
+OK   H1 quina do topo: y'' ≈ −0,40/0,050 = −8,0 /m ⇒ a ≈ −8,0 m/s²
+OK   H1 quinas da base: y'' ≈ 0,20/0,050 = 4,0 /m ⇒ a ≈ 4,0 m/s²
+OK   H1 numérico: a no topo = -8.00 m/s² ≈ −8,0
+OK   H1 numérico: a no meio da rampa = 3.5e-10 ≈ 0
+OK   H1 v2 numérico: a na quina da base = 4.00 m/s² ≈ +4,0
+OK   H1 v2 numérico: conta da rampa em x = 0.10 m tem a = 0.0e+00 ≈ 0
+OK   H1 v2 numérico: conta da rampa em x = 0.20 m tem a = 0.0e+00 ≈ 0
+OK   H1 v2 seta contínua: salto máximo entre passos de 1 mm = 0.16 m/s² (< 0,2)
+OK   B4-1 regra da cadeia: ∂u/∂t = −v, ∂u/∂x = 1
+OK   B4-1 ∂²f/∂t² = v² f''
+OK   B4-1 ∂²f/∂x² = f''
+OK   B4-2 v² f'' = (F_T/μ) f'' para f'' ≠ 0 ⇔ v = √(F_T/μ)
+OK   B4-2 g(x + vt) também resolve (mesmo v²)
+OK   B4-3 senoide: ∂²y/∂t² = −ω² y
+OK   B4-3 senoide: ∂²y/∂x² = −k² y
+OK   B4-3 −ω² y = (F_T/μ)(−k² y) ⇒ ω/k = √(F_T/μ)
+OK   B4-3 bancada ω/k = π/π = 1,0 m/s = √(F_T/μ)
+OK   B4-3 velocidade máx. da conta ωA = π·0,050 = 0,157 m/s (≈ 1/6 de v)
+OK   B4-4 Moysés: √(100/0,010) = 100 m/s
+OK   B4-4 mina F_T = 20,0·9,80 = 196 N
+OK   B4-4 mina μ = 2,00/80,0 = 0,0250 kg/m
+OK   B4-4 mina v = √(196/0,0250) = √7840 = 88,5 m/s
+OK   B4-4 mina λ = 88,5/2,00 = 44,3 m
+OK   B4-4 mina 80,0/44,3 = 1,81 comprimentos de onda
+OK   B4-4 mina: tempo de subida 80,0/88,5 = 0,904 s
+OK   B4-4 mina (nota): no topo F_T = 22,0·9,80 = 216 N ⇒ v = 92,9 m/s
+OK   B5-1 y = ½[y₀(x − vt) + y₀(x + vt)] resolve a equação (v² = F_T/μ)
+OK   B5-1 y(x,0) = y₀(x)
+OK   B5-1 ∂y/∂t(x,0) = ½[−v y₀' + v y₀'] = 0 (solta do repouso)
+OK   B5-1 cada metade tem 3,0 cm de altura
+OK   B5-1 os dois pulsos se separam em t = b/v = 0,30 s
+OK   B5-1 em t = 1,0 s os centros estão a ±1,0 m
+OK   BANCADA corda pendurada no ar: flecha μgL²/8F_T = 19.6 m (impossível) ⇒ corda deitada numa mesa lisa
+OK   BANCADA peso por metro μg = 19.6 N/m ≫ força de curvatura F_T·k²A = 0.99 N/m
+OK   B2-1 v2 frente sem degrau em t = 0.0 s: y(frente) = A cos(k·xf − ωt) = 3.1e-18
+OK   B2-1 v2 frente sem degrau em t = 0.7 s: y(frente) = A cos(k·xf − ωt) = 3.1e-18
+OK   B2-1 v2 frente sem degrau em t = 2.3 s: y(frente) = A cos(k·xf − ωt) = -4.1e-17
+OK   B2-1 v2 mão em t = −0,5 s: cos(−π/2) = 0 e subindo (−ω sen(−π/2) > 0)
+OK   B2-5 v2 x = 3,00 m = λ/2 ⇒ kx = (2π/6,00)·3,00 = π
+OK   B3-3 v2 unidade: (kg·m/s²)/(kg/m) = m²/s²
+OK   B3-4 v2 (−0,20 − 0,20)/0,050 = −8,0
+OK   B5-1 v2 separação t = b/v = 0,30/1,0 = 0,30 s
+OK   S2 v2 densidade de energia: zero na crista (0.0e+00) e máxima no cruzamento por zero (fase π/2: 1.571 rad)
+
+80 OK, 0 falhas

@@ -1,0 +1,200 @@
+== Receita: x = A cos(wt+phi) resolve m x'' = -k x com w^2 = k/m
+[OK] x'' = -w^2 x
+[OK] A^2 = x0^2 + (v0/w)^2 a partir de x(0), v(0)
+
+== E1 · Sears 13.21: x = 7,40 cm cos(4,16 t − 2,42), m = 1,50 kg
+T = 1.5104 s, k = 25.958 N/m, vmax = 0.3078 m/s, Fmax = 1.9209 N
+[OK] T = 2π/ω = 1,51 s
+[OK] k = m ω² = 26,0 N/m
+[OK] v_max = Aω = 0,308 m/s
+[OK] F_max = kA = 1,92 N
+[OK] F_max = m a_max (mesmo número)
+t=1 s: fase = 1.7400 rad = 99.69°, x = -1.246 cm, v = -30.34 cm/s, a = 21.57 cm/s², F = 0.3235 N
+[OK] fase em t = 1 s = 1,74 rad (≈ 99,7°, 2º quadrante)
+[OK] x(1 s) = −1,25 cm
+[OK] v(1 s) = −30,3 cm/s
+[OK] a(1 s) = +21,6 cm/s²
+[OK] a = −ω² x em t = 1 s
+[OK] F(1 s) = +0,324 N = m a
+[OK] x < 0 e v < 0 (afastando-se para a esquerda) e a > 0 (freando)
+[OK] leitura pelos números redondos da tela: 7,40·cos(1,74) ≈ −1,25
+[OK] cos(1,74) = −0,168 e sen(1,74) = 0,986
+
+== E2 · Moysés P.8: bloquinho m sobre M, atrito estático μe
+[OK] A_max = μ g (m+M)/k (resposta do livro)
+[OK] A_max = μ g / ω²
+ω = 20.000 rad/s, A_max = 0.980 cm
+[OK] números: ω = 20 rad/s, A_max = 0,98 cm
+[OK] com A = 2,0 cm, a_max = 8,0 m/s² > μg = 3,92 m/s² (escorrega)
+[OK] atrito pedido no extremo: f = m ω² A_max = μ m g = 0,392 N
+
+== E3 · Sears 13.79: prato 0,200 kg, k = 400 N/m, carne 2,2 kg de 0,40 m
+v = 2.8000 m/s, V = 2.5667 m/s, Δ = 0.05390 m, ω = 12.9099 rad/s, V/ω = 0.1988 m, A = 0.2060 m, T = 0.4867 s
+[OK] v da queda = √(2gh) = 2,80 m/s
+[OK] momento: V = 2,2·2,80/2,4 = 2,57 m/s
+[OK] novo equilíbrio desce m_c g/k = 0,0539 m (5,39 cm)
+[OK] ω = √(400/2,4) = 12,9 rad/s
+[OK] V/ω = 0,199 m
+[OK] A = √(0,0539² + 0,199²) = 0,206 m
+[OK] T = 2π/ω = 0,487 s
+[OK] energia confere: ½(2,4)V² + ½kΔ² = ½kA² (≈ 8,49 J)
+K antes = 8.6240 J, K depois = 7.9053 J, perdida = 0.7187 J (8.33 %)
+[OK] colisão perde 0,72 J (8,3 %) = m_p/(m_c+m_p) da cinética
+[OK] y para baixo: na colisão y0 = −Δ (acima do novo equilíbrio) e v0 = +V
+[OK] Q13.4: no extremo v = 0, a energia toda é ½kA² e não muda; A igual
+[OK] Q13.4: ω' = √(k/m_b) > √(k/(m_b+m_p)) (frequência sobe, período cai)
+[OK] Q13.4: K_max = ½kA² igual; v_max = A√(k/m_b) sobe
+
+== E4-1 · Sears 13.74: m = 0,200 kg, k = 10,0 N/m, U0 = 0,140 J, K0 = 0,060 J
+E = 0.2 J, A = 0.2000 m, ω = 7.0711, x0 = -0.1673 m, v0 = 0.7746 m/s, cos φ = -0.8367, sen φ = -0.5477, φ = -2.5620 rad = -146.79°, arctan = 0.5796
+[OK] E = 0,200 J; A = √(2E/k) = 0,200 m
+[OK] U(A/2) = E/4 = 0,050 J
+[OK] K = U em x = ±A/√2 = ±0,141 m
+[OK] x0 = −√(2U0/k) = −0,167 m; v0 = +√(2K0/m) = +0,775 m/s; ω = 7,07 rad/s
+[OK] cos φ = −0,837 e sen φ = −0,548 (3º quadrante)
+[OK] φ = −2,56 rad (≈ −147°)
+[OK] arctan dá +0,580 rad: erra por π
+[OK] φ reproduz x0 e v0
+[OK] cos² + sen² = 1 (0,700 + 0,300)
+
+== E4-2 · Moysés P.17: em t = T/4, K = 3U ⇒ φ
+[OK] x(T/4) = A cos(π/2 + φ) = −A sen φ
+[OK] K(T/4) = ½kA² cos²φ
+[OK] K = 3U ⇔ tg²φ = 1/3
+[OK] as quatro: ±π/6 e ±5π/6 (= ±π/6 ± π) satisfazem K = 3U
+[OK] não há outras em (−π, π]: solveset dá 4 soluções
+[OK] U = E/4 e K = 3E/4 (sen²φ = 1/4)
+
+== E5 · Sears 13.81: barco, A = 20 cm, T = 3,5 s, convés a 10 cm do cais
+θ = 60.0°, janela = 1.1667 s
+[OK] cos θ = 10/20 ⇒ θ = 60°
+[OK] arco de 120° = 1/3 da volta ⇒ T/3 = 1,17 s
+[OK] massa do passageiro (60 kg) e do barco não entram
+
+== E6 · Moysés P.3: m = 10 g, k = 100 N/m, ±1 cm, ±√3 m/s
+ω = 100.0, A = 0.02000 m, cos φ = 0.5000, sen φ = -0.8660, φ = -1.04720 = -60.00°
+[OK] ω = √(100/0,010) = 100 rad/s
+[OK] v0/ω = √3 cm; A = √(1 + 3) cm = 2 cm
+[OK] partícula 2: cos φ = 1/2, sen φ = −√3/2 ⇒ φ2 = −π/3
+[OK] partícula 1: φ1 = 2π/3 = φ2 + π ⇒ x1 = −x2
+[OK] colisão (x2 = 0 pela 1ª vez): 100t − π/3 = π/2 ⇒ t = π/120 s = 26,2 ms
+[OK] pelo círculo: 150° de 360° de T = 2π/100 s
+[OK] antes disso afastam-se até 2 cm em t = π/300 s
+[OK] energia total = 2·½kA² = 0,04 J = soma inicial (0,015 + 0,005)·2
+
+== E7 · Moysés P.18 + mola cortada
+[OK] (a) massa entre as molas: F = −(k1 + k2) y
+[OK] (b) em série: k_ef = k1 k2/(k1 + k2)
+[OK] ω_a = 20 rad/s e ω_b = √75 = 8,66 rad/s (k1 = 100, k2 = 300, m = 1,00 kg)
+[OK] ω_a/ω_b = 2,31 (√(16/3))
+[OK] mola cortada: duas metades em série dão k ⇒ cada metade = 2k
+[OK] f com meia mola = √2 · f (f1/f2 = 1/√2)
+[OK] gravidade só desloca o equilíbrio (mesmo ω)
+
+== E8-1 · Sears 13.86: sino silencioso
+L = 0.8824 m, T sino = 1.8853 s, T badalo = 1.8853 s
+[OK] L = I/(M d) = 18/(34·0,60) = 0,882 m
+[OK] T do sino = T do badalo = 1,88 s
+[OK] massa do badalo (1,8 kg) não entra
+[OK] unidade: (kg·m²)/(kg·m) = m
+
+== E8-2 · Moysés P.15: barra de comprimento l, pivô a s do centro
+[OK] d/ds[(l²/12 + s²)/s] = 0 ⇒ s = l/(2√3)
+[OK] s* = raio de giração (s*² = l²/12)
+[OK] T_min = 2π √(l/(√3 g)) (resposta do livro)
+[OK] T_min = 2π √(2 s*/g) (l_eq = 2s*)
+[OK] é mínimo: segunda derivada > 0
+l = 1 m: s* = 0.2887 m, T_min = 1.5251 s, T pela ponta = 1.6388 s
+[OK] l = 1,00 m: s* = 0,289 m, T_min = 1,52 s; pela ponta 1,64 s
+[OK] s → 0: T → ∞ (pivô no CM não oscila)
+
+== E8-3 · Moysés P.14: aro e disco de diâmetro l pendurados pela borda
+[OK] aro: I_O = MR² + MR² = 2MR²; l_eq = 2R = l ⇒ τ_a = τ
+[OK] disco: I_O = ½MR² + MR²; l_eq = 3R/2 = 3l/4 ⇒ τ_b = (√3/2) τ
+
+== E9-1 · Moysés P.12: E = a(q̇² + ω² q²) ⇒ MHS
+[OK] dE/dt = 2a q̇ (q̈ + ω² q)
+
+== E9-2 · Moysés P.13: bolinha rolando no fundo da calha de raio R
+[OK] K = ½ m v² + ½ (2/5 m r²)(v/r)² = (7/10) m v²
+[OK] U ≈ ½ m g (R − r) θ² (Taylor de 1 − cos θ)
+[OK] ω² = (5/7) g/(R − r) ⇒ (5/7) g/R para R ≫ r
+[OK] deslizando (sem rolar, sem atrito): ω² = g/R; razão dos períodos √(7/5) = 1,183
+R = 0,50 m: T desliza = 1.4192 s, T rola = 1.6793 s
+[OK] R = 0,50 m: 1,42 s deslizando × 1,68 s rolando
+[OK] a massa e o raio da bolinha (r ≪ R) não entram; o 2/5 entra
+[OK] dinâmica: (I + m r²) α = −m g r sen θ com α = (R−r)θ̈/r dá o mesmo ω²
+
+== E9-3 · Moysés P.21: HCl, U(r) = −K e²/r + B/r¹⁰, r0 = 1,28 Å
+[OK] U'(r0) = 0 ⇒ B = K e² r0⁹/10
+[OK] k = U''(r0) = −2Ke²/r0³ + 11Ke²/r0³ = 9Ke²/r0³
+k = 988.77 N/m
+[OK] k = 989 N/m (resposta do livro)
+μ = 1.6139e-27 kg (0.9722 u), f = 1.2457e+14 Hz
+[OK] μ = (1·35)/(1+35) u = 0,972 u = 1,61·10⁻²⁷ kg
+[OK] f = (1/2π)√(k/μ) = 1,24·10¹⁴ Hz (resposta do livro)
+[OK] com 35,5 u o resultado fica igual a 3 algarismos
+[OK] plausibilidade: medido ≈ 8,66·10¹³ Hz (infravermelho); modelo ~40 % acima, mesma ordem
+[OK] unidade: (N·m²/C²)·C²/m³ = N/m
+
+== E10-1 · Moysés P.24: x1 = cos(ωt − π/6), x2 = sen ωt
+[OK] x1 + x2 = √3 cos(ωt − π/3)
+[OK] sen ωt = cos(ωt − π/2)
+[OK] componentes do ponteiro: (cos(−30°) + 0, sen(−30°) − 1) = (√3/2, −3/2)
+[OK] módulo √(3/4 + 9/4) = √3; ângulo arctan(−3/2 ÷ √3/2) = −60° (4º quadrante)
+[OK] lei dos cossenos: A² = 1 + 1 + 2·cos 60° = 3
+
+== E10-2 · Sears 16.41: violino × 440 Hz, batimento 3 Hz → 4 Hz apertando
+[OK] f_bat = |f − 440| = 3 ⇒ 437 ou 443 Hz
+[OK] apertar a corda sobe f; 443 → 444 dá 4 Hz (437 → 438 daria 2 Hz) ⇒ era 443 Hz
+[OK] para afinar: afrouxar (descer de 443 para 440)
+[OK] cos a + cos b = 2 cos((a−b)/2) cos((a+b)/2): envelope com f_bat = f1 − f2
+
+== E10-3 · Moysés P.25: Lissajous 1:2
+[OK] (b) y = A cos 2ωt = A(1 − 2 sen²ωt) = A − 2x²/A: parábola
+[OK] (b) vértice (0, A), pontas (±A, −A): é um arco que vai e volta
+[OK] (a) y = 2A sen ωt cos ωt ⇒ y² = 4x²(1 − x²/A²): o 8 deitado
+[OK] (a) cruza a origem (x = 0 ⇒ y = 0) e tem |y|max = A em x = ±A/√2
+[OK] razão 1:2: x completa 1 volta enquanto y completa 2
+
+== N1 · Sears 13.69: esfera que deixa o prato
+[OK] ω² = k/(m_prato + m_esfera) = 185/1,775 = 104,2 s⁻²; ω = 10,21 rad/s
+[OK] na esfera: N − m g = m a; descola quando N = 0 ⇒ a = −g (para baixo, de módulo g)
+[OK] a = −ω² x = −g ⇒ x = g/ω² = 0,0940 m ACIMA do equilíbrio
+[OK] precisa A > g/ω² para descolar: 0,150 > 0,094
+[OK] (a) altura acima de A: 0,150 + 0,094 = 0,244 m
+[OK] (b) x = −A cos ωt = +0,094 ⇒ cos ωt = −0,627 ⇒ ωt = 2,249 rad (128,8°)
+[OK] (b) t = 2,249/10,21 = 0,220 s
+[OK] (c) v = ω√(A² − x²) = 10,21·√(0,0225 − 0,00884) = 1,19 m/s (para cima)
+[OK] (c) confere pela derivada: v = Aω sen ωt
+[OK] (d) depois de solta: sobe v²/2g = 0,0726 m acima do ponto em que soltou
+[OK] (Moysés P.11 com os mesmos passos: ω = 20, A = 4 cm ⇒ 2,45 cm e 2,04 cm, resposta do livro)
+[OK] dica do livro: não descola na velocidade máxima (lá a = 0, N = mg)
+
+== N2 · Moysés P.9 + Sears 13.72: densímetro (corpo que boia)
+[OK] equilíbrio: ρ g V₀ = M g ⇒ M = ρ V₀
+[OK] afundar y: empuxo extra −ρ g A y ⇒ k_ef = ρ g A
+[OK] ω² = ρ g A / M = g A / V₀ (resposta do Moysés)
+[OK] Sears 13.72(c): T = 2π√(M/(ρ g A))
+[OK] números: A = 0,50 cm², V₀ = 60 cm³ ⇒ ω = 2,86 rad/s, T = 2,20 s
+[OK] não depende da densidade do líquido (ρ cancela)
+
+== N3 · Moysés P.19: pêndulo com mola no meio
+[OK] torque: −m g l θ − k (l θ/2)(l/2)
+[OK] ω² = (m g l + k l²/4)/(m l²) = g/l + k/(4m) (resposta do livro)
+[OK] números: l = 1,0 m, m = 0,50 kg, k = 20 N/m ⇒ ω² = 9,8 + 10 = 19,8, T = 1,41 s (sem mola 2,01 s)
+[OK] k → 0 volta ao simples; g → 0 vira massa–mola com k/4 (mola no meio do braço)
+
+== N4 · Moysés P.16: arame em V de 60°
+[OK] CM de cada braço a l/2 do vértice, a 30° da vertical ⇒ d = (l/2) cos 30° = √3 l/4
+[OK] I_O = 2·(m l²/3); T = 2π√(I/(2m g d)) = (4π/3)√(√3 l/g) (resposta do livro)
+[OK] l_eq = I/(M d) = (2ml²/3)/(2m·√3l/4) = 4l/(3√3) ≈ 0,770 l
+[OK] l = 0,50 m ⇒ T = 1,25 s (pêndulo simples de 0,385 m)
+
+== N5 · Sears 13.93: mola com massa
+[OK] K_mola = ∫ ½ (M/L dl)(v l/L)² = M v²/6
+[OK] E = ½(m + M/3) v² + ½ k x² ⇒ ω² = k/(m + M/3); M' = M/3
+[OK] números: k = 160 N/m, m = 0,40 kg, M = 0,12 kg ⇒ ω = 19,07 rad/s (sem massa: 20,0), 4,7 % mais lenta
+[OK] M → 0 volta a k/m
+
+TOTAL: 140/140 OK

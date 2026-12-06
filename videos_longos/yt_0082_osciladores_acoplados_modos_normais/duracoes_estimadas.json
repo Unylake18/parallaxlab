@@ -1,0 +1,654 @@
+{
+ "fonte": "narração v1.1, estimado (0,15 + palavras/3 + 0,35)",
+ "total_s": 1112.31,
+ "ancoras": {
+  "H1": {
+   "palavras": 162,
+   "ini": 0.0,
+   "fim": 54.5,
+   "dur": 54.5,
+   "gatilhos": [
+    [
+     "Puxa os dois seis centímetros para a direita, juntos, e solta.",
+     7.817
+    ],
+    [
+     "Eles vão e voltam colados, como se fossem um bloco só, uma volta a cada um vírgula cinquenta e sete segundo, e esse ritmo não muda nunca.",
+     11.483
+    ],
+    [
+     "Agora puxa um para cada lado, seis centímetros cada, e solta.",
+     20.483
+    ],
+    [
+     "Eles viram espelho um do outro, e o ritmo dobrou: uma volta a cada zero vírgula setenta e nove segundo, mais ou menos.",
+     24.15
+    ],
+    [
+     "Agora puxa de um jeito qualquer: o primeiro seis centímetros para a direita, o segundo só dois.",
+     34.15
+    ],
+    [
+     "E aí vira bagunça. O primeiro vai até seis centímetros de um lado e só três do outro; o segundo faz exatamente o contrário. Nenhum dos dois faz aquele vaivém de mola que a gente conhece.",
+     39.817
+    ],
+    [
+     "Então, afinal, quantos ritmos esse sistema tem?",
+     51.817
+    ]
+   ]
+  },
+  "A1": {
+   "palavras": 109,
+   "ini": 54.5,
+   "fim": 91.33,
+   "dur": 36.83,
+   "gatilhos": [
+    [
+     "Hoje a gente descobre que, por trás de qualquer bagunça desse sistema, existem só dois movimentos simples, os modos normais, e que todo o resto é a soma deles.",
+     56.317
+    ],
+    [
+     "Até aqui, o personagem foi um bloco preso numa mola: um bloco, uma mola e um ritmo só, a raiz da constante da mola sobre a massa.",
+     65.983
+    ],
+    [
+     "Agora entra um segundo bloco, preso no primeiro por outra mola, e cada um passa a puxar e empurrar o outro.",
+     74.983
+    ]
+   ]
+  },
+  "R1": {
+   "palavras": 105,
+   "ini": 91.33,
+   "fim": 126.83,
+   "dur": 35.5,
+   "gatilhos": [
+    [
+     "você aprendeu que um bloco numa mola tem período dois pi vezes a raiz da massa sobre a constante da mola.",
+     92.48
+    ],
+    [
+     "E que esse período não depende de quanto você puxa: puxou mais longe, o bloco corre mais rápido, mas leva exatamente o mesmo tempo para fechar a volta.",
+     99.48
+    ],
+    [
+     "Agora, dois blocos presos um no outro, isso não aparece: é novidade da faculdade.",
+     108.813
+    ],
+    [
+     "E é aqui que a faculdade começa: com dois blocos e três molas, quantos ritmos existem, e como a gente acha cada um?",
+     113.48
+    ]
+   ]
+  },
+  "B1-1": {
+   "palavras": 155,
+   "ini": 126.83,
+   "fim": 179.0,
+   "dur": 52.17,
+   "gatilhos": [
+    [
+     "Cada bloco ganha a sua coordenada: x um para o primeiro, x dois para o segundo, sempre medidas a partir da posição de equilíbrio de cada um.",
+     144.313
+    ],
+    [
+     "Para escrever as forças sem errar sinal, a gente congela um instante qualquer: o primeiro bloco três centímetros para a direita, o segundo, seis.",
+     153.313
+    ],
+    [
+     "No equilíbrio, as três molas estão no comprimento natural, nem esticadas, nem comprimidas.",
+     161.313
+    ],
+    [
+     "E são duas coordenadas que podem mudar uma sem a outra: o sistema tem dois graus de liberdade.",
+     169.313
+    ]
+   ]
+  },
+  "B1-2": {
+   "palavras": 174,
+   "ini": 179.0,
+   "fim": 237.5,
+   "dur": 58.5,
+   "gatilhos": [
+    [
+     "A mola da parede esticou x um, então puxa o bloco de volta para a esquerda: menos a constante da mola vezes x um,",
+     182.483
+    ],
+    [
+     "O alongamento dela é x dois menos x um:",
+     200.15
+    ],
+    [
+     "Esticada, ela puxa o bloco da esquerda para a direita, na direção do vizinho, com a constante da mola do meio vezes esse alongamento.",
+     207.817
+    ],
+    [
+     "Juntando as duas forças na segunda lei, sai a equação do primeiro bloco.",
+     224.817
+    ]
+   ]
+  },
+  "B1-3": {
+   "palavras": 135,
+   "ini": 237.5,
+   "fim": 283.0,
+   "dur": 45.5,
+   "gatilhos": [
+    [
+     "No bloco da direita, a mesma mola do meio faz a mesma força, só que para o outro lado: agora com sinal de menos, puxando para a esquerda.",
+     237.65
+    ],
+    [
+     "E a mola da parede da direita foi comprimida de x dois, então empurra o bloco de volta, de novo com sinal de menos.",
+     252.65
+    ],
+    [
+     "Colocando essas duas forças na segunda lei, sai a equação do segundo bloco, com a mesma estrutura da primeira.",
+     260.65
+    ],
+    [
+     "Aqui estão as duas equações do movimento, uma embaixo da outra.",
+     266.983
+    ]
+   ]
+  },
+  "B1-4": {
+   "palavras": 205,
+   "ini": 283.0,
+   "fim": 351.83,
+   "dur": 68.83,
+   "gatilhos": [
+    [
+     "Na equação do primeiro bloco aparece x dois: a aceleração de um depende o tempo todo de onde está o outro.",
+     284.817
+    ],
+    [
+     "Imagina que você trava o bloco da direita parado no equilíbrio.",
+     300.483
+    ],
+    [
+     "Com x dois igual a zero, a equação do primeiro simplifica: as duas molas trabalham juntas contra ele, como uma mola só com a soma das duas constantes,",
+     304.15
+    ],
+    [
+     "Colocando os números: oito mais doze dá vinte, sobre meio quilo dá quarenta, e a raiz de quarenta é uns seis vírgula três radianos por segundo.",
+     315.817
+    ],
+    [
+     "Só que é só tirar a trava para esse ritmo sumir.",
+     324.483
+    ],
+    [
+     "O segundo bloco começa a se mexer, a mola do meio muda de tamanho, e a força no primeiro muda junto.",
+     328.15
+    ],
+    [
+     "E para prever o movimento dos dois, a gente precisa de quatro informações do começo: as duas posições e as duas velocidades.",
+     341.817
+    ]
+   ]
+  },
+  "B2-1": {
+   "palavras": 158,
+   "ini": 351.83,
+   "fim": 405.0,
+   "dur": 53.17,
+   "gatilhos": [
+    [
+     "Então soma as duas equações, lado com lado: à esquerda, as duas acelerações; à direita, os quatro termos de força.",
+     360.313
+    ],
+    [
+     "E olha os dois termos da mola do meio: um com mais, o outro com menos, exatamente iguais. Eles se cancelam.",
+     366.98
+    ],
+    [
+     "Sobra uma equação limpa: a soma das acelerações depende só da soma das posições, sem a mola do meio.",
+     373.98
+    ],
+    [
+     "Olha esse ponto laranja acima da bancada:",
+     391.313
+    ],
+    [
+     "Na equação da soma, a mola do meio sumiu.",
+     401.647
+    ]
+   ]
+  },
+  "B2-2": {
+   "palavras": 160,
+   "ini": 405.0,
+   "fim": 458.83,
+   "dur": 53.83,
+   "gatilhos": [
+    [
+     "Agora a diferença: a primeira equação menos a segunda.",
+     405.15
+    ],
+    [
+     "Agrupando quem multiplica cada constante, repara num detalhe: o primeiro parêntese é x um menos x dois, e o segundo está invertido, x dois menos x um.",
+     415.15
+    ],
+    [
+     "Inverter a ordem dentro do parêntese só troca o sinal, e os dois termos ficam com o mesmo parêntese.",
+     424.15
+    ],
+    [
+     "E essa leitura ao lado da mola do meio mostra x um menos x dois, ao vivo: quanto o primeiro bloco está à frente do segundo.",
+     430.483
+    ],
+    [
+     "Juntando os dois termos num só, sai a equação da diferença: a rigidez agora é a da mola da parede mais o dobro da mola do meio.",
+     439.15
+    ]
+   ]
+  },
+  "B2-3": {
+   "palavras": 183,
+   "ini": 458.83,
+   "fim": 520.33,
+   "dur": 61.5,
+   "gatilhos": [
+    [
+     "A primeira coordenada normal, q um, é a média das posições: exatamente o centro de massa, o nosso ponto laranja.",
+     462.98
+    ],
+    [
+     "A segunda, q dois, é a metade da diferença entre as duas posições.",
+     469.647
+    ],
+    [
+     "Olha as duas embaixo, desenhadas com o tempo, enquanto os blocos continuam na bagunça.",
+     482.98
+    ],
+    [
+     "Dividindo a equação da soma por dois, ela vira a equação de um MHS só para a primeira coordenada normal.",
+     487.647
+    ],
+    [
+     "E fazendo o mesmo com a equação da diferença, nasce outro MHS só para a segunda, com uma mola mais dura.",
+     494.313
+    ],
+    [
+     "São duas equações de MHS, e cada uma fala só de si mesma.",
+     506.98
+    ]
+   ]
+  },
+  "B2-4": {
+   "palavras": 175,
+   "ini": 520.33,
+   "fim": 579.16,
+   "dur": 58.83,
+   "gatilhos": [
+    [
+     "O primeiro, ômega um, é a raiz da constante da mola sobre a massa: oito sobre meio dá dezesseis, e a raiz fecha em quatro radianos por segundo.",
+     525.48
+    ],
+    [
+     "Um período de dois pi sobre quatro, mais ou menos um vírgula cinquenta e sete segundo.",
+     534.813
+    ],
+    [
+     "O segundo, ômega dois, leva a constante da parede mais o dobro da mola do meio: oito mais vinte e quatro dá trinta e dois, sobre meio dá sessenta e quatro, e a raiz é oito radianos por segundo.",
+     540.147
+    ],
+    [
+     "O período cai pela metade: mais ou menos zero vírgula setenta e nove segundo.",
+     553.147
+    ],
+    [
+     "Olha os dois períodos marcados nos gráficos.",
+     557.813
+    ],
+    [
+     "E a segunda frequência é exatamente o dobro da primeira. São os dois ritmos do começo:",
+     560.147
+    ]
+   ]
+  },
+  "B3-1": {
+   "palavras": 157,
+   "ini": 579.16,
+   "fim": 631.99,
+   "dur": 52.83,
+   "gatilhos": [
+    [
+     "Solta os dois blocos seis centímetros para a direita, juntos.",
+     584.643
+    ],
+    [
+     "Aí a diferença fica zerada: a segunda coordenada é zero o tempo todo, e cada bloco acompanha a primeira.",
+     587.977
+    ],
+    [
+     "Os dois fazem o mesmo cosseno, com a amplitude e a fase que o começo escolher, no ritmo de quatro radianos por segundo.",
+     594.31
+    ],
+    [
+     "Repara na mola do meio: ela anda junto, sem mudar de tamanho. Não estica, não comprime, não faz força.",
+     601.977
+    ],
+    [
+     "Por isso o ritmo é a raiz da constante da mola sobre a massa, exatamente o de um bloco sozinho na mola:",
+     610.31
+    ],
+    [
+     "E esse movimento acontece quando os dois começam do mesmo jeito: mesma posição e mesma velocidade.",
+     621.31
+    ]
+   ]
+  },
+  "B3-2": {
+   "palavras": 190,
+   "ini": 631.99,
+   "fim": 695.82,
+   "dur": 63.83,
+   "gatilhos": [
+    [
+     "Agora solta um seis centímetros para a direita e o outro seis para a esquerda.",
+     632.14
+    ],
+    [
+     "Aí quem é zero é a primeira coordenada: o centro de massa fica pregado no meio, e um bloco é sempre o espelho negativo do outro.",
+     637.14
+    ],
+    [
+     "Os dois fazem o mesmo cosseno com sinais trocados, agora no ritmo de oito radianos por segundo.",
+     645.807
+    ],
+    [
+     "Olha o pontinho branco bem no meio da mola do meio.",
+     653.14
+    ],
+    [
+     "Ele não sai do lugar, porque a mola é apertada e esticada pelos dois lados por igual.",
+     656.807
+    ],
+    [
+     "E meia mola é duas vezes mais dura: com a mesma força, ela estica só a metade. A constante dobra.",
+     668.14
+    ],
+    [
+     "A força no primeiro bloco fica a da parede mais a dessa meia mola, as duas puxando para o mesmo lado, e as constantes se somam.",
+     674.807
+    ],
+    [
+     "Esse é o segundo modo normal, o modo em oposição, ou antissimétrico, e ele acontece quando os dois começam em espelho: posições opostas e velocidades opostas.",
+     686.807
+    ]
+   ]
+  },
+  "B3-3": {
+   "palavras": 169,
+   "ini": 695.82,
+   "fim": 752.65,
+   "dur": 56.83,
+   "gatilhos": [
+    [
+     "Um modo normal é um movimento em que todas as partes do sistema oscilam no mesmo ritmo,",
+     698.637
+    ],
+    [
+     "sempre em fase ou em oposição, e com uma proporção fixa entre elas.",
+     704.303
+    ],
+    [
+     "Para enxergar isso de uma vez, põe x um na horizontal e x dois na vertical: cada instante dos dois blocos vira um único ponto nesse plano.",
+     713.303
+    ],
+    [
+     "No modo em fase, x dois é igual a x um, e o ponto vai e volta em cima da diagonal: proporção um para um.",
+     722.303
+    ],
+    [
+     "Agora troca para o modo em oposição.",
+     730.637
+    ],
+    [
+     "Aí x dois é menos x um, e o ponto vai e volta na outra diagonal: proporção um para menos um.",
+     732.97
+    ],
+    [
+     "Dois graus de liberdade, dois modos normais, um ritmo para cada uma dessas direções.",
+     739.97
+    ]
+   ]
+  },
+  "B3-4": {
+   "palavras": 172,
+   "ini": 752.65,
+   "fim": 810.48,
+   "dur": 57.83,
+   "gatilhos": [
+    [
+     "Elevando ao quadrado, o segundo ritmo é o primeiro mais duas vezes a constante da mola do meio sobre a massa.",
+     756.467
+    ],
+    [
+     "Olha o gráfico das duas frequências enquanto a mola do meio vai ficando mais dura.",
+     763.467
+    ],
+    [
+     "Sem mola no meio, os dois ritmos ficam iguais: são dois blocos independentes, cada um na sua parede.",
+     780.133
+    ],
+    [
+     "Com uma mola do meio duríssima, o modo em oposição fica rápido demais e trava; e o modo em fase continua igual, porque os dois blocos viram uma barra só, com o dobro da massa e duas molas puxando.",
+     786.133
+    ],
+    [
+     "E entre os extremos, o segundo ritmo é sempre o mais rápido, porque a mola do meio só soma força.",
+     799.133
+    ]
+   ]
+  },
+  "B4-1": {
+   "palavras": 116,
+   "ini": 810.48,
+   "fim": 849.65,
+   "dur": 39.17,
+   "gatilhos": [
+    [
+     "As equações são lineares, então a soma de duas soluções também é solução.",
+     814.63
+    ],
+    [
+     "Como x um é a soma das duas coordenadas normais, ele é o cosseno do modo em fase mais o cosseno do modo em oposição.",
+     818.963
+    ],
+    [
+     "E x dois é a diferença: o mesmo modo em fase, menos o modo em oposição.",
+     827.297
+    ],
+    [
+     "Embaixo de cada termo, o modo de onde ele veio.",
+     832.63
+    ],
+    [
+     "São quatro constantes, duas amplitudes e duas fases, e quem fixa as quatro são as quatro informações do começo: as duas posições e as duas velocidades.",
+     835.963
+    ]
+   ]
+  },
+  "B4-2": {
+   "palavras": 124,
+   "ini": 849.65,
+   "fim": 891.48,
+   "dur": 41.83,
+   "gatilhos": [
+    [
+     "Volta para aquele instante: o primeiro bloco a seis centímetros, o segundo a dois, os dois parados.",
+     851.8
+    ],
+    [
+     "Essas são as condições iniciais.",
+     857.467
+    ],
+    [
+     "A primeira coordenada normal começa na média: seis mais dois sobre dois, quatro centímetros.",
+     859.133
+    ],
+    [
+     "A segunda começa na metade da diferença: seis menos dois sobre dois, dois centímetros.",
+     863.8
+    ],
+    [
+     "E como os dois partem do repouso, com as duas coordenadas positivas, as duas fases são zero: os dois cossenos começam no topo.",
+     868.467
+    ],
+    [
+     "Então o primeiro bloco soma o modo lento, de quatro centímetros, com o modo rápido, de dois.",
+     876.133
+    ],
+    [
+     "E o segundo bloco pega o mesmo modo lento, mas subtrai o mesmo modo rápido.",
+     881.8
+    ]
+   ]
+  },
+  "B4-3": {
+   "palavras": 115,
+   "ini": 891.48,
+   "fim": 930.31,
+   "dur": 38.83,
+   "gatilhos": [
+    [
+     "Agora olha as três bancadas ao mesmo tempo.",
+     891.63
+    ],
+    [
+     "Em cima, só o modo em fase, com quatro centímetros, no ritmo lento.",
+     894.297
+    ],
+    [
+     "No meio, só o modo em oposição, com dois centímetros, no ritmo dobrado.",
+     898.63
+    ],
+    [
+     "E embaixo, a bancada de verdade: cada bloco está exatamente na soma das posições dos dois de cima.",
+     902.963
+    ],
+    [
+     "Por isso o primeiro bloco vai até seis centímetros de um lado e só três do outro, e o segundo faz o contrário.",
+     918.297
+    ]
+   ]
+  },
+  "B4-4": {
+   "palavras": 151,
+   "ini": 930.31,
+   "fim": 981.14,
+   "dur": 50.83,
+   "gatilhos": [
+    [
+     "E no plano dos dois deslocamentos, olha o desenho que a bagunça faz.",
+     930.46
+    ],
+    [
+     "Cada instante é a soma de duas setas perpendiculares: a do modo em fase, ao longo de uma diagonal, e a do modo em oposição, ao longo da outra.",
+     934.793
+    ],
+    [
+     "A primeira vai e volta com quatro centímetros, no ritmo lento; a segunda, com dois, no ritmo dobrado.",
+     944.46
+    ],
+    [
+     "E como o segundo ritmo é o dobro do primeiro, o cosseno do ângulo dobrado se escreve com o cosseno simples ao quadrado,",
+     950.46
+    ],
+    [
+     "e trocando esse cosseno simples pela primeira coordenada sobre quatro, a segunda coordenada vira uma parábola da primeira.",
+     958.127
+    ]
+   ]
+  },
+  "B4-5": {
+   "palavras": 198,
+   "ini": 981.14,
+   "fim": 1047.64,
+   "dur": 66.5,
+   "gatilhos": [
+    [
+     "Só que não tem parede nenhuma: a constante das molas de parede é zero.",
+     990.623
+    ],
+    [
+     "Olha o que acontece com o modo em fase:",
+     995.29
+    ],
+    [
+     "o ritmo dele vira zero. Os dois átomos andam juntos e não voltam mais: é a molécula inteira se deslocando.",
+     998.29
+    ],
+    [
+     "O único ritmo que sobra é o do modo em oposição: a raiz de duas vezes a constante da ligação sobre a massa.",
+     1004.957
+    ],
+    [
+     "Olha agora a vibração:",
+     1012.623
+    ],
+    [
+     "No argônio, a ligação equivale a uma mola de uns zero vírgula oitenta e três newton por metro, e cada átomo tem uns seis vírgula seis vezes dez à menos vinte e seis quilos.",
+     1017.957
+    ],
+    [
+     "Isso dá uns oitocentos bilhões de vaivéns por segundo, quase um terahertz.",
+     1029.29
+    ],
+    [
+     "E repara no fator raiz de dois: lembra quando a gente travou o segundo bloco? Com um átomo preso, sairiam uns quinhentos e sessenta bilhões.",
+     1033.29
+    ]
+   ]
+  },
+  "S1": {
+   "palavras": 102,
+   "ini": 1047.64,
+   "fim": 1082.14,
+   "dur": 34.5,
+   "gatilhos": [
+    [
+     "Dois blocos, duas coordenadas normais: a média das posições e a metade da diferença.",
+     1049.79
+    ],
+    [
+     "Cada uma é um MHS sozinho: quatro radianos por segundo no modo em fase, oito no modo em oposição.",
+     1054.457
+    ],
+    [
+     "E qualquer movimento, por mais torto que pareça, é a soma desses dois modos, com as amplitudes e as fases que o começo escolher.",
+     1060.79
+    ],
+    [
+     "Dois ritmos. O resto é soma.",
+     1068.79
+    ]
+   ]
+  },
+  "S2": {
+   "palavras": 89,
+   "ini": 1082.14,
+   "fim": 1112.31,
+   "dur": 30.17,
+   "gatilhos": [
+    [
+     "Se esse truque da soma e da diferença fez sentido para você, se inscreve no Parallax Lab, ativa o sininho e me conta nos comentários onde mais você acha que tem modo normal escondido.",
+     1082.29
+    ],
+    [
+     "No próximo vídeo, a gente troca a mola do meio por uma bem fraquinha e puxa só o primeiro bloco: ele vai perdendo o balanço, e o segundo, que estava parado, começa a balançar cada vez mais.",
+     1093.623
+    ],
+    [
+     "Para onde foi o movimento do primeiro bloco?",
+     1105.957
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1766 @@
+1
+00:00:00,100 --> 00:00:03,670
+Fica a pergunta: no lugar
+da mola, coloca a gravidade.
+
+2
+00:00:03,740 --> 00:00:06,420
+Um fio, uma bolinha, e mais nada.
+
+3
+00:00:06,460 --> 00:00:10,880
+Isso ainda é movimento harmônico simples?
+Vamos testar com dois pêndulos idênticos,
+
+4
+00:00:10,920 --> 00:00:14,180
+mesmo fio, mesma bolinha.
+Um eu solto de dez graus,
+
+5
+00:00:14,220 --> 00:00:17,220
+o outro de setenta.
+No começo parece que tudo bem:
+
+6
+00:00:17,260 --> 00:00:19,420
+eles passam pelo meio quase juntos.
+
+7
+00:00:19,460 --> 00:00:23,530
+Mas repara no da direita, a cada
+volta ele chega um pouquinho depois.
+
+8
+00:00:23,620 --> 00:00:25,820
+Uma, duas, três...
+
+9
+00:00:25,860 --> 00:00:28,540
+e na quinta, um está indo
+enquanto o outro volta.
+
+10
+00:00:28,580 --> 00:00:33,300
+Descompassaram. Com a mola, puxão grande
+ou pequeno dava sempre o mesmo ritmo.
+
+11
+00:00:33,340 --> 00:00:37,060
+Aqui, não. Agora outro teste:
+dois pêndulos de ângulo pequeno,
+
+12
+00:00:37,100 --> 00:00:40,500
+só que um com uma bola de aço e
+o outro com uma bola de madeira,
+
+13
+00:00:40,540 --> 00:00:44,060
+bem mais leve. E eles seguem
+juntinhos, volta após volta.
+
+14
+00:00:44,100 --> 00:00:46,600
+Então a resposta honesta é: quase.
+
+15
+00:00:46,640 --> 00:00:49,790
+O tamanho do balanço
+importa; a massa da bola,
+
+16
+00:00:49,840 --> 00:00:52,700
+não. Hoje a gente vai
+descobrir exatamente por quê.
+
+17
+00:00:52,740 --> 00:00:55,740
+Bem-vindos ao Parallax Lab.
+Hoje é dia de pêndulo:
+
+18
+00:00:55,780 --> 00:00:58,200
+o simples, o físico e o de torção.
+
+19
+00:00:58,240 --> 00:01:02,640
+Até aqui a nossa bancada foi a mola: uma
+força que puxa de volta na proporção do
+
+20
+00:01:02,680 --> 00:01:07,000
+afastamento, aceleração igual a
+menos ω ao quadrado vezes a posição,
+
+21
+00:01:07,040 --> 00:01:09,520
+e o resultado é o movimento
+harmônico simples.
+
+22
+00:01:09,560 --> 00:01:13,540
+A pergunta de hoje é quem faz o papel
+da mola quando não tem mola nenhuma,
+
+23
+00:01:13,580 --> 00:01:17,620
+e quem faz o papel da massa. No ensino
+médio o pêndulo chega com uma fórmula
+
+24
+00:01:17,660 --> 00:01:22,180
+pronta: o período é dois π raiz do
+comprimento do fio sobre a aceleração da
+
+25
+00:01:22,220 --> 00:01:24,820
+gravidade. E vem com duas frases de prova.
+
+26
+00:01:24,860 --> 00:01:27,600
+A primeira: o período
+não depende da massa.
+
+27
+00:01:27,640 --> 00:01:30,040
+Bola leve ou bola pesada, tanto faz.
+
+28
+00:01:30,080 --> 00:01:34,080
+A segunda: não depende da amplitude,
+solta de longe ou de perto,
+
+29
+00:01:34,120 --> 00:01:37,520
+o tempo é o mesmo. A primeira
+frase é verdade sempre.
+
+30
+00:01:37,560 --> 00:01:41,500
+Já a segunda, você acabou de ver na
+tela os dois pêndulos se desencontrarem:
+
+31
+00:01:41,540 --> 00:01:45,680
+ela só é verdade às vezes. Então
+hoje a pergunta tem duas partes:
+
+32
+00:01:45,720 --> 00:01:48,700
+de onde essa fórmula sai,
+e até onde ela vale.
+
+33
+00:01:48,740 --> 00:01:51,180
+Vamos montar o pêndulo
+mais simples possível.
+
+34
+00:01:51,220 --> 00:01:53,800
+Um fio preso no teto,
+uma bolinha na ponta.
+
+35
+00:01:53,840 --> 00:01:58,880
+A posição dela fica inteira num número só:
+o ângulo θ que o fio faz com a vertical,
+
+36
+00:01:58,920 --> 00:02:02,080
+medido em radiano. Bolinha
+para a direita, positivo;
+
+37
+00:02:02,120 --> 00:02:04,920
+para a esquerda, negativo.
+E por que radiano?
+
+38
+00:02:04,960 --> 00:02:07,660
+Porque com ele o caminho
+percorrido sai de graça:
+
+39
+00:02:07,700 --> 00:02:10,920
+o arco é o comprimento
+do fio vezes o ângulo θ.
+
+40
+00:02:10,960 --> 00:02:15,180
+Esse arco faz o papel da posição do
+bloco: é a distância andada ao longo da
+
+41
+00:02:15,220 --> 00:02:17,460
+trajetória, desde o ponto mais baixo.
+
+42
+00:02:17,500 --> 00:02:21,240
+E as simplificações de sempre:
+o fio não tem massa e não estica,
+
+43
+00:02:21,280 --> 00:02:24,560
+a bolinha é um ponto, e não
+tem ar nem atrito no pivô.
+
+44
+00:02:24,600 --> 00:02:28,140
+Uma chumbada pequena num fio
+fino chega muito perto disso.
+
+45
+00:02:28,180 --> 00:02:31,840
+Quem age na bolinha? Só duas
+forças: o peso, para baixo,
+
+46
+00:02:31,880 --> 00:02:34,300
+e a tração no fio, apontando para o pivô.
+
+47
+00:02:34,340 --> 00:02:38,020
+E aqui tem um detalhe bonito:
+a tração está sempre em cima do fio,
+
+48
+00:02:38,060 --> 00:02:41,100
+e o fio é sempre perpendicular
+ao caminho da bolinha.
+
+49
+00:02:41,140 --> 00:02:45,200
+Ela mantém a trajetória circular, mas
+nunca acelera nem freia o movimento ao
+
+50
+00:02:45,240 --> 00:02:48,440
+longo da curva. Então quem
+faz o vaivém é o peso.
+
+51
+00:02:48,480 --> 00:02:53,240
+Repara no desenho que o mesmo ângulo θ se
+repete entre o peso vertical e a direção
+
+52
+00:02:53,280 --> 00:02:56,120
+do fio, então decompõe
+o peso em duas partes.
+
+53
+00:02:56,160 --> 00:02:59,480
+Uma ao longo do fio,
+o peso vezes o cosseno de θ,
+
+54
+00:02:59,520 --> 00:03:02,720
+que só briga com a tração.
+E a outra ao longo do caminho:
+
+55
+00:03:02,760 --> 00:03:06,440
+a força tangencial é menos
+o peso vezes o seno de θ.
+
+56
+00:03:06,480 --> 00:03:10,080
+O sinal de menos faz o papel da mola:
+a bolinha está para a direita,
+
+57
+00:03:10,120 --> 00:03:12,660
+a força puxa para a
+esquerda, e vice-versa.
+
+58
+00:03:12,700 --> 00:03:15,640
+Aí está a nossa força
+restauradora. Só que repara:
+
+59
+00:03:15,680 --> 00:03:18,660
+ela tem um seno. Agora é
+a segunda lei de Newton,
+
+60
+00:03:18,700 --> 00:03:23,140
+só que na direção do caminho: massa
+vezes a aceleração tangencial é a força
+
+61
+00:03:23,180 --> 00:03:25,480
+tangencial. E quem é essa aceleração?
+
+62
+00:03:25,520 --> 00:03:28,920
+A aceleração ao longo do arco
+é a derivada segunda do arco,
+
+63
+00:03:28,960 --> 00:03:33,260
+e como o comprimento do fio é fixo,
+é o comprimento do fio vezes a derivada
+
+64
+00:03:33,300 --> 00:03:36,200
+segunda do ângulo. Coloca
+as duas coisas na equação:
+
+65
+00:03:36,240 --> 00:03:39,160
+de um lado entra a inércia do
+movimento ao longo do arco,
+
+66
+00:03:39,200 --> 00:03:42,320
+e do outro entra a componente
+do peso que puxa de volta.
+
+67
+00:03:42,360 --> 00:03:46,500
+Agora corta a massa dos dois lados e
+passa o comprimento do fio dividindo:
+
+68
+00:03:46,540 --> 00:03:49,820
+a aceleração angular fica
+proporcional ao seno de θ,
+
+69
+00:03:49,860 --> 00:03:54,240
+com sinal negativo, multiplicada pela
+razão entre a gravidade e o comprimento do
+
+70
+00:03:54,280 --> 00:03:58,380
+fio. Essa é a equação exata do
+pêndulo, sem aproximação nenhuma.
+
+71
+00:03:58,420 --> 00:04:00,760
+E olha o que sumiu. A massa cancelou.
+
+72
+00:04:00,800 --> 00:04:04,280
+Do lado esquerdo ela é a inércia,
+a teimosia de sair do lugar;
+
+73
+00:04:04,320 --> 00:04:06,830
+do lado direito ela é
+o que a gravidade puxa.
+
+74
+00:04:06,880 --> 00:04:11,540
+Bola pesada é mais difícil de acelerar,
+mas é puxada mais forte na mesma
+
+75
+00:04:11,580 --> 00:04:15,100
+proporção. É o mesmo motivo
+de tudo cair junto no vácuo.
+
+76
+00:04:15,140 --> 00:04:18,080
+Newton testou isso com pêndulos
+de materiais diferentes,
+
+77
+00:04:18,120 --> 00:04:22,440
+e eles não se desencontravam. É a bola
+de aço e a de madeira lado a lado:
+
+78
+00:04:22,480 --> 00:04:25,720
+a primeira frase do ensino
+médio, confirmada de vez,
+
+79
+00:04:25,760 --> 00:04:29,330
+sem aproximar nada. E a
+outra direção, a do fio?
+
+80
+00:04:29,420 --> 00:04:32,160
+Ali a bolinha está descrevendo
+um arco de círculo,
+
+81
+00:04:32,200 --> 00:04:35,380
+então a resultante ao longo
+do fio aponta para o centro:
+
+82
+00:04:35,420 --> 00:04:39,880
+a tração menos a parte do peso ao
+longo do fio é igual à massa vezes a
+
+83
+00:04:39,920 --> 00:04:43,600
+aceleração centrípeta. Essa
+equação não decide o movimento,
+
+84
+00:04:43,640 --> 00:04:46,050
+ela só diz quanto o fio precisa aguentar.
+
+85
+00:04:46,100 --> 00:04:50,650
+E dá uma surpresa: no ponto mais
+baixo, a tração é maior que o peso.
+
+86
+00:04:50,700 --> 00:04:54,500
+Justo onde a bolinha passa mais
+rápida, o fio puxa mais forte,
+
+87
+00:04:54,540 --> 00:04:59,000
+porque além de sustentar o peso inteiro
+ele precisa puxar a bolinha para cima para
+
+88
+00:04:59,040 --> 00:05:03,280
+curvar a trajetória: olha a seta verde
+da aceleração centrípeta apontando para o
+
+89
+00:05:03,320 --> 00:05:07,160
+pivô. Se a corda de um balanço de
+parque vai sofrer em algum lugar,
+
+90
+00:05:07,200 --> 00:05:10,360
+é lá embaixo, não nas pontas.
+Compara com a mola.
+
+91
+00:05:10,400 --> 00:05:13,560
+Lá a aceleração era
+proporcional ao afastamento.
+
+92
+00:05:13,600 --> 00:05:17,400
+Aqui a aceleração angular é
+proporcional ao seno do ângulo,
+
+93
+00:05:17,440 --> 00:05:22,500
+e o seno não é uma reta. Então, a rigor,
+o pêndulo não faz movimento harmônico
+
+94
+00:05:22,540 --> 00:05:27,620
+simples. Mas olha o gráfico perto do zero:
+o seno e a reta praticamente se colam.
+
+95
+00:05:27,660 --> 00:05:30,840
+Isso tem conta por trás,
+o seno escrito como uma série:
+
+96
+00:05:30,880 --> 00:05:35,480
+θ, menos θ ao cubo sobre seis,
+mais θ à quinta sobre cento e vinte,
+
+97
+00:05:35,520 --> 00:05:38,460
+e assim vai. E isso vale
+com o ângulo em radianos:
+
+98
+00:05:38,500 --> 00:05:41,940
+para um décimo de radiano,
+o cubo já é um milésimo,
+
+99
+00:05:41,980 --> 00:05:45,660
+dividido por seis vira quase nada,
+e sobra só o primeiro termo.
+
+100
+00:05:45,700 --> 00:05:48,000
+Quanto se erra trocando
+o seno pelo ângulo?
+
+101
+00:05:48,040 --> 00:05:51,430
+Em cinco graus, um décimo
+de por cento; em dez,
+
+102
+00:05:51,480 --> 00:05:54,800
+meio por cento; em quinze,
+pouco mais de um por cento.
+
+103
+00:05:54,840 --> 00:05:57,440
+Só que o erro cresce rápido
+quando o balanço abre.
+
+104
+00:05:57,480 --> 00:06:00,380
+Em trinta graus o erro já
+passa de quatro por cento,
+
+105
+00:06:00,420 --> 00:06:03,500
+e em quarenta e cinco chega
+a onze. Guarda essa tabela,
+
+106
+00:06:03,540 --> 00:06:06,880
+porque ela é a resposta dos
+dois pêndulos lá do começo.
+
+107
+00:06:06,920 --> 00:06:10,860
+Então a gente assume ângulo pequeno:
+θ bem menor que um radiano,
+
+108
+00:06:10,900 --> 00:06:13,260
+e o seno de θ vira o próprio θ.
+
+109
+00:06:13,300 --> 00:06:16,260
+Troca o seno na equação do
+pêndulo. A equação fica:
+
+110
+00:06:16,300 --> 00:06:20,800
+a derivada segunda de θ é menos a
+gravidade sobre o comprimento do fio,
+
+111
+00:06:20,840 --> 00:06:23,980
+vezes θ. E essa forma
+vocês já conhecem de cor:
+
+112
+00:06:24,020 --> 00:06:26,400
+é a equação da mola, letra por letra.
+
+113
+00:06:26,440 --> 00:06:28,700
+Então a resposta também é a mesma.
+
+114
+00:06:28,740 --> 00:06:32,280
+ω ao quadrado é a gravidade
+sobre o comprimento do fio,
+
+115
+00:06:32,320 --> 00:06:37,180
+e o ângulo é a amplitude angular
+vezes o cosseno de ω vezes o tempo
+
+116
+00:06:37,220 --> 00:06:40,180
+mais φ. Um cosseno, igualzinho ao bloco.
+
+117
+00:06:40,220 --> 00:06:42,580
+E o período sai direto desse ritmo.
+
+118
+00:06:42,620 --> 00:06:47,540
+E o período é dois π sobre ω: dois
+π raiz do comprimento do fio sobre a
+
+119
+00:06:47,580 --> 00:06:50,220
+gravidade. Chegamos na
+fórmula do ensino médio,
+
+120
+00:06:50,260 --> 00:06:54,400
+agora sabendo exatamente de onde
+ela nasce, e o cartão ganha o visto.
+
+121
+00:06:54,440 --> 00:06:57,800
+E vale sempre conferir a unidade,
+porque ela pega erro de conta:
+
+122
+00:06:57,840 --> 00:07:02,260
+metro sobre metro por segundo ao quadrado,
+o metro cancela e sobra segundo.
+
+123
+00:07:02,300 --> 00:07:05,500
+Tira a raiz do segundo ao
+quadrado e dá segundo certinho:
+
+124
+00:07:05,540 --> 00:07:07,920
+garantia de que ninguém inverteu a fração.
+
+125
+00:07:07,960 --> 00:07:10,160
+E dá para ver quem faz o papel de quê.
+
+126
+00:07:10,200 --> 00:07:13,000
+Trocando θ pelo arco sobre
+o comprimento do fio,
+
+127
+00:07:13,040 --> 00:07:16,580
+a força tangencial vira uma
+constante vezes o deslocamento.
+
+128
+00:07:16,620 --> 00:07:21,080
+Então a "constante da mola" do pêndulo
+é o peso sobre o comprimento do fio.
+
+129
+00:07:21,120 --> 00:07:25,780
+A gravidade virou mola, e quanto maior
+o fio, mais macia essa mola fica.
+
+130
+00:07:25,820 --> 00:07:30,300
+Um cuidado com o nome. Esse ω é
+constante, é o ritmo do vaivém.
+
+131
+00:07:30,340 --> 00:07:34,500
+A velocidade angular do fio,
+a derivada de θ, muda o tempo todo:
+
+132
+00:07:34,540 --> 00:07:37,140
+é máxima lá embaixo e zero nas pontas.
+
+133
+00:07:37,180 --> 00:07:40,340
+Mesma unidade, coisas
+diferentes. Vamos pôr número.
+
+134
+00:07:40,380 --> 00:07:43,440
+Um fio de um metro,
+gravidade nove vírgula oito.
+
+135
+00:07:43,480 --> 00:07:46,360
+Substitui na fórmula.
+O comprimento vai no numerador,
+
+136
+00:07:46,400 --> 00:07:51,080
+a gravidade no denominador. A raiz dá
+zero vírgula trinta e dois segundos,
+
+137
+00:07:51,120 --> 00:07:55,800
+vezes dois π, e o período fica em
+dois vírgula zero zero sete segundos.
+
+138
+00:07:55,840 --> 00:07:58,860
+Cada ida dura praticamente
+um segundo cravado:
+
+139
+00:07:58,900 --> 00:08:01,460
+o famoso tique, um segundo, taque.
+
+140
+00:08:01,500 --> 00:08:04,780
+Por isso os relógios de pêndulo
+antigos, aqueles altos de chão,
+
+141
+00:08:04,820 --> 00:08:09,220
+têm um pêndulo de quase um metro. E o
+período cresce com a raiz do comprimento.
+
+142
+00:08:09,260 --> 00:08:11,680
+Quer dobrar o período?
+Não basta dobrar o fio,
+
+143
+00:08:11,720 --> 00:08:14,880
+tem que quadruplicar.
+Fio longo, balanço lento;
+
+144
+00:08:14,920 --> 00:08:19,200
+é por isso que o sino grande da igreja
+balança devagar e o pendente da chave do
+
+145
+00:08:19,240 --> 00:08:22,790
+carro chacoalha rápido. E a
+gravidade entra no denominador:
+
+146
+00:08:22,920 --> 00:08:27,420
+na Lua ela é cerca de seis vezes menor,
+então puxa com bem menos força.
+
+147
+00:08:27,460 --> 00:08:31,840
+Leva o mesmo pêndulo para a Lua, e ele
+demora quase cinco segundos por ciclo.
+
+148
+00:08:31,880 --> 00:08:35,119
+Um pêndulo é, no fundo,
+um medidor de gravidade.
+
+149
+00:08:35,159 --> 00:08:38,080
+E se o ângulo não for pequeno?
+Olha o gráfico de novo.
+
+150
+00:08:38,120 --> 00:08:41,759
+Para qualquer ângulo positivo,
+o seno fica abaixo da reta.
+
+151
+00:08:41,799 --> 00:08:46,080
+Traduzindo para força: olha as duas
+setas verticais ali em setenta graus,
+
+152
+00:08:46,120 --> 00:08:50,760
+a âmbar é mais curta que a branca, ou
+seja, a força que puxa a bolinha de volta
+
+153
+00:08:50,800 --> 00:08:54,160
+é menor do que seria num movimento
+harmônico simples perfeito.
+
+154
+00:08:54,200 --> 00:08:58,060
+O pêndulo é uma mola que vai ficando
+mole quando você estica demais.
+
+155
+00:08:58,100 --> 00:09:01,820
+Força menor, aceleração menor,
+então a volta demora mais:
+
+156
+00:09:01,860 --> 00:09:06,300
+o período cresce com a amplitude. Foi isso
+que fez o pêndulo de setenta graus ficar
+
+157
+00:09:06,340 --> 00:09:10,140
+para trás. Então a frase do ensino
+médio precisa de um complemento.
+
+158
+00:09:10,180 --> 00:09:13,600
+Não depende da amplitude,
+desde que o ângulo seja pequeno.
+
+159
+00:09:13,640 --> 00:09:18,140
+É aqui que a faculdade começa. Dá para
+calcular esse período sem aproximar nada?
+
+160
+00:09:18,180 --> 00:09:20,860
+Dá, e o caminho é a
+conservação da energia.
+
+161
+00:09:20,900 --> 00:09:25,840
+A energia da bolinha é a cinética, um meio
+da massa vezes o quadrado do comprimento
+
+162
+00:09:25,880 --> 00:09:29,680
+vezes o quadrado da velocidade angular,
+mais a potencial gravitacional,
+
+163
+00:09:29,720 --> 00:09:33,640
+peso vezes a altura que ela subiu.
+Medida desde o ponto mais baixo,
+
+164
+00:09:33,680 --> 00:09:37,880
+essa altura é o comprimento do
+fio vezes um menos o cosseno de θ.
+
+165
+00:09:37,920 --> 00:09:42,400
+E nas pontas ela para, então a energia
+inteira vira potencial na amplitude.
+
+166
+00:09:42,440 --> 00:09:45,520
+Isola a velocidade angular:
+a massa cancela de novo,
+
+167
+00:09:45,560 --> 00:09:50,140
+o um da altura cancela na subtração,
+e a velocidade em cada ponto depende só da
+
+168
+00:09:50,180 --> 00:09:53,420
+diferença entre o cosseno de
+θ e o cosseno da amplitude.
+
+169
+00:09:53,460 --> 00:09:56,420
+E se eu sei a velocidade em
+cada ângulo, sei o tempo:
+
+170
+00:09:56,460 --> 00:09:59,340
+o tempo de ir de uma ponta
+à outra, meio período,
+
+171
+00:09:59,380 --> 00:10:03,700
+é a soma de cada pedacinho de ângulo
+dividido pela velocidade naquele ponto.
+
+172
+00:10:03,740 --> 00:10:07,580
+Isso vira essa integral, de menos
+a amplitude até a amplitude.
+
+173
+00:10:07,620 --> 00:10:10,840
+Primeiro o caso fácil, ângulo
+pequeno, que serve de teste:
+
+174
+00:10:10,880 --> 00:10:15,260
+perto do zero, o cosseno é praticamente
+um menos metade do ângulo ao quadrado.
+
+175
+00:10:15,300 --> 00:10:19,640
+Usando a série do cosseno, a diferença
+dos cossenos vira metade da diferença dos
+
+176
+00:10:19,680 --> 00:10:24,440
+quadrados. Aquele fator de meio dentro da
+raiz no denominador sobe como uma raiz de
+
+177
+00:10:24,480 --> 00:10:28,060
+dois, na medida certa. A raiz
+de dois cancela com a de baixo,
+
+178
+00:10:28,100 --> 00:10:31,180
+e o que sobra é uma integral
+clássica: dá o arco-seno.
+
+179
+00:10:31,220 --> 00:10:34,150
+Falta só avaliar nos
+dois extremos do balanço.
+
+180
+00:10:34,200 --> 00:10:38,780
+Substitui os limites: arco-seno
+de um menos arco-seno de menos um,
+
+181
+00:10:38,820 --> 00:10:41,750
+π sobre dois mais π sobre dois, dá π.
+
+182
+00:10:41,820 --> 00:10:45,900
+Dobra para ter o ciclo inteiro e
+volta intacta a fórmula clássica.
+
+183
+00:10:45,940 --> 00:10:49,120
+Duas estradas diferentes,
+a força e a energia,
+
+184
+00:10:49,160 --> 00:10:51,500
+chegando exatamente no mesmo lugar.
+
+185
+00:10:51,540 --> 00:10:55,600
+E o caso grande? Aí essa integral não tem
+primitiva entre as funções que a gente
+
+186
+00:10:55,640 --> 00:10:58,400
+conhece: é o que se chama
+de integral elíptica.
+
+187
+00:10:58,440 --> 00:11:02,060
+Não é que ninguém saiba resolver;
+é que a resposta é uma função nova,
+
+188
+00:11:02,100 --> 00:11:04,480
+que se calcula numericamente ou por série.
+
+189
+00:11:04,520 --> 00:11:07,980
+Resolvendo essa integral por série,
+aparece a fórmula corrigida:
+
+190
+00:11:08,020 --> 00:11:12,980
+o período do ensino médio vezes um mais
+a amplitude ao quadrado sobre dezesseis,
+
+191
+00:11:13,020 --> 00:11:15,320
+mais um termo menor ainda, e assim vai.
+
+192
+00:11:15,360 --> 00:11:17,980
+Lembrando que essa
+amplitude entra em radianos.
+
+193
+00:11:18,020 --> 00:11:22,040
+No gráfico, a curva violeta é o
+período exato da integral elíptica,
+
+194
+00:11:22,080 --> 00:11:26,060
+e esses pontinhos brancos são a equação
+completa resolvida no computador,
+
+195
+00:11:26,100 --> 00:11:29,140
+sem aproximação: caem
+cravados em cima da curva.
+
+196
+00:11:29,180 --> 00:11:32,440
+Em dez graus a correção é de
+dois décimos de por cento.
+
+197
+00:11:32,480 --> 00:11:35,140
+Ninguém percebe, nem com
+cronômetro de celular.
+
+198
+00:11:35,180 --> 00:11:37,980
+Em uns vinte e três graus
+ela chega a um por cento.
+
+199
+00:11:38,020 --> 00:11:42,460
+É a régua prática: abaixo de uns vinte
+graus, a fórmula simples está ótima.
+
+200
+00:11:42,500 --> 00:11:45,940
+E em setenta graus, o período
+fica dez por cento maior.
+
+201
+00:11:45,980 --> 00:11:50,740
+A cada oscilação do pêndulo mais aberto,
+o de dez graus ganha um décimo de volta de
+
+202
+00:11:50,780 --> 00:11:53,780
+vantagem. Depois de cinco
+oscilações do de setenta,
+
+203
+00:11:53,820 --> 00:11:57,420
+essa vantagem chega a meia volta:
+um indo, o outro voltando.
+
+204
+00:11:57,460 --> 00:12:00,780
+Mistério resolvido. E isso
+salva o relógio de pêndulo:
+
+205
+00:12:00,820 --> 00:12:03,920
+a amplitude dele é pequena e
+vai diminuindo com o atrito,
+
+206
+00:12:03,960 --> 00:12:07,220
+mas a correção é tão minúscula
+que o ritmo quase não muda.
+
+207
+00:12:07,260 --> 00:12:09,500
+Por isso mesmo ele
+trabalha com balanço curto.
+
+208
+00:12:09,540 --> 00:12:12,620
+O pêndulo do relógio de verdade
+não é uma bolinha num fio:
+
+209
+00:12:12,660 --> 00:12:15,780
+é uma haste, um disco,
+um corpo com tamanho.
+
+210
+00:12:15,820 --> 00:12:20,340
+Esse é o pêndulo físico. Pendura um corpo
+qualquer por um ponto fora do centro de
+
+211
+00:12:20,380 --> 00:12:24,420
+massa, porque se pendurar no próprio
+centro de massa não há braço de alavanca e
+
+212
+00:12:24,460 --> 00:12:27,520
+ele nem oscila. O peso
+age no centro de massa,
+
+213
+00:12:27,560 --> 00:12:30,180
+puxando com aquele braço
+tracejado no desenho,
+
+214
+00:12:30,220 --> 00:12:35,370
+e faz um torque: menos o peso vezes
+essa distância vezes o seno de θ.
+
+215
+00:12:35,480 --> 00:12:40,360
+Para corpo que gira, a segunda lei vira
+momento de inércia vezes aceleração
+
+216
+00:12:40,400 --> 00:12:44,960
+angular igual ao torque. E agora entra
+o mesmo atalho do pêndulo simples.
+
+217
+00:12:45,000 --> 00:12:49,940
+Ângulo pequeno de novo, o seno vira θ, e
+voltamos direitinho à equação do movimento
+
+218
+00:12:49,980 --> 00:12:54,040
+harmônico simples. ω ao quadrado
+é o peso vezes a distância,
+
+219
+00:12:54,080 --> 00:12:57,700
+dividido pelo momento de inércia.
+Em cima, quem puxa de volta;
+
+220
+00:12:57,740 --> 00:13:02,880
+embaixo, quem resiste a girar. Tira a
+raiz, inverte e multiplica por dois π.
+
+221
+00:13:02,920 --> 00:13:08,130
+E o período é dois π raiz do momento de
+inércia sobre o peso vezes a distância.
+
+222
+00:13:08,200 --> 00:13:12,600
+E ela engole a do pêndulo simples. Uma
+bolinha num fio tem momento de inércia
+
+223
+00:13:12,640 --> 00:13:16,740
+massa vezes comprimento ao quadrado,
+e a distância é o próprio comprimento:
+
+224
+00:13:16,780 --> 00:13:21,390
+a massa e um dos comprimentos cancelam,
+e volta exatamente a fórmula clássica.
+
+225
+00:13:21,460 --> 00:13:24,700
+Vamos testar com uma régua de
+um metro pendurada pela ponta.
+
+226
+00:13:24,740 --> 00:13:27,660
+A gente conhece o momento de
+inércia da barra pelo centro,
+
+227
+00:13:27,700 --> 00:13:29,980
+aquele clássico com doze no denominador.
+
+228
+00:13:30,020 --> 00:13:33,750
+Como o pivô está na ponta, entra
+o teorema dos eixos paralelos:
+
+229
+00:13:33,820 --> 00:13:36,780
+soma a massa vezes o
+quadrado da metade da régua,
+
+230
+00:13:36,820 --> 00:13:40,060
+e dá um terço da massa vezes
+o comprimento ao quadrado.
+
+231
+00:13:40,100 --> 00:13:43,120
+O outro ingrediente é fácil,
+porque a régua é uniforme.
+
+232
+00:13:43,160 --> 00:13:46,570
+A distância do pivô ao centro
+de massa é metade da régua.
+
+233
+00:13:46,640 --> 00:13:49,280
+Agora é só levar os dois
+para a fórmula do período.
+
+234
+00:13:49,320 --> 00:13:52,320
+Coloca tudo na fórmula:
+a massa cancela de novo,
+
+235
+00:13:52,360 --> 00:13:56,800
+e sobra dois π raiz de dois terços
+do comprimento sobre a gravidade.
+
+236
+00:13:56,840 --> 00:13:59,900
+E com a gravidade de nove
+vírgula oito: para um metro,
+
+237
+00:13:59,940 --> 00:14:03,860
+um vírgula sessenta e quatro segundos.
+Compara com aquele fio de um metro de
+
+238
+00:14:03,900 --> 00:14:08,340
+antes. E um pêndulo simples do mesmo
+tamanho leva dois vírgula zero um.
+
+239
+00:14:08,380 --> 00:14:13,120
+A régua é bem mais rápida. Faz sentido:
+no pêndulo simples a massa inteira está lá
+
+240
+00:14:13,160 --> 00:14:17,760
+na ponta, longe do eixo; na régua,
+boa parte da massa fica perto do pivô,
+
+241
+00:14:17,800 --> 00:14:22,160
+onde custa muito menos para girar. É como
+se a régua fosse um pêndulo simples mais
+
+242
+00:14:22,200 --> 00:14:26,060
+curto. Essa ideia de "pêndulo
+simples mais curto" tem nome.
+
+243
+00:14:26,100 --> 00:14:30,600
+Todo pêndulo físico se comporta igual a um
+pêndulo simples de um certo comprimento:
+
+244
+00:14:30,640 --> 00:14:35,060
+o comprimento equivalente, momento de
+inércia sobre massa vezes distância.
+
+245
+00:14:35,100 --> 00:14:38,380
+Compara as duas fórmulas de
+período e ele aparece sozinho.
+
+246
+00:14:38,420 --> 00:14:42,420
+Para a régua, um terço sobre um
+meio: dois terços do comprimento,
+
+247
+00:14:42,460 --> 00:14:45,580
+sessenta e sete centímetros.
+Olha a bolinha fantasma:
+
+248
+00:14:45,620 --> 00:14:49,210
+com esse fio, ela anda junto
+com a régua o tempo inteiro.
+
+249
+00:14:49,300 --> 00:14:53,280
+Esse ponto da régua, a dois terços
+do pivô, onde poderia estar a bolinha
+
+250
+00:14:53,320 --> 00:14:55,680
+equivalente, é o centro de oscilação.
+
+251
+00:14:55,720 --> 00:14:59,760
+Quem descobriu isso foi Huygens,
+estudando relógios no século dezessete.
+
+252
+00:14:59,800 --> 00:15:02,420
+E ele tem uma propriedade
+que parece mágica.
+
+253
+00:15:02,460 --> 00:15:06,340
+Vira a régua e pendura ela
+justamente pelo centro de oscilação.
+
+254
+00:15:06,380 --> 00:15:10,180
+A distância até o centro de massa
+agora é dois terços menos meio,
+
+255
+00:15:10,220 --> 00:15:13,020
+um sexto de metro. E o
+momento de inércia muda,
+
+256
+00:15:13,060 --> 00:15:17,600
+porque o eixo mudou. O momento de inércia
+nesse novo ponto sai do teorema dos eixos
+
+257
+00:15:17,640 --> 00:15:21,940
+paralelos, um nono da massa, e o
+comprimento equivalente dá de novo dois
+
+258
+00:15:21,980 --> 00:15:26,060
+terços. Dois terços de novo,
+exatamente o mesmo número.
+
+259
+00:15:26,100 --> 00:15:30,180
+O período é o mesmo pendurando pelo
+pivô ou pelo centro de oscilação.
+
+260
+00:15:30,220 --> 00:15:34,180
+Os dois pontos trocam de papel.
+Isso virou instrumento de laboratório:
+
+261
+00:15:34,220 --> 00:15:38,420
+você ajusta dois pontos de apoio
+até os dois períodos ficarem iguais.
+
+262
+00:15:38,460 --> 00:15:41,400
+A distância entre eles já é
+o comprimento equivalente,
+
+263
+00:15:41,440 --> 00:15:45,140
+sem precisar achar o centro de massa
+nem calcular momento de inércia,
+
+264
+00:15:45,180 --> 00:15:48,780
+e com uma régua comum você mede
+a gravidade com muita precisão.
+
+265
+00:15:48,820 --> 00:15:51,480
+E esse pêndulo físico está dentro de você.
+
+266
+00:15:51,520 --> 00:15:55,820
+Quando você anda sem pressa, a perna que
+vai para a frente quase não usa músculo:
+
+267
+00:15:55,860 --> 00:15:58,060
+ela balança do quadril como um pêndulo.
+
+268
+00:15:58,100 --> 00:16:01,920
+Modelo mais simples: a perna é
+uma régua pendurada pela ponta.
+
+269
+00:16:01,960 --> 00:16:04,480
+Dá para estimar até o
+passeio de um dinossauro.
+
+270
+00:16:04,520 --> 00:16:08,580
+Um tiranossauro com perna de uns três
+metros: o período dá perto de três
+
+271
+00:16:08,620 --> 00:16:13,380
+segundos. Pelas pegadas fósseis, cada
+ciclo completo de caminhada avança uns
+
+272
+00:16:13,420 --> 00:16:17,300
+quatro metros. Quatro metros
+a cada ciclo de três segundos:
+
+273
+00:16:17,340 --> 00:16:21,020
+um vírgula quatro metro por segundo,
+uns cinco quilômetros por hora.
+
+274
+00:16:21,060 --> 00:16:23,360
+O passo tranquilo de
+uma pessoa caminhando!
+
+275
+00:16:23,400 --> 00:16:27,260
+E a fórmula diz que o ritmo cai
+com a raiz do comprimento da perna.
+
+276
+00:16:27,300 --> 00:16:31,300
+Por isso um cachorrinho de perna curta dá
+aqueles passinhos rápidos e um cachorro
+
+277
+00:16:31,340 --> 00:16:35,760
+grande anda com calma. O modelo é
+grosseiro: a perna real é mais grossa na
+
+278
+00:16:35,800 --> 00:16:40,030
+coxa, concentrando massa perto do quadril,
+o que encurta um pouco o período,
+
+279
+00:16:40,080 --> 00:16:42,540
+mas a ordem de grandeza bate certinho.
+
+280
+00:16:42,580 --> 00:16:45,580
+E essa mesma lógica funciona
+ao contrário na engenharia:
+
+281
+00:16:45,620 --> 00:16:48,620
+para descobrir o momento de
+inércia de uma peça irregular,
+
+282
+00:16:48,660 --> 00:16:52,950
+basta pendurar, medir o período e
+deixar a fórmula devolver a resposta.
+
+283
+00:16:53,080 --> 00:16:56,160
+O terceiro pêndulo nem balança: ele gira.
+
+284
+00:16:56,200 --> 00:16:58,640
+Um disco pendurado pelo centro num fio.
+
+285
+00:16:58,680 --> 00:17:03,010
+Você torce o disco, repara na faixa
+pintada no fio se enrolando em hélice,
+
+286
+00:17:03,060 --> 00:17:05,779
+solta, e ele gira para
+um lado e para o outro.
+
+287
+00:17:05,819 --> 00:17:10,160
+Quem puxa de volta é o próprio fio
+torcido, e para torção pequena o torque é
+
+288
+00:17:10,200 --> 00:17:15,200
+proporcional ao ângulo, com sinal trocado:
+menos a constante de torção vezes θ.
+
+289
+00:17:15,240 --> 00:17:19,460
+É a lei de Hooke girando. Essa
+constante de torção depende do fio:
+
+290
+00:17:19,500 --> 00:17:23,039
+fio longo e fino torce fácil;
+curto e grosso é duro.
+
+291
+00:17:23,079 --> 00:17:26,799
+E depende do material. Daqui em
+diante a receita já é conhecida,
+
+292
+00:17:26,839 --> 00:17:31,600
+a segunda lei da rotação: momento de
+inércia vezes aceleração angular igual ao
+
+293
+00:17:31,640 --> 00:17:35,950
+torque, que devolve imediatamente a
+equação do movimento harmônico simples.
+
+294
+00:17:36,020 --> 00:17:39,560
+ω é raiz da constante de torção
+sobre o momento de inércia,
+
+295
+00:17:39,600 --> 00:17:44,200
+e o período é dois π raiz do momento
+de inércia sobre a constante de torção.
+
+296
+00:17:44,240 --> 00:17:47,800
+A mola virou o fio, a massa
+virou o momento de inércia.
+
+297
+00:17:47,840 --> 00:17:51,840
+E aqui tem uma diferença importante.
+Não tem seno nenhum nessa conta:
+
+298
+00:17:51,880 --> 00:17:55,420
+a lei do fio já nasce linear.
+O limite não é geométrico,
+
+299
+00:17:55,460 --> 00:17:58,380
+é o do material, até onde
+o fio volta ao normal.
+
+300
+00:17:58,420 --> 00:18:01,920
+Por isso o pêndulo de torção
+é o mais "harmônico" dos três.
+
+301
+00:18:01,960 --> 00:18:05,840
+Confere a unidade: quilograma
+metro quadrado sobre newton metro,
+
+302
+00:18:05,880 --> 00:18:09,900
+e sobra segundo. Abre o newton em
+quilograma metro por segundo ao quadrado,
+
+303
+00:18:09,940 --> 00:18:13,250
+cancela tudo e tira a
+raiz: segundo cravado.
+
+304
+00:18:13,360 --> 00:18:16,860
+Número. Um disco de dois quilos
+e dez centímetros de raio:
+
+305
+00:18:16,900 --> 00:18:20,320
+o momento de inércia é meia
+massa vezes raio ao quadrado,
+
+306
+00:18:20,360 --> 00:18:22,700
+um centésimo de quilograma metro quadrado.
+
+307
+00:18:22,740 --> 00:18:27,500
+Ele leva dois segundos por ciclo. Isola a
+constante de torção na fórmula do período:
+
+308
+00:18:27,540 --> 00:18:30,480
+dá quase um décimo de
+newton metro por radiano.
+
+309
+00:18:30,520 --> 00:18:33,300
+Um fio bem molinho. Agora o truque útil.
+
+310
+00:18:33,340 --> 00:18:35,880
+Troca o disco por uma peça
+de formato complicado,
+
+311
+00:18:35,920 --> 00:18:38,940
+que ninguém sabe calcular,
+e mede: três segundos.
+
+312
+00:18:38,980 --> 00:18:41,520
+Como o período vai com a
+raiz do momento de inércia,
+
+313
+00:18:41,560 --> 00:18:45,340
+a razão dos períodos ao quadrado
+dá a razão dos momentos de inércia:
+
+314
+00:18:45,380 --> 00:18:47,600
+zero vírgula zero dois dois cinco.
+
+315
+00:18:47,640 --> 00:18:51,100
+Quilograma metro quadrado,
+medido só com um cronômetro,
+
+316
+00:18:51,140 --> 00:18:53,620
+sem nem precisar da
+constante de torção do fio,
+
+317
+00:18:53,660 --> 00:18:58,580
+bastando comparar com o disco conhecido.
+No pulso você mexe o braço o tempo todo,
+
+318
+00:18:58,620 --> 00:19:00,960
+então um pêndulo de
+gravidade não serviria.
+
+319
+00:19:01,000 --> 00:19:04,020
+E o relógio mecânico de
+pulso é um pêndulo de torção:
+
+320
+00:19:04,060 --> 00:19:06,320
+a roda de balanço com uma mola espiral.
+
+321
+00:19:06,360 --> 00:19:10,980
+E precisa ser movimento harmônico simples:
+se o ritmo dependesse da amplitude,
+
+322
+00:19:11,020 --> 00:19:14,900
+o relógio adiantaria ou atrasaria
+conforme a corda fosse acabando.
+
+323
+00:19:14,940 --> 00:19:19,220
+E como um fio fino torce com quase
+nada, a balança de torção mede forças
+
+324
+00:19:19,260 --> 00:19:23,280
+minúsculas: foi com ela que Cavendish
+mediu, dentro de um laboratório,
+
+325
+00:19:23,320 --> 00:19:25,900
+a atração gravitacional
+entre bolas de chumbo,
+
+326
+00:19:25,940 --> 00:19:28,230
+a gravidade entre objetos do dia a dia.
+
+327
+00:19:28,300 --> 00:19:31,590
+Última, e sem pêndulo nenhum:
+água num tubo em U.
+
+328
+00:19:31,640 --> 00:19:35,280
+Empurra a água de um lado e solta:
+ela fica subindo e descendo.
+
+329
+00:19:35,320 --> 00:19:38,660
+Se um lado sobe um pouquinho,
+o outro desce o mesmo tanto,
+
+330
+00:19:38,700 --> 00:19:42,940
+e o desnível, o dobro desse deslocamento,
+é uma coluna de água sobrando,
+
+331
+00:19:42,980 --> 00:19:46,940
+cujo peso puxa tudo de volta.
+Quem resiste é a água inteira,
+
+332
+00:19:46,980 --> 00:19:51,900
+a coluna toda de ponta a ponta. Massa
+da coluna toda vezes a aceleração é
+
+333
+00:19:51,940 --> 00:19:56,180
+igual a menos o peso da sobra. Como o
+líquido tem a mesma densidade em todo o
+
+334
+00:19:56,220 --> 00:19:59,760
+tubo e a seção é uniforme,
+tanto faz se é água ou mercúrio,
+
+335
+00:19:59,800 --> 00:20:03,200
+tubo fino ou largo.
+A densidade e a seção cancelam:
+
+336
+00:20:03,240 --> 00:20:07,440
+ω ao quadrado é duas vezes a gravidade
+sobre o comprimento da coluna.
+
+337
+00:20:07,480 --> 00:20:11,120
+É o mesmo ritmo de um pêndulo
+simples com metade desse comprimento.
+
+338
+00:20:11,160 --> 00:20:14,880
+Meio metro de água no tubo
+balança com um segundo de período.
+
+339
+00:20:14,920 --> 00:20:18,820
+E isso não é curiosidade de laboratório:
+o líquido dentro de um caminhão-tanque
+
+340
+00:20:18,860 --> 00:20:22,740
+balança desse jeito, e o engenheiro
+precisa conhecer esse ritmo para evitar
+
+341
+00:20:22,780 --> 00:20:26,410
+que o balanço desequilibre o
+veículo nas curvas e nas frenagens.
+
+342
+00:20:26,460 --> 00:20:31,460
+Então a resposta da pergunta do começo:
+sim, com gravidade no lugar da mola ainda
+
+343
+00:20:31,500 --> 00:20:34,440
+é movimento harmônico simples,
+quando o ângulo é pequeno.
+
+344
+00:20:34,480 --> 00:20:39,500
+E o vídeo inteiro cabe numa linha: ω ao
+quadrado é quem puxa de volta dividido
+
+345
+00:20:39,540 --> 00:20:43,380
+por quem resiste. Cada sistema
+de hoje entra nessa mesma frase.
+
+346
+00:20:43,420 --> 00:20:46,430
+A mola sobre a massa,
+a gravidade sobre o fio,
+
+347
+00:20:46,480 --> 00:20:49,580
+o peso vezes a distância
+sobre o momento de inércia,
+
+348
+00:20:49,620 --> 00:20:53,440
+o fio torcido sobre o disco,
+a gravidade sobre a coluna de água.
+
+349
+00:20:53,480 --> 00:20:56,670
+E o preço de chamar tudo
+isso de harmônico é um só:
+
+350
+00:20:56,800 --> 00:21:01,260
+desvio pequeno. Nos pêndulos de
+gravidade, é o seno virando o ângulo;
+
+351
+00:21:01,300 --> 00:21:04,900
+na mola e no fio torcido,
+é não passar do limite elástico.
+
+352
+00:21:04,940 --> 00:21:08,300
+Se o pêndulo fez sentido hoje,
+se inscreve no Parallax Lab,
+
+353
+00:21:08,340 --> 00:21:12,880
+ativa o sininho e manda para aquele amigo
+que decorou a fórmula do pêndulo sem saber
+
+354
+00:21:12,920 --> 00:21:15,580
+de onde ela veio.
+E repara numa coisa estranha.
+
+355
+00:21:15,620 --> 00:21:18,460
+O pêndulo virou mola quando
+o ângulo foi pequeno.
+
+356
+00:21:18,500 --> 00:21:22,300
+A água no tubo também. Agora pega
+uma bolinha numa tigela torta,
+
+357
+00:21:22,340 --> 00:21:26,620
+de qualquer formato: empurra de leve,
+e ela também faz movimento harmônico
+
+358
+00:21:26,660 --> 00:21:30,640
+simples. Por que o fundo de todo
+vale, mesmo todo assimétrico,
+
+359
+00:21:30,680 --> 00:21:34,660
+vira uma mola quando a gente olha de
+perto? É o que vamos ver no próximo vídeo:
+
+360
+00:21:34,700 --> 00:21:37,440
+as pequenas oscilações
+em torno de um mínimo.
+
+361
+00:21:37,480 --> 00:21:39,480
+Até a próxima!

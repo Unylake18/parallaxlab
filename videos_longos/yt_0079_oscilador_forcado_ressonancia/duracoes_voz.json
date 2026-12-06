@@ -1,0 +1,592 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_final.wav v1.2)",
+ "total_s": 1023.44,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 48.31,
+   "gatilhos": [
+    [
+     "Olha o traço da mão",
+     10.7
+    ],
+    [
+     "Bem devagar, o bloco simplesmente copia a mão:",
+     13.68
+    ],
+    [
+     "Agora bem rápido. O bloco quase nem sai do lugar, e o pouco que ele mexe é ao contrário da mão:",
+     21.1
+    ],
+    [
+     "E agora o ritmo certo, mais ou menos uma ida e volta por segundo.",
+     29.06
+    ],
+    [
+     "E o bloco vai crescendo, crescendo, até passar de quinze centímetros, mais de sete vezes o movimento da mão.",
+     35.4
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 48.31,
+   "fim": 76.51,
+   "gatilhos": [
+    [
+     "Hoje a gente descobre quem manda no ritmo quando alguém sacode o oscilador.",
+     50.16
+    ],
+    [
+     "a amplitude cai como uma exponencial, e cada vez balança menos.",
+     59.14
+    ]
+   ]
+  },
+  "R1": {
+   "ini": 76.51,
+   "fim": 107.2,
+   "gatilhos": [
+    [
+     "quando a frequência da força bate com a frequência natural do sistema,",
+     79.24
+    ],
+    [
+     "a amplitude fica máxima.",
+     82.92
+    ],
+    [
+     "a cantora que quebra a taça com a voz, o balanço que vai cada vez mais alto, a tropa que precisa quebrar o passo para atravessar a ponte.",
+     86.26
+    ],
+    [
+     "Máxima quanto? Vai para o infinito? O bloco acompanha a força junto ou atrasado? E nos primeiros segundos, enquanto ainda está crescendo, o que acontece?",
+     97.1
+    ]
+   ]
+  },
+  "B1-1": {
+   "ini": 107.2,
+   "fim": 164.65,
+   "gatilhos": [
+    [
+     "o motor gira",
+     114.2
+    ],
+    [
+     "A mola agora puxa o bloco com a constante da mola vezes a diferença entre onde está a ponta e onde está o bloco.",
+     123.4
+    ],
+    [
+     "E o amortecedor freia com a constante de amortecimento vezes a velocidade",
+     130.0
+    ],
+    [
+     "Segunda lei de Newton:",
+     136.54
+    ],
+    [
+     "Passando tudo que tem o deslocamento para o lado esquerdo",
+     141.54
+    ],
+    [
+     "a constante da mola vezes o curso da mão.",
+     152.7
+    ]
+   ]
+  },
+  "B1-2": {
+   "ini": 164.65,
+   "fim": 211.44,
+   "gatilhos": [
+    [
+     "Olha só para tudo o que está do lado esquerdo.",
+     169.5
+    ],
+    [
+     "O oscilador livre, que vocês já conhecem, é a solução que zera esse lado.",
+     176.36
+    ],
+    [
+     "E suponha que alguém ache uma solução qualquer, uma só, que dê exatamente a força do motor.",
+     180.52
+    ],
+    [
+     "a soma das duas dá zero mais a força do motor: também é solução.",
+     189.62
+    ],
+    [
+     "É como uma receita em que dá para somar ingredientes:",
+     193.72
+    ],
+    [
+     "toda solução é a solução livre mais uma solução particular.",
+     207.54
+    ]
+   ]
+  },
+  "B1-3": {
+   "ini": 211.44,
+   "fim": 256.91,
+   "gatilhos": [
+    [
+     "A solução livre é a de sempre: o oscilador no ritmo próprio dele, com uma exponencial que vai matando tudo.",
+     214.52
+    ],
+    [
+     "Depois de alguns segundos ela some.",
+     220.26
+    ],
+    [
+     "A solução particular não morre nunca, porque o motor está o tempo todo repondo a energia que o atrito come.",
+     225.34
+    ]
+   ]
+  },
+  "B2-1": {
+   "ini": 256.91,
+   "fim": 309.02,
+   "gatilhos": [
+    [
+     "primeiro tira o atrito.",
+     258.339
+    ],
+    [
+     "Então chuta um cosseno com a frequência do motor e uma amplitude que a gente ainda não sabe.",
+     265.56
+    ],
+    [
+     "Deriva duas vezes: o cosseno volta com menos ômega ao quadrado na frente.",
+     270.26
+    ],
+    [
+     "Substitui na equação e junta o que multiplica o cosseno.",
+     274.72
+    ],
+    [
+     "A amplitude é a força máxima do motor dividida pela constante da mola menos massa vezes ômega ao quadrado.",
+     282.1
+    ],
+    [
+     "E dividindo em cima e embaixo pela massa, aparece a frequência natural",
+     288.98
+    ]
+   ]
+  },
+  "B2-2": {
+   "ini": 309.02,
+   "fim": 360.73,
+   "gatilhos": [
+    [
+     "Bem devagar, o ômega ao quadrado é pequeno e o termo da massa some: sobra a força dividida pela constante da mola, que é o próprio curso da mão.",
+     312.24
+    ],
+    [
+     "O bloco vai junto com a força.",
+     320.56
+    ],
+    [
+     "a mola manda",
+     322.96
+    ],
+    [
+     "Bem rápido, quem some é a constante da mola: sobra menos a força dividida por massa vezes ômega ao quadrado.",
+     326.36
+    ],
+    [
+     "e o ômega ao quadrado embaixo deixa ele cada vez menor.",
+     336.7
+    ],
+    [
+     "a inércia manda",
+     340.46
+    ],
+    [
+     "E quando a frequência do motor chega na frequência natural, o denominador vai a zero, e a amplitude vai para infinito.",
+     351.78
+    ]
+   ]
+  },
+  "B2-3": {
+   "ini": 360.73,
+   "fim": 429.31,
+   "gatilhos": [
+    [
+     "começando parado na posição de equilíbrio.",
+     363.18
+    ],
+    [
+     "Somando a solução livre que acerta essas condições, a resposta completa fica assim",
+     374.3
+    ],
+    [
+     "Então deriva em relação à frequência do motor os dois, em cima e embaixo, e toma o limite.",
+     389.82
+    ],
+    [
+     "sobra o tempo multiplicando um seno",
+     397.54
+    ],
+    [
+     "cresce em linha reta, sem parar",
+     401.34
+    ],
+    [
+     "Na nossa bancada, seis vírgula três centímetros a mais a cada segundo, sem parar.",
+     405.02
+    ],
+    [
+     "fora do ritmo",
+     415.32
+    ],
+    [
+     "se o crescimento não para nunca",
+     422.66
+    ]
+   ]
+  },
+  "B3-1": {
+   "ini": 429.31,
+   "fim": 496.39,
+   "gatilhos": [
+    [
+     "ele pode estar atrasado de um ângulo qualquer, o atraso.",
+     436.16
+    ],
+    [
+     "cada termo é um ponteiro",
+     443.26
+    ],
+    [
+     "Derivar um cosseno é girar o ponteiro um quarto de volta para a frente e multiplicar pelo ômega.",
+     445.3
+    ],
+    [
+     "Derivar de novo é girar mais um quarto: meia volta, oposto ao deslocamento.",
+     450.74
+    ],
+    [
+     "Então o lado esquerdo da equação são três ponteiros:",
+     458.28
+    ],
+    [
+     "a soma dos três",
+     468.4
+    ],
+    [
+     "Pitágoras: a força ao quadrado é a soma dos dois catetos ao quadrado.",
+     481.3
+    ],
+    [
+     "Isola a amplitude: a força máxima dividida pela raiz da soma dos dois quadrados.",
+     485.78
+    ],
+    [
+     "E a tangente do atraso é o cateto do atrito sobre o cateto da mola menos a massa.",
+     491.18
+    ]
+   ]
+  },
+  "B3-2": {
+   "ini": 496.39,
+   "fim": 542.07,
+   "gatilhos": [
+    [
+     "Bem devagar, volta a força sobre a constante da mola, o bloco copiando a mão.",
+     500.44
+    ],
+    [
+     "Bem rápido, vai a zero.",
+     505.2
+    ],
+    [
+     "a constante da mola menos massa vezes ômega zero ao quadrado dá exatamente zero.",
+     509.48
+    ],
+    [
+     "A amplitude no pico é a força dividida pela constante de amortecimento vezes ômega zero.",
+     520.78
+    ],
+    [
+     "Na nossa bancada, quinze vírgula oito centímetros",
+     526.08
+    ],
+    [
+     "a altura dele é inversamente proporcional ao atrito.",
+     533.44
+    ],
+    [
+     "menos atrito",
+     537.6
+    ]
+   ]
+  },
+  "B3-3": {
+   "ini": 542.07,
+   "fim": 598.89,
+   "gatilhos": [
+    [
+     "Bem devagar, atraso zero: o bloco está junto com a força.",
+     544.98
+    ],
+    [
+     "Bem rápido, atraso de meia volta: o bloco está do lado oposto",
+     548.82
+    ],
+    [
+     "o atraso desliza",
+     554.84
+    ],
+    [
+     "No ritmo próprio, o denominador da tangente zera, a tangente vai a infinito, e o atraso é exatamente um quarto de volta.",
+     566.98
+    ],
+    [
+     "passando da frequência natural",
+     575.12
+    ],
+    [
+     "E isso vale para qualquer atrito",
+     587.14
+    ]
+   ]
+  },
+  "B3-4": {
+   "ini": 598.89,
+   "fim": 638.38,
+   "gatilhos": [
+    [
+     "O deslocamento fica um seno.",
+     602.1
+    ],
+    [
+     "A velocidade, derivando, vira um cosseno.",
+     603.96
+    ],
+    [
+     "E a força do motor também é um cosseno: a força anda exatamente junto com a velocidade.",
+     606.72
+    ],
+    [
+     "Ele só dá energia, em toda volta, e o atrito é o único que tira.",
+     617.12
+    ],
+    [
+     "no balanço",
+     628.14
+    ]
+   ]
+  },
+  "B3-5": {
+   "ini": 638.38,
+   "fim": 702.19,
+   "gatilhos": [
+    [
+     "o pico da amplitude não fica exatamente na frequência natural.",
+     641.0
+    ],
+    [
+     "Deriva em relação à frequência do motor e iguala a zero.",
+     649.3
+    ],
+    [
+     "Cancela o ômega e arruma:",
+     652.42
+    ],
+    [
+     "o pico fica na raiz de ômega zero ao quadrado menos duas vezes gama ao quadrado",
+     654.12
+    ],
+    [
+     "Ela tirava um gama ao quadrado",
+     667.44
+    ],
+    [
+     "Na nossa bancada",
+     682.34
+    ],
+    [
+     "o pico fica exatamente na frequência natural",
+     690.34
+    ],
+    [
+     "quase certa",
+     699.58
+    ]
+   ]
+  },
+  "B4-1": {
+   "ini": 702.19,
+   "fim": 740.11,
+   "gatilhos": [
+    [
+     "O movimento de verdade, desde que o motor liga, é a solução livre mais a estacionária.",
+     703.54
+    ],
+    [
+     "A amplitude e a fase da parte livre se ajustam para acertar a posição e a velocidade do começo.",
+     713.98
+    ],
+    [
+     "Já a amplitude e o atraso da parte estacionária não dependem de nada disso: só do motor e do oscilador.",
+     719.62
+    ],
+    [
+     "a soma",
+     725.76
+    ]
+   ]
+  },
+  "B4-2": {
+   "ini": 740.11,
+   "fim": 776.66,
+   "gatilhos": [
+    [
+     "três jeitos diferentes",
+     742.26
+    ],
+    [
+     "Na nossa bancada, em dois segundos e meio sobra pouco mais de um terço; em dez segundos, dois por cento.",
+     752.48
+    ],
+    [
+     "Depois disso, os três estão fazendo exatamente o mesmo movimento.",
+     758.54
+    ]
+   ]
+  },
+  "B4-3": {
+   "ini": 776.66,
+   "fim": 814.34,
+   "gatilhos": [
+    [
+     "Com atrito, partindo do repouso no ritmo certo, a amplitude cresce assim: a altura do pico vezes um menos a exponencial.",
+     779.82
+    ],
+    [
+     "No começo, ela sobe com a mesma inclinação do caso sem atrito, seis vírgula três centímetros por segundo",
+     787.24
+    ],
+    [
+     "Mas quanto maior a amplitude, mais rápido o bloco anda e mais o atrito tira.",
+     797.78
+    ],
+    [
+     "satura",
+     807.78
+    ]
+   ]
+  },
+  "B4-4": {
+   "ini": 814.34,
+   "fim": 851.49,
+   "gatilhos": [
+    [
+     "Somados, eles ora se reforçam, ora se cancelam: o bloco faz um batimento",
+     820.12
+    ],
+    [
+     "a parte do ritmo próprio vai morrendo, e o batimento vai sumindo junto.",
+     829.98
+    ]
+   ]
+  },
+  "B5-1": {
+   "ini": 851.49,
+   "fim": 891.24,
+   "gatilhos": [
+    [
+     "A suspensão do tambor tem uma frequência natural baixinha, de alguns hertz.",
+     866.36
+    ],
+    [
+     "Na centrifugação, o tambor vai a mil e duzentas rotações por minuto, vinte voltas por segundo.",
+     870.46
+    ],
+    [
+     "passa pelo pico",
+     877.5
+    ],
+    [
+     "Lá em cima, o ritmo do motor está muito acima do natural: a inércia manda, e a resposta é pequena.",
+     881.02
+    ]
+   ]
+  },
+  "B5-2": {
+   "ini": 891.24,
+   "fim": 933.12,
+   "gatilhos": [
+    [
+     "Essa nota é a frequência natural da borda, algumas centenas de hertz.",
+     895.88
+    ],
+    [
+     "vira elipse",
+     901.52
+    ],
+    [
+     "O cristal tem muito pouco atrito interno, então o pico é altíssimo.",
+     905.3
+    ],
+    [
+     "Se alguém canta exatamente nessa nota",
+     909.3
+    ],
+    [
+     "Até que a deformação fica tão grande que o vidro deixa de se comportar como mola",
+     920.1
+    ]
+   ]
+  },
+  "B5-3": {
+   "ini": 933.12,
+   "fim": 964.07,
+   "gatilhos": [
+    [
+     "O carro que vibra o painel numa rotação certa do motor, e passa quando você acelera.",
+     935.36
+    ],
+    [
+     "O alto-falante barato que zumbe numa nota específica",
+     940.08
+    ],
+    [
+     "O rádio é ressonância de propósito: um circuito elétrico com a mesma equação, ajustado para responder forte à frequência de uma estação e quase nada às outras.",
+     944.88
+    ],
+    [
+     "E a tropa que atravessa uma ponte quebra o passo",
+     953.78
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 964.07,
+   "fim": 996.93,
+   "gatilhos": [
+    [
+     "Quando alguém sacode um oscilador, o movimento é a soma de dois: o ritmo próprio, que o atrito apaga em alguns segundos, e o ritmo do motor, que fica.",
+     966.5
+    ],
+    [
+     "E quanto o bloco responde depende de como o ritmo do motor se compara com o natural.",
+     974.86
+    ],
+    [
+     "Devagar, ele copia a força; rápido, ele fica do lado oposto e quase parado; e no ritmo próprio, a mola e a inércia se anulam, o atraso é um quarto de volta, a força empurra sempre a favor, e só o atrito segura a amplitude.",
+     979.7
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 996.93,
+   "fim": 1023.44,
+   "gatilhos": [
+    [
+     "Com menos atrito, o pico não fica só mais alto: ele fica mais fino.",
+     1008.58
+    ]
+   ]
+  }
+ }
+}

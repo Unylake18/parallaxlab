@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style></head>
+<body>
+<script type="module">
+// yt_0089 · cuba de ondas (campo de altura) para B3-1 (uma fonte → régua) e B3-5 (duas fontes).
+// Mundo em metros: plano da água (X, Z), altura Y (deslocamento real × 4, "ALTURA AMPLIADA 4×").
+// Câmera em perspectiva estreita (fov 14°, longe) que só SOBE (elevação el, azimute fixo: atrás de +Z olhando −Z).
+// Na vista de cima a tela é afim e exata: x_tela(u) = xs + X/ESC, y_tela(u) = ys − Z/ESC (ESC = 0,06 m/u no B3-1,
+// 0,04 m/u no B3-5). Sem bloom, sem sombra projetada, sem reflexo: material da água translúcido com tom pela altura.
+import * as THREE from './three.module.js';
+
+const W = window.innerWidth, H = window.innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1);
+r.setSize(W, H);
+r.setClearColor(0x000000, 0);
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+
+const FOV = 14;
+const cena = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(FOV, W / H, 0.05, 50);
+cena.add(new THREE.HemisphereLight(0xfff3e2, 0x14252e, 1.15));
+const sol = new THREE.DirectionalLight(0xffffff, 1.45);
+sol.position.set(-0.6, 1.6, 0.9);
+cena.add(sol);
+const sol2 = new THREE.DirectionalLight(0x9fc4ff, 0.30);
+sol2.position.set(0.8, 0.7, -0.9);
+cena.add(sol2);
+
+// ── física (§3): f = 5,0 Hz, v = 0,30 m/s, λ = 6,0 cm; amplitude 3 mm a 5 cm da fonte (×4 na altura) ──
+const F = 5.0, V = 0.30, LAM = V / F, K = 2 * Math.PI / LAM, OM = 2 * Math.PI * F;
+const AMP = 0.003 * 4, RREF = 0.05, R0 = 0.010;
+const GEO = 0xb8c4da;
+
+// cuba de cada cena (retângulo visível na vista de cima, em metros, relativo à origem do mundo)
+const CENAS = {
+  b31: { esc: 0.06, xs: -4.2, ys: 0.4, x0: -0.204, x1: 0.204, z0: -0.174, z1: 0.198, fontes: [[0, 0]], nx: 330, nz: 300,
+         el0: 22, D0: 2.25, tela0: [-3.95, -0.35] },
+  b35: { esc: 0.04, xs: -4.0, ys: -2.2, x0: -0.144, x1: 0.144, z0: -0.220, z1: 0.032, fontes: [[-0.06, 0], [0.06, 0]], nx: 300, nz: 262, barra: 0.0,
+         el0: 18, D0: 1.48, tela0: [-3.85, -0.35] },
+};
+
+const C0 = new THREE.Color(0x4a2a0e), C1 = new THREE.Color(0xd2823a), C2 = new THREE.Color(0xffd7a3);
+const corTmp = new THREE.Color();
+function cor(y) {
+  const u = Math.max(-1, Math.min(1, y / 0.0105));
+  if (u < 0) corTmp.copy(C1).lerp(C0, -u * 0.92); else corTmp.copy(C1).lerp(C2, u * 0.95);
+  return corTmp;
+}
+const smooth = u => { u = Math.max(0, Math.min(1, u)); return u * u * (3 - 2 * u); };
+
+let atual = null, malha = null, grp = new THREE.Group();
+cena.add(grp);
+function tubo(pts, raio, corH, op = 1) {
+  const c = new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0);
+  const g = new THREE.TubeGeometry(c, Math.max(8, pts.length * 4), raio, 8, false);
+  return new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: corH, transparent: op < 1, opacity: op }));
+}
+function montaCuba(nome) {
+  if (atual === nome) return;
+  while (grp.children.length) { const c = grp.children.pop(); c.geometry && c.geometry.dispose(); }
+  const c = CENAS[nome];
+  const lx = c.x1 - c.x0, lz = c.z1 - c.z0;
+  const g = new THREE.PlaneGeometry(lx, lz, c.nx - 1, c.nz - 1).rotateX(-Math.PI / 2);
+  g.translate((c.x0 + c.x1) / 2, 0, (c.z0 + c.z1) / 2);
+  const n = g.attributes.position.count;
+  g.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(n * 3), 3));
+  const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.48, metalness: 0.0, transparent: true, opacity: 0.94,
+    emissive: 0x3a1c06, emissiveIntensity: 0.55, side: THREE.DoubleSide });
+  malha = new THREE.Mesh(g, mat);
+  malha.renderOrder = 2;
+  grp.add(malha);
+  // fundo da cuba (placa escura) e paredes finas GEO
+  const fundo = new THREE.Mesh(new THREE.PlaneGeometry(lx, lz).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: 0x0a2430 }));
+  fundo.position.set((c.x0 + c.x1) / 2, -0.016, (c.z0 + c.z1) / 2);
+  grp.add(fundo);
+  const hw = 0.012, rr = 0.0011;
+  const cantos = [[c.x0, c.z0], [c.x1, c.z0], [c.x1, c.z1], [c.x0, c.z1], [c.x0, c.z0]];
+  for (let i = 0; i < 4; i++) {
+    const [a, b] = [cantos[i], cantos[i + 1]];
+    grp.add(tubo([new THREE.Vector3(a[0], hw, a[1]), new THREE.Vector3(b[0], hw, b[1])], rr, GEO));
+    grp.add(tubo([new THREE.Vector3(a[0], -0.016, a[1]), new THREE.Vector3(b[0], -0.016, b[1])], rr * 0.6, GEO, 0.5));
+    const pare = new THREE.Mesh(new THREE.PlaneGeometry(Math.hypot(b[0] - a[0], b[1] - a[1]), 0.028),
+      new THREE.MeshBasicMaterial({ color: 0x9fb2cc, transparent: true, opacity: 0.10, side: THREE.DoubleSide, depthWrite: false }));
+    pare.position.set((a[0] + b[0]) / 2, -0.002, (a[1] + b[1]) / 2);
+    pare.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]);
+    grp.add(pare);
+  }
+  for (const [fx, fz] of c.fontes) {
+    const pino = new THREE.Mesh(new THREE.CylinderGeometry(0.0022, 0.0016, 0.05, 16), new THREE.MeshStandardMaterial({ color: 0xc9d4e6, roughness: 0.35 }));
+    pino.position.set(fx, 0.025, fz);
+    pino.name = 'pino';
+    grp.add(pino);
+    const cab = new THREE.Mesh(new THREE.SphereGeometry(0.0045, 20, 14), new THREE.MeshStandardMaterial({ color: 0xe8eef8, roughness: 0.3 }));
+    cab.position.set(fx, 0.05, fz);
+    cab.name = 'pino';
+    grp.add(cab);
+  }
+  if (c.barra !== undefined) {
+    const barra = new THREE.Mesh(new THREE.BoxGeometry(c.x1 - c.x0, 0.008, 0.003), new THREE.MeshStandardMaterial({ color: 0x7d8ba3, roughness: 0.45 }));
+    barra.position.set((c.x0 + c.x1) / 2, 0.002, 0.004);
+    grp.add(barra);
+  }
+  const regua = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.010, lz - 0.01), new THREE.MeshStandardMaterial({ color: 0xc9d4e6, roughness: 0.35 }));
+  regua.position.set(c.x0 + 0.006, 0.004, (c.z0 + c.z1) / 2);
+  regua.name = 'regua';
+  regua.visible = false;
+  grp.add(regua);
+  atual = nome;
+}
+
+// campo de altura (m, já ampliado 4×)
+function altura(nome, X, Z, s) {
+  const c = CENAS[nome];
+  const borda = smooth(Math.min(X - c.x0, c.x1 - X, Z - c.z0, c.z1 - Z) / 0.012);
+  if (nome === 'b35' && Z > -0.002) return 0;
+  let y = 0;
+  const tw = s.tw;
+  const tr = (s.tr === null || s.tr === undefined) ? 1e9 : s.tr;
+  for (const [fx, fz] of c.fontes) {
+    const rr = Math.hypot(X - fx, Z - fz);
+    if (rr > V * tw) continue;                                 // frente que nasce do pino
+    if (tw > tr && rr < V * (tw - tr)) continue;               // o pino parou (virou régua): o miolo fica liso
+    y += AMP * Math.sin(OM * tw - K * rr) / Math.sqrt(Math.max(rr, R0) / RREF);
+  }
+  if (tw > tr) {
+    const d = X - (c.x0 + 0.006);
+    if (d >= 0 && d < V * (tw - tr)) y += AMP * 0.92 * Math.sin(OM * (tw - tr) - K * d);
+  }
+  return y * borda;
+}
+
+function atualiza(s) {
+  montaCuba(s.c);
+  const c = CENAS[s.c];
+  const pos = malha.geometry.attributes.position, col = malha.geometry.attributes.color;
+  for (let i = 0; i < pos.count; i++) {
+    const X = pos.getX(i), Z = pos.getZ(i);
+    const y = altura(s.c, X, Z, s);
+    pos.setY(i, y);
+    const cc = cor(y);
+    if (s.c === 'b35' && Z > -0.002) cc.setHex(0x3a2412);
+    col.setXYZ(i, cc.r, cc.g, cc.b);
+  }
+  pos.needsUpdate = true;
+  col.needsUpdate = true;
+  malha.geometry.computeVertexNormals();
+  const regua = grp.getObjectByName('regua');
+  const tr = (s.tr === null || s.tr === undefined) ? 1e9 : s.tr;
+  regua.visible = s.tw > tr;
+  grp.children.filter(o => o.name === 'pino').forEach(o => { o.visible = !(s.tw > tr); });
+  // câmera: alvo = ponto do plano que cai no centro da tela na vista de cima; só sobe (el), sem girar
+  const Ttop = new THREE.Vector3(-c.xs * c.esc, 0, c.ys * c.esc);
+  const Tlow = new THREE.Vector3((c.x0 + c.x1) / 2, 0, (c.z0 + c.z1) / 2);
+  const p = smooth((s.el - c.el0) / (90 - c.el0));
+  const T = Tlow.clone().lerp(Ttop, p);
+  const el = s.el * Math.PI / 180;
+  const Dtop = 4.5 * c.esc / Math.tan(FOV * Math.PI / 360);
+  const D = c.D0 + (Dtop - c.D0) * p;
+  cam.position.set(T.x, T.y + D * Math.sin(el), T.z + D * Math.cos(el));
+  cam.up.set(0, Math.cos(el), -Math.sin(el));
+  cam.lookAt(T);
+  const k = W / 1920;
+  cam.setViewOffset(W, H, (1 - p) * (-c.tela0[0] * 120) * k, (1 - p) * (c.tela0[1] * 120) * k, W, H);
+  cam.updateProjectionMatrix();
+  cam.updateMatrixWorld(true);
+}
+
+function proj(X, Y, Z) {
+  const v = new THREE.Vector3(X, Y, Z).project(cam);
+  return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
+}
+
+window.montar = s => {
+  atualiza(s);
+  const c = CENAS[s.c];
+  const pts = {};
+  c.fontes.forEach((f, i) => { pts['fonte' + i] = proj(f[0], 0, f[1]); });
+  pts.c00 = proj(c.x0, 0, c.z0); pts.c11 = proj(c.x1, 0, c.z1);
+  if (s.c === 'b35') pts.P = proj(-0.06 + (-5.03 + 5.5) * 0.04, 0, -(1.52 + 2.2) * 0.04);
+  return pts;
+};
+window.montarPng = s => {
+  const pts = window.montar(s);
+  r.render(cena, cam);
+  return { png: r.domElement.toDataURL('image/png'), pts };
+};
+// altura numa lista de pontos (QA: faixas lisas sobre as hipérboles, crista sob a crista destacada)
+window.alturas = (s, lista) => lista.map(([X, Z]) => altura(s.c, X, Z, s));
+window.cenaPronta = true;
+</script>
+</body></html>

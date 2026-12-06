@@ -1,0 +1,64 @@
+OK  Taylor: U(x0+q) = U + U'q + U''q²/2 + U'''q³/6
+OK  F = -dU/dq da parábola = -k_ef q (Hooke)
+OK  constante U0 não muda a força
+OK  m q'' = -k_ef q resolvida por A cos(√(k_ef/m) t + φ)
+OK  calha circular: f''(0) = 1/R
+OK  calha circular: ω² = g f''(0) = g/R (= pêndulo de comprimento R)
+OK  R = 0,50 m ⇒ T = 1,42 s  [1.4192 s]
+OK  tigela torta f = x²/2R + c x³ (R 0,50 m, c 0,8 m⁻²): f''(0) = 1/R = 2,0 m⁻¹
+OK  tigela torta, empurrão de 5 mm: período → 2π√(R/g) = 1,419 s  [1.4193 s]
+OK  tigela torta solta de +30 cm (lado íngreme): volta até o lado suave  [ponto de volta -40.7 cm]
+OK  tigela torta, amplitude grande: período maior que o pequeno  [1.690 s (19.1 % a mais)]
+OK  passa mais tempo no lado suave (x < 0)  [58 % do tempo]
+OK  posição média deslocada para o lado suave  [⟨x⟩ = -7.3 cm]
+OK  mola vertical: mínimo em y0 = mg/k
+OK  mola vertical: U''(y0) = k (a gravidade só muda onde fica o fundo)
+OK  U(θ) = mgL(1−cos θ): U'(0) = 0, U''(0) = mgL
+OK  energia ½(mL²)θ̇² + U ⇒ ω² = U''/M_ef = g/L
+OK  série U(θ) = ½mgLθ² − mgLθ⁴/24 + …
+OK  1 − cos θ ≤ θ²/2 (U abaixo da parábola: período cresce)
+OK  U(70°)/parábola(70°) = 0,88  [0.882]
+OK  θ = π: U'(π) = 0 e U''(π) = −mgL < 0 (instável)
+OK  perto do topo φ'' = (g/L) φ ⇒ φ ∝ e^{t√(g/L)}
+OK  L = 1,0 m: desvio do topo multiplica por e a cada 0,32 s  [0.319 s]
+OK  topo: E0 = 2mgL
+OK  haste rígida de 1,0 m: dá a volta se v_embaixo > √(4gL) = 6,26 m/s  [6.261 m/s]
+OK  período cresce sem limite quando E → 2mgL (separatriz)  [3.29 / 4.72 / 6.19 / 7.66 s]
+OK  E > 2mgL: gira (tempo de uma volta finito)  [E = 1,2·2mgL ⇒ volta em 1.37 s]
+OK  tubo em U: U = ρSg z², M_ef = ρSl ⇒ ω² = 2g/l
+OK  LJ: U(R0) = −U0
+OK  LJ: U'(R0) = 0 (mínimo em R0)
+OK  LJ: U' = U0(−12R0¹²/r¹³ + 12R0⁶/r⁷)
+OK  LJ: U'' = U0(156R0¹²/r¹⁴ − 84R0⁶/r⁸)
+OK  LJ: U''(R0) = (156 − 84)U0/R0² = 72U0/R0²
+OK  LJ: U'''(R0) = −1512U0/R0³ (termo cúbico −252U0x³/R0³)
+OK  LJ: U → 0 para r → ∞ (energia de dissociação U0)
+OK  LJ: série U(R0+x) = −U0 + 36U0x²/R0² − 252U0x³/R0³ + …
+OK  Ar₂: k = 72U0/R0² = 0,829 N/m  [0.8289 N/m]
+OK  Ar: m = 6,63·10⁻²⁶ kg; μ = m/2 = 3,32·10⁻²⁶ kg  [6.6335e-26 / 3.3168e-26]
+OK  Ar₂ com um átomo preso: 5,63·10¹¹ Hz  [5.6261e+11]
+OK  Ar₂ com massa reduzida: 7,96·10¹¹ Hz (×√2)  [7.9565e+11; período 1.26 ps]
+OK  Ar₂: comprimento de onda c/f ≈ 0,38 mm (infravermelho distante)  [0.377 mm]
+OK  CO (Moysés): k = 72D/a² ≈ 9,5·10³ N/m  [9.5207e+03 N/m]
+OK  CO: μ = 6,86 u = 1,14·10⁻²⁶ kg; f ≈ 1,4·10¹⁴ Hz; λ ≈ 2 μm (medido 4,7 μm)  [μ 1.139e-26, f 1.455e+14, λ 2.06 μm]
+OK  mola de 9,5·10³ N/m com 1 kg pendurado estica ~1 mm  [1.03 mm]
+     LJ E = -0.99 U0: vai de 0.984 a 1.018 R0, período 1.006 T0, ⟨r⟩ = 1.0015 R0
+     LJ E = -0.90 U0: vai de 0.955 a 1.065 R0, período 1.069 T0, ⟨r⟩ = 1.0155 R0
+     LJ E = -0.70 U0: vai de 0.930 a 1.141 R0, período 1.254 T0, ⟨r⟩ = 1.0541 R0
+     LJ E = -0.50 U0: vai de 0.915 a 1.227 R0, período 1.554 T0, ⟨r⟩ = 1.1090 R0
+OK  LJ: com E = −0,99U0 a oscilação já é torta (estica mais do que comprime)  [+1.8 % / −1.6 %]
+OK  LJ: quanto mais energia, maior a distância média (dilatação térmica)  [⟨r⟩ 1.0015 → 1.1090 R0]
+OK  LJ: quanto mais energia, maior o período (poço amolece)  [1.006 → 1.554 T0]
+OK  LJ: E = −0,99U0 ⇒ ⟨r⟩ − R0 ≈ 0,15 % de R0; E = −0,9U0 ⇒ 1,5 %  [0.15 %]
+OK  ẍ2 − ẍ1 = −kX(1/m1 + 1/m2) ⇒ μ Ẍ = −kX, μ = m1m2/(m1+m2)
+OK  CM parado: m1ẍ1 + m2ẍ2 = 0
+OK  massas iguais: μ = m/2
+OK  m2 → ∞ (parede): μ → m1
+OK  molas frouxas (comprimento natural = a): U = k y⁴/(4a²) + …, U''(0) = 0
+OK  molas pré-esticadas (l0 < a): U''(0) = 2k(1 − l0/a) > 0
+OK  poço quártico: período ∝ 1/amplitude (não é MHS)  [T·A = 7.4163]
+OK  tigela 2D: T_x = 1,42 s, T_y = 0,946 s, razão 3:2 (Lissajous)  [1.419 / 0.946]
+OK  AFM: k_ef = k − k_sup ⇒ f cai 0,25 % (≈ 250 Hz em 100 kHz)  [0.2503 %, 250 Hz]
+OK  receita ω² = U''(q0)/M_ef reproduz mola, simples, físico e torção
+
+58/58 OK

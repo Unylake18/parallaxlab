@@ -1,0 +1,634 @@
+[
+ {
+  "n": 1,
+  "ancora": "H1",
+  "id": "H.1",
+  "negrito": "Alguém balança a ponta devagar e manda um trem de ondas compridas.",
+  "t_est_s": 5.0,
+  "o_que": "`ONDAS LONGAS: CRISTA E GRUPO JUNTOS` [ensina]"
+ },
+ {
+  "n": 2,
+  "ancora": "H1",
+  "id": "H.2",
+  "negrito": "Agora a mão balança rápido e manda um trem de ondas curtinhas.",
+  "t_est_s": 21.0,
+  "o_que": "`ONDAS CURTAS` [ensina]"
+ },
+ {
+  "n": 3,
+  "ancora": "H1",
+  "id": "H.3",
+  "negrito": "Olha o ponto amarelo: ele vai ultrapassando o meio do trem, chega lá na frente e a crista simplesmente some.",
+  "t_est_s": 30.3,
+  "o_que": "`A CRISTA ULTRAPASSA O GRUPO E SOME NA FRENTE` [ensina]"
+ },
+ {
+  "n": 4,
+  "ancora": "H1",
+  "id": "H.p1",
+  "negrito": "E enquanto isso, lá atrás, nasce uma crista nova do nada.",
+  "t_est_s": 37.0,
+  "o_que": "palco: \"nasce outra lá atrás\" a crista nova cresce na traseira e ganha o seu ponto."
+ },
+ {
+  "n": 5,
+  "ancora": "H1",
+  "id": "H.4",
+  "negrito": "Então a crista fugiu do grupo.",
+  "t_est_s": 46.0,
+  "o_que": "`A CRISTA FUGIU DO GRUPO. QUAL É A VELOCIDADE DA ONDA?` (sobe para o topo) [ensina]"
+ },
+ {
+  "n": 6,
+  "ancora": "A1",
+  "id": "A.1",
+  "negrito": "Hoje o assunto é um dos mais bonitos de ondas: dispersão e velocidade de grupo.",
+  "t_est_s": 63.0,
+  "o_que": "título + `NESTE VÍDEO: ...`"
+ },
+ {
+  "n": 7,
+  "ancora": "A1",
+  "id": "A.2",
+  "negrito": "Primeiro, o que a gente já tem na mão: numa corda lisa, a velocidade da onda é a raiz da tensão sobre a massa por metro.",
+  "t_est_s": 78.0,
+  "o_que": "`v = √(F_T/μ) = 1,0 m/s` (v violeta, F_T azul, μ rosa) [ensina]"
+ },
+ {
+  "n": 8,
+  "ancora": "A1",
+  "id": "A.3",
+  "negrito": "Numa senoide, a crista anda com ômega sobre k: a frequência angular dividida pelo número de onda.",
+  "t_est_s": 91.3,
+  "o_que": "`v_φ = ω/k` · `VELOCIDADE DE FASE` (ω violeta, k lima) [ensina]"
+ },
+ {
+  "n": 9,
+  "ancora": "A1",
+  "id": "A.4",
+  "negrito": "E na corda lisa essa velocidade não depende de nada além da corda.",
+  "t_est_s": 102.7,
+  "o_que": "`LISA: TODA SENOIDE ANDA A 1,0 m/s` [ensina]"
+ },
+ {
+  "n": 10,
+  "ancora": "R1",
+  "id": "R.1",
+  "negrito": "No ensino médio a gente aprende que a velocidade da onda é o comprimento de onda vezes a frequência,",
+  "t_est_s": 117.0,
+  "o_que": "`v = λ f` [ensina]"
+ },
+ {
+  "n": 11,
+  "ancora": "R1",
+  "id": "R.2",
+  "negrito": "e que ela só depende do meio:",
+  "t_est_s": 123.3,
+  "o_que": "`v SÓ DEPENDE DO MEIO` [ensina]"
+ },
+ {
+  "n": 12,
+  "ancora": "R1",
+  "id": "R.3",
+  "negrito": "Mas e se a velocidade depender do comprimento de onda?",
+  "t_est_s": 132.3,
+  "o_que": "(cartão vai para o canto) `E SE v DEPENDER DE λ?` (linha GEO pequena embaixo do mini-cartão) [ensina]"
+ },
+ {
+  "n": 13,
+  "ancora": "B1-1",
+  "id": "B1-1.p1",
+  "negrito": "Pega a mesma corda e faz uma troca: o fio fica levinho, e toda a massa vai para as contas.",
+  "t_est_s": 149.7,
+  "o_que": "palco: \"a massa vai toda para as contas\" o fio afina e as contas engordam"
+ },
+ {
+  "n": 14,
+  "ancora": "B1-1",
+  "id": "B1-1.1",
+  "negrito": "Uma conta de duzentos gramas a cada dez centímetros.",
+  "t_est_s": 162.3,
+  "o_que": "`μ = m/a = 0,20/0,10 = 2,0 kg/m` (m, μ rosa; a GEO) [mecânica]"
+ },
+ {
+  "n": 15,
+  "ancora": "B1-1",
+  "id": "B1-1.p2",
+  "negrito": "Agora olha uma conta só, com as duas vizinhas.",
+  "t_est_s": 179.3,
+  "o_que": "palco: \"olha uma conta só\" a lupa abre."
+ },
+ {
+  "n": 16,
+  "ancora": "B1-1",
+  "id": "B1-1.2",
+  "negrito": "e a inclinação, olhando esse triângulo, é o desnível dividido pelo espaçamento.",
+  "t_est_s": 194.0,
+  "o_que": "`sen θ ≈ tg θ = desnível / a` (só na tela; triângulo no desenho) [ensina]"
+ },
+ {
+  "n": 17,
+  "ancora": "B1-1",
+  "id": "B1-1.3",
+  "negrito": "O fio da direita puxa com o desnível da direita, o fio da esquerda puxa com o desnível da esquerda,",
+  "t_est_s": 203.7,
+  "o_que": "`F_y = F_T (y_{j+1} − y_j)/a − F_T (y_j − y_{j−1})/a` [mecânica]"
+ },
+ {
+  "n": 18,
+  "ancora": "B1-1",
+  "id": "B1-1.4",
+  "negrito": "Junta tudo e sai a lei de Newton da conta:",
+  "t_est_s": 213.7,
+  "o_que": "`m ÿ_j = (F_T/a)(y_{j+1} − 2y_j + y_{j−1})` (moldura turquesa) [ensina]"
+ },
+ {
+  "n": 19,
+  "ancora": "B1-2",
+  "id": "B1-2.1",
+  "negrito": "Agora a gente testa se uma senoide consegue andar nessa cadeia.",
+  "t_est_s": 232.0,
+  "o_que": "`y_j = A cos(k x_j − ωt)`, `x_j = j a` [ensina]"
+ },
+ {
+  "n": 20,
+  "ancora": "B1-2",
+  "id": "B1-2.2",
+  "negrito": "A conta da frente está um espaçamento adiante, então o ângulo dela ganha o número de onda vezes o espaçamento; a de trás perde o mesmo tanto.",
+  "t_est_s": 240.0,
+  "o_que": "`y_{j±1} = A cos(k x_j ± k a − ωt)` [mecânica]"
+ },
+ {
+  "n": 21,
+  "ancora": "B1-2",
+  "id": "B1-2.3",
+  "negrito": "Somando as duas, a identidade da soma de cossenos dá duas vezes o cosseno do número de onda vezes o espaçamento, vezes a própria conta do meio.",
+  "t_est_s": 249.0,
+  "o_que": "`y_{j+1} + y_{j−1} = 2 cos(ka) · y_j` (chave branca: `cos(P + Q) + cos(P − Q) = 2 cos P cos Q`) [mecânica]"
+ },
+ {
+  "n": 22,
+  "ancora": "B1-2",
+  "id": "B1-2.4",
+  "negrito": "E a aceleração de um cosseno a gente conhece: é menos ômega ao quadrado vezes ele mesmo.",
+  "t_est_s": 262.0,
+  "o_que": "`ÿ_j = −ω² y_j` [mecânica]"
+ },
+ {
+  "n": 23,
+  "ancora": "B1-2",
+  "id": "B1-2.5",
+  "negrito": "Coloca tudo na equação da conta, o deslocamento aparece dos dois lados e cancela.",
+  "t_est_s": 270.0,
+  "o_que": "`−m ω² y_j = (F_T/a)(2 cos ka − 2) y_j` [mecânica]"
+ },
+ {
+  "n": 24,
+  "ancora": "B1-2",
+  "id": "B1-2.6",
+  "negrito": "Isola o ômega ao quadrado.",
+  "t_est_s": 282.0,
+  "o_que": "`ω² = (2F_T/(m a))(1 − cos ka)` [mecânica]"
+ },
+ {
+  "n": 25,
+  "ancora": "B1-2",
+  "id": "B1-2.7",
+  "negrito": "Usa a identidade do arco metade para trocar um menos cosseno por duas vezes o seno ao quadrado da metade.",
+  "t_est_s": 289.0,
+  "o_que": "`1 − cos ka = 2 sen²(ka/2)` [mecânica]"
+ },
+ {
+  "n": 26,
+  "ancora": "B1-2",
+  "id": "B1-2.8",
+  "negrito": "E tira a raiz: ômega igual a duas vezes ômega zero vezes o seno do número de onda vezes o espaçamento, sobre dois.",
+  "t_est_s": 295.7,
+  "o_que": "`ω = 2 ω₀ sen(ka/2)`, `ω₀ = √(F_T/(m a)) = 10 rad/s` (moldura turquesa) [ensina]"
+ },
+ {
+  "n": 27,
+  "ancora": "B1-3",
+  "id": "B1-3.1",
+  "negrito": "Desenha isso num gráfico: para cada número de onda, a frequência que a cadeia aceita.",
+  "t_est_s": 317.7,
+  "o_que": "`ω(k)` · `RELAÇÃO DE DISPERSÃO` [ensina]"
+ },
+ {
+  "n": 28,
+  "ancora": "B1-3",
+  "id": "B1-3.2",
+  "negrito": "Para a corda lisa, a relação de dispersão é uma reta: a frequência é a velocidade da corda vezes o número de onda.",
+  "t_est_s": 329.0,
+  "o_que": "`CORDA LISA: ω = v k (RETA)` [ensina]"
+ },
+ {
+  "n": 29,
+  "ancora": "B1-3",
+  "id": "B1-3.3",
+  "negrito": "E ela tem um teto: a frequência não passa de duas vezes ômega zero, vinte radianos por segundo.",
+  "t_est_s": 342.3,
+  "o_que": "`ω ≤ 2ω₀ = 20 rad/s`, `λ ≥ 2a = 0,20 m` [ensina]"
+ },
+ {
+  "n": 30,
+  "ancora": "B1-3",
+  "id": "B1-3.4",
+  "negrito": "Agora olha o começo do gráfico, com o comprimento de onda bem maior que o espaçamento.",
+  "t_est_s": 364.7,
+  "o_que": "`ka ≪ 1: sen(ka/2) ≈ ka/2` [mecânica]"
+ },
+ {
+  "n": 31,
+  "ancora": "B1-3",
+  "id": "B1-3.5",
+  "negrito": "e a frequência fica ômega zero vezes o espaçamento vezes o número de onda. Esse ômega zero vezes o espaçamento, fazendo a conta, é exatamente a raiz da tensão sobre a massa por metro:",
+  "t_est_s": 373.7,
+  "o_que": "`ω ≈ ω₀ a · k`, `ω₀ a = √(F_T/(m a)) · a = √(F_T/μ) = v` [mecânica] (sublinhas)"
+ },
+ {
+  "n": 32,
+  "ancora": "B1-3",
+  "id": "B1-3.6",
+  "negrito": "Então a corda lisa é a cadeia vista de longe.",
+  "t_est_s": 388.0,
+  "o_que": "`λ ≫ a:` (MathTex) + `A CADEIA VIRA A CORDA LISA` (texto) [ensina]"
+ },
+ {
+  "n": 33,
+  "ancora": "B1-4",
+  "id": "B1-4.1",
+  "negrito": "A velocidade de fase é ômega sobre k, e no gráfico é a inclinação da reta que liga a origem ao ponto da curva.",
+  "t_est_s": 396.7,
+  "o_que": "`v_φ = ω/k = 2ω₀ sen(ka/2) / k` [mecânica]"
+ },
+ {
+  "n": 34,
+  "ancora": "B1-4",
+  "id": "B1-4.2",
+  "negrito": "Com dois metros de comprimento de onda, a crista anda praticamente a um metro por segundo, igual à corda lisa.",
+  "t_est_s": 408.0,
+  "o_que": "`λ = 2,0 m → v_φ = 3,13/3,14 ≈ 0,996 m/s` [mecânica]"
+ },
+ {
+  "n": 35,
+  "ancora": "B1-4",
+  "id": "B1-4.3",
+  "negrito": "Com quarenta centímetros, quatro contas por comprimento de onda, ela cai para zero vírgula nove, um décimo mais devagar.",
+  "t_est_s": 414.7,
+  "o_que": "`λ = 0,40 m → v_φ = 14,1/15,7 ≈ 0,90 m/s` [mecânica]"
+ },
+ {
+  "n": 36,
+  "ancora": "B1-4",
+  "id": "B1-4.4",
+  "negrito": "E com vinte e cinco centímetros, duas contas e meia por onda, para zero vírgula sete seis.",
+  "t_est_s": 421.0,
+  "o_que": "`λ = 0,25 m → v_φ = 19,0/25,1 ≈ 0,76 m/s` [mecânica]"
+ },
+ {
+  "n": 37,
+  "ancora": "B1-4",
+  "id": "B1-4.5",
+  "negrito": "Isso é dispersão: a velocidade da onda depende do comprimento de onda.",
+  "t_est_s": 431.3,
+  "o_que": "`v_φ DEPENDE DE λ: DISPERSÃO` (moldura turquesa) [ensina]; mini-cartão: ✗ âmbar na linha `v SÓ DEPENDE DO MEIO`"
+ },
+ {
+  "n": 38,
+  "ancora": "B2-1",
+  "id": "B2-1.1",
+  "negrito": "Para entender um trem de ondas, a gente começa pelo trem mais simples que existe: duas senoides de comprimentos de onda quase iguais,",
+  "t_est_s": 458.7,
+  "o_que": "`y₁ = A cos(k₁x − ω₁t)`, `y₂ = A cos(k₂x − ω₂t)` [ensina]"
+ },
+ {
+  "n": 39,
+  "ancora": "B2-1",
+  "id": "B2-1.2",
+  "negrito": "A conta que mostra isso é a soma de cossenos virando produto:",
+  "t_est_s": 481.7,
+  "o_que": "`cos P + cos Q = 2 cos((P − Q)/2) cos((P + Q)/2)` [mecânica]"
+ },
+ {
+  "n": 40,
+  "ancora": "B2-1",
+  "id": "B2-1.3",
+  "negrito": "Aparecem a metade da diferença e a metade da soma dos ângulos.",
+  "t_est_s": 491.7,
+  "o_que": "`(P − Q)/2 = (Δk/2) x − (Δω/2) t`, `(P + Q)/2 = k̄ x − ω̄ t` [mecânica] (sublinhas)"
+ },
+ {
+  "n": 41,
+  "ancora": "B2-1",
+  "id": "B2-1.4",
+  "negrito": "E o resultado é um produto de dois cossenos:",
+  "t_est_s": 501.7,
+  "o_que": "`y = 2A cos((Δk/2)x − (Δω/2)t) · cos(k̄x − ω̄t)` (chaves embaixo, cada uma exatamente sob o seu cosseno: `ENVOLTÓRIA` laranja-claro, `PORTADORA` laranja) [ensina]"
+ },
+ {
+  "n": 42,
+  "ancora": "B2-2",
+  "id": "B2-2.1",
+  "negrito": "Para seguir uma crista, você gruda o olho onde a fase da portadora não muda,",
+  "t_est_s": 523.3,
+  "o_que": "`CRISTA: k̄x − ω̄t = CONSTANTE ⇒ v_φ = ω̄/k̄` [mecânica]"
+ },
+ {
+  "n": 43,
+  "ancora": "B2-2",
+  "id": "B2-2.2",
+  "negrito": "Para seguir o trem, você gruda o olho onde a fase da envoltória não muda, e sai outra coisa: a diferença das frequências dividida pela diferença dos números de onda.",
+  "t_est_s": 534.3,
+  "o_que": "`GRUPO: (Δk/2)x − (Δω/2)t = CONSTANTE ⇒ v_g = Δω/Δk` [mecânica]"
+ },
+ {
+  "n": 44,
+  "ancora": "B2-2",
+  "id": "B2-2.3",
+  "negrito": "Quando as duas ondas ficam cada vez mais parecidas, essa razão vira uma derivada: a velocidade de grupo é a derivada de ômega em relação ao número de onda.",
+  "t_est_s": 550.0,
+  "o_que": "`Δk → 0: v_g = dω/dk` (moldura turquesa) [ensina]"
+ },
+ {
+  "n": 45,
+  "ancora": "B2-2",
+  "id": "B2-2.4",
+  "negrito": "Nas nossas duas ondas, as frequências saem da curva da cadeia, e a razão dá mais ou menos zero vírgula sete um metro por segundo.",
+  "t_est_s": 570.0,
+  "o_que": "`λ₁ = 0,38 m, λ₂ = 0,42 m: Δω/Δk = 1,11/1,57 ≈ 0,71 m/s` [mecânica]"
+ },
+ {
+  "n": 46,
+  "ancora": "B2-3",
+  "id": "B2-3.1",
+  "negrito": "No gráfico da relação de dispersão, as duas velocidades viram duas inclinações no mesmo ponto: a velocidade de fase é a inclinação da reta que vem da origem, a secante, e a velocidade de grupo é a inclinação da tangente.",
+  "t_est_s": 581.3,
+  "o_que": "`v_φ = INCLINAÇÃO DA RETA DA ORIGEM · v_g = INCLINAÇÃO DA TANGENTE` [ensina]"
+ },
+ {
+  "n": 47,
+  "ancora": "B2-3",
+  "id": "B2-3.2",
+  "negrito": "E na corda lisa a relação é uma reta que passa pela origem: a reta da origem e a tangente são a mesma reta.",
+  "t_est_s": 603.3,
+  "o_que": "`CORDA LISA: ω = v k ⇒ v_φ = v_g = v` [ensina]"
+ },
+ {
+  "n": 48,
+  "ancora": "B3-1",
+  "id": "B3-1.1",
+  "negrito": "Agora é só derivar a carteira de identidade da cadeia: a derivada do seno é o cosseno, e a regra da cadeia solta o fator do espaçamento sobre dois.",
+  "t_est_s": 618.7,
+  "o_que": "`v_g = d/dk [2ω₀ sen(ka/2)] = 2ω₀ · cos(ka/2) · a/2` [mecânica]"
+ },
+ {
+  "n": 49,
+  "ancora": "B3-1",
+  "id": "B3-1.2",
+  "negrito": "Arrumando, ômega zero vezes o espaçamento é a velocidade da corda lisa, e a velocidade de grupo fica a velocidade da corda lisa vezes o cosseno do número de onda vezes o espaçamento, sobre dois.",
+  "t_est_s": 628.3,
+  "o_que": "`v_g = ω₀ a cos(ka/2) = v cos(ka/2)` (moldura turquesa) [ensina]"
+ },
+ {
+  "n": 50,
+  "ancora": "B3-1",
+  "id": "B3-1.3",
+  "negrito": "Para a nossa onda de quarenta centímetros, o ângulo dá pi sobre quatro, quarenta e cinco graus.",
+  "t_est_s": 645.7,
+  "o_que": "`λ = 0,40 m: ka/2 = 15,7 · 0,10/2 = π/4` [mecânica]"
+ },
+ {
+  "n": 51,
+  "ancora": "B3-1",
+  "id": "B3-1.4",
+  "negrito": "E o cosseno de quarenta e cinco graus sai desse triângulo: raiz de dois sobre dois. A velocidade de grupo é zero vírgula sete um metro por segundo.",
+  "t_est_s": 651.3,
+  "o_que": "`v_g = 1,0 · cos(π/4) = √2/2 ≈ 0,71 m/s` [mecânica]"
+ },
+ {
+  "n": 52,
+  "ancora": "B3-1",
+  "id": "B3-1.5",
+  "negrito": "Então a crista anda a zero vírgula nove, e o trem a zero vírgula sete um.",
+  "t_est_s": 664.7,
+  "o_que": "`v_φ = 0,90 m/s > v_g = 0,71 m/s` [ensina]"
+ },
+ {
+  "n": 53,
+  "ancora": "B3-2",
+  "id": "B3-2.1",
+  "negrito": "Volta o filme do começo, agora com os números.",
+  "t_est_s": 674.0,
+  "o_que": "`CRISTA: v_φ = 0,90 m/s · GRUPO: v_g = 0,71 m/s` [ensina]"
+ },
+ {
+  "n": 54,
+  "ancora": "B3-2",
+  "id": "B3-2.p1",
+  "negrito": "Agora imagina que você anda junto com o trem, olhando para ele,",
+  "t_est_s": 684.7,
+  "o_que": "palco: \"acompanha o trem\" a régua passa a andar com o grupo."
+ },
+ {
+  "n": 55,
+  "ancora": "B3-2",
+  "id": "B3-2.2",
+  "negrito": "Para você, o trem está parado, e as cristas passam por dentro dele a zero vírgula dezenove metro por segundo, de trás para a frente.",
+  "t_est_s": 693.0,
+  "o_que": "`DENTRO DO GRUPO: 0,90 − 0,71 = 0,19 m/s` [mecânica]"
+ },
+ {
+  "n": 56,
+  "ancora": "B3-2",
+  "id": "B3-2.3",
+  "negrito": "Cada crista nasce pequena na traseira, cresce no meio, onde a envoltória é alta, e morre na frente, onde a envoltória vai a zero.",
+  "t_est_s": 701.3,
+  "o_que": "`NASCE ATRÁS, SOME NA FRENTE` [ensina]"
+ },
+ {
+  "n": 57,
+  "ancora": "B3-3",
+  "id": "B3-3.1",
+  "negrito": "E se a gente for até o teto, no ziguezague?",
+  "t_est_s": 732.3,
+  "o_que": "`λ = 2a: v_g = v cos(π/2) = 0` [mecânica]"
+ },
+ {
+  "n": 58,
+  "ancora": "B3-3",
+  "id": "B3-3.2",
+  "negrito": "No gráfico, é a tangente deitada no teto da curva: a frequência não muda mais quando o número de onda muda.",
+  "t_est_s": 752.7,
+  "o_que": "`TANGENTE DEITADA NO TETO: O GRUPO PARA` [ensina]"
+ },
+ {
+  "n": 59,
+  "ancora": "B3-3",
+  "id": "B3-3.3",
+  "negrito": "E se a mão balançar mais rápido que o teto, a quatro hertz?",
+  "t_est_s": 759.7,
+  "o_que": "`ACIMA DE 2ω₀: A CADEIA NÃO LEVA ONDA` [ensina]"
+ },
+ {
+  "n": 60,
+  "ancora": "B4-1",
+  "id": "B4-1.1",
+  "negrito": "Agora vem a parte que dá o peso da velocidade de grupo: onde está a energia?",
+  "t_est_s": 787.0,
+  "o_que": "`A ENERGIA ANDA COM v_g` [ensina]"
+ },
+ {
+  "n": 61,
+  "ancora": "B4-1",
+  "id": "B4-1.2",
+  "negrito": "E é por isso que o grupo é o que interessa: qualquer sinal que você manda é um grupo.",
+  "t_est_s": 816.0,
+  "o_que": "`SINAL = GRUPO` [ensina]"
+ },
+ {
+  "n": 62,
+  "ancora": "B4-1",
+  "id": "B4-1.3",
+  "negrito": "E isso resolve um paradoxo famoso da luz:",
+  "t_est_s": 830.0,
+  "o_que": "`v_φ PODE PASSAR DE c; O SINAL NÃO` [ensina] (à esquerda do cartão, em y = −3,25)"
+ },
+ {
+  "n": 63,
+  "ancora": "B4-2",
+  "id": "B4-2.1",
+  "negrito": "Um trem de verdade não tem um comprimento de onda só: quanto mais curto o trem, mais comprimentos de onda vizinhos ele precisa misturar.",
+  "t_est_s": 849.3,
+  "o_que": "`CADA PEDAÇO DO GRUPO TEM SEU v_g` [ensina]"
+ },
+ {
+  "n": 64,
+  "ancora": "B4-2",
+  "id": "B4-2.2",
+  "negrito": "Então, com o tempo, as partes mais rápidas vão na frente, as mais lentas ficam para trás, e o trem se espalha.",
+  "t_est_s": 861.3,
+  "o_que": "`O GRUPO SE ESPALHA` [ensina]"
+ },
+ {
+  "n": 65,
+  "ancora": "B4-2",
+  "id": "B4-2.3",
+  "negrito": "Na corda lisa, embaixo, o mesmo trem anda e chega igualzinho, porque ali todo mundo anda junto.",
+  "t_est_s": 872.7,
+  "o_que": "`CORDA LISA: NÃO SE ESPALHA` [ensina]"
+ },
+ {
+  "n": 66,
+  "ancora": "B4-2",
+  "id": "B4-2.p1",
+  "negrito": "E isso tem consequência prática enorme:",
+  "t_est_s": 878.3,
+  "o_que": "palco: \"consequência prática\" entra o cartão da fibra óptica."
+ },
+ {
+  "n": 67,
+  "ancora": "B5-1",
+  "id": "B5-1.1",
+  "negrito": "Agora o exemplo mais famoso de dispersão: ondas na superfície de um lago fundo.",
+  "t_est_s": 892.7,
+  "o_que": "`v_φ = √(g λ / 2π)` (dada; λ lima, g verde) [ensina]"
+ },
+ {
+  "n": 68,
+  "ancora": "B5-1",
+  "id": "B5-1.2",
+  "negrito": "Troca o comprimento de onda pelo número de onda,",
+  "t_est_s": 916.3,
+  "o_que": "`λ = 2π/k ⇒ v_φ = √(g/k)` [mecânica]"
+ },
+ {
+  "n": 69,
+  "ancora": "B5-1",
+  "id": "B5-1.3",
+  "negrito": "E multiplica pelo número de onda para ter a relação de dispersão: ômega igual à raiz da aceleração da gravidade vezes o número de onda.",
+  "t_est_s": 929.7,
+  "o_que": "`ω = k v_φ = k √(g/k) = √(g k)` [mecânica]"
+ },
+ {
+  "n": 70,
+  "ancora": "B5-1",
+  "id": "B5-1.4",
+  "negrito": "Deriva a raiz: sai a aceleração da gravidade sobre duas vezes a raiz.",
+  "t_est_s": 938.0,
+  "o_que": "`v_g = dω/dk = g / (2√(g k)) = ½ √(g/k)` [mecânica]"
+ },
+ {
+  "n": 71,
+  "ancora": "B5-1",
+  "id": "B5-1.5",
+  "negrito": "Simplificando, a velocidade de grupo é exatamente metade da velocidade de fase.",
+  "t_est_s": 949.3,
+  "o_que": "`v_g = ½ v_φ` (moldura turquesa) [ensina]"
+ },
+ {
+  "n": 72,
+  "ancora": "B5-2",
+  "id": "B5-2.1",
+  "negrito": "Com ondas de um metro, a crista anda a um vírgula vinte e cinco metro por segundo,",
+  "t_est_s": 957.7,
+  "o_que": "`λ = 1,0 m: v_φ = √(9,8 · 1,0 / 2π) = 1,25 m/s` [mecânica]"
+ },
+ {
+  "n": 73,
+  "ancora": "B5-2",
+  "id": "B5-2.2",
+  "negrito": "e o trem a zero vírgula seis dois.",
+  "t_est_s": 963.3,
+  "o_que": "`v_g = 1,25 / 2 ≈ 0,62 m/s` [mecânica]"
+ },
+ {
+  "n": 74,
+  "ancora": "B5-2",
+  "id": "B5-2.3",
+  "negrito": "Da próxima vez que você jogar uma pedra num lago, presta atenção nisso.",
+  "t_est_s": 970.3,
+  "o_que": "`CRISTAS NASCEM DENTRO DO ANEL E SOMEM NA BORDA` [ensina]"
+ },
+ {
+  "n": 75,
+  "ancora": "S1",
+  "id": "S.1",
+  "negrito": "Resumindo. A crista anda com a velocidade de fase, ômega sobre k.",
+  "t_est_s": 1000.3,
+  "o_que": "`CRISTA: v_φ = ω/k` [ensina]"
+ },
+ {
+  "n": 76,
+  "ancora": "S1",
+  "id": "S.2",
+  "negrito": "O trem, que é onde estão a energia e o sinal, anda com a velocidade de grupo, a derivada de ômega em relação ao número de onda.",
+  "t_est_s": 1011.0,
+  "o_que": "`GRUPO (ENERGIA, SINAL): v_g = dω/dk` [ensina]"
+ },
+ {
+  "n": 77,
+  "ancora": "S1",
+  "id": "S.3",
+  "negrito": "Na corda de contas, Newton deu a relação de dispersão em forma de seno, e a velocidade de grupo é a da corda lisa vezes um cosseno: menor que a da crista, e zero no teto.",
+  "t_est_s": 1020.0,
+  "o_que": "`CADEIA: ω = 2ω₀ sen(ka/2) · v_g = v cos(ka/2)` [ensina]"
+ },
+ {
+  "n": 78,
+  "ancora": "S1",
+  "id": "S.4",
+  "negrito": "E na corda lisa a relação é uma reta, e as duas velocidades são uma só.",
+  "t_est_s": 1032.0,
+  "o_que": "`CORDA LISA: ω = v k ⇒ v_φ = v_g` [ensina]"
+ },
+ {
+  "n": 79,
+  "ancora": "S2",
+  "id": "S2.1",
+  "negrito": "Fica um desafio para os comentários: uma corda de contas com uma conta a cada cinco centímetros. Qual comprimento de onda faz o trem andar com metade da velocidade da corda lisa?",
+  "t_est_s": 1052.0,
+  "o_que": "cartão + desafio"
+ }
+]

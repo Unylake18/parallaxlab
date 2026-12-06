@@ -1,0 +1,1411 @@
+1
+00:00:00,080 --> 00:00:03,780
+Uma corda comprida deitada
+numa mesa lisa, vista de cima,
+
+2
+00:00:03,820 --> 00:00:07,360
+com contas marcando pontos dela.
+Alguém dá um tranco na ponta,
+
+3
+00:00:07,400 --> 00:00:10,560
+e um pulso em forma de triângulo
+sai correndo pela corda.
+
+4
+00:00:10,600 --> 00:00:13,860
+Cada conta só faz subir e
+descer quando o triângulo passa.
+
+5
+00:00:13,900 --> 00:00:16,960
+Agora congela a imagem e
+desenha, em cada conta,
+
+6
+00:00:17,000 --> 00:00:20,380
+a seta da aceleração. Pensa
+antes de olhar: numa mola,
+
+7
+00:00:20,420 --> 00:00:23,340
+quem está mais longe do
+equilíbrio sente mais força.
+
+8
+00:00:23,380 --> 00:00:26,030
+Aqui acontece a mesma coisa,
+com a conta lá no alto?
+
+9
+00:00:26,080 --> 00:00:28,320
+Olha as rampas: aceleração zero.
+
+10
+00:00:28,360 --> 00:00:31,800
+Essas contas estão fora do lugar,
+três, quatro centímetros,
+
+11
+00:00:31,840 --> 00:00:36,060
+e não sentem força resultante nenhuma.
+Toda a aceleração está nas quinas:
+
+12
+00:00:36,100 --> 00:00:40,600
+o bico é puxado para baixo com força,
+e as duas quinas da base são puxadas para
+
+13
+00:00:40,640 --> 00:00:44,060
+cima. Volta o filme, e as setas
+andam junto com as quinas.
+
+14
+00:00:44,100 --> 00:00:47,360
+Então a pergunta deste vídeo
+é: quem acelera numa onda?
+
+15
+00:00:47,400 --> 00:00:51,260
+A resposta vai ser uma equação,
+e ela vai sair da segunda lei de Newton,
+
+16
+00:00:51,300 --> 00:00:54,240
+aplicada num pedacinho
+de corda. Fala, pessoal!
+
+17
+00:00:54,280 --> 00:00:58,260
+Bem-vindos ao Parallax Lab. Hoje a
+gente vai deduzir a equação de onda:
+
+18
+00:00:58,300 --> 00:01:01,020
+a equação que manda em tudo
+o que ondula numa corda,
+
+19
+00:01:01,060 --> 00:01:04,059
+e que mais para frente vai
+mandar no som e até na luz.
+
+20
+00:01:04,099 --> 00:01:06,860
+Vamos partir de duas
+ideias simples. A primeira:
+
+21
+00:01:06,900 --> 00:01:09,900
+numa onda, quem anda é
+a forma, não a corda.
+
+22
+00:01:09,940 --> 00:01:14,500
+A conta só sobe e desce, e o desenho
+escorrega para a direita com velocidade v.
+
+23
+00:01:14,540 --> 00:01:17,620
+Para acompanhar o mesmo ponto
+da forma enquanto o tempo corre,
+
+24
+00:01:17,660 --> 00:01:22,680
+a posição precisa avançar de v vezes t;
+por isso o deslocamento só depende de x
+
+25
+00:01:22,720 --> 00:01:26,960
+menos v t: a posição, menos a
+velocidade da onda vezes o tempo.
+
+26
+00:01:27,000 --> 00:01:31,420
+A segunda: a nossa corda tem dois newtons
+de tensão e dois quilos por metro,
+
+27
+00:01:31,460 --> 00:01:33,920
+e uma onda nela anda a
+um metro por segundo.
+
+28
+00:01:33,960 --> 00:01:36,980
+Guarda esses números, porque a
+corda vai ser a mesma até o fim.
+
+29
+00:01:37,020 --> 00:01:41,640
+No ensino médio aparecem duas fórmulas: a
+velocidade da onda é o comprimento de onda
+
+30
+00:01:41,680 --> 00:01:46,280
+vezes a frequência, e numa corda ela é a
+raiz da tensão sobre a massa por metro.
+
+31
+00:01:46,320 --> 00:01:50,300
+As duas estão certas. Hoje a gente
+faz as duas aparecerem sozinhas,
+
+32
+00:01:50,340 --> 00:01:52,820
+a primeira sai só da
+geometria de uma senoide,
+
+33
+00:01:52,860 --> 00:01:56,020
+e a segunda direto das leis
+de Newton. Para falar de onda,
+
+34
+00:01:56,060 --> 00:01:59,320
+o deslocamento precisa de
+duas variáveis: onde na corda,
+
+35
+00:01:59,360 --> 00:02:03,120
+que é o x, e quando, que é o t.
+Um oscilador só tinha o tempo.
+
+36
+00:02:03,160 --> 00:02:07,860
+A corda tem infinitas contas, uma em
+cada x, e cada uma tem a sua história.
+
+37
+00:02:07,900 --> 00:02:12,560
+Então faz assim: tira uma foto da corda a
+cada instante e empilha as fotos uma atrás
+
+38
+00:02:12,600 --> 00:02:16,750
+da outra, com o tempo indo para o
+fundo. O que aparece é um terreno.
+
+39
+00:02:16,800 --> 00:02:21,100
+A altura do terreno no ponto x,
+t é o deslocamento da corda ali,
+
+40
+00:02:21,140 --> 00:02:23,860
+naquele instante. Olha
+a crista desse terreno:
+
+41
+00:02:23,900 --> 00:02:28,540
+é uma reta inclinada no chão. A cada
+segundo ela avança um metro em x.
+
+42
+00:02:28,580 --> 00:02:31,440
+A inclinação dessa reta
+é a velocidade da onda:
+
+43
+00:02:31,480 --> 00:02:34,720
+uma forma que anda vira uma
+lombada torta no terreno.
+
+44
+00:02:34,760 --> 00:02:39,180
+E se a mão ficar balançando, o terreno
+vira uma sequência de cristas paralelas,
+
+45
+00:02:39,220 --> 00:02:43,100
+todas com a mesma inclinação. É esse
+terreno que a gente vai cortar agora.
+
+46
+00:02:43,140 --> 00:02:46,060
+Corta o terreno num instante
+fixo: sobra uma curva,
+
+47
+00:02:46,100 --> 00:02:48,300
+que é a foto da corda naquele instante.
+
+48
+00:02:48,340 --> 00:02:52,180
+Derivar essa curva em x dá a
+inclinação da corda em cada ponto.
+
+49
+00:02:52,220 --> 00:02:55,800
+Corta agora num x fixo: sobra
+a história de uma conta só,
+
+50
+00:02:55,840 --> 00:02:59,780
+subindo e descendo. Derivar em
+t dá a velocidade dessa conta.
+
+51
+00:02:59,820 --> 00:03:04,780
+Esse d arredondado é a derivada parcial:
+deriva em uma variável e segura a outra
+
+52
+00:03:04,820 --> 00:03:09,780
+parada. A derivada parcial do deslocamento
+y em relação a x dá a inclinação da
+
+53
+00:03:09,820 --> 00:03:14,240
+foto; em relação a t, dá a velocidade
+com que a conta sobe e desce.
+
+54
+00:03:14,280 --> 00:03:17,380
+São duas perguntas diferentes
+feitas ao mesmo terreno,
+
+55
+00:03:17,420 --> 00:03:21,980
+e a equação de onda vai ser exatamente a
+ponte entre a história da conta no tempo e
+
+56
+00:03:22,020 --> 00:03:26,840
+o desenho da corda no espaço. Deriva de
+novo no tempo e você tem a aceleração da
+
+57
+00:03:26,880 --> 00:03:30,060
+conta, a derivada segunda
+de y em relação a t.
+
+58
+00:03:30,100 --> 00:03:32,560
+É ela que aparece na
+segunda lei de Newton.
+
+59
+00:03:32,600 --> 00:03:37,560
+E deriva de novo no espaço: a derivada
+segunda em x mede quanto a inclinação muda
+
+60
+00:03:37,600 --> 00:03:40,240
+de um ponto para o outro.
+Para inclinações pequenas,
+
+61
+00:03:40,280 --> 00:03:44,960
+em português claro, é a curvatura da
+corda: positiva onde ela enverga num vale,
+
+62
+00:03:45,000 --> 00:03:48,880
+negativa onde faz um morro. E num
+trecho reto a inclinação não muda,
+
+63
+00:03:48,920 --> 00:03:52,460
+então a curvatura é zero.
+Anota essa pista: trecho reto,
+
+64
+00:03:52,500 --> 00:03:56,000
+curvatura zero. Lembra das
+rampas do triângulo lá do começo?
+
+65
+00:03:56,040 --> 00:03:59,780
+Segura essa. Vamos construir a
+onda mais importante de todas.
+
+66
+00:03:59,820 --> 00:04:03,840
+A mão segura a ponta da corda e
+faz um movimento harmônico simples:
+
+67
+00:04:03,880 --> 00:04:06,680
+a amplitude vezes o cosseno de ômega t.
+
+68
+00:04:06,720 --> 00:04:10,360
+É o oscilador que você já conhece,
+com frequência angular ômega,
+
+69
+00:04:10,400 --> 00:04:14,480
+só que preso na ponta de uma corda.
+Olha uma conta a um metro da mão:
+
+70
+00:04:14,520 --> 00:04:18,180
+ela faz exatamente o mesmo
+movimento, só que atrasada.
+
+71
+00:04:18,220 --> 00:04:22,000
+Atrasada quanto? O tempo que a
+onda leva para andar até ela:
+
+72
+00:04:22,040 --> 00:04:25,700
+a distância sobre a velocidade
+da onda, aqui um segundo.
+
+73
+00:04:25,740 --> 00:04:30,940
+Então a conta no ponto x faz o que a
+mão fazia no instante t menos x sobre v.
+
+74
+00:04:30,980 --> 00:04:34,320
+Distribui o ômega, e o x
+passa a carregar esse fator,
+
+75
+00:04:34,360 --> 00:04:38,560
+ômega sobre v, que mede quantos
+radianos a onda gira a cada metro.
+
+76
+00:04:38,600 --> 00:04:41,620
+Chama ômega sobre v de
+k, o número de onda.
+
+77
+00:04:41,660 --> 00:04:46,060
+Como o cosseno é função par e não muda
+quando trocamos o sinal de tudo lá dentro,
+
+78
+00:04:46,100 --> 00:04:50,580
+a onda fica a amplitude vezes
+o cosseno de k x menos ômega t.
+
+79
+00:04:50,620 --> 00:04:54,260
+E ela é uma forma que anda:
+só depende de x menos v t.
+
+80
+00:04:54,300 --> 00:04:56,500
+Essa função se repete de dois jeitos.
+
+81
+00:04:56,540 --> 00:05:01,020
+No espaço: andando um comprimento de
+onda, a fase dá uma volta completa,
+
+82
+00:05:01,060 --> 00:05:04,020
+dois pi; então lâmbda é dois pi sobre k.
+
+83
+00:05:04,060 --> 00:05:07,060
+No tempo: esperando um
+período, também dois pi;
+
+84
+00:05:07,100 --> 00:05:10,840
+então o período é dois pi sobre
+ômega, um sobre a frequência.
+
+85
+00:05:10,880 --> 00:05:15,440
+E a velocidade, ômega sobre k, vira o
+comprimento de onda sobre o período.
+
+86
+00:05:15,480 --> 00:05:18,660
+Uma crista anda um comprimento
+de onda a cada período:
+
+87
+00:05:18,700 --> 00:05:22,640
+velocidade é lâmbda vezes f,
+a primeira fórmula do cartão,
+
+88
+00:05:22,680 --> 00:05:26,900
+e ela ganha o seu certinho.
+Na nossa corda, a mão bate meio hertz:
+
+89
+00:05:26,940 --> 00:05:29,820
+uma subida e uma descida
+a cada dois segundos.
+
+90
+00:05:29,860 --> 00:05:34,200
+Com a onda andando um metro por segundo,
+cada crista vem dois metros atrás da
+
+91
+00:05:34,240 --> 00:05:39,260
+outra, e como a velocidade vale um, o
+número de onda k dá o mesmo pi radianos do
+
+92
+00:05:39,300 --> 00:05:42,440
+ômega, só que contados por
+metro em vez de por segundo.
+
+93
+00:05:42,480 --> 00:05:47,140
+Agora a mesma mão, no mesmo ritmo,
+numa corda esticada com quatro vezes mais
+
+94
+00:05:47,180 --> 00:05:51,520
+tensão. Pela fórmula do cartão,
+quadruplicar a tensão dobra a velocidade
+
+95
+00:05:51,560 --> 00:05:55,140
+para dois metros por segundo,
+e a gente prova isso daqui a pouco.
+
+96
+00:05:55,180 --> 00:05:59,760
+Assim a onda anda o dobro da distância
+antes de a mão completar o ciclo seguinte.
+
+97
+00:05:59,800 --> 00:06:03,120
+A frequência continua meio hertz,
+porque quem bate é a mão,
+
+98
+00:06:03,160 --> 00:06:05,980
+e o comprimento de onda
+dobra: quatro metros.
+
+99
+00:06:06,020 --> 00:06:09,320
+A frequência é da fonte,
+a velocidade é do meio,
+
+100
+00:06:09,360 --> 00:06:11,840
+e o comprimento de onda é a consequência.
+
+101
+00:06:11,880 --> 00:06:15,120
+É por isso que um som não muda
+de nota quando entra na água:
+
+102
+00:06:15,160 --> 00:06:18,040
+o ar empurra a superfície
+da água no mesmo ritmo,
+
+103
+00:06:18,080 --> 00:06:22,200
+então a frequência fica intacta; como
+o som corre bem mais rápido na água,
+
+104
+00:06:22,240 --> 00:06:24,580
+o que estica é o comprimento de onda.
+
+105
+00:06:24,620 --> 00:06:27,920
+Tudo o que está dentro do
+cosseno tem nome: é a fase,
+
+106
+00:06:27,960 --> 00:06:32,520
+e o phi zero é a constante de fase, que
+marca em que ponto do ciclo a mão começou
+
+107
+00:06:32,560 --> 00:06:36,580
+no instante zero. Gruda o olho
+numa crista: ali a fase não muda.
+
+108
+00:06:36,620 --> 00:06:41,660
+Então k vezes o quanto ela andou menos
+ômega vezes o tempo que passou dá zero,
+
+109
+00:06:41,700 --> 00:06:45,340
+e a crista anda com ômega
+sobre k: a mesma velocidade v.
+
+110
+00:06:45,380 --> 00:06:48,440
+Por isso v também se
+chama velocidade de fase.
+
+111
+00:06:48,480 --> 00:06:53,200
+E a fase serve para comparar duas contas:
+a diferença de fase é k vezes a
+
+112
+00:06:53,240 --> 00:06:56,470
+distância entre elas. Meio
+comprimento de onda dá pi:
+
+113
+00:06:56,520 --> 00:07:00,960
+uma sobe enquanto a outra desce.
+Um comprimento de onda inteiro dá dois pi:
+
+114
+00:07:01,000 --> 00:07:03,740
+elas andam juntas, como
+se fossem a mesma conta.
+
+115
+00:07:03,780 --> 00:07:08,540
+E meio metro na nossa corda dá pi sobre
+dois: um quarto de ciclo de diferença:
+
+116
+00:07:08,580 --> 00:07:11,880
+quando uma conta chega no pico,
+a outra está passando pelo meio.
+
+117
+00:07:11,920 --> 00:07:16,340
+Um exemplo com números: alguém sacode a
+ponta de um varal duas vezes por segundo,
+
+118
+00:07:16,380 --> 00:07:21,040
+com sete centímetros e meio de amplitude,
+e a onda corre a doze metros por segundo.
+
+119
+00:07:21,080 --> 00:07:24,240
+O comprimento de onda é a
+velocidade sobre a frequência:
+
+120
+00:07:24,280 --> 00:07:27,400
+seis metros. Daí saem o
+número de onda e o ômega,
+
+121
+00:07:27,440 --> 00:07:31,820
+cada um com o seu dois pi. Seis metros
+de comprimento de onda num varal de nove
+
+122
+00:07:31,860 --> 00:07:35,000
+metros: cabe só uma onda
+e meia entre os postes.
+
+123
+00:07:35,040 --> 00:07:39,800
+A função de onda fica montada, e o sinal
+de menos entre o x e o t diz que ela corre
+
+124
+00:07:39,840 --> 00:07:43,580
+para a direita, para longe da mão.
+E olha a conta a três metros da mão:
+
+125
+00:07:43,620 --> 00:07:48,140
+três metros é meio comprimento de
+onda, então k x dá exatamente pi.
+
+126
+00:07:48,180 --> 00:07:52,070
+O cosseno de pi menos ômega t
+é menos o cosseno de ômega t:
+
+127
+00:07:52,140 --> 00:07:55,220
+essa conta faz o movimento
+da mão de cabeça para baixo.
+
+128
+00:07:55,260 --> 00:07:58,440
+Quando a mão sobe, ela
+desce. Agora sim, Newton.
+
+129
+00:07:58,480 --> 00:08:01,240
+Pega um pedaço da corda
+de comprimento delta x:
+
+130
+00:08:01,280 --> 00:08:04,520
+a massa dele é a massa
+por metro vezes delta x.
+
+131
+00:08:04,560 --> 00:08:08,640
+Como a corda quase não entorta, o trecho
+inclinado tem praticamente o mesmo
+
+132
+00:08:08,680 --> 00:08:11,440
+comprimento delta x da
+sua sombra na horizontal,
+
+133
+00:08:11,480 --> 00:08:16,260
+então essa massa fecha. As únicas forças
+são as do resto da corda puxando as duas
+
+134
+00:08:16,300 --> 00:08:19,920
+pontas, e cada uma aponta
+ao longo da corda, tangente.
+
+135
+00:08:19,960 --> 00:08:24,120
+Duas hipóteses: o peso fica fora,
+porque a corda está deitada na mesa,
+
+136
+00:08:24,160 --> 00:08:27,300
+e as inclinações são pequenas.
+Com inclinação pequena,
+
+137
+00:08:27,340 --> 00:08:31,790
+a corda quase não estica, e a tensão
+tem o mesmo tamanho dos dois lados.
+
+138
+00:08:31,920 --> 00:08:36,480
+Olha o triângulo na ponta: a parte
+vertical da força é a tensão vezes o seno
+
+139
+00:08:36,520 --> 00:08:40,139
+de téta, e para ângulo pequeno
+o seno é quase a tangente,
+
+140
+00:08:40,179 --> 00:08:42,800
+que é cateto vertical
+sobre cateto horizontal:
+
+141
+00:08:42,840 --> 00:08:47,380
+a inclinação da corda. Já a parte
+horizontal é a tensão vezes o cosseno,
+
+142
+00:08:47,420 --> 00:08:50,480
+quase a tensão inteira,
+e ela cancela dos dois lados.
+
+143
+00:08:50,520 --> 00:08:54,260
+A ponta da direita puxa para a
+direita com quase toda a tensão,
+
+144
+00:08:54,300 --> 00:08:57,240
+a da esquerda puxa para a
+esquerda com o mesmo tanto,
+
+145
+00:08:57,280 --> 00:09:00,820
+e as duas se anulam. Por isso o
+pedaço não escorrega para o lado:
+
+146
+00:09:00,860 --> 00:09:04,000
+só sobe e desce. Na rampa
+do triângulo do começo,
+
+147
+00:09:04,040 --> 00:09:08,720
+a inclinação é zero vírgula dois:
+trocar seno por tangente erra só dois por
+
+148
+00:09:08,760 --> 00:09:12,520
+cento. Na ponta da esquerda,
+o resto da corda puxa para trás,
+
+149
+00:09:12,560 --> 00:09:15,160
+então a parte vertical
+vem com sinal de menos:
+
+150
+00:09:15,200 --> 00:09:17,900
+menos a tensão vezes a inclinação em x.
+
+151
+00:09:17,940 --> 00:09:23,020
+Na ponta da direita, mais a tensão
+vezes a inclinação em x mais delta x.
+
+152
+00:09:23,060 --> 00:09:27,500
+Pensa numa rampa subindo: na ponta da
+esquerda o fio de fora está mais baixo e
+
+153
+00:09:27,540 --> 00:09:31,420
+puxa para baixo; na da direita
+está mais alto e puxa para cima.
+
+154
+00:09:31,460 --> 00:09:36,380
+Por isso os sinais são opostos. Somando,
+a força vertical é a tensão vezes a
+
+155
+00:09:36,420 --> 00:09:40,960
+diferença entre as duas inclinações.
+Se a inclinação é a mesma nas duas pontas,
+
+156
+00:09:41,000 --> 00:09:45,620
+as forças verticais se anulam. O pedaço
+só é empurrado quando a inclinação muda,
+
+157
+00:09:45,660 --> 00:09:47,930
+ou seja, quando a corda está curvada.
+
+158
+00:09:47,980 --> 00:09:51,600
+Segunda lei: massa vezes
+aceleração igual à força.
+
+159
+00:09:51,640 --> 00:09:55,100
+De um lado, a massa do pedaço
+vezes a aceleração dele;
+
+160
+00:09:55,140 --> 00:09:58,680
+do outro, a tensão vezes a
+diferença das inclinações.
+
+161
+00:09:58,720 --> 00:10:02,820
+Divide tudo por delta x, para a lei não
+depender do tamanho do pedaço que a gente
+
+162
+00:10:02,860 --> 00:10:07,380
+escolheu. E agora encolhe o pedaço,
+fechando o intervalo até sobrar um ponto
+
+163
+00:10:07,420 --> 00:10:12,280
+só. A diferença das inclinações dividida
+pela distância entre elas é exatamente a
+
+164
+00:10:12,320 --> 00:10:16,880
+definição da derivada da inclinação: aqui,
+quem está variando de um ponto para o
+
+165
+00:10:16,920 --> 00:10:21,200
+outro é a própria inclinação, então
+o limite dá a derivada da derivada:
+
+166
+00:10:21,240 --> 00:10:25,110
+a derivada segunda de y em
+relação a x, a curvatura.
+
+167
+00:10:25,160 --> 00:10:30,060
+Sobra a massa por metro vezes a aceleração
+igual à tensão vezes a curvatura.
+
+168
+00:10:30,100 --> 00:10:33,920
+Passa a massa por metro para o outro
+lado, e está aí a equação de onda:
+
+169
+00:10:33,960 --> 00:10:38,340
+a aceleração de cada ponto da corda
+é a tensão sobre a massa por metro,
+
+170
+00:10:38,380 --> 00:10:42,780
+vezes a curvatura da corda ali. Euler e
+D'Alembert chegaram nela por volta de mil
+
+171
+00:10:42,820 --> 00:10:47,260
+setecentos e cinquenta. E repara na
+unidade: newton por quilo por metro dá
+
+172
+00:10:47,300 --> 00:10:49,820
+metro ao quadrado por segundo ao quadrado.
+
+173
+00:10:49,860 --> 00:10:53,380
+Como newton é quilo vezes
+metro por segundo ao quadrado,
+
+174
+00:10:53,420 --> 00:10:57,880
+o quilo cancela e o metro fica ao
+quadrado: tem uma velocidade ao quadrado
+
+175
+00:10:57,920 --> 00:11:00,780
+escondida aí dentro.
+Agora a pergunta do começo.
+
+176
+00:11:00,820 --> 00:11:03,620
+Nas rampas a corda é reta,
+a curvatura é zero,
+
+177
+00:11:03,660 --> 00:11:07,760
+então a aceleração é zero, não importa
+quanto a conta esteja deslocada.
+
+178
+00:11:07,800 --> 00:11:12,180
+A tensão puxa os dois lados com a
+mesma inclinação e as forças se anulam.
+
+179
+00:11:12,220 --> 00:11:16,300
+No bico, a inclinação vira de subida
+para descida num trechinho de poucos
+
+180
+00:11:16,340 --> 00:11:19,600
+centímetros: é uma curvatura
+enorme, com sinal de morro,
+
+181
+00:11:19,640 --> 00:11:22,880
+negativa. Multiplica pela
+tensão sobre a massa por metro,
+
+182
+00:11:22,920 --> 00:11:26,860
+que aqui dá um, e a aceleração sai
+oito metros por segundo ao quadrado,
+
+183
+00:11:26,900 --> 00:11:30,220
+para baixo: quase a gravidade,
+não por estar lá no alto,
+
+184
+00:11:30,260 --> 00:11:33,660
+mas pela virada brusca da
+corda ali. Nas quinas da base,
+
+185
+00:11:33,700 --> 00:11:38,300
+metade disso, para cima. Quatro metros
+por segundo ao quadrado em contas que mal
+
+186
+00:11:38,340 --> 00:11:41,590
+saíram da reta, só porque
+ali a corda começa a dobrar.
+
+187
+00:11:41,660 --> 00:11:44,880
+Então quem acelera numa
+onda é quem está na curva.
+
+188
+00:11:44,920 --> 00:11:49,220
+É a mesma coisa que puxa uma mola de
+volta, só que agora o "quanto está fora do
+
+189
+00:11:49,260 --> 00:11:52,060
+lugar" virou "quanto
+a corda está dobrada".
+
+190
+00:11:52,100 --> 00:11:54,660
+Dá para enxergar essa mesma
+equação de outro jeito,
+
+191
+00:11:54,700 --> 00:11:59,260
+imaginando a corda como uma fileira de
+contas ligadas por fiozinhos esticados.
+
+192
+00:11:59,300 --> 00:12:02,640
+Cada conta é puxada pelos
+dois pedaços de fio dos lados,
+
+193
+00:12:02,680 --> 00:12:06,480
+cada um com tensão sobre a distância
+vezes a diferença de altura.
+
+194
+00:12:06,520 --> 00:12:10,560
+Com a massa de cada conta igual à
+massa por metro vezes a distância,
+
+195
+00:12:10,600 --> 00:12:15,080
+sobra a tensão sobre a massa por metro,
+vezes uma diferença da diferença.
+
+196
+00:12:15,120 --> 00:12:19,260
+Quando as contas ficam coladas, essa
+diferença da diferença dividida pela
+
+197
+00:12:19,300 --> 00:12:23,720
+distância ao quadrado é a curvatura.
+A cadeia de contas e a corda contínua
+
+198
+00:12:23,760 --> 00:12:27,760
+obedecem à mesma lei; a corda
+é só a cadeia vista de longe.
+
+199
+00:12:27,800 --> 00:12:31,840
+Hora do teste de verdade: pega uma
+função qualquer de x menos v t,
+
+200
+00:12:31,880 --> 00:12:36,420
+triângulo, pulso torto, o desenho que
+você quiser deslizando sem deformar,
+
+201
+00:12:36,460 --> 00:12:40,300
+e testa se ela resolve essa
+equação. Chama x menos v t de u.
+
+202
+00:12:40,340 --> 00:12:43,940
+Derivando u no tempo sai
+menos v; no espaço sai um.
+
+203
+00:12:43,980 --> 00:12:48,650
+Pela regra da cadeia, cada derivada
+no tempo puxa um menos v para fora;
+
+204
+00:12:48,700 --> 00:12:53,200
+na segunda, os dois sinais de menos se
+cancelam e sobra v ao quadrado vezes a
+
+205
+00:12:53,240 --> 00:12:56,260
+curvatura da forma.
+No espaço não aparece nada:
+
+206
+00:12:56,300 --> 00:13:00,000
+sobra só a curvatura da forma.
+Coloca as duas na equação de onda:
+
+207
+00:13:00,040 --> 00:13:03,520
+de um lado, v ao quadrado vezes
+a curvatura daquela forma;
+
+208
+00:13:03,560 --> 00:13:08,360
+do outro, a tensão sobre a massa por
+metro vezes exatamente a mesma curvatura,
+
+209
+00:13:08,400 --> 00:13:11,920
+não importa qual seja o desenho.
+Para isso valer com qualquer forma,
+
+210
+00:13:11,960 --> 00:13:15,200
+o v ao quadrado tem que ser a
+tensão sobre a massa por metro.
+
+211
+00:13:15,240 --> 00:13:18,840
+A velocidade da onda é a raiz da
+tensão sobre a massa por metro:
+
+212
+00:13:18,880 --> 00:13:22,060
+a segunda fórmula do cartão,
+saindo direto da equação,
+
+213
+00:13:22,100 --> 00:13:25,840
+e ela ganha o seu certinho.
+A raiz é o tamanho da velocidade;
+
+214
+00:13:25,880 --> 00:13:28,660
+o sentido fica por conta
+do sinal dentro da forma,
+
+215
+00:13:28,700 --> 00:13:32,020
+como a gente vê já já. Na nossa
+corda, um metro por segundo,
+
+216
+00:13:32,060 --> 00:13:34,900
+como a gente já sabia. É a
+mesma lógica de um violão:
+
+217
+00:13:34,940 --> 00:13:38,340
+apertar a tarraxa aumenta
+a tensão e acelera a onda;
+
+218
+00:13:38,380 --> 00:13:42,380
+usar uma corda mais grossa aumenta
+a massa por metro e freia a onda.
+
+219
+00:13:42,420 --> 00:13:46,520
+E com x mais v t a conta é a mesma,
+porque o sinal some no quadrado:
+
+220
+00:13:46,560 --> 00:13:49,140
+um pulso indo para a
+esquerda também é solução.
+
+221
+00:13:49,180 --> 00:13:53,120
+Qualquer forma, nos dois sentidos,
+sempre com a mesma velocidade.
+
+222
+00:13:53,160 --> 00:13:57,100
+A equação não sabe se a onda é um
+triângulo, um calombo ou uma senoide.
+
+223
+00:13:57,140 --> 00:14:00,940
+Ela só fixa a velocidade. E a
+senoide, que é a onda da mão.
+
+224
+00:14:00,980 --> 00:14:05,280
+Derivando duas vezes no tempo, o cosseno
+volta com menos ômega ao quadrado:
+
+225
+00:14:05,320 --> 00:14:09,800
+a aceleração de cada conta é menos
+ômega ao quadrado vezes o deslocamento.
+
+226
+00:14:09,840 --> 00:14:12,300
+Isso é o MHS, conta por conta.
+
+227
+00:14:12,340 --> 00:14:16,060
+Derivando duas vezes no espaço,
+volta com menos k ao quadrado.
+
+228
+00:14:16,100 --> 00:14:20,980
+Na equação de onda, o deslocamento cancela
+dos dois lados e sobra ômega sobre k
+
+229
+00:14:21,020 --> 00:14:23,520
+igual à raiz da tensão
+sobre a massa por metro:
+
+230
+00:14:23,560 --> 00:14:27,840
+a velocidade de fase da senoide é a
+mesma velocidade de qualquer pulso.
+
+231
+00:14:27,880 --> 00:14:32,000
+E não confunde as duas velocidades:
+a conta mais rápida da nossa corda anda a
+
+232
+00:14:32,040 --> 00:14:36,100
+dezesseis centímetros por segundo,
+seis vezes mais devagar que a onda.
+
+233
+00:14:36,140 --> 00:14:40,720
+A velocidade da onda depende só da corda;
+a velocidade da conta depende de quão
+
+234
+00:14:40,760 --> 00:14:43,980
+forte e rápido a mão sacode.
+Agora uma aplicação:
+
+235
+00:14:44,020 --> 00:14:47,860
+uma corda de dois quilos e oitenta
+metros desce pelo poço de uma mina,
+
+236
+00:14:47,900 --> 00:14:50,800
+esticada por uma caixa de
+minério de vinte quilos.
+
+237
+00:14:50,840 --> 00:14:54,400
+Alguém lá no fundo sacode a corda
+para mandar um sinal para cima.
+
+238
+00:14:54,440 --> 00:14:58,100
+A tensão é o peso da caixa:
+cento e noventa e seis newtons.
+
+239
+00:14:58,140 --> 00:15:01,540
+A massa por metro é a massa
+da corda sobre o comprimento,
+
+240
+00:15:01,580 --> 00:15:06,260
+e a raiz da tensão sobre a massa por
+metro dá oitenta e oito e meio metros por
+
+241
+00:15:06,300 --> 00:15:09,360
+segundo: mais de trezentos
+quilômetros por hora;
+
+242
+00:15:09,400 --> 00:15:12,100
+o sinal sobe o poço em
+menos de um segundo.
+
+243
+00:15:12,140 --> 00:15:16,380
+Sacudindo duas vezes por segundo, cada
+comprimento de onda tem uns quarenta e
+
+244
+00:15:16,420 --> 00:15:19,580
+quatro metros, do tamanho de
+um prédio de quinze andares,
+
+245
+00:15:19,620 --> 00:15:22,870
+e cabem um vírgula oito
+comprimentos de onda na corda.
+
+246
+00:15:22,980 --> 00:15:27,060
+Um detalhe honesto: aqui a gente
+desprezou o peso da própria corda.
+
+247
+00:15:27,100 --> 00:15:31,280
+Como cada trecho de cima também segura
+o peso da corda pendurada abaixo,
+
+248
+00:15:31,320 --> 00:15:35,740
+a tensão cresce um pouco rumo ao topo,
+e o sinal vai acelerando enquanto sobe.
+
+249
+00:15:35,780 --> 00:15:38,880
+E a equação ainda prevê uma
+coisa que ninguém adivinha.
+
+250
+00:15:38,920 --> 00:15:42,300
+Puxa a corda pelo meio, num
+triângulo, e segura parada.
+
+251
+00:15:42,340 --> 00:15:45,220
+O que acontece quando solta?
+O triângulo desce inteiro,
+
+252
+00:15:45,260 --> 00:15:49,760
+de volta para a reta? Solta. Ele se
+divide em dois triângulos com a metade da
+
+253
+00:15:49,800 --> 00:15:51,980
+altura, um correndo para cada lado.
+
+254
+00:15:52,020 --> 00:15:55,500
+A solução é a média de duas
+cópias da forma inicial,
+
+255
+00:15:55,540 --> 00:15:58,020
+uma indo para a direita
+e outra para a esquerda.
+
+256
+00:15:58,060 --> 00:16:01,020
+No instante zero as duas
+velocidades se cancelam,
+
+257
+00:16:01,060 --> 00:16:04,180
+porque enquanto uma cópia
+puxa cada conta num sentido,
+
+258
+00:16:04,220 --> 00:16:08,100
+a outra puxa no sentido oposto;
+assim a corda parte do repouso,
+
+259
+00:16:08,140 --> 00:16:12,660
+como estava na mão. No instante zero as
+duas cópias estão empilhadas uma sobre a
+
+260
+00:16:12,700 --> 00:16:17,080
+outra, então metade mais metade,
+três centímetros com três centímetros,
+
+261
+00:16:17,120 --> 00:16:19,580
+devolve o triângulo
+inteiro que você segurou.
+
+262
+00:16:19,620 --> 00:16:22,940
+E em três décimos de segundo
+os dois já se separaram:
+
+263
+00:16:22,980 --> 00:16:26,580
+cada metade só precisa andar
+meia base, trinta centímetros,
+
+264
+00:16:26,620 --> 00:16:30,140
+a um metro por segundo.
+Essa é a solução de D'Alembert:
+
+265
+00:16:30,180 --> 00:16:34,600
+tudo o que acontece numa corda longa é
+uma soma de formas indo para a direita e
+
+266
+00:16:34,640 --> 00:16:38,660
+formas indo para a esquerda. É o mesmo que
+acontece quando alguém toca uma corda de
+
+267
+00:16:38,700 --> 00:16:41,420
+violão, antes das pontas
+entrarem na história.
+
+268
+00:16:41,460 --> 00:16:45,020
+Recapitulando. Uma onda é um
+terreno de duas variáveis:
+
+269
+00:16:45,060 --> 00:16:47,740
+derivar no tempo conta
+a história de uma conta,
+
+270
+00:16:47,780 --> 00:16:50,620
+derivar no espaço
+descreve a foto da corda.
+
+271
+00:16:50,660 --> 00:16:55,260
+Newton num pedacinho de corda diz que a
+aceleração é a tensão sobre a massa por
+
+272
+00:16:55,300 --> 00:16:59,290
+metro vezes a curvatura: quem
+acelera é quem está na curva.
+
+273
+00:16:59,380 --> 00:17:03,760
+Daí sai que qualquer forma anda sem
+deformar, com a raiz da tensão sobre a
+
+274
+00:17:03,800 --> 00:17:08,180
+massa por metro, e que na senoide o
+comprimento de onda e o período se amarram
+
+275
+00:17:08,220 --> 00:17:11,260
+por essa mesma velocidade.
+É sempre a mesma briga:
+
+276
+00:17:11,300 --> 00:17:15,500
+uma força que quer endireitar,
+a tensão, contra uma inércia que atrasa,
+
+277
+00:17:15,540 --> 00:17:19,400
+a massa por metro. No som,
+muda só quem puxa e quem resiste;
+
+278
+00:17:19,440 --> 00:17:22,539
+e até na luz reaparece a
+mesmíssima equação de onda.
+
+279
+00:17:22,579 --> 00:17:26,079
+E fica uma pergunta: a mão
+faz força, gasta energia,
+
+280
+00:17:26,119 --> 00:17:29,900
+e a energia vai embora pela corda.
+Mas nenhuma conta sai do lugar.
+
+281
+00:17:29,940 --> 00:17:34,340
+Quem leva essa energia? No próximo vídeo
+a gente calcula quanta energia uma onda
+
+282
+00:17:34,380 --> 00:17:39,110
+carrega e com que potência, e é dessa
+conta que sai o quanto um som é forte.
+
+283
+00:17:39,160 --> 00:17:43,360
+Se essa equação fez sentido, se inscreve
+e segue a sequência de ondas mecânicas,
+
+284
+00:17:43,400 --> 00:17:46,300
+que daqui a pouco chega nas
+cordas de violão e no som.
+
+285
+00:17:46,340 --> 00:17:48,340
+Até a próxima.

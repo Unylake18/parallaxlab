@@ -1,0 +1,662 @@
+{
+ "fonte": "fala v1.2; estimado (0,15 + palavras/3 + 0,35)",
+ "total_s": 1152.66,
+ "ancoras": {
+  "H1": {
+   "palavras": 161,
+   "ini": 0.0,
+   "fim": 54.17,
+   "dur": 54.17,
+   "gatilhos": [
+    [
+     "Agora puxa os dois blocos dez centímetros e solta.",
+     9.15
+    ],
+    [
+     "Depois de oito idas e voltas, o da água praticamente parou:",
+     12.15
+    ],
+    [
+     "Agora liga o motor",
+     20.817
+    ],
+    [
+     "O do ar balança quatro vezes mais que o da água:",
+     27.817
+    ],
+    [
+     "O da água quase nem percebe, continua com oitenta e dois por cento. O do ar despenca para menos de um terço.",
+     40.483
+    ],
+    [
+     "Então quem demora mais para parar sozinho é justamente quem fica mais exigente com o ritmo. Por quê?",
+     47.817
+    ]
+   ]
+  },
+  "A1": {
+   "palavras": 99,
+   "ini": 54.17,
+   "fim": 87.67,
+   "dur": 33.5,
+   "gatilhos": [
+    [
+     "Hoje a gente descobre que um número só responde às duas perguntas: quanto tempo o oscilador toca sozinho e quão exigente ele é com o ritmo.",
+     55.987
+    ],
+    [
+     "Quando um motor sacode um oscilador com atrito, a amplitude tem um pico perto da frequência natural.",
+     64.653
+    ],
+    [
+     "E com menos atrito esse pico não fica só mais alto: ele fica mais fino.",
+     70.32
+    ]
+   ]
+  },
+  "R1": {
+   "palavras": 67,
+   "ini": 87.67,
+   "fim": 110.5,
+   "dur": 22.83,
+   "gatilhos": [
+    [
+     "a ressonância é o lugar onde a amplitude fica máxima.",
+     88.82
+    ],
+    [
+     "O atrito é quem transforma energia mecânica em calor.",
+     92.153
+    ],
+    [
+     "E sintonizar o rádio é escolher uma frequência e deixar as outras de fora.",
+     95.153
+    ],
+    [
+     "Máxima quanto? Larga quanto? E quanta energia o motor gasta para manter aquilo balançando?",
+     102.82
+    ]
+   ]
+  },
+  "B1-1": {
+   "palavras": 187,
+   "ini": 110.5,
+   "fim": 173.33,
+   "dur": 62.83,
+   "gatilhos": [
+    [
+     "A energia mecânica do bloco é a de sempre: a cinética, meia massa vezes velocidade ao quadrado, mais a potencial da mola, meia constante da mola vezes deslocamento ao quadrado.",
+     121.983
+    ],
+    [
+     "Deriva no tempo.",
+     131.983
+    ],
+    [
+     "Coloca a velocidade em evidência.",
+     137.65
+    ],
+    [
+     "E dentro do parêntese está um pedaço da própria equação do movimento:",
+     139.317
+    ],
+    [
+     "Resultado: a energia muda pela potência do motor, força vezes velocidade, menos a potência do amortecedor, a constante de amortecimento vezes a velocidade ao quadrado.",
+     148.983
+    ],
+    [
+     "Olha o medidor do lado do bloco:",
+     161.983
+    ]
+   ]
+  },
+  "B1-2": {
+   "palavras": 136,
+   "ini": 173.33,
+   "fim": 219.16,
+   "dur": 45.83,
+   "gatilhos": [
+    [
+     "Cosseno ao quadrado mais seno ao quadrado dá um, em qualquer instante.",
+     178.813
+    ],
+    [
+     "Se as duas médias são iguais e somam um, cada uma vale meio.",
+     190.48
+    ],
+    [
+     "Dá para ver no desenho: as sobras de cima",
+     194.813
+    ],
+    [
+     "E o produto do seno pelo cosseno é meio seno do dobro do ângulo.",
+     202.813
+    ],
+    [
+     "A média dele num ciclo é zero.",
+     211.813
+    ]
+   ]
+  },
+  "B1-3": {
+   "palavras": 111,
+   "ini": 219.16,
+   "fim": 256.66,
+   "dur": 37.5,
+   "gatilhos": [
+    [
+     "No regime estacionário, o bloco faz um cosseno no ritmo do motor, com a amplitude e o atraso que a gente já sabe calcular.",
+     219.31
+    ],
+    [
+     "Derivando, a velocidade é menos ômega vezes a amplitude vezes o seno.",
+     227.31
+    ],
+    [
+     "Elevando ao quadrado, a potência do amortecedor fica a constante de amortecimento vezes ômega ao quadrado vezes amplitude ao quadrado vezes seno ao quadrado.",
+     231.31
+    ],
+    [
+     "Na média, o seno ao quadrado vira meio:",
+     243.31
+    ]
+   ]
+  },
+  "B1-4": {
+   "palavras": 180,
+   "ini": 256.66,
+   "fim": 317.16,
+   "dur": 60.5,
+   "gatilhos": [
+    [
+     "A potência dele é a força do motor vezes a velocidade.",
+     258.477
+    ],
+    [
+     "Abre o seno da diferença:",
+     262.143
+    ],
+    [
+     "Na média, o produto cruzado zera e o cosseno ao quadrado vira meio.",
+     268.477
+    ],
+    [
+     "Sobra a potência média do motor: meia força máxima vezes ômega vezes amplitude vezes o seno do atraso.",
+     272.81
+    ],
+    [
+     "No triângulo dos ponteiros",
+     284.143
+    ],
+    [
+     "o cateto do atrito é a constante de amortecimento vezes ômega vezes a amplitude, e a hipotenusa é a força máxima.",
+     287.143
+    ],
+    [
+     "Substituindo, a força máxima cancela e a potência média do motor fica exatamente igual à do amortecedor.",
+     297.477
+    ]
+   ]
+  },
+  "B1-5": {
+   "palavras": 198,
+   "ini": 317.16,
+   "fim": 383.66,
+   "dur": 66.5,
+   "gatilhos": [
+    [
+     "Bem no ritmo, o atraso é um quarto de volta: o deslocamento vira um seno.",
+     319.643
+    ],
+    [
+     "E a velocidade vira um cosseno, exatamente no passo da força.",
+     324.643
+    ],
+    [
+     "A potência do motor fica cosseno ao quadrado o tempo todo, nunca negativa.",
+     328.31
+    ],
+    [
+     "E como na ressonância a força máxima é a constante de amortecimento vezes ômega zero vezes a amplitude, o motor entrega, a cada instante, exatamente o que o amortecedor queima.",
+     332.643
+    ],
+    [
+     "E a energia guardada fica parada:",
+     345.31
+    ],
+    [
+     "A mola e a inércia trocam energia entre si,",
+     358.643
+    ],
+    [
+     "E fora do ritmo?",
+     363.977
+    ],
+    [
+     "É isso que o ensino médio não mostra:",
+     375.643
+    ]
+   ]
+  },
+  "B1-6": {
+   "palavras": 186,
+   "ini": 383.66,
+   "fim": 446.16,
+   "dur": 62.5,
+   "gatilhos": [
+    [
+     "A potência média é meia constante de amortecimento vezes ômega ao quadrado vezes amplitude ao quadrado.",
+     387.477
+    ],
+    [
+     "E a amplitude ao quadrado do oscilador forçado é a força máxima ao quadrado sobre aquele denominador com a mola, a inércia e o atrito.",
+     392.81
+    ],
+    [
+     "Substituindo, fica essa fração.",
+     401.143
+    ],
+    [
+     "Agora um truque: divide em cima e embaixo por ômega ao quadrado.",
+     403.81
+    ],
+    [
+     "Esse termo zera exatamente quando ômega é a frequência natural, e é aí que a potência é máxima.",
+     416.143
+    ],
+    [
+     "Olha a curva",
+     429.477
+    ],
+    [
+     "Na nossa bancada com água, o pico é a força máxima ao quadrado sobre duas vezes a constante de amortecimento: zero vírgula vinte watt.",
+     432.477
+    ]
+   ]
+  },
+  "B2-1": {
+   "palavras": 177,
+   "ini": 446.16,
+   "fim": 505.66,
+   "dur": 59.5,
+   "gatilhos": [
+    [
+     "à metade da altura.",
+     452.977
+    ],
+    [
+     "Igualando a potência à metade do máximo",
+     455.977
+    ],
+    [
+     "o colchete de baixo tem que valer o dobro da constante de amortecimento ao quadrado.",
+     459.977
+    ],
+    [
+     "Então o termo da inércia menos o da mola, ao quadrado, vale a constante de amortecimento ao quadrado: ele mesmo vale mais ou menos a constante de amortecimento.",
+     464.977
+    ],
+    [
+     "Multiplicando por ômega, aparecem duas equações do segundo grau,",
+     474.31
+    ],
+    [
+     "Bhaskara nas duas, ficando só com a raiz positiva:",
+     478.643
+    ],
+    [
+     "Então, na hora de subtrair, a raiz quadrada vai embora inteira e a largura do pico fica só a constante de amortecimento sobre a massa.",
+     490.31
+    ]
+   ]
+  },
+  "B2-2": {
+   "palavras": 185,
+   "ini": 505.66,
+   "fim": 567.83,
+   "dur": 62.17,
+   "gatilhos": [
+    [
+     "multiplicando a frequência de baixo pela de cima, os pedaços com o atrito se cancelam e sobra ômega zero ao quadrado.",
+     506.81
+    ],
+    [
+     "Na água, divide o atrito pela massa e dá zero vírgula oitenta radiano por segundo.",
+     518.143
+    ],
+    [
+     "O pico se espalha em volta da frequência natural, de um pouco menos de seis até um pouco mais de seis vírgula sete.",
+     523.143
+    ],
+    [
+     "Agora olha a curva do ar:",
+     530.81
+    ],
+    [
+     "o atrito é um quarto, então a largura é um quarto, zero vírgula vinte.",
+     532.81
+    ],
+    [
+     "É exatamente o que a bancada do começo mostrou:",
+     537.477
+    ],
+    [
+     "E como a potência média é proporcional ao quadrado da velocidade máxima, que é ômega vezes a amplitude, metade da potência quer dizer velocidade com setenta e um por cento do máximo.",
+     550.81
+    ]
+   ]
+  },
+  "B2-3": {
+   "palavras": 160,
+   "ini": 567.83,
+   "fim": 621.66,
+   "dur": 53.83,
+   "gatilhos": [
+    [
+     "Desliga o motor e deixa o bloco sozinho.",
+     569.647
+    ],
+    [
+     "Com pouco atrito, a amplitude cai como uma exponencial com taxa gama, que é a constante de amortecimento sobre duas vezes a massa.",
+     572.313
+    ],
+    [
+     "A energia vai com o quadrado da amplitude, então o expoente dobra:",
+     579.98
+    ],
+    [
+     "E o tempo para a energia cair a trinta e sete por cento é a massa sobre a constante de amortecimento:",
+     587.647
+    ],
+    [
+     "Agora multiplica esse tempo pela largura do pico: dá exatamente um.",
+     598.647
+    ]
+   ]
+  },
+  "B3-1": {
+   "palavras": 159,
+   "ini": 621.66,
+   "fim": 675.16,
+   "dur": 53.5,
+   "gatilhos": [
+    [
+     "Os físicos definem o fator de qualidade como dois pi vezes a energia guardada no oscilador dividida pela energia que ele perde a cada ciclo.",
+     624.143
+    ],
+    [
+     "Pensa num reservatório:",
+     632.477
+    ],
+    [
+     "Na ressonância, a energia guardada é aquela meia constante da mola vezes amplitude ao quadrado, parada no tempo.",
+     640.81
+    ],
+    [
+     "E a perda por ciclo é a potência média vezes o período:",
+     646.81
+    ],
+    [
+     "Na nossa água, com quase dezesseis centímetros, o reservatório tem zero vírgula vinte e cinco joule.",
+     658.81
+    ],
+    [
+     "E a cada volta saem zero vírgula vinte joule pelo amortecedor",
+     664.143
+    ]
+   ]
+  },
+  "B3-2": {
+   "palavras": 146,
+   "ini": 675.16,
+   "fim": 724.33,
+   "dur": 49.17,
+   "gatilhos": [
+    [
+     "Monta a fração",
+     675.31
+    ],
+    [
+     "O dois pi com o pi e o meio se cancelam, e a amplitude ao quadrado sai de cima e de baixo:",
+     677.643
+    ],
+    [
+     "Trocando a constante da mola por massa vezes ômega zero ao quadrado, um ômega cancela:",
+     689.31
+    ],
+    [
+     "Ou, escrito só com o que a gente mede na bancada: raiz da constante da mola vezes a massa, sobre a constante de amortecimento.",
+     698.977
+    ],
+    [
+     "Na água, essa conta fecha em sete vírgula nove.",
+     710.643
+    ],
+    [
+     "No ar, com um quarto do atrito, sobe para trinta e um vírgula seis: quatro vezes mais.",
+     713.643
+    ]
+   ]
+  },
+  "B3-3": {
+   "palavras": 204,
+   "ini": 724.33,
+   "fim": 792.83,
+   "dur": 68.5,
+   "gatilhos": [
+    [
+     "Primeira cara: altura.",
+     724.48
+    ],
+    [
+     "A amplitude no ritmo dividida pela amplitude bem devagar dá, de novo, a constante da mola sobre a constante de amortecimento vezes ômega zero. É o fator de qualidade.",
+     726.813
+    ],
+    [
+     "Na bancada com curso de dois centímetros, o pico era quase dezesseis: sete vírgula nove vezes mais.",
+     736.48
+    ],
+    [
+     "Segunda cara: largura.",
+     747.48
+    ],
+    [
+     "A frequência natural dividida pela largura do pico também é massa vezes ômega zero sobre a constante de amortecimento.",
+     749.813
+    ],
+    [
+     "Divide a frequência natural pela largura na água e cai, de novo, em sete vírgula nove.",
+     756.147
+    ],
+    [
+     "terceira cara: o tempo.",
+     767.813
+    ],
+    [
+     "Quanto o oscilador livre decai durante Q idas e voltas? Gama vezes Q períodos dá exatamente pi.",
+     770.813
+    ],
+    [
+     "Então, depois de Q idas e voltas, a amplitude cai para a exponencial de menos pi, cerca de quatro por cento.",
+     776.48
+    ]
+   ]
+  },
+  "B3-4": {
+   "palavras": 259,
+   "ini": 792.83,
+   "fim": 879.66,
+   "dur": 86.83,
+   "gatilhos": [
+    [
+     "A razão entre gama e ômega zero é um sobre duas vezes Q.",
+     794.98
+    ],
+    [
+     "A frequência da oscilação livre fica um pouco abaixo da natural,",
+     803.647
+    ],
+    [
+     "e o pico da amplitude também: os dois desvios caem com o inverso do fator de qualidade ao quadrado.",
+     807.313
+    ],
+    [
+     "Mas desce o Q. Em um meio, é o amortecimento crítico: não oscila mais. Abaixo de zero vírgula setenta e um, a amplitude nem tem pico.",
+     818.98
+    ],
+    [
+     "Olha a tabela:",
+     827.647
+    ],
+    [
+     "Com Q oito, já desvia:",
+     834.313
+    ],
+    [
+     "Só quando o fator de qualidade passa de uns dez,",
+     845.98
+    ],
+    [
+     "O que sobrevive sempre é a largura: a largura do pico de potência é ômega zero sobre Q para qualquer atrito.",
+     859.313
+    ]
+   ]
+  },
+  "B4-1": {
+   "palavras": 153,
+   "ini": 879.66,
+   "fim": 931.16,
+   "dur": 51.5,
+   "gatilhos": [
+    [
+     "O termo da mola e da inércia é a massa vezes ômega zero ao quadrado menos ômega ao quadrado, sobre ômega, e a diferença de quadrados abre em soma vezes diferença.",
+     884.143
+    ],
+    [
+     "Perto do pico, a soma sobre ômega é praticamente dois:",
+     894.477
+    ],
+    [
+     "A potência vira o máximo vezes uma fração com a distância até o pico ao quadrado mais meia largura ao quadrado.",
+     901.477
+    ],
+    [
+     "Metade da potência exatamente a meia largura de cada lado.",
+     908.477
+    ]
+   ]
+  },
+  "B4-2": {
+   "palavras": 127,
+   "ini": 931.16,
+   "fim": 973.99,
+   "dur": 42.83,
+   "gatilhos": [
+    [
+     "Olhando de frente,",
+     938.977
+    ],
+    [
+     "De lado,",
+     947.31
+    ],
+    [
+     "E de cima, as duas linhas de meia potência abrem em cunha.",
+     954.643
+    ],
+    [
+     "Elas ficam nessa fórmula,",
+     958.643
+    ],
+    [
+     "e a distância entre as duas cresce em linha reta com o atrito: a constante de amortecimento sobre a massa,",
+     962.31
+    ]
+   ]
+  },
+  "B4-3": {
+   "palavras": 174,
+   "ini": 973.99,
+   "fim": 1032.49,
+   "dur": 58.5,
+   "gatilhos": [
+    [
+     "A largura em frequência é a frequência da estação dividida pelo Q:",
+     978.14
+    ],
+    [
+     "As estações de AM ficam a dez quilohertz uma da outra, perto de mil quilohertz.",
+     986.473
+    ],
+    [
+     "a largura tem que ser menor que dez quilohertz: Q de cem para cima.",
+     994.473
+    ],
+    [
+     "E o rádio não tem mola: ele tem bobina, resistor e capacitor, e a equação é a mesma: a bobina faz o papel da massa, o resistor o do amortecedor, e o inverso do capacitor o da mola.",
+     1007.807
+    ],
+    [
+     "O fator de qualidade do circuito sai da mesma conta: um sobre a resistência vezes a raiz da indutância sobre a capacitância.",
+     1020.473
+    ]
+   ]
+  },
+  "B4-4": {
+   "palavras": 146,
+   "ini": 1032.49,
+   "fim": 1081.66,
+   "dur": 49.17,
+   "gatilhos": [
+    [
+     "Pico fino quer dizer tempo longo:",
+     1037.64
+    ],
+    [
+     "O relógio de quartzo aproveita isso: o cristal vibra trinta e duas mil setecentas e sessenta e oito vezes por segundo, que é dois elevado a quinze,",
+     1043.973
+    ],
+    [
+     "e tem um Q na casa das dezenas de milhares.",
+     1052.973
+    ],
+    [
+     "Já a suspensão do carro quer o contrário: Q perto de meio, o crítico.",
+     1063.307
+    ]
+   ]
+  },
+  "S1": {
+   "palavras": 127,
+   "ini": 1081.66,
+   "fim": 1124.49,
+   "dur": 42.83,
+   "gatilhos": [
+    [
+     "No regime estacionário, o motor só paga o atrito: a potência que ele entrega é exatamente a que o amortecedor queima, e na ressonância isso vale a cada instante.",
+     1083.477
+    ],
+    [
+     "O pico dessa potência fica cravado na frequência natural, e a largura dele é a constante de amortecimento sobre a massa, o mesmo número que diz quão depressa a energia de um oscilador livre vai embora.",
+     1093.143
+    ],
+    [
+     "E o fator de qualidade junta tudo: ele é a altura do pico em relação ao curso do motor, a frequência natural em larguras e o número de idas e voltas até o oscilador se calar.",
+     1105.143
+    ]
+   ]
+  },
+  "S2": {
+   "palavras": 83,
+   "ini": 1124.49,
+   "fim": 1152.66,
+   "dur": 28.17,
+   "gatilhos": [
+    [
+     "Um diapasão de quatrocentos e quarenta hertz tem fator de qualidade mil.",
+     1138.64
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,211 @@
+    # ═══════════════════════════════════════════════════════════════════════
+    # B4-3 · RÁDIO: SELETIVIDADE (alvo 24)
+    # ═══════════════════════════════════════════════════════════════════════
+    def b43(self):
+        self.an("B4-3")
+        fx = lambda f: -7.0 + (f - 900.0) * 0.03      # noqa: E731
+        reg = VGroup(seg((-7.0, 0.0), (-1.0, 0.0), DIM, 1.8))
+        for f, s_ in ((900, "900"), (1000, "1.000"), (1100, "1.100 kHz")):
+            reg.add(tx(s_, fx(f), -0.42, size=14, cor=DIM, bold=False, minimo=17.0))
+        sint = lambda f, q: 1.0 / (1.0 + q * q * (f / 1000.0 - 1000.0 / f) ** 2)    # noqa: E731
+        H200, H50 = 2.4, 1.2          # picos de alturas diferentes (mesmo ω₀ = 1.000 kHz, mesma unidade de escala)
+        cur = ValueTracker(900.0)
+        c50 = curva_w(lambda f: sint(f, 50), cur.get_value, fx, 0.0, H50, KC, 900.0, 1100.0, w=3.0, op=0.55, n=1600)
+        c200 = curva_w(lambda f: sint(f, 200), cur.get_value, fx, 0.0, H200, KC, 900.0, 1100.0, w=3.4, n=1600)
+        self.add(c50, c200)
+        self.titulo("RÁDIO: SELETIVIDADE", rt=0.7, extra=(*E(reg, ritmo=0.35),))
+        y = LIN
+        Lc, Rc, Cc = MAS, HEAT, KM
+
+        # Gatilho 0 (B4-3.1): o gráfico já nasce (cursor ω) enquanto a conta Q = f₀/Δf entra na coluna
+        self.b()
+        l1 = col(0, [Q_, "=", ("f_0", VEL), "/", (r"\Delta f", VEL)])
+        self.play(cur.animate.set_value(1100.0), run_time=2.6, rate_func=linear)
+        self.esc(l1)
+        self.degrau("B4-3.1", "Q = f₀/Δf (o 2π corta)")
+        q200 = tx("Q = 200", fx(1000) + 0.55, H200 - 0.15, size=14, cor=KC, ha="left", minimo=17.0)
+        q50 = tx("Q = 50", fx(1000) + 0.9, H50 + 0.2, size=14, cor=KC, ha="left", minimo=17.0)
+        self.play(*E(q200, q50, ritmo=0.4), run_time=0.7)
+
+        # Gatilho 1 (B4-3.p1): as estações (21 tracinhos turquesa) e as quatro vizinhas
+        self.b()
+        est = VGroup(*[seg((fx(f), -0.13), (fx(f), 0.13), TURQ, 2.0) for f in range(900, 1101, 10)])
+        self.play(LaggedStart(*[Create(s_) for s_ in est], lag_ratio=0.08), run_time=1.6)
+        pts, rps = VGroup(), VGroup()
+        for q, hh in ((50, H50), (200, H200)):
+            for f in (990, 1010):
+                pts.add(ponto(fx(f), sint(f, q) * hh, 0.06))
+                lab = tx(f"{100 * sint(f, q):.0f} %", fx(f) + (-0.38 if f == 990 else 0.38), sint(f, q) * hh + (0.02 if q == 200 else 0.14), size=13, cor=WH, minimo=17.0)
+                rps.add(lab)
+        print(f"[din] B4-3 vizinhas: Q=50 {sint(990, 50) * 100:.1f} % / {sint(1010, 50) * 100:.1f} %; Q=200 {sint(990, 200) * 100:.1f} % / {sint(1010, 200) * 100:.1f} %")
+        self.play(*[GrowFromCenter(p) for p in pts], *E(rps, ritmo=0.4), run_time=0.8)
+        vr = varredura(self, fx, lambda f: sint(f, 200) * H200, 905.0, 1095.0, 0.0, per=14.0)
+        self.add(vr)
+        self.play(FadeIn(vr), run_time=0.4)
+
+        # Gatilho 2 (B4-3.2)
+        self.b()
+        l2 = col(1, [("@AM:", WH), ("1.000", VEL), (r"\,\mathrm{kHz}", VEL), "/", ("10", VEL), (r"\,\mathrm{kHz}", VEL), r"\;\Rightarrow\;", Q_, r"\gtrsim", "100"])
+        self.esc(l2)
+        self.degrau("B4-3.2", "AM: 1.000 kHz / 10 kHz ⇒ Q ≳ 100")
+
+        # Gatilho 3 (B4-3.3): tradução mecânica ↔ elétrica + ícones (mesma altura de traço, y = −2,5)
+        self.b()
+        l3 = col(2, [m_, r"\to", ("L", Lc), r"\;\cdot\;", b_, r"\to", ("R", Rc), r"\;\cdot\;", k_, r"\to", ("1/C", Cc)])
+        tr = VGroup()
+        for xc, a, bb_, cb in ((-6.2, "m", "L", Lc), (-4.0, "b", "R", Rc), (-1.8, "k", "1/C", Cc)):
+            ca = MAS if a == "m" else (HEAT if a == "b" else KM)
+            tr.add(rot([(a, ca)], xc - 0.55, -1.6, size=26), SetaF((xc - 0.32, -1.6), (xc + 0.12, -1.6), GEO, w=1.8, ponta=0.13, larg=0.1),
+                   rot([(bb_, cb)], xc + 0.45, -1.6, size=26))
+        YI = -2.5
+        tt = np.linspace(0, 1, 200)
+        bob = pc(-6.7 + 1.0 * tt + 0.08 * np.cos(2 * PI * 5 * tt) - 0.08, YI + 0.16 * np.sin(2 * PI * 5 * tt), Lc, w=2.4)
+        zz = [(-4.5 + 0.1 * i, YI + (0.16 if i % 2 else -0.16) * (0 < i < 9)) for i in range(10)]
+        res = VMobject().set_points_as_corners([P3(a, b) for a, b in zz]).set_stroke(Rc, 2.4)
+        cap = VGroup(seg((-2.5, YI), (-2.02, YI), Cc, 2.4), seg((-2.02, YI - 0.16), (-2.02, YI + 0.16), Cc, 2.4),
+                     seg((-1.78, YI - 0.16), (-1.78, YI + 0.16), Cc, 2.4), seg((-1.78, YI), (-1.3, YI), Cc, 2.4))
+        self.esc(l3)
+        self.play(*E(tr, ritmo=0.45), Create(bob), Create(res), *[Create(c) for c in cap], run_time=1.2)
+        self.degrau("B4-3.3", "m → L, b → R, k → 1/C")
+
+        # Gatilho 4 (B4-3.4): troca termo a termo por glyph map; ✓ linha 3 do mini-cartão
+        self.b()
+        p4a = [Q_, "=", RZ([k_, m_]), "/", b_, r"\;\to"]
+        l4a = col(3, p4a)
+        self.esc(l4a, rmax=0.7)
+        p4b = [Q_, "=", "(1/", ("R", Rc), ")", RZ([("L", Lc), "/", ("C", Cc)])]
+        l4b = L(p4b, y[3], x=l4a.get_right()[0] + 0.18)
+        sa, sb = I(p4a, 2), I(p4b, 5)
+        mp = [(I(p4a, 0), I(p4b, 0)), (I(p4a, 1), I(p4b, 1)), (I(p4a, 4), I(p4b, 3)), (sa[:2], sb[:2]), ([sa[3]], [sb[2]]), ([sa[2]], [sb[4]])]
+        self.gm("B4-3.4 m→L, b→R, k→1/C", l4a, l4b, mp, rt=1.4, copia=True)
+        cart, chk = mini_cartao_em(2, oks=(0, 1))
+        self.play(*E(cart, ritmo=0.25), run_time=0.8)
+        self.play(Create(chk), run_time=0.5)
+        self.ponte_log("mini-cartão ✓ linha 3 (RÁDIO: UMA FREQUÊNCIA) no B4-3.4")
+        self.degrau("B4-3.4", "Q = √(km)/b → Q = (1/R)√(L/C)")
+        self.wait(1.4)
+        self.marca("24_B4-3_radio")
+        self.wait(1.6)
+        self.sai(cart, chk)
+        self.fecha_ancora()
+
+    # ═══════════════════════════════════════════════════════════════════════
+    # B4-4 · O PREÇO DA SELETIVIDADE (alvo 25)
+    # ═══════════════════════════════════════════════════════════════════════
+    def b44(self):
+        self.an("B4-4")
+        sl = selo_em(-4.0)
+        XC = (-6.2, -3.5, -0.8)
+        HW = 1.15                      # meia largura do cartão (2,3 u): −7,35…−5,05 · −4,65…−2,35 · −1,95…0,35
+        YT, YB = 1.0, -3.0
+        lq = lambda xc, q: xc - HW + 0.3 + (2 * HW - 0.6) * math.log10(q / 0.1) / 6.0    # noqa: E731
+        fichas, marcas, tracos = VGroup(), [], []
+        cena_ = self
+
+        class Ciclo:
+            """Cada ficha é solta de novo a cada 5 s (a resposta livre recomeça): τ de 0 a 1 em 4 s."""
+            t0 = None
+
+            def __call__(s):
+                return 0.0 if s.t0 is None else min(1.0, ((cena_.tc() - s.t0) % 5.0) / 4.0)
+        rr = Ciclo()
+        nomes = ("SUSPENSÃO", "BANCADA COM ÁGUA", "QUARTZO 32.768 Hz")
+        qtxt = ("Q ≈ ½", "Q = 7,9", "Q ~ DEZENAS DE MILHARES")
+        rod = (("VOLTA DE UMA VEZ",), ("OSCILA ALGUMAS", "VEZES"), ("TOCA MILHARES", "DE VOLTAS"))
+        for i, xc in enumerate(XC):
+            g = VGroup(RoundedRectangle(corner_radius=0.10, width=2 * HW, height=YT - YB).set_stroke(GEO, 1.8).set_fill(CARD, 0.75).move_to(P3(xc, (YT + YB) / 2)))
+            g.add(tx(nomes[i], xc, YT - 0.3, size=14, cor=WH, minimo=17.0))
+            g.add(self.icone(i, xc, YT - 1.25, 1.3 if i == 0 else 1.0))
+            if i == 2:
+                g.add(tx("Q ~ DEZENAS", xc, -0.62, size=14, cor=WH, minimo=17.0), tx("DE MILHARES", xc, -0.88, size=14, cor=WH, minimo=17.0))
+            else:
+                g.add(tx(qtxt[i], xc, -0.75, size=16, cor=WH, minimo=17.0))
+            r0, r1 = xc - HW + 0.3, xc + HW - 0.3
+            regua = VGroup(seg((r0, -1.3), (r1, -1.3), DIM, 1.5))
+            for kk in range(7):
+                xx = r0 + (r1 - r0) * kk / 6
+                regua.add(seg((xx, -1.36), (xx, -1.24), DIM, 1.2))
+            regua.add(rot([("Q", DIM), "=", ("0{,}1", DIM)], r0 + 0.32, -1.62, size=17))
+            regua.add(rot([("Q", DIM), "=", ("10^5", DIM)], r1 - 0.32, -1.62, size=17))
+            g.add(regua)
+            qv = (0.5, 7.9, 1.0)[i]
+            mk = seg((lq(xc, qv), -1.44), (lq(xc, qv), -1.16), TURQ, 3.2)
+            marcas.append(mk)
+            g.add(mk)
+            # mini x(t) laranja traçado por cursor (τ de 0 a 1 = largura da ficha)
+            if i == 0:
+                fz = lambda u: (1 + 8 * u) * math.exp(-8 * u)      # noqa: E731
+            elif i == 1:
+                q = qf(B_AGUA)
+                fz = lambda u, q=q: math.exp(-math.pi * 3 * u / q * 1.0) * math.cos(2 * math.pi * 3 * u)    # noqa: E731
+            else:
+                fz = lambda u: math.cos(2 * math.pi * 30 * u)      # noqa: E731
+            ax_ = seg((r0, -2.2), (r1, -2.2), DIM, 1.2, 0.7)
+            cv = curva_t(fz, rr, r0, -2.2, (r1 - r0), 0.36, X, 1.0, w=1.8 if i == 2 else 2.2, n=1400 if i == 2 else 500)
+            g.add(ax_, cv)
+            tracos.append(cv)
+            for kk, lin_ in enumerate(rod[i]):
+                g.add(tx(lin_, xc, -2.66 - 0.24 * kk, size=12, cor=GEO, minimo=17.0))
+            fichas.add(g)
+        self.titulo("O PREÇO DA SELETIVIDADE", rt=0.7, extra=(*E(sl, ritmo=0.35),))
+        self.add(*tracos)
+        self.play(*E(*[VGroup(*[s_ for s_ in g if s_ not in tracos]) for g in fichas], ritmo=0.3), run_time=1.6)
+        rr.t0 = self.tc()
+        self.ponte_log("selo O QUE O ENSINO MÉDIO NÃO MOSTRA (B4-4)")
+        y = LS
+
+        # Gatilho 0 (B4-4.1): Δω·τ_E = 1 + linha de baixo
+        self.b()
+        l1 = L([(DW, VEL), r"\cdot", (TE, VEL), "=", "1"], y[0])
+        self.esc(l1)
+        lb = linha([("@PICO FINO", WH), r"\Leftrightarrow", ("@DEMORA PARA RESPONDER E PARA PARAR", WH)], tsize=20.5)
+        poe_em(lb, 0.0, -3.4, "center")
+        lb._coluna = False
+        self.pena(lb, ritmo=0.45)
+        self.degrau("B4-4.1", "Δω·τ_E = 1: pico fino ⇔ tempo longo")
+
+        # Gatilho 1 (B4-4.2)
+        self.b()
+        l2 = L([("@QUARTZO: 32.768 Hz =", WH), ("2^{15}", WH)], y[1])
+        self.esc(l2)
+        self.degrau("B4-4.2", "32.768 Hz = 2¹⁵")
+
+        # Gatilho 2 (B4-4.p1): a marca do quartzo corre até 3·10⁴
+        self.b()
+        xq = XC[2]
+        qq = ValueTracker(1.0)
+        mk = marcas[2]
+        mk.add_updater(lambda m: m.put_start_and_end_on(P3(lq(xq, qq.get_value()), -1.44), P3(lq(xq, qq.get_value()), -1.16)))
+        self.play(qq.animate.set_value(3e4), run_time=2.0, rate_func=lambda t: smooth(t))
+        mk.clear_updaters()
+
+        # Gatilho 3 (B4-4.3)
+        self.b()
+        l3 = L([("@SUSPENSÃO:", WH), Q_, r"\approx", "1/2"], y[2])
+        self.esc(l3)
+        self.degrau("B4-4.3", "suspensão: Q ≈ ½ (crítico)")
+        self.ate_t(self.alvo / FPS - 1.2)
+        self.marca("25_B4-4_preco_seletividade")
+        self.encerra(rt=0.4)
+
+    def icone(self, i, xc, yc, k=1.0):
+        if i == 0:      # suspensão: carroceria, mola + amortecedor, roda
+            g = VGroup(RoundedRectangle(corner_radius=0.05 * k, width=1.3 * k, height=0.16 * k).set_stroke(GEO, 1.8).set_fill(STEEL, 0.6).move_to(P3(xc, yc + 0.55 * k)))
+            zz = [(xc - 0.25 * k + (0.1 if q % 2 else -0.1) * k * (0 < q < 8), yc + (0.47 - 0.07 * q) * k) for q in range(9)]
+            g.add(VMobject().set_points_as_corners([P3(a, b) for a, b in zz]).set_stroke(KM, 2.0))
+            g.add(Rectangle(width=0.14 * k, height=0.32 * k).set_stroke(GEO, 1.6).move_to(P3(xc + 0.22 * k, yc + 0.28 * k)))
+            g.add(seg((xc + 0.22 * k, yc + 0.47 * k), (xc + 0.22 * k, yc + 0.44 * k), GEO, 1.6), seg((xc + 0.22 * k, yc + 0.12 * k), (xc + 0.22 * k, yc - 0.1 * k), GEO, 1.6))
+            g.add(seg((xc - 0.25 * k, yc - 0.1 * k), (xc + 0.22 * k, yc - 0.1 * k), GEO, 1.8))
+            g.add(Circle(radius=0.36 * k).set_stroke(GEO, 2.4).move_to(P3(xc, yc - 0.5 * k)), Circle(radius=0.1 * k).set_stroke(GEO, 1.8).move_to(P3(xc, yc - 0.5 * k)))
+            g.add(seg((xc, yc - 0.1 * k), (xc, yc - 0.4 * k), GEO, 1.6))
+            return g
+        if i == 1:      # bancada com água (mini)
+            zz = [(xc - 1.0 + 0.06 * q, yc + (0.1 if q % 2 else -0.1) * (0 < q < 8)) for q in range(9)]
+            g = VGroup(VMobject().set_points_as_corners([P3(a, b) for a, b in zz]).set_stroke(STEEL, 2.0))
+            g.add(RoundedRectangle(corner_radius=0.05, width=0.6, height=0.6).set_stroke(MAS, 2.2).set_fill(BLOCO, 1).move_to(P3(xc - 0.25, yc)))
+            g.add(Rectangle(width=0.7, height=0.34).set_stroke(STEEL, 1.6).set_fill(AGUA_C, 0.35).move_to(P3(xc + 0.6, yc)))
+            g.add(seg((xc + 0.05, yc), (xc + 0.25, yc), STEEL, 2.0))
+            return g
+        g = VGroup(VMobject().set_points_as_corners([P3(xc - 0.28, yc + 0.6), P3(xc - 0.28, yc - 0.35), P3(xc + 0.28, yc - 0.35), P3(xc + 0.28, yc + 0.6)]).set_stroke(GEO, 7))
+        g.add(seg((xc, yc - 0.35), (xc, yc - 0.7), GEO, 2.4))
+        return g

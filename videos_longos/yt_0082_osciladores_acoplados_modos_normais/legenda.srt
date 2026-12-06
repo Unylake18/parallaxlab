@@ -1,0 +1,1394 @@
+1
+00:00:00,080 --> 00:00:03,420
+Olha essa montagem: dois
+blocos iguais e três molas,
+
+2
+00:00:03,460 --> 00:00:07,200
+uma presa em cada parede e outra
+no meio, ligando um bloco ao outro.
+
+3
+00:00:07,240 --> 00:00:10,080
+Puxa os dois seis centímetros
+para a direita, juntos,
+
+4
+00:00:10,120 --> 00:00:13,980
+e solta. Eles vão e voltam colados,
+como se fossem um bloco só,
+
+5
+00:00:14,020 --> 00:00:16,920
+uma volta a cada um vírgula
+cinquenta e sete segundo,
+
+6
+00:00:16,960 --> 00:00:20,620
+e esse ritmo não muda nunca.
+Agora puxa um para cada lado,
+
+7
+00:00:20,660 --> 00:00:24,220
+seis centímetros cada, e solta.
+Eles viram espelho um do outro,
+
+8
+00:00:24,260 --> 00:00:28,260
+e o ritmo dobrou: uma volta a cada
+zero vírgula setenta e nove segundo,
+
+9
+00:00:28,300 --> 00:00:31,720
+mais ou menos. Até aqui, dois
+jeitos limpinhos de balançar.
+
+10
+00:00:31,760 --> 00:00:35,480
+Agora puxa de um jeito qualquer: o
+primeiro seis centímetros para a direita,
+
+11
+00:00:35,520 --> 00:00:38,380
+o segundo só dois. E aí vira bagunça.
+
+12
+00:00:38,420 --> 00:00:41,920
+O primeiro vai até seis centímetros
+de um lado e só três do outro;
+
+13
+00:00:41,960 --> 00:00:44,140
+o segundo faz exatamente o contrário.
+
+14
+00:00:44,180 --> 00:00:47,420
+Nenhum dos dois faz aquele vaivém
+de mola que a gente conhece.
+
+15
+00:00:47,460 --> 00:00:50,560
+Então, afinal, quantos
+ritmos esse sistema tem?
+
+16
+00:00:50,600 --> 00:00:53,620
+Bem-vindos ao Parallax Lab.
+Hoje a gente descobre que,
+
+17
+00:00:53,660 --> 00:00:57,440
+por trás de qualquer bagunça desse
+sistema, existem só dois movimentos
+
+18
+00:00:57,480 --> 00:01:01,380
+simples, os modos normais,
+e que todo o resto é a soma deles.
+
+19
+00:01:01,420 --> 00:01:04,460
+Até aqui, o personagem foi
+um bloco preso numa mola:
+
+20
+00:01:04,500 --> 00:01:09,300
+um bloco, uma mola e um ritmo só,
+a raiz da constante da mola sobre a massa.
+
+21
+00:01:09,340 --> 00:01:12,780
+Agora entra um segundo bloco,
+preso no primeiro por outra mola,
+
+22
+00:01:12,820 --> 00:01:15,480
+e cada um passa a puxar
+e empurrar o outro.
+
+23
+00:01:15,520 --> 00:01:17,960
+Isso tem nome: osciladores acoplados.
+
+24
+00:01:18,000 --> 00:01:21,380
+E aparece em todo canto: nos
+átomos de uma molécula vibrando,
+
+25
+00:01:21,420 --> 00:01:24,680
+nos andares de um prédio balançando,
+nas peças de um motor.
+
+26
+00:01:24,720 --> 00:01:29,140
+No ensino médio, você aprendeu que um
+bloco numa mola tem período dois π vezes a
+
+27
+00:01:29,180 --> 00:01:31,320
+raiz da massa sobre a constante da mola.
+
+28
+00:01:31,360 --> 00:01:34,100
+E que esse período não
+depende de quanto você puxa:
+
+29
+00:01:34,140 --> 00:01:38,480
+puxou mais longe, o bloco corre mais
+rápido, mas leva exatamente o mesmo tempo
+
+30
+00:01:38,520 --> 00:01:42,140
+para fechar a volta. Agora,
+dois blocos presos um no outro,
+
+31
+00:01:42,180 --> 00:01:44,540
+isso não aparece: é novidade da faculdade.
+
+32
+00:01:44,580 --> 00:01:48,260
+E é aqui que a faculdade começa:
+com dois blocos e três molas,
+
+33
+00:01:48,300 --> 00:01:51,260
+quantos ritmos existem,
+e como a gente acha cada um?
+
+34
+00:01:51,300 --> 00:01:55,500
+A resposta vem da segunda lei de Newton
+e de um truque de soma e diferença.
+
+35
+00:01:55,540 --> 00:01:58,660
+Vamos montar o problema com calma,
+com as hipóteses na mesa:
+
+36
+00:01:58,700 --> 00:02:02,920
+bancada sem atrito e três molas
+ideais, que obedecem à lei de Hooke.
+
+37
+00:02:02,960 --> 00:02:06,280
+Os números da nossa bancada são
+estes: blocos de meio quilo,
+
+38
+00:02:06,320 --> 00:02:09,580
+molas de parede de oito newtons
+por metro e a mola do meio,
+
+39
+00:02:09,620 --> 00:02:13,060
+mais dura, de doze. Cada
+bloco ganha a sua coordenada:
+
+40
+00:02:13,100 --> 00:02:17,960
+x₁ para o primeiro, x₂ para o segundo,
+sempre medidas a partir da posição de
+
+41
+00:02:18,000 --> 00:02:21,520
+equilíbrio de cada um. Para
+escrever as forças sem errar sinal,
+
+42
+00:02:21,560 --> 00:02:25,700
+a gente congela um instante qualquer:
+o primeiro bloco três centímetros para a
+
+43
+00:02:25,740 --> 00:02:30,460
+direita, o segundo, seis. No equilíbrio,
+as três molas estão no comprimento
+
+44
+00:02:30,500 --> 00:02:33,300
+natural, nem esticadas, nem comprimidas.
+
+45
+00:02:33,340 --> 00:02:37,040
+Então toda força vem de quanto
+cada mola mudou de tamanho.
+
+46
+00:02:37,080 --> 00:02:40,260
+E são duas coordenadas que
+podem mudar uma sem a outra:
+
+47
+00:02:40,300 --> 00:02:42,640
+o sistema tem dois graus de liberdade.
+
+48
+00:02:42,680 --> 00:02:46,080
+Guarda esse número, porque ele
+vai contar quantos ritmos existem.
+
+49
+00:02:46,120 --> 00:02:49,280
+Começa pelo bloco da esquerda,
+uma mola de cada vez.
+
+50
+00:02:49,320 --> 00:02:53,900
+A mola da parede esticou x₁, então
+puxa o bloco de volta para a esquerda:
+
+51
+00:02:53,940 --> 00:02:57,840
+menos a constante da mola vezes
+x₁, a lei de Hooke de sempre.
+
+52
+00:02:57,880 --> 00:03:00,080
+Agora a mola do meio, que é a novidade.
+
+53
+00:03:00,120 --> 00:03:04,700
+Ela liga os dois blocos, então o
+tamanho dela depende das duas posições
+
+54
+00:03:04,740 --> 00:03:09,780
+juntas. O alongamento dela é x₂
+menos x₁: se o segundo bloco andou
+
+55
+00:03:09,820 --> 00:03:12,320
+mais para a direita que
+o primeiro, ela esticou.
+
+56
+00:03:12,360 --> 00:03:15,580
+Esticada, ela puxa o bloco
+da esquerda para a direita,
+
+57
+00:03:15,620 --> 00:03:20,080
+na direção do vizinho, com a constante
+da mola do meio vezes esse alongamento.
+
+58
+00:03:20,120 --> 00:03:22,840
+Repara no tamanho das
+setas: no nosso instante,
+
+59
+00:03:22,880 --> 00:03:27,340
+essa força é até maior que a da parede,
+e o bloco está sendo puxado para longe do
+
+60
+00:03:27,380 --> 00:03:30,460
+equilíbrio. Juntando as
+duas forças na segunda lei,
+
+61
+00:03:30,500 --> 00:03:35,000
+sai a equação do primeiro bloco. E aqueles
+dois pontinhos em cima do x são só o
+
+62
+00:03:35,040 --> 00:03:39,660
+jeito curto de escrever a aceleração:
+a segunda derivada da posição no tempo.
+
+63
+00:03:39,700 --> 00:03:43,520
+No bloco da direita, a mesma
+mola do meio faz a mesma força,
+
+64
+00:03:43,560 --> 00:03:46,460
+só que para o outro lado:
+agora com sinal de menos,
+
+65
+00:03:46,500 --> 00:03:51,320
+puxando para a esquerda. É a terceira lei:
+uma mola esticada puxa as duas pontas
+
+66
+00:03:51,360 --> 00:03:53,920
+para dentro, sempre em sentidos opostos.
+
+67
+00:03:53,960 --> 00:03:57,300
+E a mola da parede da
+direita foi comprimida de x₂,
+
+68
+00:03:57,340 --> 00:04:00,860
+então empurra o bloco de volta,
+de novo com sinal de menos.
+
+69
+00:04:00,900 --> 00:04:05,340
+Colocando essas duas forças na segunda
+lei, sai a equação do segundo bloco,
+
+70
+00:04:05,380 --> 00:04:09,800
+com a mesma estrutura da primeira.
+Aqui estão as duas equações do movimento,
+
+71
+00:04:09,840 --> 00:04:12,980
+uma embaixo da outra. Repara
+que elas são quase gêmeas:
+
+72
+00:04:13,020 --> 00:04:17,260
+a única diferença é que o termo da mola
+do meio entra somando na primeira e
+
+73
+00:04:17,300 --> 00:04:21,750
+subtraindo na segunda. Essa simetria
+vai ser a chave de tudo daqui a pouco.
+
+74
+00:04:21,839 --> 00:04:26,260
+Agora o nó do problema. Na equação
+do primeiro bloco aparece x₂:
+
+75
+00:04:26,300 --> 00:04:30,090
+a aceleração de um depende o
+tempo todo de onde está o outro.
+
+76
+00:04:30,140 --> 00:04:34,020
+É isso que quer dizer acoplado. Não dá
+para resolver uma equação ignorando a
+
+77
+00:04:34,060 --> 00:04:37,740
+outra. Vamos testar a tentação
+de estudar um bloco de cada vez.
+
+78
+00:04:37,780 --> 00:04:41,100
+Imagina que você trava o bloco
+da direita parado no equilíbrio.
+
+79
+00:04:41,140 --> 00:04:44,500
+Com x₂ igual a zero,
+a equação do primeiro simplifica:
+
+80
+00:04:44,540 --> 00:04:49,120
+as duas molas trabalham juntas contra ele,
+como uma mola só com a soma das duas
+
+81
+00:04:49,160 --> 00:04:52,280
+constantes, um MHS comum,
+só que mais duro.
+
+82
+00:04:52,320 --> 00:04:55,280
+Colocando os números:
+oito mais doze dá vinte,
+
+83
+00:04:55,320 --> 00:05:00,200
+sobre meio quilo dá quarenta, e a raiz de
+quarenta é uns seis vírgula três radianos
+
+84
+00:05:00,240 --> 00:05:03,760
+por segundo. Só que é só tirar
+a trava para esse ritmo sumir.
+
+85
+00:05:03,800 --> 00:05:07,600
+O segundo bloco começa a se mexer,
+a mola do meio muda de tamanho,
+
+86
+00:05:07,640 --> 00:05:11,980
+e a força no primeiro muda junto.
+E repara: seis vírgula três não bate com
+
+87
+00:05:12,020 --> 00:05:16,480
+nenhum dos dois ritmos do começo.
+Estudar um bloco sozinho não funciona.
+
+88
+00:05:16,520 --> 00:05:20,300
+E para prever o movimento dos dois,
+a gente precisa de quatro informações do
+
+89
+00:05:20,340 --> 00:05:23,720
+começo: as duas posições
+e as duas velocidades.
+
+90
+00:05:23,760 --> 00:05:26,950
+Duas equações de segunda
+ordem, quatro constantes.
+
+91
+00:05:27,020 --> 00:05:31,020
+Agora o truque que desembaraça tudo.
+Olha o par de equações lá em cima:
+
+92
+00:05:31,060 --> 00:05:34,320
+o termo da mola do meio tem
+sinais opostos nas duas.
+
+93
+00:05:34,360 --> 00:05:37,780
+Então soma as duas equações,
+lado com lado: à esquerda,
+
+94
+00:05:37,820 --> 00:05:41,620
+as duas acelerações; à direita,
+os quatro termos de força.
+
+95
+00:05:41,660 --> 00:05:44,540
+E olha os dois termos da
+mola do meio: um com mais,
+
+96
+00:05:44,580 --> 00:05:47,200
+o outro com menos, exatamente iguais.
+
+97
+00:05:47,240 --> 00:05:52,200
+Eles se cancelam. Sobra uma equação limpa:
+a soma das acelerações depende só da
+
+98
+00:05:52,240 --> 00:05:54,640
+soma das posições, sem a mola do meio.
+
+99
+00:05:54,680 --> 00:05:58,020
+Faz sentido físico: a mola
+do meio é uma força interna.
+
+100
+00:05:58,060 --> 00:06:01,520
+Ela puxa um bloco para cá e o
+outro para lá com a mesma força,
+
+101
+00:06:01,560 --> 00:06:03,760
+então, para o conjunto, ela se anula.
+
+102
+00:06:03,800 --> 00:06:08,280
+Olha esse ponto laranja acima da bancada:
+ele marca a média das duas posições.
+
+103
+00:06:08,320 --> 00:06:11,860
+Enquanto os blocos fazem a
+bagunça, ele vai e volta liso,
+
+104
+00:06:11,900 --> 00:06:14,720
+como um bloco numa mola
+comum. Na equação da soma,
+
+105
+00:06:14,760 --> 00:06:19,820
+a mola do meio sumiu. Agora a diferença:
+a primeira equação menos a segunda.
+
+106
+00:06:19,860 --> 00:06:22,600
+O termo da mola do meio,
+que antes se cancelava,
+
+107
+00:06:22,640 --> 00:06:26,260
+agora troca de sinal na
+subtração e aparece duas vezes,
+
+108
+00:06:26,300 --> 00:06:29,480
+somando. Agrupando quem
+multiplica cada constante,
+
+109
+00:06:29,520 --> 00:06:33,660
+repara num detalhe: o primeiro
+parêntese é x₁ menos x₂,
+
+110
+00:06:33,700 --> 00:06:37,080
+e o segundo está invertido, x₂ menos x₁.
+
+111
+00:06:37,120 --> 00:06:40,220
+Inverter a ordem dentro do
+parêntese só troca o sinal,
+
+112
+00:06:40,260 --> 00:06:42,880
+e os dois termos ficam
+com o mesmo parêntese.
+
+113
+00:06:42,920 --> 00:06:47,100
+E essa leitura ao lado da mola
+do meio mostra x₁ menos x₂,
+
+114
+00:06:47,140 --> 00:06:50,700
+ao vivo: quanto o primeiro
+bloco está à frente do segundo.
+
+115
+00:06:50,740 --> 00:06:54,340
+Juntando os dois termos num só,
+sai a equação da diferença:
+
+116
+00:06:54,380 --> 00:06:58,600
+a rigidez agora é a da mola da
+parede mais o dobro da mola do meio.
+
+117
+00:06:58,640 --> 00:07:02,120
+Aqui a mola do meio conta em dobro:
+quando os blocos se afastam,
+
+118
+00:07:02,160 --> 00:07:06,760
+ela puxa os dois de volta ao mesmo tempo,
+e a distância entre eles sente as duas
+
+119
+00:07:06,800 --> 00:07:09,720
+puxadas. Agora dá nome a
+essas duas combinações,
+
+120
+00:07:09,760 --> 00:07:13,420
+porque elas são as protagonistas.
+A primeira coordenada normal,
+
+121
+00:07:13,460 --> 00:07:17,400
+q₁, é a média das posições:
+exatamente o centro de massa,
+
+122
+00:07:17,440 --> 00:07:22,340
+o nosso ponto laranja. A segunda, q₂,
+é a metade da diferença entre as duas
+
+123
+00:07:22,380 --> 00:07:25,220
+posições. E por que
+esse dividido por dois?
+
+124
+00:07:25,260 --> 00:07:30,040
+Para a volta ficar limpa:
+somando q₁ com q₂ você recupera x₁,
+
+125
+00:07:30,080 --> 00:07:33,400
+e subtraindo, recupera x₂.
+Olha as duas embaixo,
+
+126
+00:07:33,440 --> 00:07:37,080
+desenhadas com o tempo, enquanto
+os blocos continuam na bagunça.
+
+127
+00:07:37,120 --> 00:07:41,980
+Dividindo a equação da soma por dois,
+ela vira a equação de um MHS só para a
+
+128
+00:07:42,020 --> 00:07:45,880
+primeira coordenada normal. E fazendo
+o mesmo com a equação da diferença,
+
+129
+00:07:45,920 --> 00:07:49,960
+nasce outro MHS só para a segunda,
+com uma mola mais dura.
+
+130
+00:07:50,000 --> 00:07:55,010
+Cada uma tem a sua própria mola efetiva, e
+nenhuma das duas sabe que a outra existe.
+
+131
+00:07:55,080 --> 00:07:59,320
+São duas equações de MHS,
+e cada uma fala só de si mesma.
+
+132
+00:07:59,360 --> 00:08:02,980
+O sistema acoplado esconde
+dois osciladores independentes:
+
+133
+00:08:03,020 --> 00:08:07,980
+nos blocos é bagunça, mas nessas duas
+coordenadas são dois cossenos limpinhos.
+
+134
+00:08:08,020 --> 00:08:10,480
+Por isso elas se chamam
+coordenadas normais.
+
+135
+00:08:10,520 --> 00:08:15,140
+E cada equação de MHS já entrega o seu
+ritmo, pela fórmula que você conhece.
+
+136
+00:08:15,180 --> 00:08:19,350
+O primeiro, ω₁, é a raiz da
+constante da mola sobre a massa:
+
+137
+00:08:19,400 --> 00:08:23,980
+oito sobre meio dá dezesseis, e a raiz
+fecha em quatro radianos por segundo.
+
+138
+00:08:24,020 --> 00:08:28,380
+Um período de dois π sobre quatro,
+mais ou menos um vírgula cinquenta e sete
+
+139
+00:08:28,420 --> 00:08:33,320
+segundo. O segundo, ω₂, leva a
+constante da parede mais o dobro da
+
+140
+00:08:33,360 --> 00:08:36,560
+mola do meio: oito mais vinte
+e quatro dá trinta e dois,
+
+141
+00:08:36,600 --> 00:08:40,720
+sobre meio dá sessenta e quatro,
+e a raiz é oito radianos por segundo.
+
+142
+00:08:40,760 --> 00:08:45,290
+O período cai pela metade: mais ou menos
+zero vírgula setenta e nove segundo.
+
+143
+00:08:45,360 --> 00:08:48,820
+Olha os dois períodos marcados nos
+gráficos. E a segunda frequência é
+
+144
+00:08:48,860 --> 00:08:52,540
+exatamente o dobro da primeira.
+São os dois ritmos do começo:
+
+145
+00:08:52,580 --> 00:08:56,540
+os blocos juntos levavam um vírgula
+cinquenta e sete segundo por volta,
+
+146
+00:08:56,580 --> 00:09:01,120
+e os blocos em espelho, a metade. Escolhi
+as molas para essa conta fechar redonda:
+
+147
+00:09:01,160 --> 00:09:04,730
+a mola do meio tem uma vez e
+meia a constante das paredes.
+
+148
+00:09:04,780 --> 00:09:08,780
+Agora a pergunta ao contrário: dá para
+o sistema balançar usando só uma das
+
+149
+00:09:08,820 --> 00:09:12,900
+coordenadas normais? Solta os dois
+blocos seis centímetros para a direita,
+
+150
+00:09:12,940 --> 00:09:17,760
+juntos. Aí a diferença fica zerada:
+a segunda coordenada é zero o tempo todo,
+
+151
+00:09:17,800 --> 00:09:21,580
+e cada bloco acompanha a primeira.
+Os dois fazem o mesmo cosseno,
+
+152
+00:09:21,620 --> 00:09:24,220
+com a amplitude e a fase
+que o começo escolher,
+
+153
+00:09:24,260 --> 00:09:26,560
+no ritmo de quatro radianos por segundo.
+
+154
+00:09:26,600 --> 00:09:30,140
+Repara na mola do meio: ela anda
+junto, sem mudar de tamanho.
+
+155
+00:09:30,180 --> 00:09:32,940
+Não estica, não comprime, não faz força.
+
+156
+00:09:32,980 --> 00:09:37,580
+É como se ela nem existisse. Por isso o
+ritmo é a raiz da constante da mola sobre
+
+157
+00:09:37,620 --> 00:09:40,820
+a massa, exatamente o de
+um bloco sozinho na mola:
+
+158
+00:09:40,860 --> 00:09:44,160
+aquele período do ensino médio
+vale aqui, sem tirar nem pôr.
+
+159
+00:09:44,200 --> 00:09:47,740
+E esse movimento acontece quando
+os dois começam do mesmo jeito:
+
+160
+00:09:47,780 --> 00:09:50,120
+mesma posição e mesma velocidade.
+
+161
+00:09:50,160 --> 00:09:53,180
+Esse é o primeiro modo
+normal, o modo em fase,
+
+162
+00:09:53,220 --> 00:09:57,940
+também chamado de modo simétrico. Agora
+solta um seis centímetros para a direita e
+
+163
+00:09:57,980 --> 00:10:01,980
+o outro seis para a esquerda.
+Aí quem é zero é a primeira coordenada:
+
+164
+00:10:02,020 --> 00:10:06,660
+o centro de massa fica pregado no meio,
+e um bloco é sempre o espelho negativo do
+
+165
+00:10:06,700 --> 00:10:10,120
+outro. Os dois fazem o mesmo
+cosseno com sinais trocados,
+
+166
+00:10:10,160 --> 00:10:12,900
+agora no ritmo de oito
+radianos por segundo.
+
+167
+00:10:12,940 --> 00:10:16,800
+E por que mais rápido? Olha o pontinho
+branco bem no meio da mola do meio.
+
+168
+00:10:16,840 --> 00:10:21,180
+Ele não sai do lugar, porque a mola é
+apertada e esticada pelos dois lados por
+
+169
+00:10:21,220 --> 00:10:23,960
+igual. É como se ali tivesse
+uma parede invisível,
+
+170
+00:10:24,000 --> 00:10:26,760
+e cada bloco ficasse
+preso em só meia mola.
+
+171
+00:10:26,800 --> 00:10:30,320
+E meia mola é duas vezes
+mais dura: com a mesma força,
+
+172
+00:10:30,360 --> 00:10:33,220
+ela estica só a metade. A constante dobra.
+
+173
+00:10:33,260 --> 00:10:37,220
+A força no primeiro bloco fica a
+da parede mais a dessa meia mola,
+
+174
+00:10:37,260 --> 00:10:40,560
+as duas puxando para o mesmo
+lado, e as constantes se somam.
+
+175
+00:10:40,600 --> 00:10:43,740
+O sistema fica mais duro,
+e o ritmo, mais rápido.
+
+176
+00:10:43,780 --> 00:10:47,080
+Esse é o segundo modo normal,
+o modo em oposição,
+
+177
+00:10:47,120 --> 00:10:51,020
+ou antissimétrico, e ele acontece
+quando os dois começam em espelho:
+
+178
+00:10:51,060 --> 00:10:53,950
+posições opostas e velocidades opostas.
+
+179
+00:10:54,000 --> 00:10:56,560
+Agora a definição, com
+um desenho para guardar.
+
+180
+00:10:56,600 --> 00:11:01,000
+Um modo normal é um movimento em que todas
+as partes do sistema oscilam no mesmo
+
+181
+00:11:01,040 --> 00:11:05,680
+ritmo, sempre em fase ou em oposição,
+e com uma proporção fixa entre elas.
+
+182
+00:11:05,720 --> 00:11:09,540
+O tamanho do movimento pode ser qualquer
+um; a proporção entre os blocos,
+
+183
+00:11:09,580 --> 00:11:14,240
+não. Para enxergar isso de uma vez,
+põe x₁ na horizontal e x₂ na vertical:
+
+184
+00:11:14,280 --> 00:11:17,660
+cada instante dos dois blocos
+vira um único ponto nesse plano.
+
+185
+00:11:17,700 --> 00:11:22,520
+No modo em fase, x₂ é igual a x₁,
+e o ponto vai e volta em cima da
+
+186
+00:11:22,560 --> 00:11:26,740
+diagonal: proporção um para um.
+Agora troca para o modo em oposição.
+
+187
+00:11:26,780 --> 00:11:31,340
+Aí x₂ é menos x₁, e o ponto
+vai e volta na outra diagonal:
+
+188
+00:11:31,380 --> 00:11:34,840
+proporção um para menos um.
+Dois graus de liberdade,
+
+189
+00:11:34,880 --> 00:11:38,560
+dois modos normais, um ritmo
+para cada uma dessas direções.
+
+190
+00:11:38,600 --> 00:11:43,320
+E cada modo é um MHS de verdade, então
+o período dele também não depende da
+
+191
+00:11:43,360 --> 00:11:45,980
+amplitude, igualzinho ao
+bloco do ensino médio.
+
+192
+00:11:46,020 --> 00:11:49,180
+Vamos comparar os dois ritmos
+mexendo só na mola do meio.
+
+193
+00:11:49,220 --> 00:11:53,900
+Elevando ao quadrado, o segundo ritmo é
+o primeiro mais duas vezes a constante da
+
+194
+00:11:53,940 --> 00:11:57,900
+mola do meio sobre a massa. Olha o gráfico
+das duas frequências enquanto a mola do
+
+195
+00:11:57,940 --> 00:12:01,740
+meio vai ficando mais dura. A do
+modo em fase é uma reta deitada:
+
+196
+00:12:01,780 --> 00:12:05,980
+ela nem percebe a mola do meio. A do
+modo em oposição sobe o tempo todo.
+
+197
+00:12:06,020 --> 00:12:09,060
+Testa os extremos, que é onde
+fórmula errada se entrega.
+
+198
+00:12:09,100 --> 00:12:11,740
+Sem mola no meio,
+os dois ritmos ficam iguais:
+
+199
+00:12:11,780 --> 00:12:14,960
+são dois blocos independentes,
+cada um na sua parede.
+
+200
+00:12:15,000 --> 00:12:19,480
+Com uma mola do meio duríssima, o modo
+em oposição fica rápido demais e trava;
+
+201
+00:12:19,520 --> 00:12:23,480
+e o modo em fase continua igual,
+porque os dois blocos viram uma barra só,
+
+202
+00:12:23,520 --> 00:12:26,140
+com o dobro da massa e duas molas puxando.
+
+203
+00:12:26,180 --> 00:12:29,380
+E entre os extremos, o segundo
+ritmo é sempre o mais rápido,
+
+204
+00:12:29,420 --> 00:12:31,560
+porque a mola do meio só soma força.
+
+205
+00:12:31,600 --> 00:12:34,840
+Com doze newtons por metro,
+a nossa bancada está bem aqui:
+
+206
+00:12:34,880 --> 00:12:38,280
+o dobro. E a bagunça? Aqui
+entra um velho conhecido,
+
+207
+00:12:38,320 --> 00:12:42,040
+o princípio da superposição.
+As equações são lineares,
+
+208
+00:12:42,080 --> 00:12:45,320
+então a soma de duas
+soluções também é solução.
+
+209
+00:12:45,360 --> 00:12:48,440
+Como x₁ é a soma das
+duas coordenadas normais,
+
+210
+00:12:48,480 --> 00:12:52,640
+ele é o cosseno do modo em fase
+mais o cosseno do modo em oposição.
+
+211
+00:12:52,680 --> 00:12:57,590
+E x₂ é a diferença: o mesmo modo
+em fase, menos o modo em oposição.
+
+212
+00:12:57,640 --> 00:13:00,490
+Embaixo de cada termo,
+o modo de onde ele veio.
+
+213
+00:13:00,540 --> 00:13:04,180
+São quatro constantes,
+duas amplitudes e duas fases,
+
+214
+00:13:04,220 --> 00:13:07,500
+e quem fixa as quatro são as
+quatro informações do começo:
+
+215
+00:13:07,540 --> 00:13:10,140
+as duas posições e as duas velocidades.
+
+216
+00:13:10,180 --> 00:13:13,700
+Bate com a conta lá de trás:
+duas equações de segunda ordem,
+
+217
+00:13:13,740 --> 00:13:17,170
+quatro constantes. Vamos
+desmontar a bagunça do começo.
+
+218
+00:13:17,240 --> 00:13:20,640
+Volta para aquele instante:
+o primeiro bloco a seis centímetros,
+
+219
+00:13:20,680 --> 00:13:23,290
+o segundo a dois, os dois parados.
+
+220
+00:13:23,380 --> 00:13:27,500
+Essas são as condições iniciais.
+A primeira coordenada normal começa na
+
+221
+00:13:27,540 --> 00:13:31,140
+média: seis mais dois sobre
+dois, quatro centímetros.
+
+222
+00:13:31,180 --> 00:13:35,700
+A segunda começa na metade da diferença:
+seis menos dois sobre dois,
+
+223
+00:13:35,740 --> 00:13:38,680
+dois centímetros. E como
+os dois partem do repouso,
+
+224
+00:13:38,720 --> 00:13:42,300
+com as duas coordenadas positivas,
+as duas fases são zero:
+
+225
+00:13:42,340 --> 00:13:47,020
+os dois cossenos começam no topo.
+Então o primeiro bloco soma o modo lento,
+
+226
+00:13:47,060 --> 00:13:50,140
+de quatro centímetros,
+com o modo rápido, de dois.
+
+227
+00:13:50,180 --> 00:13:54,780
+E o segundo bloco pega o mesmo modo
+lento, mas subtrai o mesmo modo rápido.
+
+228
+00:13:54,820 --> 00:13:58,950
+Pronto: a bagunça tem fórmula,
+e ela é a soma dos dois modos.
+
+229
+00:13:59,060 --> 00:14:01,700
+Agora olha as três
+bancadas ao mesmo tempo.
+
+230
+00:14:01,740 --> 00:14:04,780
+Em cima, só o modo em fase,
+com quatro centímetros,
+
+231
+00:14:04,820 --> 00:14:07,880
+no ritmo lento. No meio,
+só o modo em oposição,
+
+232
+00:14:07,920 --> 00:14:10,240
+com dois centímetros, no ritmo dobrado.
+
+233
+00:14:10,280 --> 00:14:14,900
+E embaixo, a bancada de verdade:
+cada bloco está exatamente na soma das
+
+234
+00:14:14,940 --> 00:14:18,080
+posições dos dois de cima.
+Acompanha o primeiro bloco:
+
+235
+00:14:18,120 --> 00:14:20,540
+quando os dois modos
+empurram para o mesmo lado,
+
+236
+00:14:20,580 --> 00:14:23,600
+ele vai longe; quando um
+empurra e o outro puxa,
+
+237
+00:14:23,640 --> 00:14:28,140
+ele mal sai do lugar. Por isso o primeiro
+bloco vai até seis centímetros de um lado
+
+238
+00:14:28,180 --> 00:14:31,040
+e só três do outro, e o
+segundo faz o contrário.
+
+239
+00:14:31,080 --> 00:14:36,120
+O vaivém torto não tem bagunça nenhuma:
+são dois MHS tocando juntos.
+
+240
+00:14:36,160 --> 00:14:39,960
+E no plano dos dois deslocamentos,
+olha o desenho que a bagunça faz.
+
+241
+00:14:40,000 --> 00:14:43,420
+Cada instante é a soma de
+duas setas perpendiculares:
+
+242
+00:14:43,460 --> 00:14:47,240
+a do modo em fase, ao longo de uma
+diagonal, e a do modo em oposição,
+
+243
+00:14:47,280 --> 00:14:51,080
+ao longo da outra. A primeira vai
+e volta com quatro centímetros,
+
+244
+00:14:51,120 --> 00:14:54,620
+no ritmo lento; a segunda,
+com dois, no ritmo dobrado.
+
+245
+00:14:54,660 --> 00:14:58,880
+E como o segundo ritmo é o dobro do
+primeiro, o cosseno do ângulo dobrado se
+
+246
+00:14:58,920 --> 00:15:03,200
+escreve com o cosseno simples ao quadrado,
+e trocando esse cosseno simples pela
+
+247
+00:15:03,240 --> 00:15:07,440
+primeira coordenada sobre quatro,
+a segunda coordenada vira uma parábola da
+
+248
+00:15:07,480 --> 00:15:12,040
+primeira. O ponto passeia para lá e
+para cá sempre em cima do mesmo arco de
+
+249
+00:15:12,080 --> 00:15:16,500
+parábola, sem nunca sair dele. É a
+mesma família das figuras de Lissajous:
+
+250
+00:15:16,540 --> 00:15:19,100
+dois movimentos simples
+em direções diferentes,
+
+251
+00:15:19,140 --> 00:15:23,040
+desenhando juntos. Com outras molas,
+a razão entre os ritmos muda,
+
+252
+00:15:23,080 --> 00:15:26,720
+e o desenho muda junto. Para
+fechar, uma aplicação de verdade:
+
+253
+00:15:26,760 --> 00:15:29,800
+uma molécula de dois átomos
+iguais, como a de argônio.
+
+254
+00:15:29,840 --> 00:15:34,220
+Para pequenas oscilações, a ligação
+química funciona como uma mola entre eles.
+
+255
+00:15:34,260 --> 00:15:38,320
+Só que não tem parede nenhuma:
+a constante das molas de parede é zero.
+
+256
+00:15:38,360 --> 00:15:42,060
+Olha o que acontece com o modo
+em fase: o ritmo dele vira zero.
+
+257
+00:15:42,100 --> 00:15:45,100
+Os dois átomos andam
+juntos e não voltam mais:
+
+258
+00:15:45,140 --> 00:15:49,180
+é a molécula inteira se deslocando.
+O único ritmo que sobra é o do modo em
+
+259
+00:15:49,220 --> 00:15:53,560
+oposição: a raiz de duas vezes a
+constante da ligação sobre a massa.
+
+260
+00:15:53,600 --> 00:15:57,940
+Olha agora a vibração: o centro fica
+parado, e os átomos vão e voltam em
+
+261
+00:15:57,980 --> 00:16:02,480
+espelho. No argônio, a ligação equivale
+a uma mola de uns zero vírgula oitenta e
+
+262
+00:16:02,520 --> 00:16:07,280
+três newton por metro, e cada átomo tem
+uns seis vírgula seis vezes dez à menos
+
+263
+00:16:07,320 --> 00:16:11,660
+vinte e seis quilos. Isso dá uns
+oitocentos bilhões de vaivéns por segundo,
+
+264
+00:16:11,700 --> 00:16:15,020
+quase um terahertz.
+E repara no fator raiz de dois:
+
+265
+00:16:15,060 --> 00:16:18,240
+lembra quando a gente travou o
+segundo bloco? Com um átomo preso,
+
+266
+00:16:18,280 --> 00:16:20,740
+sairiam uns quinhentos e sessenta bilhões.
+
+267
+00:16:20,780 --> 00:16:25,140
+Quem esquece que o outro átomo também
+se mexe erra a conta em quase trinta por
+
+268
+00:16:25,180 --> 00:16:28,140
+cento. Então, quantos
+ritmos esse sistema tem?
+
+269
+00:16:28,180 --> 00:16:32,680
+Dois blocos, duas coordenadas normais:
+a média das posições e a metade da
+
+270
+00:16:32,720 --> 00:16:37,700
+diferença. Cada uma é um MHS sozinho:
+quatro radianos por segundo no modo em
+
+271
+00:16:37,740 --> 00:16:41,000
+fase, oito no modo em oposição.
+E qualquer movimento,
+
+272
+00:16:41,040 --> 00:16:44,260
+por mais torto que pareça,
+é a soma desses dois modos,
+
+273
+00:16:44,300 --> 00:16:47,080
+com as amplitudes e as
+fases que o começo escolher.
+
+274
+00:16:47,120 --> 00:16:51,640
+Dois ritmos. O resto é soma. E esse
+truque vale muito além de dois blocos:
+
+275
+00:16:51,680 --> 00:16:55,580
+todo sistema que faz pequenas
+oscilações tem os seus modos normais,
+
+276
+00:16:55,620 --> 00:17:00,150
+e por trás de qualquer vibração complicada
+está uma soma de movimentos simples.
+
+277
+00:17:00,260 --> 00:17:03,650
+Se esse truque da soma e da
+diferença fez sentido para você,
+
+278
+00:17:03,700 --> 00:17:08,000
+se inscreve no Parallax Lab, ativa o
+sininho e me conta nos comentários onde
+
+279
+00:17:08,040 --> 00:17:10,559
+mais você acha que tem
+modo normal escondido.
+
+280
+00:17:10,599 --> 00:17:15,120
+No próximo vídeo, a gente troca a mola
+do meio por uma bem fraquinha e puxa só o
+
+281
+00:17:15,160 --> 00:17:18,120
+primeiro bloco: ele vai
+perdendo o balanço, e o segundo,
+
+282
+00:17:18,160 --> 00:17:21,200
+que estava parado, começa
+a balançar cada vez mais.
+
+283
+00:17:21,240 --> 00:17:24,140
+Para onde foi o movimento do
+primeiro bloco? Pensa nisso,
+
+284
+00:17:24,180 --> 00:17:26,450
+e a gente responde lá. Até a próxima!

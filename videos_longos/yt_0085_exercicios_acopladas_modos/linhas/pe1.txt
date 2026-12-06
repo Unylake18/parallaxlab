@@ -1,0 +1,61 @@
+// E1
+‹G|PAREDE:› «M|m»«X|\ddot{x}»=-«K|k»«X|x»\ \Rightarrow\ «V|\omega»=\sqrt{«K|k»/«M|m»}
+~=\sqrt{8{,}0/0{,}50}=4{,}0\,rad/s
+«V|T»=2\pi/«V|\omega»=2\pi/4{,}0=1{,}57\,s
+«M|m»«X1|\ddot{x}_1»=+«K|k»(«X2|x_2»-«X1|x_1»)\ ;\ «M|m»«X2|\ddot{x}_2»=-«K|k»(«X2|x_2»-«X1|x_1»)
+‹G|SOMA:› «M|m»(«X1|\ddot{x}_1»+«X2|\ddot{x}_2»)=0\ \Rightarrow\ ‹G|O CENTRO DE MASSA NÃO ACELERA›
+«X|u»=«X2|x_2»-«X1|x_1»:\ \ «X|\ddot{u}»=«X2|\ddot{x}_2»-«X1|\ddot{x}_1»
+~=-(«K|k»/«M|m»)«X|u»-(«K|k»/«M|m»)«X|u»=-(2«K|k»/«M|m»)«X|u»
+«V|\omega»=\sqrt{2«K|k»/«M|m»}=\sqrt{2\cdot8{,}0/0{,}50}=\sqrt{32}
+#~=5{,}66\,rad/s\ \Rightarrow\ «V|T»=1{,}11\,s
+✓ «V|T»_{par}/«V|T»_{parede}=1{,}11/1{,}57=0{,}707=1/\sqrt{2}
+~‹G|DOIS MODOS:› «V|\omega»=0\ ‹G|E› «V|\omega»=5{,}66\,rad/s
+// E2-1
+t=0:\ «X1|x_1(0)»=2+1=3\,cm\ ;\ «X2|x_2(0)»=2-1=1\,cm
+«V|\dot{x}_1»=d«X1|x_1»/dt=-8\,\mathrm{sen}\,4t-8\,\mathrm{sen}\,8t\ \Rightarrow\ «V|\dot{x}_1(0)»=0
+~«V|\dot{x}_2»=-8\,\mathrm{sen}\,4t+8\,\mathrm{sen}\,8t\ \Rightarrow\ «V|\dot{x}_2(0)»=0
+«A|\ddot{x}_1»=-32\cos4t-64\cos8t
+\text{``}2\cos4t\text{''}\ ‹G|IGUAL NOS DOIS: MODO EM FASE,› «V|\omega_1»=4{,}0\,rad/s
+\text{``}\cos8t\text{''}\ ‹G|COM SINAL TROCADO:›
+~‹G|MODO EM OPOSIÇÃO,› «V|\omega_2»=8{,}0\,rad/s
+#«V|\omega_1^2»=«K|k»/«M|m»\ \Rightarrow\ «K|k»=«M|m»«V|\omega_1^2»=0{,}50\cdot16=8{,}0\,N/m
+«V|\omega_2^2»=(«K|k»+2«K|\kappa»)/«M|m»\ \Rightarrow\ 0{,}50\cdot64=8{,}0+2«K|\kappa»
+#~\Rightarrow\ «K|\kappa»=(32-8{,}0)/2=12\,N/m
+✓ «M|m»«X1|\ddot{x}_1»+«K|k»«X1|x_1»+«K|\kappa»(«X1|x_1»-«X2|x_2»)
+~=(-16+16)\cos4t+(-32+8+24)\cos8t=0
+// E2-2
+t=0,\ ‹G|TUDO PARADO:› E=\tfrac{1}{2}«K|k»«X1|x_1^2»+\tfrac{1}{2}«K|k»«X2|x_2^2»+\tfrac{1}{2}«K|\kappa»(«X1|x_1»-«X2|x_2»)^2
+E=\tfrac{1}{2}\cdot8\cdot(0{,}03)^2+\tfrac{1}{2}\cdot8\cdot(0{,}01)^2+\tfrac{1}{2}\cdot12\cdot(0{,}02)^2
+~=3{,}6+0{,}4+2{,}4=6{,}4\,mJ
+‹G|SÓ EM FASE› (2\,cm\ ;\ 2\,cm):\ 2\cdot\tfrac{1}{2}\cdot8\cdot(0{,}02)^2+0=3{,}2\,mJ
+‹G|SÓ EM OPOSIÇÃO› (1\,cm\ ;\ -1\,cm):
+~2\cdot\tfrac{1}{2}\cdot8\cdot(0{,}01)^2+\tfrac{1}{2}\cdot12\cdot(0{,}02)^2=0{,}8+2{,}4=3{,}2\,mJ
+#3{,}2+3{,}2=6{,}4\,mJ:\ ‹G|CADA MODO GUARDA A SUA ENERGIA›
+✓ «V|\omega_2»/«V|\omega_1»=8{,}0/4{,}0=2
+~\Rightarrow\ ‹G|TUDO SE REPETE A CADA› 2\pi/4{,}0=1{,}57\,s
+// E3-1
+«X1|x_1(0)»=«X2|x_2(0)»=0\ ;\ «X1|\dot{x}_1(0)»=0\ ;\ «X2|\dot{x}_2(0)»=«V|v»
+«X1|q_1»=(«X1|x_1»+«X2|x_2»)/2\ ;\ «X2|q_2»=(«X1|x_1»-«X2|x_2»)/2
+~\Rightarrow\ «X1|\ddot{q}_1»=-«V|\omega_1^2»«X1|q_1»\ ;\ «X2|\ddot{q}_2»=-«V|\omega_2^2»«X2|q_2»
+~«V|\omega_1^2»=«K|k»/«M|m»\ ;\ «V|\omega_2^2»=(«K|k»+2«K|\kappa»)/«M|m»
+«X1|q_1(0)»=«X2|q_2(0)»=0
+~«X1|\dot{q}_1(0)»=(0+«V|v»)/2=«V|v»/2\ ;\ «X2|\dot{q}_2(0)»=(0-«V|v»)/2=-«V|v»/2
+‹G|PARTE DO ZERO› \Rightarrow ‹G|SÓ SENO:› «X1|q_1»=(«V|v»/2«V|\omega_1»)\,\mathrm{sen}\,«V|\omega_1»t
+~«X2|q_2»=-(«V|v»/2«V|\omega_2»)\,\mathrm{sen}\,«V|\omega_2»t
+~«X1|\dot{q}_1»=(«V|v»/2«V|\omega_1»)\cdot«V|\omega_1»\cos«V|\omega_1»t\ \Rightarrow\ «X1|\dot{q}_1(0)»=«V|v»/2\ «T|\checkmark»
+#«X1|x_1»=«X1|q_1»+«X2|q_2»=(«V|v»/2)[\mathrm{sen}\,«V|\omega_1»t/«V|\omega_1»-\mathrm{sen}\,«V|\omega_2»t/«V|\omega_2»]
+#«X2|x_2»=«X1|q_1»-«X2|q_2»=(«V|v»/2)[\mathrm{sen}\,«V|\omega_1»t/«V|\omega_1»+\mathrm{sen}\,«V|\omega_2»t/«V|\omega_2»]
+✓ «X1|\dot{x}_1(0)»=(«V|v»/2)[1-1]=0\ ;\ «X2|\dot{x}_2(0)»=(«V|v»/2)[1+1]=«V|v»
+// E3-2
+‹G|PÊNDULO:› «M|m»«X|\ddot{x}»=-(«M|m»«A|g»/«G|l»)«X|x»
+~\Rightarrow\ ‹G|A GRAVIDADE FAZ A MOLA DA PAREDE:› «K|k_g»=«M|m»«A|g»/«G|l»
+«K|k_g»=0{,}25\cdot9{,}8/0{,}50=4{,}9\,N/m
+«V|\omega_1^2»=«K|k_g»/«M|m»=«A|g»/«G|l»=9{,}8/0{,}50=19{,}6\ \Rightarrow\ «V|\omega_1»=4{,}43\,rad/s
+«V|\omega_2^2»=«A|g»/«G|l»+2«K|\kappa»/«M|m»=19{,}6+2\cdot25/0{,}25
+~=19{,}6+200=219{,}6\ \Rightarrow\ «V|\omega_2»=14{,}8\,rad/s
+«V|v»/2«V|\omega_1»=10/(2\cdot4{,}43)=1{,}13\,cm\ ;
+~«V|v»/2«V|\omega_2»=10/(2\cdot14{,}8)=0{,}34\,cm
+#«X1|x_1»=1{,}13\,\mathrm{sen}\,4{,}43t-0{,}34\,\mathrm{sen}\,14{,}8t\ \ (cm)
+#«X2|x_2»=1{,}13\,\mathrm{sen}\,4{,}43t+0{,}34\,\mathrm{sen}\,14{,}8t\ \ (cm)
+✓ (1{,}13+0{,}34)/50=0{,}029\,rad\approx1{,}7^\circ:
+~‹G|ÂNGULO PEQUENO, O MODELO VALE›

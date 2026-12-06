@@ -1,0 +1,43 @@
+[fila] PE4 início 03:14:02
+[ERRO manim PE4] exit=1
+Traceback (most recent call last):
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\render_lote1080.py", line 61, in <module>
+    print((U / f"log1080_{lote}.txt").read_text(encoding="utf-8", errors="replace")[-1200:])
+  File "C:\Users\Pichau\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 57: character maps to <undefined>
+[fila] PE4 fim 04:43:05 exit=0
+[fila] PA início 04:43:05
+[ERRO seco PA] exit=1
+Traceback (most recent call last):
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\render_lote1080.py", line 42, in <module>
+    print((U / f"log1080_seco_{lote}.txt").read_text(encoding="utf-8", errors="replace")[-1200:])
+  File "C:\Users\Pichau\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2502' in position 56: character maps to <undefined>
+[fila] PA fim 04:43:10 exit=0
+[fila] PS início 04:43:10
+[ERRO seco PS] exit=1
+87, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\sec_s.py", line 2, in <module>
+    from u81 import *  # noqa: F401,F403
+    ^^^^^^^^^^^^^^^^^
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\u81.py", line 2, in <module>
+    from k81 import *  # noqa: F401,F403
+    ^^^^^^^^^^^^^^^^^
+  File "K:\PycharmProjects\manim-fisica\videos_longos\yt_0081_exercicios_amortecidas_forcadas\k81.py", line 82, in <module>
+    ANC = json.loads((AQUI / "ancoras.json").read_text(encoding="utf-8"))["ancoras"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pichau\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+MemoryError
+
+[fila] PS fim 04:43:16 exit=0

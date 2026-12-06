@@ -1,0 +1,104 @@
+
+// ── yt_0080 v2 · CORDILHEIRA em PERFIS OPACOS (sem malha), teto 0,80 W, câmera ortográfica ──────────────────────
+// Mundo (u do Manim): X = (ω/ω₀ − 1)·10; Y = ⟨P⟩/0,80·3; Z = (2,0 − b)/1,9·5 (b = 2,0 na frente, 0,10 ao fundo).
+// spec: az, el, cx, cy, s (câmera), z0 (Z da origem dos eixos), op {prof, wl, cont, half, ax_w, ax_p, ax_b, mkf, mkl, mkc, crest_w}, bm (b do marcador).
+// Tudo é desenhado em coordenadas de tela (projeção ortográfica feita aqui, a mesma de k80_3d.proj_cord2), larguras em px de 1080p.
+function cordilheira2(o) {
+  const M2 = 0.50, K2 = 20.0, W02 = Math.sqrt(K2 / M2), F02 = 0.40, PT = 0.80;
+  const Pm = (w, b) => 0.5 * b * w * w * (F02 / Math.sqrt((K2 - M2 * w * w) ** 2 + (b * w) ** 2)) ** 2;
+  const cX = r => (r - 1) * 10, cY = p => p / PT * 3, cZ = b => (2.0 - b) / 1.9 * 5;
+  const wpm = b => { const r = Math.sqrt(b * b + 4 * M2 * K2); return [(-b + r) / (2 * M2), (b + r) / (2 * M2)]; };
+  const az = o.az, el = o.el, cx = o.cx, cy = o.cy, sc = o.s, op = o.op;
+  const proj = (X, Y, Z) => {
+    const x1 = X * Math.cos(az) + Z * Math.sin(az), z1 = -X * Math.sin(az) + Z * Math.cos(az);
+    return [cx + sc * x1, cy + sc * (Y * Math.cos(el) + z1 * Math.sin(el)), z1 * Math.cos(el) - Y * Math.sin(el)];
+  };
+  const P2 = (X, Y, Z) => { const p = proj(X, Y, Z); return [p[0], p[1]]; };
+  let ro = 1;
+  const mesh = (v, cor, opa, order) => {
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
+    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: C(cor), transparent: true, opacity: opa, depthTest: false, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
+    m.renderOrder = order; add(m);
+  };
+  const fita = (pts, larg, cor, opa = 1, order = 5) => {
+    if (opa <= 0.003 || pts.length < 2) return;
+    const w2 = larg / 120 / 2, v = [];
+    for (let k = 0; k < pts.length - 1; k++) {
+      const [x0, y0] = pts[k], [x1, y1] = pts[k + 1];
+      const L = Math.hypot(x1 - x0, y1 - y0); if (L < 1e-7) continue;
+      const nx = -(y1 - y0) / L * w2, ny = (x1 - x0) / L * w2;
+      v.push(x0 + nx, y0 + ny, 0, x0 - nx, y0 - ny, 0, x1 + nx, y1 + ny, 0, x0 - nx, y0 - ny, 0, x1 - nx, y1 - ny, 0, x1 + nx, y1 + ny, 0);
+    }
+    for (const [xx, yy] of [pts[0], pts[pts.length - 1]])
+      for (let a = 0; a < 10; a++) { const a0 = a / 10 * 2 * Math.PI, a1 = (a + 1) / 10 * 2 * Math.PI; v.push(xx, yy, 0, xx + w2 * Math.cos(a0), yy + w2 * Math.sin(a0), 0, xx + w2 * Math.cos(a1), yy + w2 * Math.sin(a1), 0); }
+    mesh(v, cor, opa, order);
+  };
+  const ponto = (x, y, rpx, cor, opa = 1, order = 9) => {
+    if (opa <= 0.003) return; const r = rpx / 120, v = [];
+    for (let a = 0; a < 20; a++) { const a0 = a / 20 * 2 * Math.PI, a1 = (a + 1) / 20 * 2 * Math.PI; v.push(x, y, 0, x + r * Math.cos(a0), y + r * Math.sin(a0), 0, x + r * Math.cos(a1), y + r * Math.sin(a1), 0); }
+    mesh(v, cor, opa, order);
+  };
+  // amostragem de ω/ω₀ não uniforme (denso perto de 1; passo ≤ 0,0015 em ω/ω₀ para b = 0,10)
+  const NS = 1000, RAT = [];
+  for (let i = 0; i <= NS; i++) { const t = -1 + 2 * i / NS; RAT.push(1 + 0.3 * Math.sign(t) * Math.pow(Math.abs(t), 2.2)); }
+  const PERF = [2.0, 1.2, 0.8, 0.4, 0.2, 0.1];
+  const COR = { 0.4: '#35D9FF', 0.1: '#C9D6E3' }, LW = { 0.4: 3.2, 0.1: 3.2 };
+  // 1) perfis opacos (cortinas), do fundo (b pequeno) para a frente
+  if (op.prof > 0.003) {
+    const ordem = PERF.map(b => ({ b, d: proj(0, 1.5, cZ(b))[2] })).sort((a, c) => c.d - a.d);
+    ordem.forEach(({ b }) => {
+      const top = RAT.map(r => P2(cX(r), cY(Pm(r * W02, b)), cZ(b))), base = RAT.map(r => P2(cX(r), 0, cZ(b)));
+      const v = [];
+      for (let i = 0; i < top.length - 1; i++) v.push(top[i][0], top[i][1], 0, base[i][0], base[i][1], 0, top[i + 1][0], top[i + 1][1], 0, base[i][0], base[i][1], 0, base[i + 1][0], base[i + 1][1], 0, top[i + 1][0], top[i + 1][1], 0);
+      mesh(v, '#0C3347', op.prof, ro++);
+      fita(top, LW[b] ?? 1.6, COR[b] ?? '#2AA7C9', op.prof, ro++);
+      const [wm, wp] = wpm(b);
+      for (const w of [wm, wp]) { const r = w / W02; if (r >= 0.7 && r <= 1.3) ponto(...P2(cX(r), cY(Pm(w, b)), cZ(b)), 4.2, '#9C8CFF', op.prof, ro++); }
+    });
+  }
+  // 2) linhas de ω fixo (vista de lado): ⟨P⟩(b) para ω/ω₀ = 0,98 · 0,95 · 0,90 · 0,80 · 0,70
+  if (op.wl > 0.003) for (const r of [0.98, 0.95, 0.90, 0.80, 0.70]) {
+    const pts = []; for (let i = 0; i <= 300; i++) { const b = 0.1 + 1.9 * i / 300; pts.push(P2(cX(r), cY(Pm(r * W02, b)), cZ(b))); }
+    fita(pts, 1.8, '#35D9FF', op.wl, 20);
+  }
+  // 3) curvas de nível ⟨P⟩ = 0,05 · 0,10 · 0,20 · 0,40 · 0,80 W (vista de cima), sobre a superfície
+  if (op.cont > 0.003) {
+    const NIV = [[0.05, '#1B6C86'], [0.10, '#2395B3'], [0.20, '#2AA7C9'], [0.40, '#35D9FF'], [0.80, '#FFFFFF']];
+    for (const [L, cor] of NIV) {
+      const bmax = Math.min(2.0, F02 * F02 / (2 * L)), esq = [], dir = [];
+      for (let i = 0; i <= 400; i++) {
+        const b = 0.1 + (bmax - 0.1) * i / 400, s2 = F02 * F02 * b / (2 * L) - b * b; if (s2 < 0) continue;
+        const s = Math.sqrt(s2), r = Math.sqrt(s * s + 4 * M2 * K2);
+        const wa = (-s + r) / (2 * M2), wb = (s + r) / (2 * M2);
+        esq.push(P2(cX(wa / W02), cY(L), cZ(b))); dir.push(P2(cX(wb / W02), cY(L), cZ(b)));
+      }
+      if (esq.length > 2) fita([...esq, ...dir.reverse()], 1.5, cor, op.cont, 21);
+      else if (esq.length >= 1) ponto(esq[0][0], esq[0][1], 3.2, cor, op.cont, 21);
+    }
+  }
+  // 4) linhas de meia potência (violeta, contínuas), vista de cima
+  if (op.half > 0.003) {
+    const e = [], d = [];
+    for (let i = 0; i <= 300; i++) { const b = 0.1 + 1.9 * i / 300, [a, c] = wpm(b), Y = cY(F02 * F02 / (4 * b)); e.push(P2(cX(a / W02), Y, cZ(b))); d.push(P2(cX(c / W02), Y, cZ(b))); }
+    fita(e, 2.8, '#9C8CFF', op.half, 22); fita(d, 2.8, '#9C8CFF', op.half, 22);
+  }
+  // 5) crista (ω = ω₀)
+  { const cr = []; for (let i = 0; i <= 300; i++) { const b = 0.1 + 1.9 * i / 300; cr.push(P2(0, cY(F02 * F02 / (2 * b)), cZ(b))); }
+    fita(cr, op.crest_w, '#F5F7FF', 1, 23); }
+  // 6) eixos DIM a partir de (−3, 0, z0)
+  const z0 = o.z0, A0 = P2(-3, 0, z0);
+  if (op.ax_w > 0.003) fita([A0, P2(3.4, 0, z0)], 1.6, '#8FA3C4', op.ax_w, 3);
+  if (op.ax_p > 0.003) fita([A0, P2(-3, 3.4, z0)], 1.6, '#8FA3C4', op.ax_p, 3);
+  if (op.ax_b > 0.003) fita([A0, P2(-3, 0, -0.4)], 1.6, '#8FA3C4', op.ax_b, 3);
+  // 7) marcador (mesmo b da fala): perfil branco fino (frente) · ponto na crista (lado) · traço horizontal (cima)
+  const bm = o.bm;
+  if (op.mkf > 0.003) fita(RAT.map(r => P2(cX(r), cY(Pm(r * W02, bm)), cZ(bm))), 1.8, '#FFFFFF', op.mkf * 0.95, 30);
+  if (op.mkl > 0.003) ponto(...P2(0, cY(F02 * F02 / (2 * bm)), cZ(bm)), 6, '#FFFFFF', op.mkl, 30);
+  if (op.mkc > 0.003) { const [a, c] = wpm(bm); fita([P2(cX(a / W02), 0, cZ(bm)), P2(cX(c / W02), 0, cZ(bm))], 1.8, '#FFFFFF', op.mkc * 0.95, 30); }
+  // pontos presos (px de 1080p) para o timeline
+  const tp = (X, Y, Z) => { const [u, v] = P2(X, Y, Z); return [+(960 + u * 120).toFixed(3), +(540 - v * 120).toFixed(3)]; };
+  PTS.orig = tp(-3, 0, z0); PTS.eixo_w = tp(3.4, 0, z0); PTS.eixo_p = tp(-3, 3.4, z0); PTS.eixo_b = tp(-3, 0, -0.4);
+  for (const b of [1.5, 0.6]) { const [a, c] = wpm(b); PTS['wm_' + b] = tp(cX(a / W02), 0, cZ(b)); PTS['wp_' + b] = tp(cX(c / W02), 0, cZ(b)); PTS['cr_' + b] = tp(0, 0, cZ(b)); }
+  PTS.mk_end = tp(3, cY(Pm(1.3 * W02, bm)), cZ(bm)); PTS.mk_crest = tp(0, cY(F02 * F02 / (2 * bm)), cZ(bm));
+}
+

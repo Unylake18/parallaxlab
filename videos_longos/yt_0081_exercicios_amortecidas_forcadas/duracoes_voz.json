@@ -1,0 +1,962 @@
+{
+ "fonte": "voz real (alinhamento forçado ElevenLabs, narracao_final.wav v1.2)",
+ "total_s": 2108.4,
+ "ancoras": {
+  "H1": {
+   "ini": 0.0,
+   "fim": 47.08,
+   "gatilhos": [
+    [
+     "Agora bate só no primeiro.",
+     7.2
+    ],
+    [
+     "ele começa a cantar sozinho",
+     12.24
+    ],
+    [
+     "um clipe de papel preso num dos braços do segundo.",
+     18.38
+    ],
+    [
+     "Bate de novo no primeiro.",
+     28.14
+    ],
+    [
+     "por que o segundo diapasão só canta se for igualzinho ao primeiro?",
+     33.7
+    ]
+   ]
+  },
+  "A1": {
+   "ini": 47.08,
+   "fim": 92.77,
+   "gatilhos": [
+    [
+     "Hoje é dia de exercício: o módulo inteiro de oscilações amortecidas e forçadas, resolvido do começo ao fim.",
+     51.36
+    ],
+    [
+     "A gente começa medindo a energia que sumiu em oito idas e voltas, passa por um rato numa mola, pelo atrito triplicado, por um fator de qualidade dez, por um tranco num oscilador crítico e por uma gotinha de neblina,",
+     57.94
+    ],
+    [
+     "e depois encara um cubo mergulhado num fluido, o atrito seco, uma mão que sacode uma mola, um empurrão que vai se apagando, a conta de quem paga a energia, e fecha nos diapasões.",
+     70.26
+    ],
+    [
+     "Cada exercício é um pouco mais difícil que o anterior",
+     80.58
+    ]
+   ]
+  },
+  "H2": {
+   "ini": 92.77,
+   "fim": 158.78,
+   "gatilhos": [
+    [
+     "Todo problema deste módulo é a mesma equação: massa vezes aceleração, mais a constante de amortecimento vezes a velocidade, mais a constante da mola vezes a posição, igual à força de fora.",
+     96.58
+    ],
+    [
+     "Primeira pergunta: escreva essa equação e diga quem é a massa, quem freia, quem puxa de volta e quem empurra.",
+     111.14
+    ],
+    [
+     "Segunda: compare as duas taxas, gama e ômega zero.",
+     123.88
+    ],
+    [
+     "Terceira: ele está livre ou alguém empurra?",
+     139.44
+    ],
+    [
+     "E a quarta é conferir: pela energia, pela unidade ou por um caso-limite.",
+     151.56
+    ]
+   ]
+  },
+  "E1-1": {
+   "ini": 158.78,
+   "fim": 229.73,
+   "gatilhos": [
+    [
+     "A gente puxa seis centímetros e solta.",
+     164.58
+    ],
+    [
+     "Primeiro, a unidade: dois e meio newtons por centímetro são duzentos e cinquenta newtons por metro.",
+     173.36
+    ],
+    [
+     "No começo, meio vezes a constante da mola vezes a amplitude ao quadrado dá zero vírgula quarenta e cinco joule, quatrocentos e cinquenta milijoules.",
+     185.52
+    ],
+    [
+     "Depois de oito ciclos, a mesma conta com três e meio centímetros dá cento e cinquenta e três.",
+     194.34
+    ],
+    [
+     "A diferença é a resposta: quase trezentos milijoules.",
+     199.62
+    ],
+    [
+     "A potência que some é a constante de amortecimento vezes a velocidade ao quadrado: o ar empurrado pelo bloco e a própria mola, que esquenta um pouquinho a cada vez que estica.",
+     204.44
+    ],
+    [
+     "Conferindo: a energia vai com o quadrado da amplitude, então sobra três e meio sobre seis, ao quadrado, trinta e quatro por cento.",
+     216.14
+    ]
+   ]
+  },
+  "E1-2": {
+   "ini": 229.73,
+   "fim": 309.54,
+   "gatilhos": [
+    [
+     "A frequência natural é a raiz da constante da mola sobre a massa: treze vírgula seis radianos por segundo.",
+     233.4
+    ],
+    [
+     "O período sai quase meio segundo, e oito períodos são três vírgula sete segundos.",
+     239.36
+    ],
+    [
+     "Os picos encostam na envoltória, que cai como uma exponencial:",
+     244.46
+    ],
+    [
+     "a amplitude depois de oito períodos é a inicial vezes e elevado a menos gama vezes oito períodos.",
+     248.28
+    ],
+    [
+     "Tira o logaritmo da razão das amplitudes e divide pelos oito períodos: a taxa de amortecimento sai perto de zero vírgula quinze por segundo.",
+     259.44
+    ],
+    [
+     "A constante de amortecimento é duas vezes a massa vezes essa taxa: zero vírgula trinta e nove quilograma por segundo.",
+     267.56
+    ],
+    [
+     "E agora o fator de qualidade: massa vezes frequência natural sobre a constante de amortecimento, quase quarenta e sete.",
+     274.68
+    ],
+    [
+     "Conferindo: a taxa de amortecimento é quase cem vezes menor que a frequência natural.",
+     294.1
+    ]
+   ]
+  },
+  "E2": {
+   "ini": 309.54,
+   "fim": 394.87,
+   "gatilhos": [
+    [
+     "Solta o rato.",
+     319.8
+    ],
+    [
+     "A frequência natural ao quadrado é a constante da mola sobre a massa, oito vírgula três.",
+     329.56
+    ],
+    [
+     "A taxa de amortecimento é a constante de amortecimento sobre duas vezes a massa, um e meio; ao quadrado, dois e um quarto.",
+     334.64
+    ],
+    [
+     "Dois e um quarto é menor que oito vírgula três: é subcrítico, o rato balança.",
+     341.92
+    ],
+    [
+     "A frequência amortecida é a raiz da diferença: dois vírgula quarenta e sete radianos por segundo.",
+     346.68
+    ],
+    [
+     "Dividindo por dois pi, zero vírgula trezentos e noventa e três hertz.",
+     352.18
+    ],
+    [
+     "Para ser crítico, a taxa de amortecimento tem que empatar com a frequência natural, e isso dá a constante de amortecimento igual a duas vezes a raiz da constante da mola vezes a massa: um vírgula setenta e três quilograma por segundo.",
+     358.58
+    ],
+    [
+     "Conferindo, e aqui está a lição: a frequência caiu quinze por cento, e o fator de qualidade dá menos de um.",
+     375.24
+    ]
+   ]
+  },
+  "E3-1": {
+   "ini": 394.87,
+   "fim": 488.83,
+   "gatilhos": [
+    [
+     "E se a gente triplica o atrito?",
+     411.08
+    ],
+    [
+     "E se corta pela metade?",
+     413.0
+    ],
+    [
+     "A amplitude do regime estacionário é a força máxima sobre a raiz de duas partes: a mola menos a inércia, ao quadrado, mais o atrito vezes ômega, ao quadrado.",
+     414.46
+    ],
+    [
+     "Nesse ritmo, a mola e a inércia se cancelam:",
+     424.5
+    ],
+    [
+     "sobra só o atrito, e a amplitude é a força máxima sobre a constante de amortecimento vezes a frequência natural.",
+     427.3
+    ],
+    [
+     "Então três vezes o atrito dá um terço da amplitude, e metade do atrito dá o dobro.",
+     437.0
+    ],
+    [
+     "A largura do pico é a constante de amortecimento sobre a massa: triplica junto com o atrito, e cai à metade junto com ele.",
+     455.0
+    ],
+    [
+     "Multiplica a altura pela largura:",
+     462.0
+    ],
+    [
+     "Conferindo a unidade: newton sobre quilograma por segundo é metro por segundo, que é exatamente metro vezes um sobre segundo, a altura vezes a largura.",
+     479.74
+    ]
+   ]
+  },
+  "E3-2": {
+   "ini": 488.83,
+   "fim": 571.5,
+   "gatilhos": [
+    [
+     "Para enxergar, a gente escreve a amplitude sem unidade: dividida pela deformação estática, em função de u, a frequência da força sobre a natural.",
+     497.54
+    ],
+    [
+     "As duas curvas:",
+     505.88
+    ],
+    [
+     "Bem no pico, u igual a um, a amplitude relativa é o próprio fator de qualidade: dez contra três vírgula três, três vezes mais.",
+     509.68
+    ],
+    [
+     "Agora no dobro da frequência natural: um sobre a raiz de nove mais um pedacinho, e o pedacinho é a única coisa que muda: zero vírgula trezentos e trinta e três contra zero vírgula trezentos e vinte e sete.",
+     517.52
+    ],
+    [
+     "Menos de dois por cento de diferença, e na metade da frequência natural é exatamente a mesma.",
+     528.86
+    ],
+    [
+     "Perto do pico quem manda é o atrito; longe, abaixo do pico quem segura é a mola, e acima quem segura é a inércia.",
+     548.92
+    ],
+    [
+     "E é por isso que um prédio em região de terremoto é projetado com a frequência natural longe das frequências típicas do chão, e com amortecimento grande:",
+     556.14
+    ]
+   ]
+  },
+  "E4-1": {
+   "ini": 571.5,
+   "fim": 649.82,
+   "gatilhos": [
+    [
+     "recebe um tranco que lhe comunica cinco metros por segundo.",
+     579.82
+    ],
+    [
+     "A energia some na taxa da constante de amortecimento vezes a velocidade ao quadrado.",
+     594.2
+    ],
+    [
+     "O enunciado diz que essa taxa é quatro por segundo vezes a cinética, e quatro vezes meio da massa vezes a velocidade ao quadrado é duas vezes a massa vezes a velocidade ao quadrado.",
+     599.02
+    ],
+    [
+     "A velocidade ao quadrado corta dos dois lados, e sobra a constante de amortecimento igual a duas vezes a massa: a constante de amortecimento sobre a massa vale dois por segundo, e a taxa de amortecimento vale um.",
+     609.48
+    ],
+    [
+     "Agora o fator de qualidade: massa vezes frequência natural sobre a constante de amortecimento é a frequência natural dividida pela constante de amortecimento sobre a massa, ou seja, a frequência natural sobre dois.",
+     621.44
+    ],
+    [
+     "Se isso vale dez, a frequência natural vale vinte radianos por segundo.",
+     633.98
+    ],
+    [
+     "Conferindo: a constante de amortecimento sobre a massa tem unidade de um sobre segundo, e a massa nunca precisou aparecer.",
+     638.24
+    ]
+   ]
+  },
+  "E4-2": {
+   "ini": 649.82,
+   "fim": 714.89,
+   "gatilhos": [
+    [
+     "Com as duas taxas na mão, a frequência amortecida é a raiz de quatrocentos menos um: dezenove vírgula noventa e sete, praticamente vinte.",
+     649.94
+    ],
+    [
+     "A solução subcrítica é a exponencial que apaga vezes uma combinação de cosseno e seno.",
+     662.9
+    ],
+    [
+     "Começando no equilíbrio, a parte do cosseno tem que ser zero.",
+     668.36
+    ],
+    [
+     "Derivando com a regra do produto, aparece a frequência amortecida no cosseno e a taxa de amortecimento no seno;",
+     671.42
+    ],
+    [
+     "no instante zero sobra só a constante do seno vezes a frequência amortecida, e isso tem que dar os cinco metros por segundo do tranco: zero vírgula vinte e cinco metro.",
+     677.42
+    ],
+    [
+     "E o resultado fecha com a resposta esperada: vinte e cinco centímetros vezes e elevado a menos t, vezes o seno de vinte t.",
+     686.88
+    ],
+    [
+     "O gráfico:",
+     694.62
+    ],
+    [
+     "Conferindo a velocidade inicial: zero vírgula vinte e cinco vezes vinte dá cinco.",
+     702.62
+    ]
+   ]
+  },
+  "E5-1": {
+   "ini": 714.89,
+   "fim": 800.05,
+   "gatilhos": [
+    [
+     "leva um tranco",
+     719.78
+    ],
+    [
+     "No crítico, a posição é uma reta vezes uma exponencial que apaga, com a taxa de amortecimento igual à frequência natural.",
+     730.3
+    ],
+    [
+     "Saindo do equilíbrio, sobra a velocidade inicial vezes o tempo vezes a exponencial.",
+     737.3
+    ],
+    [
+     "Para achar o máximo, derivar com a regra do produto e colocar a exponencial em evidência:",
+     742.68
+    ],
+    [
+     "a derivada zera quando o tempo é um sobre a taxa de amortecimento, e o enunciado diz que isso é um segundo: a taxa de amortecimento vale um por segundo.",
+     747.8
+    ],
+    [
+     "Substituindo de volta, o máximo é a velocidade inicial vezes um sobre a taxa de amortecimento, dividido pelo número e.",
+     756.62
+    ],
+    [
+     "Então a velocidade inicial é três vírgula sessenta e oito metros, vezes a taxa de um por segundo, vezes e: dez metros por segundo, redondinho.",
+     763.98
+    ],
+    [
+     "Conferindo a unidade: velocidade dividida por uma taxa dá metro.",
+     780.0
+    ]
+   ]
+  },
+  "E5-2": {
+   "ini": 800.05,
+   "fim": 868.08,
+   "gatilhos": [
+    [
+     "o oscilador já começa dois metros fora do equilíbrio, com o mesmo tranco de dez metros por segundo.",
+     802.38
+    ],
+    [
+     "Na reta do crítico, o coeficiente do tempo é a velocidade inicial mais a taxa de amortecimento vezes a posição inicial: doze metros por segundo.",
+     808.12
+    ],
+    [
+     "E a posição fica dois mais doze t, vezes e elevado a menos t.",
+     816.96
+    ],
+    [
+     "A derivada: doze vezes a exponencial, menos a reta inteira vezes a exponencial; sobra dez menos doze t.",
+     824.8
+    ],
+    [
+     "Zera em cinco sextos de segundo, antes do um segundo de antes.",
+     832.46
+    ],
+    [
+     "E o máximo sobe para cinco vírgula dois metros.",
+     836.52
+    ],
+    [
+     "E conferindo o comportamento do crítico: para todo tempo positivo a posição continua positiva, então o bloco volta sem nunca cruzar o zero.",
+     851.92
+    ]
+   ]
+  },
+  "E6-1": {
+   "ini": 868.08,
+   "fim": 941.91,
+   "gatilhos": [
+    [
+     "Ela sai na horizontal com uma velocidade inicial.",
+     876.94
+    ],
+    [
+     "Massa vezes a derivada da velocidade horizontal é menos a constante de amortecimento vezes essa velocidade.",
+     891.78
+    ],
+    [
+     "Separando as variáveis e integrando dos dois lados, cada um com seus limites, aparece o tempo característico, tau, massa sobre constante de amortecimento.",
+     898.52
+    ],
+    [
+     "O logaritmo da razão das velocidades é menos o tempo sobre tau, e a velocidade cai como uma exponencial.",
+     907.4
+    ],
+    [
+     "Para a posição, integrar a velocidade de novo: a primitiva da exponencial é menos tau vezes ela mesma, avaliada entre zero e t.",
+     913.78
+    ],
+    [
+     "Substituindo os limites, a posição é a inicial mais a velocidade inicial vezes tau, vezes um menos a exponencial.",
+     921.86
+    ],
+    [
+     "Conferindo o caso-limite: para tempos grandes a exponencial some, e o avanço horizontal para numa distância finita, a velocidade inicial vezes tau.",
+     929.34
+    ]
+   ]
+  },
+  "E6-2": {
+   "ini": 941.91,
+   "fim": 1016.39,
+   "gatilhos": [
+    [
+     "Ela é lançada para baixo a seis centímetros por segundo e cai.",
+     950.12
+    ],
+    [
+     "A equação ganha a força da gravidade.",
+     953.86
+    ],
+    [
+     "Existe uma velocidade em que o peso empata com o arrasto e a aceleração zera: a velocidade terminal, peso sobre a constante de amortecimento, que é a gravidade vezes tau.",
+     956.18
+    ],
+    [
+     "O truque é medir a velocidade a partir dela: a diferença para a velocidade terminal obedece exatamente a equação da parte um, e cai como a mesma exponencial.",
+     966.1
+    ],
+    [
+     "Então a velocidade é a terminal, que fica, mais um pedaço que morre.",
+     975.46
+    ],
+    [
+     "Integrando como antes, a posição é a velocidade terminal vezes o tempo mais o desvio da largada.",
+     988.4
+    ],
+    [
+     "Com os números, tau dá um vírgula vinte e quatro milissegundo.",
+     994.4
+    ],
+    [
+     "E a velocidade terminal, um vírgula vinte e um centímetro por segundo.",
+     998.36
+    ],
+    [
+     "Conferindo o que o transiente faz: a gota anda só seis centésimos de milímetro a mais do que andaria se já começasse na terminal.",
+     1005.1
+    ]
+   ]
+  },
+  "E7-1": {
+   "ini": 1016.39,
+   "fim": 1093.33,
+   "gatilhos": [
+    [
+     "pendurado no teto por uma mola",
+     1026.06
+    ],
+    [
+     "A massa é a densidade vezes a aresta ao cubo: oito quilos.",
+     1048.86
+    ],
+    [
+     "O peso, setenta e oito vírgula quatro newtons.",
+     1052.82
+    ],
+    [
+     "O empuxo é o peso do fluido deslocado: doze vírgula vinte e cinco newtons.",
+     1055.86
+    ],
+    [
+     "No equilíbrio, a mola segura o peso menos o empuxo, e o alongamento dá um vírgula sessenta e cinco metro.",
+     1060.66
+    ],
+    [
+     "Somando o comprimento natural, o topo do cubo fica a dois vírgula quinze metros do teto.",
+     1069.38
+    ],
+    [
+     "E aqui está a ideia que simplifica tudo: com o cubo sempre inteiro dentro do fluido, o empuxo não muda, igual ao peso.",
+     1074.52
+    ]
+   ]
+  },
+  "E7-2": {
+   "ini": 1093.33,
+   "fim": 1168.7,
+   "gatilhos": [
+    [
+     "A segunda lei com todas as forças: peso, menos empuxo, menos a mola, menos o atrito do fluido.",
+     1093.48
+    ],
+    [
+     "Medindo a posição a partir do equilíbrio, as forças constantes cancelam com a mola esticada, e sobra a equação do oscilador amortecido livre, sem nada no segundo membro.",
+     1099.86
+    ],
+    [
+     "A taxa de amortecimento é dois sobre dezesseis, zero vírgula cento e vinte e cinco por segundo, e a frequência natural ao quadrado é cinco.",
+     1111.8
+    ],
+    [
+     "A frequência amortecida quase não sai da raiz de cinco: dois vírgula vinte e três radianos por segundo.",
+     1119.64
+    ],
+    [
+     "Solução subcrítica, e a posição inicial dá a constante do cosseno: um centímetro.",
+     1125.62
+    ],
+    [
+     "Soltando do repouso, a derivada no instante zero tem que ser zero, e a constante do seno fica a taxa de amortecimento sobre a frequência amortecida, vezes um centímetro.",
+     1130.84
+    ],
+    [
+     "Montando tudo: o novo equilíbrio, mais o centímetro inicial apagando devagar na exponencial, vezes o cosseno com um termo pequeno de seno, menos de seis por cento, só para garantir que ele largou parado.",
+     1140.78
+    ],
+    [
+     "Conferindo com a receita: o fator de qualidade é quase nove, e a amplitude cai à metade em cinco segundos e meio.",
+     1155.12
+    ]
+   ]
+  },
+  "E8-1": {
+   "ini": 1168.7,
+   "fim": 1258.95,
+   "gatilhos": [
+    [
+     "solto do repouso.",
+     1181.26
+    ],
+    [
+     "O atrito cinético tem módulo fixo: o coeficiente de atrito vezes a massa vezes a gravidade, dois vírgula quarenta e cinco newtons, sempre contra a velocidade.",
+     1191.46
+    ],
+    [
+     "Enquanto o bloco vai para a esquerda, o atrito aponta para a direita, e a equação fica menos a constante da mola vezes a distância até um centro deslocado: o deslocamento do centro é o atrito sobre a constante da mola.",
+     1208.44
+    ],
+    [
+     "Esse deslocamento do centro vale dois vírgula quarenta e cinco centímetros.",
+     1221.04
+    ],
+    [
+     "Isso é um movimento harmônico simples perfeito, só que em torno de um centro deslocado, com a frequência natural de dez radianos por segundo.",
+     1225.1
+    ],
+    [
+     "Saindo de vinte e quatro e meio, a distância até o centro é vinte e dois e pouco, e o bloco para do outro lado, à mesma distância: menos dezenove vírgula seis.",
+     1237.88
+    ],
+    [
+     "Isso leva meio período: zero vírgula trinta e um segundo.",
+     1246.8
+    ],
+    [
+     "Conferindo o que aconteceu: o bloco perdeu quatro vírgula nove centímetros de amplitude, duas vezes o deslocamento do centro, em meio período.",
+     1250.6
+    ]
+   ]
+  },
+  "E8-2": {
+   "ini": 1258.95,
+   "fim": 1352.87,
+   "gatilhos": [
+    [
+     "Na volta, o atrito troca de lado, e o centro passa para o outro lado: de novo um movimento harmônico simples, de novo perdendo quatro vírgula nove centímetros.",
+     1259.12
+    ],
+    [
+     "E assim por diante: vinte e quatro e meio, dezenove vírgula seis, catorze vírgula sete, nove vírgula oito, quatro vírgula nove, zero.",
+     1268.52
+    ],
+    [
+     "Parado em quatro vírgula nove centímetros, a mola puxa com quatro vírgula nove newtons, mais que o atrito estático aguenta: ele anda.",
+     1280.28
+    ],
+    [
+     "No zero, a mola não puxa nada, e o bloco fica lá de vez.",
+     1287.98
+    ],
+    [
+     "Cinco meios períodos: um vírgula cinquenta e sete segundo.",
+     1291.68
+    ],
+    [
+     "E aqui está a diferença de natureza entre os dois freios: o atrito seco tira sempre a mesma quantidade, e a amplitude cai em linha reta até parar num tempo finito; o atrito viscoso tira sempre a mesma fração, e a amplitude cai em exponencial, sem nunca chegar a zero.",
+     1295.26
+    ],
+    [
+     "Conferindo os números do enunciado: vinte e quatro e meio é exatamente cinco vezes quatro vírgula nove, por isso o bloco termina bem no centro.",
+     1324.52
+    ]
+   ]
+  },
+  "E9-1": {
+   "ini": 1352.87,
+   "fim": 1446.8,
+   "gatilhos": [
+    [
+     "No instante zero, a pessoa começa a sacudir a ponta",
+     1361.18
+    ],
+    [
+     "O movimento da mão é um seno com ômega de dois pi por segundo.",
+     1372.22
+    ],
+    [
+     "A mola só sente a diferença entre as duas pontas, então a força na massa é menos a constante da mola vezes a posição da massa menos a posição da mão.",
+     1375.98
+    ],
+    [
+     "Para o estacionário, chutar um seno no ritmo da mão e substituir.",
+     1400.92
+    ],
+    [
+     "A amplitude dá ômega zero ao quadrado vezes cinco centímetros sobre a diferença dos quadrados: seis vírgula seis centímetros.",
+     1404.94
+    ],
+    [
+     "Então entra a solução livre, com cosseno e seno no ritmo próprio, e a posição inicial zero mata o cosseno.",
+     1421.5
+    ],
+    [
+     "A velocidade inicial zero diz quanto de seno no ritmo próprio entra: menos a amplitude vezes a razão das frequências.",
+     1428.12
+    ],
+    [
+     "E o resultado: seis vírgula seis centímetros vezes o seno no ritmo da mão, menos metade disso no ritmo próprio.",
+     1435.3
+    ]
+   ]
+  },
+  "E9-2": {
+   "ini": 1446.8,
+   "fim": 1503.26,
+   "gatilhos": [
+    [
+     "A força na mão é a tração na ponta de cima: o peso da massa mais a constante da mola vezes o quanto a mola está esticada além do equilíbrio.",
+     1446.94
+    ],
+    [
+     "E o esticão é a posição da massa menos a da mão.",
+     1455.28
+    ],
+    [
+     "Substituindo os dois senos, com a constante da mola multiplicando cada amplitude,",
+     1458.36
+    ],
+    [
+     "quatro vírgula nove newtons de base, mais um vírgula três no ritmo da mão, menos dois vírgula seis no ritmo próprio.",
+     1462.92
+    ],
+    [
+     "Na vida real tem sempre um pouquinho de atrito, e o termo no ritmo próprio morre como uma exponencial: é o transiente.",
+     1480.5
+    ],
+    [
+     "Depois de um tempo sobra só o estacionário: seis vírgula seis centímetros, em fase com a mão.",
+     1487.22
+    ],
+    [
+     "Conferindo um caso-limite: se a mão for bem devagar, a amplitude tende ao próprio curso da mão.",
+     1492.6
+    ]
+   ]
+  },
+  "E10-1": {
+   "ini": 1503.26,
+   "fim": 1575.93,
+   "gatilhos": [
+    [
+     "um empurrão começa",
+     1509.74
+    ],
+    [
+     "A equação tem o empurrão no segundo membro, e as duas condições iniciais são zero.",
+     1520.54
+    ],
+    [
+     "Chutar uma constante vezes a mesma exponencial: a segunda derivada traz beta ao quadrado, e a equação vira uma conta de uma constante só.",
+     1534.52
+    ],
+    [
+     "Essa constante é a força máxima sobre a massa vezes beta ao quadrado mais ômega zero ao quadrado.",
+     1542.38
+    ],
+    [
+     "A solução geral soma a parte livre, com cosseno e seno no ritmo próprio.",
+     1548.44
+    ],
+    [
+     "Posição inicial zero: a constante do cosseno é menos a da exponencial.",
+     1552.82
+    ],
+    [
+     "Velocidade inicial zero: a constante do seno é beta sobre ômega zero vezes a da exponencial.",
+     1557.26
+    ],
+    [
+     "E fica a resposta: a força máxima sobre a massa vezes a soma dos quadrados, multiplicando a exponencial menos o cosseno mais beta sobre ômega zero do seno.",
+     1563.32
+    ]
+   ]
+  },
+  "E10-2": {
+   "ini": 1575.93,
+   "fim": 1653.75,
+   "gatilhos": [
+    [
+     "Depois de um tempo, a exponencial da força some, e o que sobra é a combinação de cosseno e seno no ritmo próprio.",
+     1576.02
+    ],
+    [
+     "A amplitude dessa sobra é a constante vezes a raiz de um mais beta sobre ômega zero ao quadrado, que simplifica para a força máxima sobre a massa vezes ômega zero vezes a raiz da soma dos quadrados.",
+     1582.62
+    ],
+    [
+     "Beta indo a zero: a força nunca desliga, vira um degrau.",
+     1598.46
+    ],
+    [
+     "Beta indo ao infinito, com a força máxima crescendo junto para o impulso ficar fixo: é uma pancada.",
+     1613.66
+    ],
+    [
+     "E no meio do caminho, com a força apagando no mesmo ritmo do oscilador, sobra setenta e um por cento da deformação estática.",
+     1626.36
+    ],
+    [
+     "Conferindo o sentido físico: sem atrito, essa oscilação que sobra nunca vai embora.",
+     1640.3
+    ]
+   ]
+  },
+  "E11-1": {
+   "ini": 1653.75,
+   "fim": 1749.23,
+   "gatilhos": [
+    [
+     "Toda resposta estacionária pode ser escrita como um pedaço em cosseno, em fase com a força, mais um pedaço em seno, um quarto de volta atrasado: a componente em quadratura.",
+     1659.38
+    ],
+    [
+     "A potência é força vezes velocidade:",
+     1673.32
+    ],
+    [
+     "derivando, o cosseno vira menos seno e o seno vira cosseno.",
+     1675.86
+    ],
+    [
+     "Distribuindo, aparece um termo com seno vezes cosseno e outro com cosseno ao quadrado.",
+     1679.48
+    ],
+    [
+     "Em uma volta inteira, seno vezes cosseno tem média zero, e cosseno ao quadrado tem média meio.",
+     1684.34
+    ],
+    [
+     "Então a potência média é meio vezes ômega vezes a força máxima vezes a componente em quadratura.",
+     1689.7
+    ],
+    [
+     "Ela é a amplitude vezes o seno do atraso, e o triângulo dos ponteiros diz que esse seno é o lado do atrito sobre a força máxima.",
+     1714.0
+    ],
+    [
+     "Substituindo, a potência média vira meio vezes a constante de amortecimento vezes ômega ao quadrado vezes a amplitude ao quadrado: exatamente a média do que o amortecedor queima.",
+     1721.54
+    ],
+    [
+     "Conferindo com os números do cartão: no ritmo próprio, vinte radianos por segundo, a potência média é zero vírgula trinta e um watt; no dobro da frequência, um vírgula quatro miliwatt, mais de duzentas vezes menos.",
+     1734.04
+    ]
+   ]
+  },
+  "E11-2": {
+   "ini": 1749.23,
+   "fim": 1828.43,
+   "gatilhos": [
+    [
+     "A energia guardada média é a cinética média mais a potencial média, cada uma com o fator um quarto, e soma em um quarto da massa vezes ômega ao quadrado mais ômega zero ao quadrado, vezes a amplitude ao quadrado.",
+     1761.72
+    ],
+    [
+     "A perda em uma volta é a potência média vezes o período, e o ômega corta com o dois pi: pi vezes a constante de amortecimento vezes ômega vezes a amplitude ao quadrado.",
+     1774.38
+    ],
+    [
+     "Dividindo uma pela outra, a amplitude ao quadrado corta, o pi corta,",
+     1784.28
+    ],
+    [
+     "e sobra a massa vezes a soma dos quadrados das frequências sobre duas vezes a constante de amortecimento vezes ômega.",
+     1788.38
+    ],
+    [
+     "No ritmo próprio, a soma dos quadrados vira duas vezes ômega zero ao quadrado, e volta a definição de sempre.",
+     1794.94
+    ],
+    [
+     "No dobro da frequência, doze e meio.",
+     1801.12
+    ],
+    [
+     "Conferindo: essa expressão é a média entre ômega sobre ômega zero e ômega zero sobre ômega, vezes o fator de sempre, e essa média nunca é menor que um.",
+     1803.28
+    ]
+   ]
+  },
+  "E12-1": {
+   "ini": 1828.43,
+   "fim": 1900.79,
+   "gatilhos": [
+    [
+     "Um diapasão de quatrocentos e quarenta hertz, fator de qualidade mil. Bate nele.",
+     1832.8
+    ],
+    [
+     "A frequência angular é dois pi vezes quatrocentos e quarenta: quase dois mil e oitocentos radianos por segundo.",
+     1842.8
+    ],
+    [
+     "A energia de um oscilador livre cai como uma exponencial com tempo característico massa sobre constante de amortecimento, e, pela definição do fator de qualidade, isso é o fator de qualidade sobre a frequência natural.",
+     1849.08
+    ],
+    [
+     "Mil sobre dois mil setecentos e sessenta e cinco: zero vírgula trinta e seis segundo.",
+     1860.68
+    ],
+    [
+     "Nesse tempo, quantas idas e voltas? A frequência vezes o tempo: cento e cinquenta e nove.",
+     1865.52
+    ],
+    [
+     "Uma queda de sessenta decibéis é a energia caindo um milhão de vezes, e isso leva o tempo característico vezes o logaritmo de um milhão: cinco segundos.",
+     1872.34
+    ],
+    [
+     "Conferindo por outro caminho: o fator de qualidade sobre dois pi dá os mesmos cento e cinquenta e nove.",
+     1890.02
+    ]
+   ]
+  },
+  "E12-2": {
+   "ini": 1900.79,
+   "fim": 2030.86,
+   "gatilhos": [
+    [
+     "A largura do pico desse diapasão é a frequência dividida pelo fator de qualidade: zero vírgula quarenta e quatro hertz, menos de meio hertz.",
+     1903.18
+    ],
+    [
+     "E repara que a largura em frequência angular vezes o tempo característico dá um, sempre:",
+     1911.66
+    ],
+    [
+     "Para medir o efeito do clipe, a amplitude comparada com a do ritmo exato, escrita com o fator de qualidade e com a razão entre a frequência que chega e a do diapasão.",
+     1925.78
+    ],
+    [
+     "Com quatrocentos e trinta e nove hertz, essa razão fica um pouco abaixo de um, um menos ela ao quadrado vale quatro milésimos e meio, e o termo do atrito é minúsculo.",
+     1935.28
+    ],
+    [
+     "A conta dá vinte e um e meio por cento da amplitude.",
+     1955.54
+    ],
+    [
+     "E a energia, que vai com o quadrado, cai para menos de cinco por cento.",
+     1958.6
+    ],
+    [
+     "Um quarto de por cento de diferença na frequência e o segundo diapasão praticamente não ouve o primeiro.",
+     1962.86
+    ],
+    [
+     "Para comparar, um oscilador com fator de qualidade dez nem percebe esse um hertz: a resposta fica igual, até um fio acima, porque o pico dele fica um pouco abaixo da frequência natural.",
+     1968.78
+    ],
+    [
+     "E conferindo pela forma aproximada perto do pico, que mede o desvio em meias larguras: um hertz são quatro meias larguras e meia, e dá os mesmos vinte e um e meio por cento.",
+     2007.14
+    ]
+   ]
+  },
+  "S1": {
+   "ini": 2030.86,
+   "fim": 2080.7,
+   "gatilhos": [
+    [
+     "Escrever a equação e dizer quem é cada termo resolveu o rato, o fator de qualidade dez, o cubo com o empuxo, o atrito seco que nem é do modelo, e a mão que sacode a mola.",
+     2033.72
+    ],
+    [
+     "Comparar as taxas, e o fator de qualidade, decidiu se oscilava, quanto a frequência caía, quanto tempo durava e quanto o pico subia quando o atrito mudava.",
+     2044.28
+    ],
+    [
+     "Separar o que morre do que fica explicou a gotinha, a mão e o empurrão que se apaga.",
+     2053.56
+    ],
+    [
+     "E a energia conferiu tudo: abriu o primeiro exercício e o do fator de qualidade dez, e no fim mostrou que o motor só paga o atrito.",
+     2058.56
+    ],
+    [
+     "E a pergunta do módulo tem uma resposta de uma linha: a janela de um oscilador forçado tem a largura da frequência dividida pelo fator de qualidade.",
+     2066.68
+    ]
+   ]
+  },
+  "S2": {
+   "ini": 2080.7,
+   "fim": 2108.4,
+   "gatilhos": [
+    [
+     "Um começa balançando, o outro parado, e, devagarinho, a energia passa de um para o outro.",
+     2096.44
+    ],
+    [
+     "E se dois osciladores estiverem ligados? Isso a gente vai ver no módulo de osciladores acoplados.",
+     2101.96
+    ]
+   ]
+  }
+ }
+}

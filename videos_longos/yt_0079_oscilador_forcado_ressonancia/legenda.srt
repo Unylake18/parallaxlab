@@ -1,0 +1,1404 @@
+1
+00:00:00,060 --> 00:00:04,600
+E se alguém empurrar? Pega um bloco preso
+numa mola e segura a outra ponta da mola
+
+2
+00:00:04,640 --> 00:00:07,560
+com a mão. Agora vai sacudindo
+a mão pra lá e pra cá,
+
+3
+00:00:07,600 --> 00:00:10,660
+sempre com o mesmo tamanho de
+movimento, só mudando o ritmo.
+
+4
+00:00:10,700 --> 00:00:13,570
+Olha o traço da mão em azul
+e o do bloco em laranja.
+
+5
+00:00:13,680 --> 00:00:16,620
+Bem devagar, o bloco
+simplesmente copia a mão:
+
+6
+00:00:16,660 --> 00:00:21,060
+vai junto, praticamente do mesmo tamanho,
+como se a mola fosse uma barra rígida.
+
+7
+00:00:21,100 --> 00:00:24,000
+Agora bem rápido. O bloco
+quase nem sai do lugar,
+
+8
+00:00:24,040 --> 00:00:27,640
+e o pouco que ele mexe é ao contrário
+da mão: a mão vai para a direita,
+
+9
+00:00:27,680 --> 00:00:30,320
+o bloco vai para a esquerda.
+E agora o ritmo certo,
+
+10
+00:00:30,360 --> 00:00:34,440
+mais ou menos uma ida e volta por segundo.
+A mão continua mexendo os mesmos dois
+
+11
+00:00:34,480 --> 00:00:37,500
+centímetros... E o bloco
+vai crescendo, crescendo,
+
+12
+00:00:37,540 --> 00:00:42,080
+até passar de quinze centímetros,
+mais de sete vezes o movimento da mão.
+
+13
+00:00:42,120 --> 00:00:45,820
+A mão é a mesma, a mola é
+a mesma, o bloco é o mesmo.
+
+14
+00:00:45,860 --> 00:00:48,410
+Por que só um ritmo faz
+o bloco enlouquecer?
+
+15
+00:00:48,460 --> 00:00:52,840
+Bem-vindos ao Parallax Lab. Hoje a gente
+descobre quem manda no ritmo quando alguém
+
+16
+00:00:52,880 --> 00:00:56,360
+sacode o oscilador. Até aqui,
+o oscilador vivia sozinho.
+
+17
+00:00:56,400 --> 00:00:59,100
+Com atrito, largado de um
+lado, ele vai morrendo:
+
+18
+00:00:59,140 --> 00:01:03,000
+a amplitude cai como uma exponencial,
+e cada vez balança menos.
+
+19
+00:01:03,040 --> 00:01:06,080
+Pensa num balanço de parquinho:
+sozinho, ele vai parando.
+
+20
+00:01:06,120 --> 00:01:08,380
+Com alguém empurrando, ele não para nunca.
+
+21
+00:01:08,420 --> 00:01:11,380
+Hoje entra um motor que não
+deixa o oscilador morrer.
+
+22
+00:01:11,420 --> 00:01:15,400
+E aí o oscilador vai ter que escolher
+entre o ritmo dele e o ritmo do motor.
+
+23
+00:01:15,440 --> 00:01:19,200
+Quem ganha essa briga? No ensino médio
+a ressonância aparece numa frase:
+
+24
+00:01:19,240 --> 00:01:22,880
+quando a frequência da força bate
+com a frequência natural do sistema,
+
+25
+00:01:22,920 --> 00:01:26,220
+a amplitude fica máxima.
+E vem com os exemplos famosos:
+
+26
+00:01:26,260 --> 00:01:30,580
+a cantora que quebra a taça com a voz,
+o balanço que vai cada vez mais alto,
+
+27
+00:01:30,620 --> 00:01:33,800
+a tropa que precisa quebrar o
+passo para atravessar a ponte.
+
+28
+00:01:33,840 --> 00:01:37,060
+Tudo isso faz sentido. Mas fica
+um monte de pergunta no ar.
+
+29
+00:01:37,100 --> 00:01:41,740
+Máxima quanto? Vai para o infinito? O
+bloco acompanha a força junto ou atrasado?
+
+30
+00:01:41,780 --> 00:01:44,400
+E nos primeiros segundos,
+enquanto ainda está crescendo,
+
+31
+00:01:44,440 --> 00:01:47,300
+o que acontece? É aqui
+que a faculdade começa.
+
+32
+00:01:47,340 --> 00:01:51,260
+Vamos montar isso na nossa bancada.
+O bloco com a mola e o amortecedor de
+
+33
+00:01:51,300 --> 00:01:53,600
+sempre, o pistão no óleo, preso no chão.
+
+34
+00:01:53,640 --> 00:01:57,280
+Só que agora o motor gira numa
+frequência que a gente vai chamar de ω.
+
+35
+00:01:57,320 --> 00:02:00,520
+Ele empurra a ponta da mola
+pra lá e pra cá num cosseno,
+
+36
+00:02:00,560 --> 00:02:03,360
+sempre com o mesmo curso,
+igual à mão do começo.
+
+37
+00:02:03,400 --> 00:02:08,200
+A mola agora puxa o bloco com a constante
+da mola vezes a diferença entre onde está
+
+38
+00:02:08,240 --> 00:02:12,100
+a ponta e onde está o bloco. E o
+amortecedor freia com a constante de
+
+39
+00:02:12,140 --> 00:02:16,410
+amortecimento vezes a velocidade,
+sempre contra o movimento.
+
+40
+00:02:16,540 --> 00:02:21,500
+Segunda lei de Newton: massa vezes
+aceleração é a soma dessas forças.
+
+41
+00:02:21,540 --> 00:02:24,300
+Passando tudo que tem o
+deslocamento para o lado esquerdo,
+
+42
+00:02:24,340 --> 00:02:27,460
+aparece a equação do oscilador
+amortecido, igualzinha,
+
+43
+00:02:27,500 --> 00:02:30,080
+só que agora com a força
+do motor do lado direito.
+
+44
+00:02:30,120 --> 00:02:35,020
+E repara quem é a força máxima do motor:
+a constante da mola vezes o curso da
+
+45
+00:02:35,060 --> 00:02:38,040
+mão. A força chega no
+bloco pela própria mola.
+
+46
+00:02:38,080 --> 00:02:42,300
+Microfone, tímpano, balanço,
+elétron sacudido pela luz:
+
+47
+00:02:42,340 --> 00:02:44,740
+todos obedecem a essa mesma equação.
+
+48
+00:02:44,780 --> 00:02:48,580
+Essa equação tem uma coisa nova:
+um segundo membro que não depende do
+
+49
+00:02:48,620 --> 00:02:51,580
+deslocamento. Olha só para tudo
+o que está do lado esquerdo.
+
+50
+00:02:51,620 --> 00:02:54,400
+É o mesmo oscilador de
+antes: o termo da inércia,
+
+51
+00:02:54,440 --> 00:02:57,320
+o do amortecimento e o da
+mola. O oscilador livre,
+
+52
+00:02:57,360 --> 00:03:00,480
+que vocês já conhecem, é a
+solução que zera esse lado.
+
+53
+00:03:00,520 --> 00:03:02,980
+E suponha que alguém ache
+uma solução qualquer,
+
+54
+00:03:03,020 --> 00:03:05,860
+uma só, que dê exatamente
+a força do motor.
+
+55
+00:03:05,900 --> 00:03:09,580
+Como derivar e multiplicar por
+constante são operações lineares,
+
+56
+00:03:09,620 --> 00:03:12,540
+a soma das duas dá zero
+mais a força do motor:
+
+57
+00:03:12,580 --> 00:03:16,500
+também é solução. É como uma receita
+em que dá para somar ingredientes:
+
+58
+00:03:16,540 --> 00:03:20,860
+o que dá zero somado ao que reproduz
+a força continua reproduzindo a força.
+
+59
+00:03:20,900 --> 00:03:25,040
+Como a solução livre já carrega as duas
+constantes para acertar a posição e a
+
+60
+00:03:25,080 --> 00:03:27,500
+velocidade iniciais, não falta mais nada.
+
+61
+00:03:27,540 --> 00:03:31,520
+toda solução é a solução livre
+mais uma solução particular.
+
+62
+00:03:31,560 --> 00:03:34,480
+As duas partes têm
+personalidades bem diferentes.
+
+63
+00:03:34,520 --> 00:03:38,100
+A solução livre é a de sempre:
+o oscilador no ritmo próprio dele,
+
+64
+00:03:38,140 --> 00:03:42,040
+com uma exponencial que vai matando tudo.
+Depois de alguns segundos ela some.
+
+65
+00:03:42,080 --> 00:03:45,300
+Por isso tem nome:
+transiente, a parte que passa.
+
+66
+00:03:45,340 --> 00:03:49,820
+A solução particular não morre nunca,
+porque o motor está o tempo todo repondo a
+
+67
+00:03:49,860 --> 00:03:53,200
+energia que o atrito come.
+Ela se chama estacionária.
+
+68
+00:03:53,240 --> 00:03:57,700
+Não porque o bloco parou, mas porque
+a amplitude e o ritmo não mudam mais.
+
+69
+00:03:57,740 --> 00:04:02,820
+Pensa numa corda de violão: você belisca,
+ela soa na nota dela e vai apagando.
+
+70
+00:04:02,860 --> 00:04:06,080
+Mas se uma caixa de som do
+lado fica tocando outra nota,
+
+71
+00:04:06,120 --> 00:04:08,900
+a corda passa a vibrar
+fraquinho na nota da caixa,
+
+72
+00:04:08,940 --> 00:04:12,580
+enquanto a caixa tocar. Então,
+depois que o transiente vai embora,
+
+73
+00:04:12,620 --> 00:04:14,900
+quem sobra é só a resposta ao motor.
+
+74
+00:04:14,940 --> 00:04:18,299
+E é ela que a gente vai procurar
+agora. Para enxergar a ideia,
+
+75
+00:04:18,339 --> 00:04:21,110
+primeiro tira o atrito. Depois ele volta.
+
+76
+00:04:21,160 --> 00:04:25,520
+Se o motor mexe num ritmo, o mais
+natural é o bloco mexer no mesmo ritmo.
+
+77
+00:04:25,560 --> 00:04:29,480
+Então chuta um cosseno com a frequência
+do motor e uma amplitude que a gente ainda
+
+78
+00:04:29,520 --> 00:04:34,680
+não sabe. Deriva duas vezes: o cosseno
+volta com menos ω ao quadrado na frente.
+
+79
+00:04:34,720 --> 00:04:37,900
+Substitui na equação e junta
+o que multiplica o cosseno.
+
+80
+00:04:37,940 --> 00:04:42,060
+Dos dois lados tem o mesmo cosseno,
+então é só igualar o que está na frente.
+
+81
+00:04:42,100 --> 00:04:47,100
+A amplitude é a força máxima do motor
+dividida pela constante da mola menos
+
+82
+00:04:47,140 --> 00:04:51,320
+massa vezes ω ao quadrado.
+E dividindo em cima e embaixo pela massa,
+
+83
+00:04:51,360 --> 00:04:55,640
+aparece a frequência natural, o ω zero,
+deixando lá embaixo a diferença dos
+
+84
+00:04:55,680 --> 00:04:59,160
+quadrados: ω zero ao
+quadrado menos ω ao quadrado.
+
+85
+00:04:59,200 --> 00:05:02,860
+O chute funcionou. Esse jeito
+de resolver tem até nome bonito,
+
+86
+00:05:02,900 --> 00:05:06,540
+solução particular por tentativa,
+mas no fundo é bom senso:
+
+87
+00:05:06,580 --> 00:05:09,100
+o bloco dança na música que está tocando.
+
+88
+00:05:09,140 --> 00:05:12,190
+Agora lê essa fórmula nos
+três ritmos do começo.
+
+89
+00:05:12,240 --> 00:05:16,400
+Bem devagar, o ω ao quadrado é
+pequeno e o termo da massa some:
+
+90
+00:05:16,440 --> 00:05:19,080
+sobra a força dividida
+pela constante da mola,
+
+91
+00:05:19,120 --> 00:05:22,480
+que é o próprio curso da mão.
+O bloco vai junto com a força.
+
+92
+00:05:22,520 --> 00:05:26,320
+Aqui a mola manda: o bloco tem
+tempo de sobra para acompanhar.
+
+93
+00:05:26,360 --> 00:05:31,140
+Bem rápido, quem some é a constante da
+mola: sobra menos a força dividida por
+
+94
+00:05:31,180 --> 00:05:35,380
+massa vezes ω ao quadrado. O sinal de
+menos quer dizer que o bloco está do lado
+
+95
+00:05:35,420 --> 00:05:39,960
+contrário da força, e o ω ao quadrado
+embaixo deixa ele cada vez menor.
+
+96
+00:05:40,000 --> 00:05:44,920
+Aqui a inércia manda: o motor troca de
+lado antes do bloco conseguir reagir.
+
+97
+00:05:44,960 --> 00:05:47,400
+É por isso que a mola do
+carrinho de bebê funciona:
+
+98
+00:05:47,440 --> 00:05:50,160
+as pedrinhas da calçada
+sacodem rápido demais,
+
+99
+00:05:50,200 --> 00:05:53,980
+e o bebê quase não sente. E quando a
+frequência do motor chega na frequência
+
+100
+00:05:54,020 --> 00:05:58,050
+natural, o denominador vai a zero,
+e a amplitude vai para infinito.
+
+101
+00:05:58,180 --> 00:06:00,780
+Infinito? Calma, que a física não deixa.
+
+102
+00:06:00,820 --> 00:06:04,840
+Vamos ver o que acontece de verdade,
+com o bloco começando parado na posição de
+
+103
+00:06:04,880 --> 00:06:09,000
+equilíbrio. Como a solução do motor
+sozinha já começaria fora do zero,
+
+104
+00:06:09,040 --> 00:06:12,500
+a parte livre entra com a mesma
+amplitude e o sinal trocado,
+
+105
+00:06:12,540 --> 00:06:17,080
+para o bloco partir do repouso. Somando a
+solução livre que acerta essas condições,
+
+106
+00:06:17,120 --> 00:06:20,820
+a resposta completa fica assim:
+a diferença de dois cossenos,
+
+107
+00:06:20,860 --> 00:06:23,740
+um no ritmo do motor e
+outro no ritmo próprio.
+
+108
+00:06:23,780 --> 00:06:28,520
+No ritmo exato, em cima e embaixo dá
+zero, uma indeterminação que a regra de
+
+109
+00:06:28,560 --> 00:06:32,940
+L'Hôpital resolve. Então deriva em
+relação à frequência do motor os dois,
+
+110
+00:06:32,980 --> 00:06:35,360
+em cima e embaixo, e toma o limite.
+
+111
+00:06:35,400 --> 00:06:39,580
+Os dois sinais de menos se cancelam,
+e sobra o tempo multiplicando um seno:
+
+112
+00:06:39,620 --> 00:06:42,620
+uma oscilação cuja amplitude
+cresce em linha reta,
+
+113
+00:06:42,660 --> 00:06:44,980
+sem parar, volta após volta.
+
+114
+00:06:45,020 --> 00:06:49,480
+Na nossa bancada, seis vírgula três
+centímetros a mais a cada segundo,
+
+115
+00:06:49,520 --> 00:06:53,160
+sem parar. O motor empurra no
+momento certo em toda volta,
+
+116
+00:06:53,200 --> 00:06:56,140
+e nada tira energia.
+Repara que fora do ritmo,
+
+117
+00:06:56,180 --> 00:06:59,500
+mas ainda perto dele,
+a mesma fórmula dá um batimento:
+
+118
+00:06:59,540 --> 00:07:02,540
+os dois cossenos ora se
+somam, ora se cancelam.
+
+119
+00:07:02,580 --> 00:07:05,640
+E se o crescimento não para
+nunca, algo tem que segurar:
+
+120
+00:07:05,680 --> 00:07:09,410
+ou o atrito, ou a mola deixa de
+seguir a lei de Hooke e quebra.
+
+121
+00:07:09,460 --> 00:07:13,180
+Agora com o atrito de volta.
+O bloco continua no ritmo do motor,
+
+122
+00:07:13,220 --> 00:07:16,120
+mas não precisa mais estar
+junto ou do lado contrário:
+
+123
+00:07:16,160 --> 00:07:18,700
+ele pode estar atrasado
+de um ângulo qualquer,
+
+124
+00:07:18,740 --> 00:07:21,580
+o atraso. Na tela, esse ângulo é o δ.
+
+125
+00:07:21,620 --> 00:07:25,260
+E aqui entra aquela ideia de que
+cada termo é um ponteiro girando.
+
+126
+00:07:25,300 --> 00:07:29,340
+Derivar um cosseno é girar o ponteiro
+um quarto de volta para a frente e
+
+127
+00:07:29,380 --> 00:07:33,180
+multiplicar pelo ω. Derivar de
+novo é girar mais um quarto:
+
+128
+00:07:33,220 --> 00:07:35,480
+meia volta, oposto ao deslocamento.
+
+129
+00:07:35,520 --> 00:07:38,240
+É a mesma conta da derivada,
+só que desenhada.
+
+130
+00:07:38,280 --> 00:07:41,260
+Então o lado esquerdo da
+equação são três ponteiros:
+
+131
+00:07:41,300 --> 00:07:44,460
+o da mola, na direção do
+deslocamento; o do atrito,
+
+132
+00:07:44,500 --> 00:07:48,260
+um quarto de volta adiantado;
+e o da massa, oposto ao da mola.
+
+133
+00:07:48,300 --> 00:07:51,680
+E a soma dos três tem que ser
+o ponteiro da força do motor.
+
+134
+00:07:51,720 --> 00:07:55,100
+Os ponteiros da mola e da massa
+apontam em sentidos opostos,
+
+135
+00:07:55,140 --> 00:07:59,800
+na mesma reta, então um desconta o outro,
+e o do atrito faz o ângulo reto.
+
+136
+00:07:59,840 --> 00:08:04,420
+Um triângulo retângulo! Pitágoras:
+a força ao quadrado é a soma dos dois
+
+137
+00:08:04,460 --> 00:08:09,580
+catetos ao quadrado. Isola a amplitude:
+a força máxima dividida pela raiz da
+
+138
+00:08:09,620 --> 00:08:14,320
+soma dos dois quadrados. E a tangente
+do atraso é o cateto do atrito sobre o
+
+139
+00:08:14,360 --> 00:08:18,720
+cateto da mola menos a massa. Agora a
+gente pode desenhar a amplitude para
+
+140
+00:08:18,760 --> 00:08:23,600
+qualquer ritmo do motor. Bem devagar,
+volta a força sobre a constante da mola,
+
+141
+00:08:23,640 --> 00:08:26,780
+o bloco copiando a mão.
+Bem rápido, vai a zero.
+
+142
+00:08:26,820 --> 00:08:31,460
+E no ritmo próprio acontece uma coisa
+linda: a constante da mola menos massa
+
+143
+00:08:31,500 --> 00:08:34,820
+vezes ω zero ao quadrado
+dá exatamente zero.
+
+144
+00:08:34,860 --> 00:08:38,519
+Os ponteiros da mola e da inércia
+ficam do mesmo tamanho e se anulam,
+
+145
+00:08:38,559 --> 00:08:43,139
+e o motor só tem que brigar com o atrito.
+A amplitude no pico é a força dividida
+
+146
+00:08:43,179 --> 00:08:46,040
+pela constante de
+amortecimento vezes ω zero.
+
+147
+00:08:46,080 --> 00:08:48,960
+Na nossa bancada, quinze
+vírgula oito centímetros:
+
+148
+00:08:49,000 --> 00:08:52,380
+aquele bloco enlouquecido do
+começo. Então o pico existe,
+
+149
+00:08:52,420 --> 00:08:56,580
+mas é finito, e a altura dele é
+inversamente proporcional ao atrito.
+
+150
+00:08:56,620 --> 00:08:59,580
+Olha o que acontece com
+menos atrito: o pico sobe.
+
+151
+00:08:59,620 --> 00:09:02,140
+Com atrito grande, ele quase desaparece.
+
+152
+00:09:02,180 --> 00:09:04,940
+E tem o atraso, que no
+ensino médio nem aparece.
+
+153
+00:09:04,980 --> 00:09:08,780
+Bem devagar, atraso zero:
+o bloco está junto com a força.
+
+154
+00:09:08,820 --> 00:09:12,620
+Bem rápido, atraso de meia volta:
+o bloco está do lado oposto,
+
+155
+00:09:12,660 --> 00:09:17,140
+como a gente viu na bancada. Entre os
+dois, o atraso desliza de zero até meia
+
+156
+00:09:17,180 --> 00:09:20,760
+volta, e quanto menor o atrito,
+mais brusca é essa virada.
+
+157
+00:09:20,800 --> 00:09:24,340
+Na nossa bancada, devagar,
+o atraso é de dois graus e meio;
+
+158
+00:09:24,380 --> 00:09:26,940
+rápido, de cento e setenta e seis graus.
+
+159
+00:09:26,980 --> 00:09:29,900
+No ritmo próprio,
+o denominador da tangente zera,
+
+160
+00:09:29,940 --> 00:09:34,360
+a tangente vai a infinito, e o atraso
+é exatamente um quarto de volta.
+
+161
+00:09:34,400 --> 00:09:38,620
+E repara: passando da frequência natural,
+esse denominador fica negativo,
+
+162
+00:09:38,660 --> 00:09:42,540
+o cateto troca de sentido e o
+ângulo passa de um quarto de volta;
+
+163
+00:09:42,580 --> 00:09:47,100
+por isso o atraso não volta para zero,
+ele continua subindo até meia volta.
+
+164
+00:09:47,140 --> 00:09:50,500
+E isso vale para qualquer
+atrito, pequeno ou grande.
+
+165
+00:09:50,540 --> 00:09:54,120
+Todas as curvas passam pelo
+mesmo ponto: um quarto de volta,
+
+166
+00:09:54,160 --> 00:09:56,900
+na frequência natural.
+Guarda esse um quarto de volta,
+
+167
+00:09:56,940 --> 00:10:00,940
+porque ele é o segredo da ressonância.
+Olha o que um quarto de volta de atraso
+
+168
+00:10:00,980 --> 00:10:03,920
+faz com o cosseno.
+O deslocamento fica um seno.
+
+169
+00:10:03,960 --> 00:10:06,680
+A velocidade, derivando, vira um cosseno.
+
+170
+00:10:06,720 --> 00:10:11,280
+E a força do motor também é um cosseno:
+a força anda exatamente junto com a
+
+171
+00:10:11,320 --> 00:10:15,400
+velocidade. Quer dizer que o motor empurra
+sempre no mesmo sentido em que o bloco
+
+172
+00:10:15,440 --> 00:10:19,380
+está indo. Nunca contra. Ele
+só dá energia, em toda volta,
+
+173
+00:10:19,420 --> 00:10:24,060
+e o atrito é o único que tira. Fora do
+ritmo, em parte de cada volta o motor
+
+174
+00:10:24,100 --> 00:10:26,340
+empurra a favor e em parte ele freia.
+
+175
+00:10:26,380 --> 00:10:30,720
+E é exatamente o que você faz no balanço:
+você não empurra quando a criança está
+
+176
+00:10:30,760 --> 00:10:33,960
+vindo na sua direção, você empurra
+quando ela está indo embora.
+
+177
+00:10:34,000 --> 00:10:36,890
+No ritmo dela e junto
+com a velocidade dela.
+
+178
+00:10:36,980 --> 00:10:40,960
+Isso é ressonância. Um detalhe
+que o ensino médio passa por cima:
+
+179
+00:10:41,000 --> 00:10:44,400
+o pico da amplitude não fica
+exatamente na frequência natural.
+
+180
+00:10:44,440 --> 00:10:47,520
+A amplitude é máxima onde
+o que está dentro da raiz,
+
+181
+00:10:47,560 --> 00:10:51,960
+no denominador, é mínimo. Deriva em
+relação à frequência do motor e iguala a
+
+182
+00:10:52,000 --> 00:10:57,100
+zero. Cancela o ω e arruma: o pico
+fica na raiz de ω zero ao quadrado
+
+183
+00:10:57,140 --> 00:11:01,420
+menos duas vezes γ ao quadrado,
+onde γ é o b sobre dois m,
+
+184
+00:11:01,460 --> 00:11:05,380
+a medida do amortecimento. Isso fica
+um pouco abaixo da frequência natural.
+
+185
+00:11:05,420 --> 00:11:09,300
+Lembra da oscilação livre amortecida?
+Ela tirava um γ ao quadrado;
+
+186
+00:11:09,340 --> 00:11:13,160
+o pico da amplitude tira dois.
+E se o atrito for grande demais,
+
+187
+00:11:13,200 --> 00:11:18,100
+o que está dentro da raiz fica negativo:
+o pico some e a curva só desce a partir do
+
+188
+00:11:18,140 --> 00:11:21,640
+zero. Com atrito exagerado dá para
+enxergar o pico escorregando para a
+
+189
+00:11:21,680 --> 00:11:25,610
+esquerda. Na nossa bancada,
+a diferença é de menos de meio por cento:
+
+190
+00:11:25,660 --> 00:11:30,300
+some na espessura do traço. E se em vez do
+deslocamento a gente olhar a velocidade,
+
+191
+00:11:30,340 --> 00:11:34,120
+o pico fica exatamente na frequência
+natural, sem correção nenhuma,
+
+192
+00:11:34,160 --> 00:11:37,840
+porque é ali que a força anda junto
+com a velocidade o tempo todo.
+
+193
+00:11:37,880 --> 00:11:40,440
+Então a frase do ensino
+médio está quase certa,
+
+194
+00:11:40,480 --> 00:11:43,500
+e agora você sabe em que
+sentido. Agora junta tudo.
+
+195
+00:11:43,540 --> 00:11:46,200
+O movimento de verdade,
+desde que o motor liga,
+
+196
+00:11:46,240 --> 00:11:48,640
+é a solução livre mais a estacionária.
+
+197
+00:11:48,680 --> 00:11:52,040
+Duas frequências misturadas:
+o ritmo próprio, morrendo,
+
+198
+00:11:52,080 --> 00:11:56,860
+e o ritmo do motor, que fica. A amplitude
+e a fase da parte livre se ajustam para
+
+199
+00:11:56,900 --> 00:11:59,580
+acertar a posição e a
+velocidade do começo.
+
+200
+00:11:59,620 --> 00:12:03,820
+Já a amplitude e o atraso da parte
+estacionária não dependem de nada disso:
+
+201
+00:12:03,860 --> 00:12:07,940
+só do motor e do oscilador. Olha
+a soma: no começo ela é bagunçada,
+
+202
+00:12:07,980 --> 00:12:10,740
+uma mistura dos dois ritmos.
+Depois de uns segundos,
+
+203
+00:12:10,780 --> 00:12:14,180
+a parte livre some, e a soma
+fica idêntica à estacionária.
+
+204
+00:12:14,220 --> 00:12:17,580
+Os engenheiros chamam essa parte
+final de regime permanente:
+
+205
+00:12:17,620 --> 00:12:20,210
+é o que um aparelho faz
+depois de ligado há um tempo.
+
+206
+00:12:20,260 --> 00:12:23,770
+Dá para ver isso começando o
+bloco de três jeitos diferentes:
+
+207
+00:12:23,840 --> 00:12:27,400
+parado, puxado de um lado,
+ou jogado com velocidade.
+
+208
+00:12:27,440 --> 00:12:30,100
+Logo que o motor liga,
+cada um vai para um lado.
+
+209
+00:12:30,140 --> 00:12:32,440
+Mas o transiente cai com a exponencial.
+
+210
+00:12:32,480 --> 00:12:36,400
+Na nossa bancada, em dois segundos
+e meio sobra pouco mais de um terço;
+
+211
+00:12:36,440 --> 00:12:39,300
+em dez segundos, dois
+por cento. Depois disso,
+
+212
+00:12:39,340 --> 00:12:42,660
+os três estão fazendo
+exatamente o mesmo movimento.
+
+213
+00:12:42,700 --> 00:12:45,520
+O motor apagou a memória
+de como tudo começou.
+
+214
+00:12:45,560 --> 00:12:49,400
+Tanto faz se você ligou o ventilador
+com a hélice parada ou já girando:
+
+215
+00:12:49,440 --> 00:12:52,320
+um minuto depois, ele está
+fazendo a mesma coisa.
+
+216
+00:12:52,360 --> 00:12:56,760
+É por isso que, na prática, quase sempre
+só interessa a solução estacionária.
+
+217
+00:12:56,800 --> 00:12:59,780
+E lembra daquele crescimento
+em linha reta, sem atrito?
+
+218
+00:12:59,820 --> 00:13:02,580
+Com atrito, partindo do
+repouso no ritmo certo,
+
+219
+00:13:02,620 --> 00:13:07,200
+a amplitude cresce assim: a altura
+do pico vezes um menos a exponencial.
+
+220
+00:13:07,240 --> 00:13:10,860
+No começo, ela sobe com a mesma
+inclinação do caso sem atrito,
+
+221
+00:13:10,900 --> 00:13:14,760
+seis vírgula três centímetros por segundo,
+porque nos primeiros instantes o bloco
+
+222
+00:13:14,800 --> 00:13:17,740
+ainda mal se mexe e o
+atrito quase não freia nada.
+
+223
+00:13:17,780 --> 00:13:22,500
+Mas quanto maior a amplitude, mais
+rápido o bloco anda e mais o atrito tira.
+
+224
+00:13:22,540 --> 00:13:24,920
+Até que tudo que o motor
+entrega em uma volta,
+
+225
+00:13:24,960 --> 00:13:29,420
+o atrito dissipa na mesma volta, e a
+amplitude satura nos quinze vírgula oito
+
+226
+00:13:29,460 --> 00:13:34,430
+centímetros. Repara: o mesmo atrito que
+mata o transiente é o que segura o pico.
+
+227
+00:13:34,500 --> 00:13:36,830
+E fora do ritmo, partindo do repouso?
+
+228
+00:13:36,880 --> 00:13:40,080
+Agora os dois ritmos são
+diferentes, mas parecidos.
+
+229
+00:13:40,120 --> 00:13:43,280
+Somados, eles ora se
+reforçam, ora se cancelam:
+
+230
+00:13:43,320 --> 00:13:47,340
+o bloco faz um batimento,
+cresce e encolhe, cresce e encolhe,
+
+231
+00:13:47,380 --> 00:13:49,940
+como a gente viu sem atrito.
+Só que com atrito,
+
+232
+00:13:49,980 --> 00:13:53,900
+a parte do ritmo próprio vai morrendo,
+e o batimento vai sumindo junto.
+
+233
+00:13:53,940 --> 00:13:57,020
+Depois de uns dez segundos,
+sobra uma oscilação regular,
+
+234
+00:13:57,060 --> 00:13:59,620
+no ritmo do motor, com cinco centímetros.
+
+235
+00:13:59,660 --> 00:14:03,900
+É o mesmo vai e vem no volume que você
+escuta quando você está afinando um violão
+
+236
+00:14:03,940 --> 00:14:07,020
+e duas cordas quase na
+mesma nota tocam juntas.
+
+237
+00:14:07,060 --> 00:14:11,580
+Batimento no começo de um oscilador
+forçado é a assinatura do transiente.
+
+238
+00:14:11,620 --> 00:14:15,660
+Você já viu isso na sua casa.
+A máquina de lavar começa a centrifugar e,
+
+239
+00:14:15,700 --> 00:14:18,700
+por alguns segundos, chacoalha
+a ponto de andar no chão.
+
+240
+00:14:18,740 --> 00:14:21,100
+Depois acalma, mesmo girando mais rápido.
+
+241
+00:14:21,140 --> 00:14:23,900
+Por quê? A roupa embolada
+de um lado é o motor:
+
+242
+00:14:23,940 --> 00:14:26,320
+uma força que gira no ritmo do tambor.
+
+243
+00:14:26,360 --> 00:14:29,400
+A suspensão do tambor tem uma
+frequência natural baixinha,
+
+244
+00:14:29,440 --> 00:14:33,780
+de alguns hertz. Na centrifugação,
+o tambor vai a mil e duzentas rotações por
+
+245
+00:14:33,820 --> 00:14:36,040
+minuto, vinte voltas por segundo.
+
+246
+00:14:36,080 --> 00:14:40,020
+Acelerando, o tambor passa pelo
+pico da ressonância da suspensão:
+
+247
+00:14:40,060 --> 00:14:44,420
+é o chacoalhão. Lá em cima, o ritmo
+do motor está muito acima do natural:
+
+248
+00:14:44,460 --> 00:14:46,820
+a inércia manda, e a resposta é pequena.
+
+249
+00:14:46,860 --> 00:14:51,320
+A máquina é projetada para passar rápido
+pelo pico e trabalhar bem acima dele.
+
+250
+00:14:51,360 --> 00:14:55,840
+E a taça de cristal? Bate de leve
+com a unha e ela canta uma nota pura.
+
+251
+00:14:55,880 --> 00:14:59,840
+Essa nota é a frequência natural da
+borda, algumas centenas de hertz.
+
+252
+00:14:59,880 --> 00:15:04,520
+O que vibra é a borda, que vira elipse,
+volta a ser círculo e vira elipse para o
+
+253
+00:15:04,560 --> 00:15:07,600
+outro lado. O cristal tem
+muito pouco atrito interno,
+
+254
+00:15:07,640 --> 00:15:11,670
+então o pico é altíssimo.
+Se alguém canta exatamente nessa nota,
+
+255
+00:15:11,720 --> 00:15:16,480
+forte e por vários segundos, cada onda de
+som empurra a borda junto com a velocidade
+
+256
+00:15:16,520 --> 00:15:20,060
+dela, e a deformação vai crescendo,
+igualzinho ao nosso bloco.
+
+257
+00:15:20,100 --> 00:15:24,460
+Até que a deformação fica tão grande que
+o vidro deixa de se comportar como mola,
+
+258
+00:15:24,500 --> 00:15:27,400
+e aí a nossa equação não
+vale mais... ele trinca.
+
+259
+00:15:27,440 --> 00:15:30,370
+Não é fácil, viu? Precisa
+de um som muito forte,
+
+260
+00:15:30,440 --> 00:15:33,180
+bem afinado. Mas é a
+mesma física da bancada.
+
+261
+00:15:33,220 --> 00:15:37,460
+E a ressonância aparece em todo canto.
+O carro que vibra o painel numa rotação
+
+262
+00:15:37,500 --> 00:15:40,040
+certa do motor, e passa
+quando você acelera.
+
+263
+00:15:40,080 --> 00:15:43,120
+O alto-falante barato que
+zumbe numa nota específica,
+
+264
+00:15:43,160 --> 00:15:46,840
+a nota em que a caixa ressoa.
+O rádio é ressonância de propósito:
+
+265
+00:15:46,880 --> 00:15:51,360
+um circuito elétrico com a mesma equação,
+ajustado para responder forte à frequência
+
+266
+00:15:51,400 --> 00:15:53,740
+de uma estação e quase nada às outras.
+
+267
+00:15:53,780 --> 00:15:56,340
+E a tropa que atravessa
+uma ponte quebra o passo,
+
+268
+00:15:56,380 --> 00:15:59,080
+para a marcha não virar o
+motor no ritmo da ponte.
+
+269
+00:15:59,120 --> 00:16:01,740
+Os três exemplos do ensino
+médio estavam certos.
+
+270
+00:16:01,780 --> 00:16:04,160
+Agora você sabe a conta por trás deles.
+
+271
+00:16:04,200 --> 00:16:06,460
+Então a resposta da pergunta do começo.
+
+272
+00:16:06,500 --> 00:16:09,980
+Quando alguém sacode um oscilador,
+o movimento é a soma de dois:
+
+273
+00:16:10,020 --> 00:16:12,940
+o ritmo próprio, que o atrito
+apaga em alguns segundos,
+
+274
+00:16:12,980 --> 00:16:17,680
+e o ritmo do motor, que fica. E quanto o
+bloco responde depende de como o ritmo do
+
+275
+00:16:17,720 --> 00:16:21,770
+motor se compara com o natural.
+Devagar, ele copia a força;
+
+276
+00:16:21,860 --> 00:16:24,880
+rápido, ele fica do lado
+oposto e quase parado;
+
+277
+00:16:24,920 --> 00:16:27,920
+e no ritmo próprio,
+a mola e a inércia se anulam,
+
+278
+00:16:27,960 --> 00:16:32,020
+o atraso é um quarto de volta,
+a força empurra sempre a favor,
+
+279
+00:16:32,060 --> 00:16:37,010
+e só o atrito segura a amplitude. Por
+isso só um ritmo faz o bloco enlouquecer.
+
+280
+00:16:37,100 --> 00:16:40,640
+Se agora você sabe por que só um
+ritmo faz o bloco enlouquecer,
+
+281
+00:16:40,680 --> 00:16:44,920
+se inscreve no Parallax Lab, ativa o
+sininho e manda para aquele amigo que acha
+
+282
+00:16:44,960 --> 00:16:47,200
+que ressonância é só a taça quebrando.
+
+283
+00:16:47,240 --> 00:16:51,420
+E fica uma pergunta. Com menos atrito,
+o pico não fica só mais alto:
+
+284
+00:16:51,460 --> 00:16:55,980
+ele fica mais fino. O rádio precisa disso
+para não pegar duas estações juntas.
+
+285
+00:16:56,020 --> 00:17:00,060
+Quem decide a largura do pico, e quanta
+energia o motor gasta para manter tudo
+
+286
+00:17:00,100 --> 00:17:02,510
+isso? No próximo vídeo, a gente mede.
+
+287
+00:17:02,560 --> 00:17:04,560
+Até a próxima!

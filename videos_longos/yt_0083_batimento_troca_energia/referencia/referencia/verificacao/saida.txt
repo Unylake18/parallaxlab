@@ -1,0 +1,73 @@
+OK    1  x1 = (A/2)(cos ω1t + cos ω2t), x2 = (A/2)(cos ω1t − cos ω2t) resolvem as duas equações
+OK    1b condições iniciais: x1(0) = A, x2(0) = 0, v1(0) = v2(0) = 0
+OK    2  q1(0) = (A + 0)/2 = A/2 e q2(0) = (A − 0)/2 = A/2
+OK    2b x1 = q1 + q2 e x2 = q1 − q2 (volta da convenção com o meio)
+OK    3  cos(a − b) + cos(a + b) = 2 cos a cos b
+OK    3b cos(a − b) − cos(a + b) = 2 sen a sen b
+OK    3c ω1 = ω̄ − Δω/2 e ω2 = ω̄ + Δω/2
+OK    3d x1 = A cos(Δω t/2) cos(ω̄ t)  (exato, qualquer acoplamento)
+OK    3e x2 = A sen(Δω t/2) sen(ω̄ t)  (exato)
+OK    4  ω1 = √(k/m) rad/s: 4 (tela 4.0)
+OK    4b ω2 = √((k + 2κ)/m) = √20 rad/s: 4.47214 (tela 4.47)
+OK    4c ω̄ = (ω1 + ω2)/2 rad/s: 4.23607 (tela 4.24)
+OK    4d Δω = ω2 − ω1 rad/s: 0.472136 (tela 0.472)
+OK    4e passagem completa: π/Δω s: 6.654 (tela 6.65)
+OK    4f ida e volta da energia: 2π/Δω s: 13.308 (tela 13.3)
+OK    4g idas e voltas rápidas numa passagem: (π/Δω)/(2π/ω̄) = ω̄/2Δω: 4.48607 (tela 4.5)
+OK    4h modo em fase na passagem: ω1·(π/Δω)/2π voltas: 4.23607 (tela 4.24)
+OK    4i modo em oposição na passagem: ω2·(π/Δω)/2π voltas (meia volta a mais): 4.73607 (tela 4.74)
+OK    4j (ω2 − ω1)·(π/Δω) = π: o modo em oposição ganha exatamente meia volta
+OK    4k período rápido 2π/ω̄ s: 1.48326 (tela 1.48)
+OK    4l Δω/ω̄ (acoplamento fraco): 0.111456 (tela 0.111)
+OK    5  E = ½(k + κ)A² em t = 0 (mola da parede e mola do meio esticadas de A) mJ: 16.2 (tela 16.2)
+OK    5b ½ m ω̄² A² ≈ E (difere 0,3 %) mJ: 16.1498 (tela 16.2)
+OK    5c ω̄² ≈ (ω1² + ω2²)/2 = (k + κ)/m: 17,94 contra 18
+OK    5d E1 + E2 − κ x1 x2 = ½(k + κ)A² em todo instante (contabilidade exata)
+OK    5e ½ κ (x1 − x2)² = ½ κ x1² + ½ κ x2² − κ x1 x2 (a mola do meio se reparte)
+OK    5f <cos ω̄t · sen ω̄t> = 0 num período rápido: a parte dividida some na média
+OK    5g E cos² + E sen² = E (a soma das duas fica constante)
+OK    5h cos²(Δωt/2) = ½(1 + cos Δωt): a troca tem frequência Δω = ω2 − ω1
+OK    5i simulação: E1 + E2 − κ x1 x2 constante (variação < 1e-9 J)
+OK    5j simulação: E1/E se afasta de cos²(Δωt/2) no máximo (fração de E): 0.0278083 (tela 0.028)
+OK    5k na passagem sobra com o bloco 1 no mínimo (fração): 0.000791755 (tela 0.0008)
+OK    5l na passagem sobra menos de 1 % com o bloco 1
+OK    5m bloco 2 chega a (fração de E): 0.99846 (tela 0.998)
+OK    6  dEb/dt = κ (x1 − x2) v2 (a mola do meio é o motor do bloco 2)
+OK    6b <κ x1 v2> = ½ κ ω̄ A1 A2 (força em fase com a velocidade)
+OK    6c <κ x2 v2> = 0
+OK    6d ½ κ ω̄ A² cos sen = ¼ κ ω̄ A² sen(Δωt)
+OK    6e simulação: média de κ x1 v2 contra ¼ κ ω̄ A² sen(Δωt), erro máx < 7 % do pico (a fórmula é a média com amplitudes lentas, por isso o ≈ na tela): 0.0582409 (tela 0.03)
+OK    6f pico da potência média pela mola do meio mW: 3.81246 (tela 3.81)
+OK    6g ½ E Δω = ¼ κ ω̄ A² com E = ½ m ω̄² A² ⇒ Δω = κ/(m ω̄)
+OK    6h EXATO: ω2² − ω1² = 2κ/m
+OK    6i EXATO: (ω2 − ω1)(ω2 + ω1) = 2κ/m ⇒ Δω = κ/(m ω̄)
+OK    6j κ/(m ω̄) rad/s: 0.472136 (tela 0.472)
+OK    6k x1 ∝ cos ω̄t e x2 ∝ sen ω̄t = cos(ω̄t − 90°): o 2 está 90° atrás
+OK    6l depois da passagem cos(Δωt/2) < 0: x1 = |A1| cos(ω̄t + 180°), agora o 1 está 90° atrás do 2
+OK    7  passagem π/Δω com κ = 0.5 N/m s: 12.9475 (tela 12.9)
+OK    7  passagem π/Δω com κ = 1.0 N/m s: 6.654 (tela 6.65)
+OK    7  passagem π/Δω com κ = 2.0 N/m s: 3.49462 (tela 3.49)
+OK    7b κ = 12 N/m (EP. 10): ω2 = 2 ω1, Δω/ω̄ (nada de envoltória lenta): 0.666667 (tela 0.667)
+OK    8  bloco 2 com 0.55 kg: fração máxima que passa (simulação): 0.801876 (tela 0.8)
+OK    8  bloco 2 com 0.6 kg: fração máxima que passa (simulação): 0.544442 (tela 0.54)
+OK    8b ω do bloco 2 sozinho com 0,60 kg (paredes + mola do meio presa): √((k+κ)/m2) rad/s: 3.87298 (tela 3.87)
+OK    8c ω do bloco 1 sozinho: √((k+κ)/m) rad/s: 4.24264 (tela 4.24)
+OK    9  pêndulos: m ẍ1 = −(m g/ℓ) x1 − κ (x1 − x2): mesma conta com k → m g/ℓ
+OK    9b ℓ que dá ω1 = 4 rad/s com g = 9,8: ℓ = g/16 m: 0.6125 (tela 0.6125)
+OK    10 diapasões 439 e 441 Hz: f_bat = 441 − 439 Hz: 2 (tela 2)
+OK    10b sen²(Δωt/2) e cos²: período 2π/Δω, o mesmo 'f_bat = f2 − f1' do som (intensidade ∝ cos²)
+OK    10c bancada: f2 − f1 = Δω/2π Hz (uma troca completa a cada 13,3 s): 0.0751428 (tela 0.0751)
+OK    11  Wilberforce afinado: √(k/m) rad/s: 4 (tela 4.0)
+OK    11b √(δ/I) rad/s: 4 (tela 4.0)
+OK    11c modos (hélice para um lado e para o outro): Δω rad/s: 0.47282 (tela 0.472)
+OK    11d sobe-desce → giro: fração máxima da energia que vira giro: 0.999897 (tela 1.0)
+OK    11e ângulo máximo do giro (graus): 243.072 (tela 243)
+OK    12a v2: com E2 = ½ m v2² + ½ (k + κ) x2², dE2/dt = κ x1 v2 (exato)
+OK    12b v2: P2 = F2 v2 = κ(x1 − x2)v2 = κ x1 v2 − κ x2 v2
+OK    12c v2: A2(π/Δω) = A sen(π/2) = A (fração de A): 1 (tela 1.0)
+OK    12d v2: A1(π/Δω) = 0: 6.12323e-17 (tela 0.0)
+OK    12e v2: posição x2(π/Δω)/A = sen(ω̄π/Δω) ≈ 0,08 (o bloco 2 passa perto do meio: por isso a tela diz A2 = A, não x2 = A): 0.0874257 (tela 0.08)
+OK    12f v2: ½(k + κ)A² = ½·9·0,06² = 0,0162 J EXATO (o = no lugar do ≈)
+OK    12g v2: ondinha de E1 + E2 em volta de E = máx |κ x1 x2|/E (fração): 0.0555028 (tela 0.056)
+
+71/71 OK

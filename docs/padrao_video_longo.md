@@ -238,3 +238,51 @@ Padrão aprovado pelo Kaio em 2026-11-09 (thread "Comparar Manim 2.5D e Three.js
 - Poucos updaters; não usar `always_redraw` que recria `MathTex` a cada quadro.
 - Tirar da cena (`remove`/`FadeOut`) o que saiu da tela; opacidade 0 ainda custa.
 - Preview em 540p/15 só da seção que mudou; 1080p/30 uma vez, no fechamento.
+
+
+## Série Física II · Oscilações e Ondas (exceção de fundo)
+
+Padrão aprovado pelo Kaio em 2026-11-28 (módulos 2.1–2.6 do Atlas). Inaugurado no yt_0073 (FÍSICA II · EP. 01). O resto deste documento continua valendo; aqui ficam só as diferenças. Código e imagens: `assets/fisica2/` (`fundo.py`, `gerar_fundo.py` e os PNGs).
+
+### 1. Fundo: opção 43 "fio de luz", parado na câmera
+- Azul-petróleo escuro (degradê #08202C → #05121A, vinheta, brilho central suave) com **retícula de osciloscópio** #1A4A58: passo 120 px = 1 u do Manim, origem no centro (linhas em x = 960 ± 120n e y = 540 ± 120n px em 1080p). Na faixa de baixo, horizonte turquesa e três "fios de luz".
+- Entra como imagem da câmera: `aplicar_fundo_fisica2(self)` (`assets/fisica2/fundo.py`), que escolhe o PNG da resolução (1920×1080 para ≥ 1080p, 960×540 no preview). Nada se mexe no fundo; sem estrelas, poeira ou fundo animado.
+- **Zona livre:** nada de conteúdo abaixo de y = −3,6 u.
+- **Gráficos:** os eixos ficam sobre a retícula, com origem num cruzamento e 1 u (ou múltiplo de 0,5 u); o gráfico não ganha grade própria. Escala diferente: grade desenhada a partir dos eixos, na cor #1A4A58, só dentro do painel.
+
+### 2. Paleta das grandezas
+| Família | Símbolos | Cor |
+|---|---|---|
+| Deslocamento | x, y, ξ, A, x₀ | laranja #D2823A |
+| Velocidade e ritmo no tempo | v, v₀, ω, T, f | violeta #9C8CFF |
+| Aceleração | a, g | verde #3FE08B |
+| Força e pressão | F, ΣF, F_T, Δp, p | azul #5AA2FF |
+| Constante da mola e de torção | k, κ | azul-gelo #9CC7FF (nunca o azul de F) |
+| Massa e inércia | m, μ, ρ, I | rosa #FF7EB6 |
+| Fase e ângulo | φ, θ | âmbar #FFC24D |
+| Energia cinética / potencial | K / U | ciano #35D9FF / magenta #EA63FF |
+| Amortecimento | b, γ | vermelho-laranja #FF5A36 |
+| Ritmo no espaço | λ, k da onda | verde-lima #B4F05A |
+| Geometria fixa | ΔL, L, d, r | cinza GEO #B8C4DA |
+| Números, operadores, t, d, 2π | — | branco |
+| Corpos | bloco, mola, parede | aço #7A8696 com borda na cor da grandeza (bloco: borda rosa) |
+
+Superposição e famílias de curvas: laranja-claro #F2A65E, laranja #D2823A, laranja-escuro #B8692E.
+
+### 3. Cabeçalho
+- Linha 1 (pequena, apagada): `OSCILAÇÕES E ONDAS · TÍTULO DO VÍDEO`; linha 2 (branca): título da cena. Watermark à direita.
+- Série pública (ficha e capa): `FÍSICA II · EP. NN · TÍTULO`.
+- Esquerda = aparato (bancada que atravessa o vídeo), direita = conta; gráfico embaixo do aparato.
+
+### 4. Ponte ensino médio → ensino superior (3 passos)
+1. **Como você viu no ensino médio:** cartão com o selo `ENSINO MÉDIO` (borda cinza GEO #B8C4DA) e as fórmulas como costumam ser decoradas, nas cores das grandezas.
+2. **De onde isso vem:** a construção de nível superior, na escada da conta inteira, chega na mesma fórmula; o cartão volta pequeno no canto e ganha um ✓ turquesa.
+3. **O que o ensino médio não mostra:** selo `O QUE O ENSINO MÉDIO NÃO MOSTRA` com borda turquesa #2EE6D0 no ganho que só a ferramenta nova revela.
+- Nunca citar livro na tela ou na fala (fontes só na descrição).
+
+### 5. Pronúncia e notação
+- Na narração: ω "ômega", φ "phi", λ "lâmbda", γ "gama". ξ nunca é pronunciado: na tela, legenda "ξ: deslocamento do ar" na primeira aparição; na fala, "o deslocamento do ar".
+- T é só período; a tensão da corda é F_T. "sen", nunca "sin", na tela.
+
+### 6. 3D
+- Em Three.js, só onde a câmera trabalha (ver a seção "3D: Three.js primeiro" do `AGENTS.md`); massa–mola, gráficos e cordas ficam 2D no Manim.

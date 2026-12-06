@@ -1,121 +1,532 @@
 {
-  "_leia_me": "Série, episódio e assunto de cada unidade, para nomear as pastas de entregas/. Unidades novas dispensam entrada aqui se a ficha.md tiver 'Série pública: NOME · EP. N' e um título '# Assunto'. 'inferido': true = série/episódio deduzidos (confirmar). 'master'/'legendado'/'capa' (caminhos relativos à raiz do repositório) fixam o arquivo quando houver mais de uma versão.",
-  "vid_0001_integracao_por_partes": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 1, "assunto": "Integração por partes"},
-  "vid_0002_integral_substituicao": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 2, "assunto": "Integral por substituição"},
-  "vid_0003_origem_integracao_por_partes": {"serie": "POR TRÁS DA FÓRMULA", "ep": 1, "assunto": "A origem da integração por partes"},
-  "vid_0004_velocidade_instantanea": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 1, "assunto": "Velocidade instantânea"},
-  "vid_0005_aceleracao_centripeta": {"serie": "POR TRÁS DA FÓRMULA", "ep": 2, "assunto": "Aceleração centrípeta"},
-  "vid_0006_cancelamento_ruido": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 2, "assunto": "Cancelamento de ruído"},
-  "vid_0007_campo_anel_carregado": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 3, "assunto": "Campo de um anel carregado"},
-  "vid_0008_campo_espira": {"serie": "POR TRÁS DA FÓRMULA", "ep": 3, "assunto": "Campo de uma espira"},
-  "vid_0009_campo_solenoide": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 3, "assunto": "Campo de um solenoide"},
-  "vid_0010_looping_esfera": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 4, "assunto": "Looping da esfera"},
-  "vid_0011_adiabatica_pv_gama": {"serie": "POR TRÁS DA FÓRMULA", "ep": 4, "assunto": "Adiabática, a origem de PV elevado a gama"},
-  "vid_0012_campo_esfera_nao_uniforme": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 5, "assunto": "Campo de uma esfera não uniforme"},
-  "vid_0013_potencial_poco_duplo": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 4, "assunto": "Potencial de poço duplo"},
-  "vid_0014_momento_inercia_eixos_paralelos": {"serie": "POR TRÁS DA FÓRMULA", "ep": 5, "assunto": "Momento de inércia e eixos paralelos"},
-  "vid_0015_linhas_carga_movimento": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 6, "assunto": "Linhas de carga em movimento"},
-  "vid_0016_torricelli_alcance": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 5, "assunto": "Torricelli, onde furar para o jato ir mais longe"},
-  "vid_0017_bateria_massa_energia": {"serie": "ABSURDO CALCULÁVEL", "ep": 1, "assunto": "Uma bateria carregada pesa mais",
-                                      "legendado": "videos/vid_0017_bateria_massa_energia/renders/vid_0017_bateria_massa_energia_legendado_sem_perdas_v2.mp4"},
-  "vid_0019_chuva_sem_arrasto": {"serie": "ABSURDO CALCULÁVEL", "ep": 2, "assunto": "E se o ar parasse de frear a chuva"},
-  "vid_0024_carga_helice": {"serie": "DA EQUAÇÃO AO FENÔMENO", "ep": 6, "assunto": "Carga em hélice no campo magnético"},
-  "vid_0021_ciclo_termodinamico": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 7, "assunto": "Ciclo termodinâmico"},
-  "vid_0023_angulo_puxar_caixa": {"serie": "EXERCÍCIO RESOLVIDO", "ep": 8, "assunto": "Qual o melhor ângulo para puxar uma caixa"},
-  "vid_0020_integral_dupla_volume": {"serie": "POR TRÁS DA FÓRMULA", "ep": 7, "assunto": "Por que uma integral dupla calcula volume"},
-  "vid_0033_pvnrt": {"serie": "POR TRÁS DA FÓRMULA", "ep": 10, "assunto": "De onde vem PV = nRT"},
-  "yt_0026_funcoes_vetoriais_campos": {"serie": "CÁLCULO III", "ep": 1, "assunto": "Funções a valores vetoriais e campos vetoriais", "numero": "0026", "master": "videos_longos/yt_0026_funcoes_vetoriais_campos/renders/yt_0026_master_final_1080p30.mp4"},
-  "yt_0027_rotacional_divergente": {"serie": "CÁLCULO III", "ep": 2, "assunto": "Rotacional e divergente", "numero": "0027", "master": "videos_longos/yt_0027_rotacional_divergente/renders/yt_0027_master_final_1080p30.mp4"},
-  "yt_0028_limite_continuidade_derivadas_parciais": {"serie": "CÁLCULO III", "ep": 3, "assunto": "Limite, continuidade e derivadas parciais", "numero": "0028", "master": "videos_longos/yt_0028_limite_continuidade_derivadas_parciais/renders/yt_0028_master_final_1080p30.mp4"},
-  "yt_0030_exercicios_modulo_31": {
-    "serie": "CÁLCULO III",
-    "ep": 4,
-    "assunto": "Exercícios do módulo 3.1",
-    "numero": "0030",
-    "master": "videos_longos/yt_0030_exercicios_modulo_31/renders/yt_0030_master_final_1080p30.mp4"
-  },
-  "yt_0031_conteudo_nulo_integrabilidade": {
-    "serie": "CÁLCULO III",
-    "ep": 6,
-    "assunto": "Conteúdo nulo e integrabilidade",
-    "numero": "0031",
-    "master": "videos_longos/yt_0031_conteudo_nulo_integrabilidade/renders/yt_0031_master_final_1080p30.mp4"
-  },
-  "yt_0032_propriedades_integral_dupla": {
-    "serie": "CÁLCULO III",
-    "ep": 7,
-    "assunto": "Propriedades da integral dupla",
-    "numero": "0032",
-    "master": "videos_longos/yt_0032_propriedades_integral_dupla/renders/yt_0032_master_final_1080p30.mp4"
-  },
-  "yt_0034_regioes_gerais_troca_ordem": {
-    "serie": "CÁLCULO III",
-    "ep": 9,
-    "assunto": "Regiões gerais e troca de ordem",
-    "numero": "0034",
-    "master": "videos_longos/yt_0034_regioes_gerais_troca_ordem/renders/yt_0034_master_final_1080p30.mp4"
-  },
-  "yt_0035_exercicios_integral_dupla": {
-    "serie": "CÁLCULO III",
-    "ep": 10,
-    "assunto": "Exercícios de integral dupla",
-    "numero": "0035",
-    "master": "videos_longos/yt_0035_exercicios_integral_dupla/renders/yt_0035_master_final_1080p30.mp4"
-  },
-  "yt_0036_jacobiano_mudanca_variaveis": {
-    "serie": "CÁLCULO III",
-    "ep": 11,
-    "assunto": "Jacobiano e mudança de variáveis",
-    "numero": "0036",
-    "master": "videos_longos/yt_0036_jacobiano_mudanca_variaveis/renders/yt_0036_master_final_1080p30.mp4"
-  },
-  "yt_0037_coordenadas_polares": {
-    "serie": "CÁLCULO III",
-    "ep": 12,
-    "assunto": "Coordenadas polares na integral dupla",
-    "numero": "0037",
-    "master": "videos_longos/yt_0037_coordenadas_polares/renders/yt_0037_master_final_1080p30.mp4"
-  },
-  "yt_0039_exercicios_modulo_34": {
-    "serie": "CÁLCULO III",
-    "ep": 14,
-    "assunto": "Exercícios do módulo 3.4",
-    "numero": "0039",
-    "master": "videos_longos/yt_0039_exercicios_modulo_34/renders/yt_0039_master_final_1080p30.mp4"
-  },
-  "yt_0041_coordenadas_esfericas": {
-    "serie": "CÁLCULO III",
-    "ep": 16,
-    "assunto": "Coordenadas esféricas na integral tripla",
-    "numero": "0041",
-    "master": "videos_longos/yt_0041_coordenadas_esfericas/renders/yt_0041_master_final_1080p30.mp4"
-  },
-  "yt_0043_centro_massa_momento_inercia": {
-    "serie": "CÁLCULO III",
-    "ep": 18,
-    "assunto": "Centro de massa e momento de inércia na integral tripla",
-    "numero": "0043",
-    "master": "videos_longos/yt_0043_centro_massa_momento_inercia/renders/yt_0043_master_final_1080p30.mp4"
-  },
-  "yt_0044_exercicios_integral_tripla": {
-    "serie": "CÁLCULO III",
-    "ep": 19,
-    "assunto": "Exercícios do módulo: integral tripla",
-    "numero": "0044",
-    "master": "videos_longos/yt_0044_exercicios_integral_tripla/renders/yt_0044_master_final_1080p30.mp4"
-  },
-  "yt_0045_integral_linha_campo_vetorial": {
-    "serie": "CÁLCULO III",
-    "ep": 20,
-    "assunto": "Integral de linha de um campo vetorial",
-    "numero": "0045",
-    "master": "videos_longos/yt_0045_integral_linha_campo_vetorial/renders/yt_0045_master_final_1080p30.mp4"
-  },
-  "yt_0046_mudanca_parametro_curvas_por_partes": {
-    "serie": "CÁLCULO III",
-    "ep": 21,
-    "assunto": "Mudança de parâmetro e curvas C¹ por partes",
-    "numero": "0046",
-    "master": "videos_longos/yt_0046_mudanca_parametro_curvas_por_partes/renders/yt_0046_master_final_1080p30.mp4"
-  }
+ "_leia_me": "Série, episódio e assunto de cada unidade, para nomear as pastas de entregas/. Unidades novas dispensam entrada aqui se a ficha.md tiver 'Série pública: NOME · EP. N' e um título '# Assunto'. 'inferido': true = série/episódio deduzidos (confirmar). 'master'/'legendado'/'capa' (caminhos relativos à raiz do repositório) fixam o arquivo quando houver mais de uma versão.",
+ "vid_0001_integracao_por_partes": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 1,
+  "assunto": "Integração por partes"
+ },
+ "vid_0002_integral_substituicao": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 2,
+  "assunto": "Integral por substituição"
+ },
+ "vid_0003_origem_integracao_por_partes": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 1,
+  "assunto": "A origem da integração por partes"
+ },
+ "vid_0004_velocidade_instantanea": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 1,
+  "assunto": "Velocidade instantânea"
+ },
+ "vid_0005_aceleracao_centripeta": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 2,
+  "assunto": "Aceleração centrípeta"
+ },
+ "vid_0006_cancelamento_ruido": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 2,
+  "assunto": "Cancelamento de ruído"
+ },
+ "vid_0007_campo_anel_carregado": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 3,
+  "assunto": "Campo de um anel carregado"
+ },
+ "vid_0008_campo_espira": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 3,
+  "assunto": "Campo de uma espira"
+ },
+ "vid_0009_campo_solenoide": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 3,
+  "assunto": "Campo de um solenoide"
+ },
+ "vid_0010_looping_esfera": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 4,
+  "assunto": "Looping da esfera"
+ },
+ "vid_0011_adiabatica_pv_gama": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 4,
+  "assunto": "Adiabática, a origem de PV elevado a gama"
+ },
+ "vid_0012_campo_esfera_nao_uniforme": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 5,
+  "assunto": "Campo de uma esfera não uniforme"
+ },
+ "vid_0013_potencial_poco_duplo": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 4,
+  "assunto": "Potencial de poço duplo"
+ },
+ "vid_0014_momento_inercia_eixos_paralelos": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 5,
+  "assunto": "Momento de inércia e eixos paralelos"
+ },
+ "vid_0015_linhas_carga_movimento": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 6,
+  "assunto": "Linhas de carga em movimento"
+ },
+ "vid_0016_torricelli_alcance": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 5,
+  "assunto": "Torricelli, onde furar para o jato ir mais longe"
+ },
+ "vid_0017_bateria_massa_energia": {
+  "serie": "ABSURDO CALCULÁVEL",
+  "ep": 1,
+  "assunto": "Uma bateria carregada pesa mais",
+  "legendado": "videos/vid_0017_bateria_massa_energia/renders/vid_0017_bateria_massa_energia_legendado_sem_perdas_v2.mp4"
+ },
+ "vid_0019_chuva_sem_arrasto": {
+  "serie": "ABSURDO CALCULÁVEL",
+  "ep": 2,
+  "assunto": "E se o ar parasse de frear a chuva"
+ },
+ "vid_0024_carga_helice": {
+  "serie": "DA EQUAÇÃO AO FENÔMENO",
+  "ep": 6,
+  "assunto": "Carga em hélice no campo magnético"
+ },
+ "vid_0021_ciclo_termodinamico": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 7,
+  "assunto": "Ciclo termodinâmico"
+ },
+ "vid_0023_angulo_puxar_caixa": {
+  "serie": "EXERCÍCIO RESOLVIDO",
+  "ep": 8,
+  "assunto": "Qual o melhor ângulo para puxar uma caixa"
+ },
+ "vid_0020_integral_dupla_volume": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 7,
+  "assunto": "Por que uma integral dupla calcula volume"
+ },
+ "vid_0033_pvnrt": {
+  "serie": "POR TRÁS DA FÓRMULA",
+  "ep": 10,
+  "assunto": "De onde vem PV = nRT"
+ },
+ "yt_0026_funcoes_vetoriais_campos": {
+  "serie": "CÁLCULO III",
+  "ep": 1,
+  "assunto": "Funções a valores vetoriais e campos vetoriais",
+  "numero": "0026",
+  "master": "videos_longos/yt_0026_funcoes_vetoriais_campos/renders/yt_0026_master_final_1080p30.mp4"
+ },
+ "yt_0027_rotacional_divergente": {
+  "serie": "CÁLCULO III",
+  "ep": 2,
+  "assunto": "Rotacional e divergente",
+  "numero": "0027",
+  "master": "videos_longos/yt_0027_rotacional_divergente/renders/yt_0027_master_final_1080p30.mp4"
+ },
+ "yt_0028_limite_continuidade_derivadas_parciais": {
+  "serie": "CÁLCULO III",
+  "ep": 3,
+  "assunto": "Limite, continuidade e derivadas parciais",
+  "numero": "0028",
+  "master": "videos_longos/yt_0028_limite_continuidade_derivadas_parciais/renders/yt_0028_master_final_1080p30.mp4"
+ },
+ "yt_0030_exercicios_modulo_31": {
+  "serie": "CÁLCULO III",
+  "ep": 4,
+  "assunto": "Exercícios do módulo 3.1",
+  "numero": "0030",
+  "master": "videos_longos/yt_0030_exercicios_modulo_31/renders/yt_0030_master_final_1080p30.mp4"
+ },
+ "yt_0031_conteudo_nulo_integrabilidade": {
+  "serie": "CÁLCULO III",
+  "ep": 6,
+  "assunto": "Conteúdo nulo e integrabilidade",
+  "numero": "0031",
+  "master": "videos_longos/yt_0031_conteudo_nulo_integrabilidade/renders/yt_0031_master_final_1080p30.mp4"
+ },
+ "yt_0032_propriedades_integral_dupla": {
+  "serie": "CÁLCULO III",
+  "ep": 7,
+  "assunto": "Propriedades da integral dupla",
+  "numero": "0032",
+  "master": "videos_longos/yt_0032_propriedades_integral_dupla/renders/yt_0032_master_final_1080p30.mp4"
+ },
+ "yt_0034_regioes_gerais_troca_ordem": {
+  "serie": "CÁLCULO III",
+  "ep": 9,
+  "assunto": "Regiões gerais e troca de ordem",
+  "numero": "0034",
+  "master": "videos_longos/yt_0034_regioes_gerais_troca_ordem/renders/yt_0034_master_final_1080p30.mp4"
+ },
+ "yt_0035_exercicios_integral_dupla": {
+  "serie": "CÁLCULO III",
+  "ep": 10,
+  "assunto": "Exercícios de integral dupla",
+  "numero": "0035",
+  "master": "videos_longos/yt_0035_exercicios_integral_dupla/renders/yt_0035_master_final_1080p30.mp4"
+ },
+ "yt_0036_jacobiano_mudanca_variaveis": {
+  "serie": "CÁLCULO III",
+  "ep": 11,
+  "assunto": "Jacobiano e mudança de variáveis",
+  "numero": "0036",
+  "master": "videos_longos/yt_0036_jacobiano_mudanca_variaveis/renders/yt_0036_master_final_1080p30.mp4"
+ },
+ "yt_0037_coordenadas_polares": {
+  "serie": "CÁLCULO III",
+  "ep": 12,
+  "assunto": "Coordenadas polares na integral dupla",
+  "numero": "0037",
+  "master": "videos_longos/yt_0037_coordenadas_polares/renders/yt_0037_master_final_1080p30.mp4"
+ },
+ "yt_0039_exercicios_modulo_34": {
+  "serie": "CÁLCULO III",
+  "ep": 14,
+  "assunto": "Exercícios do módulo 3.4",
+  "numero": "0039",
+  "master": "videos_longos/yt_0039_exercicios_modulo_34/renders/yt_0039_master_final_1080p30.mp4"
+ },
+ "yt_0041_coordenadas_esfericas": {
+  "serie": "CÁLCULO III",
+  "ep": 16,
+  "assunto": "Coordenadas esféricas na integral tripla",
+  "numero": "0041",
+  "master": "videos_longos/yt_0041_coordenadas_esfericas/renders/yt_0041_master_final_1080p30.mp4"
+ },
+ "yt_0043_centro_massa_momento_inercia": {
+  "serie": "CÁLCULO III",
+  "ep": 18,
+  "assunto": "Centro de massa e momento de inércia na integral tripla",
+  "numero": "0043",
+  "master": "videos_longos/yt_0043_centro_massa_momento_inercia/renders/yt_0043_master_final_1080p30.mp4"
+ },
+ "yt_0044_exercicios_integral_tripla": {
+  "serie": "CÁLCULO III",
+  "ep": 19,
+  "assunto": "Exercícios do módulo: integral tripla",
+  "numero": "0044",
+  "master": "videos_longos/yt_0044_exercicios_integral_tripla/renders/yt_0044_master_final_1080p30.mp4"
+ },
+ "yt_0045_integral_linha_campo_vetorial": {
+  "serie": "CÁLCULO III",
+  "ep": 20,
+  "assunto": "Integral de linha de um campo vetorial",
+  "numero": "0045",
+  "master": "videos_longos/yt_0045_integral_linha_campo_vetorial/renders/yt_0045_master_final_1080p30.mp4"
+ },
+ "yt_0046_mudanca_parametro_curvas_por_partes": {
+  "serie": "CÁLCULO III",
+  "ep": 21,
+  "assunto": "Mudança de parâmetro e curvas C¹ por partes",
+  "numero": "0046",
+  "master": "videos_longos/yt_0046_mudanca_parametro_curvas_por_partes/renders/yt_0046_master_final_1080p30.mp4"
+ },
+ "yt_0047_integral_linha_comprimento_arco": {
+  "serie": "CÁLCULO III",
+  "ep": 22,
+  "assunto": "Integral de linha relativa ao comprimento de arco",
+  "numero": "0047",
+  "master": "videos_longos/yt_0047_integral_linha_comprimento_arco/renders/yt_0047_master_final_1080p30.mp4"
+ },
+ "yt_0048_exercicios_integrais_de_linha": {
+  "serie": "CÁLCULO III",
+  "ep": 23,
+  "assunto": "Exercícios do módulo: integrais de linha",
+  "numero": "0048",
+  "master": "videos_longos/yt_0048_exercicios_integrais_de_linha/renders/yt_0048_master_final_1080p30.mp4"
+ },
+ "yt_0049_campo_conservativo_forma_exata": {
+  "serie": "CÁLCULO III",
+  "ep": 24,
+  "assunto": "Campo conservativo e forma diferencial exata",
+  "numero": "0049",
+  "master": "videos_longos/yt_0049_campo_conservativo_forma_exata/renders/yt_0049_master_final_1080p30.mp4"
+ },
+ "yt_0050_independencia_caminho_potencial": {
+  "serie": "CÁLCULO III",
+  "ep": 25,
+  "assunto": "Independência do caminho e função potencial",
+  "numero": "0050",
+  "master": "videos_longos/yt_0050_independencia_caminho_potencial/renders/yt_0050_master_final_1080p30.mp4"
+ },
+ "yt_0051_condicoes_suficientes_campo_irrotacional": {
+  "serie": "CÁLCULO III",
+  "ep": 26,
+  "assunto": "Condições necessárias e suficientes; campo irrotacional",
+  "numero": "0051",
+  "master": "videos_longos/yt_0051_condicoes_suficientes_campo_irrotacional/renders/yt_0051_master_final_1080p30.mp4"
+ },
+ "yt_0052_conjunto_simplesmente_conexo": {
+  "serie": "CÁLCULO III",
+  "ep": 27,
+  "assunto": "Conjunto simplesmente conexo",
+  "numero": "0052",
+  "master": "videos_longos/yt_0052_conjunto_simplesmente_conexo/renders/yt_0052_master_final_1080p30.mp4"
+ },
+ "yt_0053_exercicios_campos_conservativos": {
+  "serie": "CÁLCULO III",
+  "ep": 28,
+  "assunto": "Exercícios do módulo: campos conservativos",
+  "numero": "0053",
+  "master": "videos_longos/yt_0053_exercicios_campos_conservativos/renders/yt_0053_master_final_1080p30.mp4"
+ },
+ "yt_0054_teorema_green_retangulos": {
+  "serie": "CÁLCULO III",
+  "ep": 29,
+  "assunto": "Teorema de Green para retângulos",
+  "numero": "0054",
+  "master": "videos_longos/yt_0054_teorema_green_retangulos/renders/yt_0054_master_final_1080p30.mp4"
+ },
+ "yt_0055_green_regioes_gerais": {
+  "serie": "CÁLCULO III",
+  "ep": 30,
+  "assunto": "Teorema de Green em regiões gerais",
+  "numero": "0055",
+  "master": "videos_longos/yt_0055_green_regioes_gerais/renders/yt_0055_master_final_1080p30.mp4"
+ },
+ "yt_0056_stokes_divergencia_plano": {
+  "serie": "CÁLCULO III",
+  "ep": 31,
+  "assunto": "Stokes e divergência no plano",
+  "numero": "0056",
+  "master": "videos_longos/yt_0056_stokes_divergencia_plano/renders/yt_0056_master_final_1080p30.mp4"
+ },
+ "yt_0057_exercicios_green": {
+  "serie": "CÁLCULO III",
+  "ep": 32,
+  "assunto": "Exercícios do módulo: Teorema de Green",
+  "numero": "0057",
+  "master": "videos_longos/yt_0057_exercicios_green/renders/yt_0057_master_final_1080p30.mp4"
+ },
+ "yt_0059_area_superficie": {
+  "serie": "CÁLCULO III",
+  "ep": 34,
+  "assunto": "Área de superfície",
+  "numero": "0059",
+  "master": "videos_longos/yt_0059_area_superficie/renders/yt_0059_master_final_1080p30.mp4"
+ },
+ "yt_0058_superficies_plano_tangente": {
+  "serie": "CÁLCULO III",
+  "ep": 33,
+  "assunto": "Superfícies e plano tangente",
+  "numero": "0058",
+  "master": "videos_longos/yt_0058_superficies_plano_tangente/renders/yt_0058_master_final_1080p30.mp4"
+ },
+ "yt_0060_integral_superficie": {
+  "serie": "CÁLCULO III",
+  "ep": 35,
+  "assunto": "Integral de superfície",
+  "numero": "0060",
+  "master": "videos_longos/yt_0060_integral_superficie/renders/yt_0060_master_final_1080p30.mp4"
+ },
+ "yt_0062_fluxo_campo_vetorial": {
+  "serie": "CÁLCULO III",
+  "ep": 37,
+  "assunto": "Fluxo de um campo vetorial",
+  "numero": "0062",
+  "master": "videos_longos/yt_0062_fluxo_campo_vetorial/renders/yt_0062_master_final_1080p30.mp4"
+ },
+ "yt_0061_exercicios_modulo_39": {
+  "serie": "CÁLCULO III",
+  "ep": 36,
+  "assunto": "Exercícios do módulo: Área e integral de superfície",
+  "numero": "0061",
+  "master": "videos_longos/yt_0061_exercicios_modulo_39/renders/yt_0061_master_final_1080p30.mp4"
+ },
+ "yt_0063_teorema_divergencia": {
+  "serie": "CÁLCULO III",
+  "ep": 38,
+  "assunto": "Teorema da divergência",
+  "numero": "0063",
+  "master": "videos_longos/yt_0063_teorema_divergencia/renders/yt_0063_master_final_1080p30.mp4"
+ },
+ "yt_0064_aplicacoes_divergencia_continuidade": {
+  "serie": "CÁLCULO III",
+  "ep": 39,
+  "assunto": "Aplicações do teorema da divergência e equação da continuidade",
+  "numero": "0064",
+  "master": "videos_longos/yt_0064_aplicacoes_divergencia_continuidade/renders/yt_0064_master_final_1080p30.mp4"
+ },
+ "yt_0065_exercicios_modulo_310": {
+  "serie": "CÁLCULO III",
+  "ep": 40,
+  "assunto": "Exercícios do módulo Fluxo e teorema da divergência",
+  "numero": "0065",
+  "master": "videos_longos/yt_0065_exercicios_modulo_310/renders/yt_0065_master_final_1080p30.mp4"
+ },
+ "yt_0066_stokes_enunciado": {
+  "serie": "CÁLCULO III",
+  "ep": 41,
+  "assunto": "Teorema de Stokes no espaço - enunciado e interpretação",
+  "numero": "0066",
+  "master": "videos_longos/yt_0066_stokes_enunciado/renders/yt_0066_master_final_1080p30.mp4"
+ },
+ "yt_0067_stokes_demonstracao_aplicacoes": {
+  "serie": "CÁLCULO III",
+  "ep": 42,
+  "assunto": "Teorema de Stokes: por que vale e para que serve",
+  "numero": "0067",
+  "master": "videos_longos/yt_0067_stokes_demonstracao_aplicacoes/renders/yt_0067_master_final_1080p30.mp4"
+ },
+ "yt_0068_exercicios_modulo_311": {
+  "serie": "CÁLCULO III",
+  "ep": 43,
+  "assunto": "Exercícios do módulo: Teorema de Stokes no espaço",
+  "numero": "0068",
+  "master": "videos_longos/yt_0068_exercicios_modulo_311/renders/yt_0068_master_final_1080p30.mp4"
+ },
+ "yt_0071_harmonicas_identidades": {
+  "serie": "CÁLCULO III",
+  "ep": 46,
+  "assunto": "Funções harmônicas e identidades",
+  "numero": "0071",
+  "master": "videos_longos/yt_0071_harmonicas_identidades/renders/yt_0071_master_final_1080p30.mp4"
+ },
+ "yt_0069_fatores_escala_gradiente_divergente": {
+  "serie": "CÁLCULO III",
+  "ep": 44,
+  "assunto": "Gradiente e divergente em coordenadas curvilíneas",
+  "numero": "0069",
+  "master": "videos_longos/yt_0069_fatores_escala_gradiente_divergente/renders/yt_0069_master_final_1080p30.mp4"
+ },
+ "yt_0070_rotacional_laplaciano_curvilineas": {
+  "serie": "CÁLCULO III",
+  "ep": 45,
+  "assunto": "Rotacional e laplaciano em coordenadas curvilíneas",
+  "numero": "0070",
+  "master": "videos_longos/yt_0070_rotacional_laplaciano_curvilineas/renders/yt_0070_master_final_1080p30.mp4"
+ },
+ "yt_0073_massa_mola_equacao_mhs": {
+  "serie": "FÍSICA II",
+  "ep": 1,
+  "assunto": "Massa–mola e a equação do MHS",
+  "numero": "0073",
+  "master": "videos_longos/yt_0073_massa_mola_equacao_mhs/renders/yt_0073_master_final_1080p30.mp4"
+ },
+ "yt_0072_exercicios_modulo_312": {
+  "serie": "CÁLCULO III",
+  "ep": 47,
+  "assunto": "Exercícios do módulo coordenadas curvilíneas e laplaciano",
+  "numero": "0072",
+  "master": "videos_longos/yt_0072_exercicios_modulo_312/renders/yt_0072_master_final_1080p30.mp4"
+ },
+ "yt_0074_energia_fase_superposicao_mhs": {
+  "serie": "FÍSICA II",
+  "ep": 2,
+  "assunto": "Energia, fase e superposição de MHS",
+  "numero": "0074",
+  "master": "videos_longos/yt_0074_energia_fase_superposicao_mhs/renders/yt_0074_master_final_1080p30.mp4"
+ },
+ "yt_0075_pendulos_simples_fisico_torcao": {
+  "serie": "FÍSICA II",
+  "ep": 3,
+  "assunto": "Pêndulos: simples, físico e de torção",
+  "numero": "0075",
+  "master": "videos_longos/yt_0075_pendulos_simples_fisico_torcao/renders/yt_0075_master_final_1080p30.mp4"
+ },
+ "yt_0076_pequenas_oscilacoes_minimo": {
+  "serie": "FÍSICA II",
+  "ep": 4,
+  "assunto": "Pequenas oscilações em torno de um mínimo",
+  "numero": "0076",
+  "master": "videos_longos/yt_0076_pequenas_oscilacoes_minimo/renders/yt_0076_master_final_1080p30.mp4"
+ },
+ "yt_0077_exercicios_modulo_mhs": {
+  "serie": "FÍSICA II",
+  "ep": 5,
+  "assunto": "Exercícios do módulo: movimento harmônico simples",
+  "numero": "0077",
+  "master": "videos_longos/yt_0077_exercicios_modulo_mhs/renders/yt_0077_master_final_1080p30.mp4"
+ },
+ "yt_0078_oscilacoes_amortecidas_tres_regimes": {
+  "serie": "FÍSICA II",
+  "ep": 6,
+  "assunto": "Oscilações amortecidas: os três regimes",
+  "numero": "0078",
+  "master": "videos_longos/yt_0078_oscilacoes_amortecidas_tres_regimes/renders/yt_0078_master_final_1080p30.mp4"
+ },
+ "yt_0082_osciladores_acoplados_modos_normais": {
+  "serie": "FÍSICA II",
+  "ep": 10,
+  "assunto": "Dois osciladores acoplados e modos normais",
+  "numero": "0082",
+  "master": "videos_longos/yt_0082_osciladores_acoplados_modos_normais/renders/yt_0082_master_final_1080p30.mp4"
+ },
+ "yt_0081_exercicios_amortecidas_forcadas": {
+  "serie": "FÍSICA II",
+  "ep": 9,
+  "assunto": "Exercícios do módulo: oscilações amortecidas e forçadas",
+  "numero": "0081",
+  "master": "videos_longos/yt_0081_exercicios_amortecidas_forcadas/renders/yt_0081_master_final_1080p30.mp4"
+ },
+ "yt_0080_fator_qualidade_largura_energia": {
+  "serie": "FÍSICA II",
+  "ep": 8,
+  "assunto": "Fator de qualidade, largura e energia",
+  "numero": "0080",
+  "master": "videos_longos/yt_0080_fator_qualidade_largura_energia/renders/yt_0080_master_final_1080p30.mp4"
+ },
+ "yt_0083_batimento_troca_energia": {
+  "serie": "FÍSICA II",
+  "ep": 11,
+  "assunto": "Batimento como troca de energia",
+  "numero": "0083",
+  "master": "videos_longos/yt_0083_batimento_troca_energia/renders/final/yt_0083_master_1080p30.mp4"
+ },
+ "yt_0084_cadeia_n_massas_corda": {
+  "serie": "FÍSICA II",
+  "ep": 12,
+  "assunto": "Cadeia de N massas e a corda",
+  "numero": "0084",
+  "master": "videos_longos/yt_0084_cadeia_n_massas_corda/renders/yt_0084_master_1080p30.mp4"
+ },
+ "yt_0085_exercicios_acopladas_modos": {
+  "serie": "FÍSICA II",
+  "ep": 13,
+  "assunto": "Exercícios do módulo oscilações acopladas e modos normais",
+  "numero": "0085",
+  "master": "videos_longos/yt_0085_exercicios_acopladas_modos/renders/final/yt_0085_master_1080p30.mp4"
+ },
+ "yt_0086_pulsos_ondas_progressivas": {
+  "serie": "FÍSICA II",
+  "ep": 14,
+  "assunto": "Pulsos e ondas progressivas",
+  "numero": "0086",
+  "master": "videos_longos/yt_0086_pulsos_ondas_progressivas/renders/final/yt_0086_master_1080p30.mp4"
+ },
+ "yt_0079_oscilador_forcado_ressonancia": {
+  "serie": "FÍSICA II",
+  "ep": 7,
+  "assunto": "Oscilador forçado, transiente e ressonância",
+  "numero": "0079",
+  "master": "videos_longos/yt_0079_oscilador_forcado_ressonancia/renders/yt_0079_master_final_1080p30.mp4"
+ },
+ "yt_0087_equacao_onda_cordas": {
+  "serie": "FÍSICA II",
+  "ep": 15,
+  "assunto": "Equação de onda em cordas",
+  "numero": "0087",
+  "master": "videos_longos/yt_0087_equacao_onda_cordas/renders/final/yt_0087_master_1080p30.mp4"
+ },
+ "yt_0088_energia_potencia_intensidade": {
+  "serie": "FÍSICA II",
+  "ep": 16,
+  "assunto": "Energia, potência e intensidade de uma onda",
+  "numero": "0088",
+  "master": "videos_longos/yt_0088_energia_potencia_intensidade/renders/final/yt_0088_master_1080p30.mp4"
+ },
+ "yt_0089_reflexao_transmissao_ondas_2d": {
+  "serie": "FÍSICA II",
+  "ep": 17,
+  "assunto": "Reflexão, transmissão e ondas em 2D",
+  "numero": "0089",
+  "master": "videos_longos/yt_0089_reflexao_transmissao_ondas_2d/renders/final/yt_0089_master_1080p30.mp4"
+ }
 }

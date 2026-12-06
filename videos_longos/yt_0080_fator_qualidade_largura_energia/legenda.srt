@@ -1,0 +1,1613 @@
+1
+00:00:00,180 --> 00:00:03,620
+Olha essas duas bancadas
+iguaizinhas: mesmo bloco,
+
+2
+00:00:03,660 --> 00:00:07,780
+mesma mola, mesmo motor. A única
+diferença está no amortecedor.
+
+3
+00:00:07,820 --> 00:00:10,280
+Em cima, o pistão mexe dentro da água.
+
+4
+00:00:10,320 --> 00:00:15,200
+Embaixo, dentro do ar. Agora puxa os
+dois blocos dez centímetros e solta.
+
+5
+00:00:15,240 --> 00:00:19,060
+Depois de oito idas e voltas,
+o da água praticamente parou:
+
+6
+00:00:19,100 --> 00:00:23,599
+sobrou só quatro por cento. Enquanto isso,
+o do ar continua balançando com quase
+
+7
+00:00:23,639 --> 00:00:27,460
+metade do tamanho inicial. Agora
+liga o motor nas duas bancadas,
+
+8
+00:00:27,500 --> 00:00:30,660
+sacudindo a ponta da mola
+com meio centímetro de curso,
+
+9
+00:00:30,700 --> 00:00:35,200
+bem no ritmo próprio do bloco. O do ar
+balança quatro vezes mais que o da água:
+
+10
+00:00:35,240 --> 00:00:38,200
+quase dezesseis centímetros
+contra apenas quatro.
+
+11
+00:00:38,240 --> 00:00:41,840
+Até aqui, nenhuma surpresa:
+menos atrito, mais balanço.
+
+12
+00:00:41,880 --> 00:00:45,780
+Só que agora o motor erra o ritmo,
+só cinco por cento mais devagar.
+
+13
+00:00:45,820 --> 00:00:49,460
+O da água quase nem percebe,
+continua com oitenta e dois por cento.
+
+14
+00:00:49,500 --> 00:00:52,300
+Já o do ar despenca
+para menos de um terço.
+
+15
+00:00:52,340 --> 00:00:57,140
+Então quem demora mais para parar sozinho
+é justamente quem fica mais exigente com o
+
+16
+00:00:57,180 --> 00:01:00,200
+ritmo. Por quê?
+Bem-vindos ao Parallax Lab.
+
+17
+00:01:00,240 --> 00:01:03,940
+Hoje a gente descobre que um número
+só responde às duas perguntas:
+
+18
+00:01:03,980 --> 00:01:08,440
+quanto tempo o oscilador toca sozinho
+e quão exigente ele é com o ritmo.
+
+19
+00:01:08,480 --> 00:01:10,880
+No vídeo passado, vimos o efeito do motor.
+
+20
+00:01:10,920 --> 00:01:15,200
+Quando ele sacode um oscilador com atrito,
+a amplitude forma um pico perto da
+
+21
+00:01:15,240 --> 00:01:19,280
+frequência natural. E com menos atrito
+esse pico não fica só mais alto:
+
+22
+00:01:19,320 --> 00:01:22,340
+ele fica mais fino. Hoje
+vamos medir essa largura,
+
+23
+00:01:22,380 --> 00:01:27,080
+descobrir para onde vai a energia que o
+motor gasta e juntar tudo num número só,
+
+24
+00:01:27,120 --> 00:01:30,120
+a régua que os engenheiros
+usam para avaliar um oscilador.
+
+25
+00:01:30,160 --> 00:01:33,420
+No ensino médio, essa história
+aparece em três frases curtas.
+
+26
+00:01:33,460 --> 00:01:36,560
+A ressonância é o lugar onde
+a amplitude fica máxima.
+
+27
+00:01:36,600 --> 00:01:39,760
+O atrito é quem transforma
+energia mecânica em calor.
+
+28
+00:01:39,800 --> 00:01:43,920
+E sintonizar o rádio é escolher uma
+frequência e deixar as outras de fora.
+
+29
+00:01:43,960 --> 00:01:47,600
+Tudo certo. Só que ficam no ar
+três perguntas sem resposta.
+
+30
+00:01:47,640 --> 00:01:49,980
+Máxima quanto? Larga quanto?
+
+31
+00:01:50,020 --> 00:01:53,240
+E quanta energia o motor gasta
+para manter aquilo balançando?
+
+32
+00:01:53,280 --> 00:01:57,140
+É isso que a gente vai medir agora. Daqui
+em diante a gente fica com a bancada da
+
+33
+00:01:57,180 --> 00:02:00,340
+água, agora com o motor no
+curso de dois centímetros,
+
+34
+00:02:00,380 --> 00:02:03,660
+onde o bloco balança quase
+dezesseis centímetros no ritmo.
+
+35
+00:02:03,700 --> 00:02:07,960
+Vamos começar pela energia. A energia
+mecânica do bloco é a soma que você já
+
+36
+00:02:08,000 --> 00:02:12,740
+conhece: a cinética do movimento mais
+a potencial elástica guardada na mola.
+
+37
+00:02:12,780 --> 00:02:15,470
+Para ver como ela varia, deriva no tempo.
+
+38
+00:02:15,540 --> 00:02:19,800
+A regra da cadeia derruba o quadrado,
+corta o fator meio e faz a velocidade
+
+39
+00:02:19,840 --> 00:02:23,220
+multiplicar os dois termos.
+Coloca a velocidade em evidência.
+
+40
+00:02:23,260 --> 00:02:27,120
+E dentro do parêntese aparece um
+pedaço da própria equação do movimento:
+
+41
+00:02:27,160 --> 00:02:31,860
+massa vezes aceleração mais força da mola
+é igual à força do motor menos o freio do
+
+42
+00:02:31,900 --> 00:02:36,400
+amortecedor. Resultado: a energia muda
+pela potência que o motor entrega,
+
+43
+00:02:36,440 --> 00:02:40,000
+força vezes velocidade, menos a
+potência que o amortecedor queima,
+
+44
+00:02:40,040 --> 00:02:42,260
+proporcional ao quadrado da velocidade.
+
+45
+00:02:42,300 --> 00:02:45,130
+Pensa numa conta de banco:
+entra o depósito do motor,
+
+46
+00:02:45,240 --> 00:02:48,560
+sai o saque contínuo do atrito.
+Olha o medidor do lado do bloco:
+
+47
+00:02:48,600 --> 00:02:52,880
+ele não dispara nem zera, mesmo com o
+motor empurrando e o amortecedor freando o
+
+48
+00:02:52,920 --> 00:02:56,390
+tempo todo. Então quanto
+entra e quanto sai, em média?
+
+49
+00:02:56,440 --> 00:03:00,820
+Antes dessa conta, vale um atalho visual
+para duas médias que vão aparecer o tempo
+
+50
+00:03:00,860 --> 00:03:03,400
+todo. Você já conhece a
+identidade fundamental:
+
+51
+00:03:03,440 --> 00:03:06,020
+cosseno ao quadrado mais
+seno ao quadrado dá um,
+
+52
+00:03:06,060 --> 00:03:10,300
+em qualquer instante. Repara que os dois
+gráficos são o mesmo desenho deslocado de
+
+53
+00:03:10,340 --> 00:03:14,140
+um quarto de volta, então num ciclo
+inteiro eles têm a mesma média.
+
+54
+00:03:14,180 --> 00:03:17,740
+Se as duas médias são iguais e
+somam um, cada uma vale meio.
+
+55
+00:03:17,780 --> 00:03:22,040
+Dá para ver direto no desenho: as sobras
+de cima encaixam certinho nos buracos de
+
+56
+00:03:22,080 --> 00:03:25,060
+baixo, deixando uma faixa
+reta bem na altura de meio.
+
+57
+00:03:25,100 --> 00:03:29,860
+Agora a segunda média. O produto do seno
+pelo cosseno é meio seno do dobro do
+
+58
+00:03:29,900 --> 00:03:33,620
+ângulo. Ele passa metade do
+ciclo positivo e metade negativo,
+
+59
+00:03:33,660 --> 00:03:37,960
+com a mesma área de cada lado. Por
+isso, a média dele num ciclo é zero.
+
+60
+00:03:38,000 --> 00:03:42,800
+Guarda esse par: média do quadrado vale
+meio, média do produto cruzado vale zero.
+
+61
+00:03:42,840 --> 00:03:45,700
+Vamos começar pelo amortecedor.
+No regime estacionário,
+
+62
+00:03:45,740 --> 00:03:50,120
+o bloco faz um cosseno no ritmo do motor,
+com aquela amplitude e aquele atraso que a
+
+63
+00:03:50,160 --> 00:03:54,620
+gente já sabe calcular. Derivando no
+tempo, a frequência ω cai para fora e o
+
+64
+00:03:54,660 --> 00:03:57,640
+cosseno vira menos seno:
+essa é a velocidade.
+
+65
+00:03:57,680 --> 00:04:01,480
+Elevando ao quadrado, a potência
+do amortecedor junta a constante de
+
+66
+00:04:01,520 --> 00:04:05,820
+amortecimento com o quadrado da
+frequência, o quadrado da amplitude e o
+
+67
+00:04:05,860 --> 00:04:08,880
+seno ao quadrado. Repara
+que ela nunca fica negativa:
+
+68
+00:04:08,920 --> 00:04:11,859
+o amortecedor só tira
+energia, nunca devolve.
+
+69
+00:04:11,899 --> 00:04:14,840
+E na média de um ciclo,
+o seno ao quadrado vira meio:
+
+70
+00:04:14,880 --> 00:04:19,460
+ou seja, ele queima, em média, metade
+da constante de amortecimento vezes o
+
+71
+00:04:19,500 --> 00:04:22,240
+quadrado da frequência e
+o quadrado da amplitude,
+
+72
+00:04:22,280 --> 00:04:26,350
+a cada segundo. Esse é o calor que
+vai esquentando o líquido do cilindro.
+
+73
+00:04:26,500 --> 00:04:31,320
+Agora o outro lado: o motor. A potência
+dele é simplesmente a força do motor
+
+74
+00:04:31,360 --> 00:04:35,200
+vezes a velocidade. Abre o seno da
+diferença: a conta se parte em dois
+
+75
+00:04:35,240 --> 00:04:39,440
+pedaços, um com seno vezes cosseno
+e outro com cosseno ao quadrado.
+
+76
+00:04:39,480 --> 00:04:43,990
+Na média de um ciclo, o produto cruzado
+zera e o cosseno ao quadrado vira meio.
+
+77
+00:04:44,100 --> 00:04:48,940
+Sobra a potência média entregue pelo
+motor: metade da força máxima vezes ω,
+
+78
+00:04:48,980 --> 00:04:51,720
+vezes a amplitude, vezes o seno do atraso.
+
+79
+00:04:51,760 --> 00:04:54,880
+Esse seno mede o alinhamento
+entre a força e a velocidade,
+
+80
+00:04:54,920 --> 00:04:58,590
+e equivale ao que os circuitos
+elétricos chamam de fator de potência.
+
+81
+00:04:58,660 --> 00:05:01,370
+Agora olha o triângulo dos
+ponteiros que a gente montou:
+
+82
+00:05:01,440 --> 00:05:06,060
+nele, o cateto do atrito é a constante
+de amortecimento vezes ω vezes a
+
+83
+00:05:06,100 --> 00:05:08,920
+amplitude, e a hipotenusa
+é a força máxima.
+
+84
+00:05:08,960 --> 00:05:11,700
+Logo, o seno do atraso é um sobre o outro.
+
+85
+00:05:11,740 --> 00:05:16,740
+Substituindo, a força máxima cancela e a
+potência média do motor fica idêntica à do
+
+86
+00:05:16,780 --> 00:05:20,820
+amortecedor. No regime estacionário,
+o motor não acumula nada no bloco:
+
+87
+00:05:20,860 --> 00:05:24,650
+ele só paga a conta do atrito.
+Tudo o que entra sai como calor,
+
+88
+00:05:24,700 --> 00:05:28,500
+volta após volta. É o ensino médio
+dizendo que o atrito vira calor,
+
+89
+00:05:28,540 --> 00:05:32,820
+agora com a conta exata de quanto.
+E na ressonância dá para ir além da média,
+
+90
+00:05:32,860 --> 00:05:35,880
+olhando instante por instante.
+Bem no ritmo natural,
+
+91
+00:05:35,920 --> 00:05:39,680
+o atraso é um quarto de volta,
+então o deslocamento vira um seno.
+
+92
+00:05:39,720 --> 00:05:44,500
+Derivando, a velocidade vira um cosseno,
+andando exatamente no passo da força.
+
+93
+00:05:44,540 --> 00:05:48,570
+Assim, a potência do motor fica
+cosseno ao quadrado o tempo todo,
+
+94
+00:05:48,620 --> 00:05:53,080
+sempre positiva ou zero. E como na
+ressonância a força máxima empata com o
+
+95
+00:05:53,120 --> 00:05:56,040
+termo do atrito, o motor
+entrega, a cada instante,
+
+96
+00:05:56,080 --> 00:05:59,720
+exatamente o que o amortecedor queima.
+Olha os dois gráficos na tela:
+
+97
+00:05:59,760 --> 00:06:03,120
+são a mesmíssima curva.
+Com entrada e saída empatadas,
+
+98
+00:06:03,160 --> 00:06:07,520
+a energia guardada trava parada:
+a cinética oscila com cosseno ao quadrado,
+
+99
+00:06:07,560 --> 00:06:12,480
+a potencial com seno ao quadrado, e como
+a constante da mola é massa vezes ω₀
+
+100
+00:06:12,520 --> 00:06:15,390
+ao quadrado, a soma fecha
+num valor constante.
+
+101
+00:06:15,440 --> 00:06:19,720
+A mola e a inércia trocam energia
+entre si em perfeito compasso,
+
+102
+00:06:19,760 --> 00:06:23,130
+e o motor só cobre o
+atrito. E fora do ritmo?
+
+103
+00:06:23,240 --> 00:06:27,600
+Aí a energia guardada sobe e desce,
+e o motor entra num cabo de guerra:
+
+104
+00:06:27,640 --> 00:06:31,240
+passa parte da volta dando
+energia e parte pegando de volta.
+
+105
+00:06:31,280 --> 00:06:34,440
+Quanto mais longe do ritmo,
+maior esse vai e volta.
+
+106
+00:06:34,480 --> 00:06:38,860
+É isso que o ensino médio não mostra: a
+ressonância é o único ritmo em que o motor
+
+107
+00:06:38,900 --> 00:06:43,640
+nunca recebe energia de volta. Agora dá
+para desenhar quanto o motor gasta em cada
+
+108
+00:06:43,680 --> 00:06:47,060
+ritmo. A potência média usa
+a constante de amortecimento,
+
+109
+00:06:47,100 --> 00:06:50,100
+o quadrado da frequência
+e o quadrado da amplitude.
+
+110
+00:06:50,140 --> 00:06:54,360
+E do vídeo anterior, a amplitude ao
+quadrado do oscilador forçado traz a força
+
+111
+00:06:54,400 --> 00:06:57,200
+máxima ao quadrado sobre
+o denominador com mola,
+
+112
+00:06:57,240 --> 00:07:00,720
+inércia e atrito. Substituindo,
+surge essa fração.
+
+113
+00:07:00,760 --> 00:07:05,500
+Grande, mas não assusta. Agora olha o
+truque: divide em cima e embaixo por
+
+114
+00:07:05,540 --> 00:07:08,500
+ω ao quadrado. A frequência
+some do numerador e,
+
+115
+00:07:08,540 --> 00:07:11,680
+embaixo, fica trancada num
+único parêntese ao quadrado:
+
+116
+00:07:11,720 --> 00:07:14,000
+a disputa entre a mola e a inércia.
+
+117
+00:07:14,040 --> 00:07:18,360
+Como um quadrado nunca é negativo, o
+denominador é mínimo quando esse parêntese
+
+118
+00:07:18,400 --> 00:07:21,600
+zera. E ele zera exatamente
+na frequência natural,
+
+119
+00:07:21,640 --> 00:07:26,240
+cravando ali o pico da potência. Sem
+"quase": o pico da amplitude escorrega um
+
+120
+00:07:26,280 --> 00:07:30,320
+pouquinho para a esquerda, mas o
+da potência fica cravado em ω₀.
+
+121
+00:07:30,360 --> 00:07:32,620
+Olha a curva nascendo da
+esquerda para a direita.
+
+122
+00:07:32,660 --> 00:07:37,440
+Na nossa bancada com água, o pico é a
+força máxima ao quadrado sobre duas vezes
+
+123
+00:07:37,480 --> 00:07:40,680
+a constante de amortecimento:
+zero vírgula dois watt.
+
+124
+00:07:40,720 --> 00:07:45,180
+Um quinto de watt, e é só isso que
+mantém o bloco balançando quase dezesseis
+
+125
+00:07:45,220 --> 00:07:49,840
+centímetros. Agora, como medir com
+rigor se um pico é largo ou fino?
+
+126
+00:07:49,880 --> 00:07:54,020
+A convenção mais usada na física e na
+engenharia é olhar onde a potência cai à
+
+127
+00:07:54,060 --> 00:07:56,580
+metade da altura. Essa é a nossa régua.
+
+128
+00:07:56,620 --> 00:08:00,040
+Igualando a potência à metade do
+máximo, o raciocínio é direto:
+
+129
+00:08:00,080 --> 00:08:03,460
+para a fração cair pela metade,
+o denominador precisa dobrar.
+
+130
+00:08:03,500 --> 00:08:07,200
+Então o colchete de baixo tem que valer
+o dobro do quadrado da constante de
+
+131
+00:08:07,240 --> 00:08:12,120
+amortecimento. Tira um quadrado de cada
+lado: o termo da inércia menos o da mola,
+
+132
+00:08:12,160 --> 00:08:16,900
+ao quadrado, empata com o quadrado do
+atrito, logo ele mesmo vale mais ou
+
+133
+00:08:16,940 --> 00:08:20,320
+menos a constante de amortecimento.
+Multiplicando por ω,
+
+134
+00:08:20,360 --> 00:08:23,840
+nascem duas equações do segundo
+grau, uma para cada sinal.
+
+135
+00:08:23,880 --> 00:08:26,980
+Bhaskara nas duas, ficando
+só com a raiz positiva:
+
+136
+00:08:27,020 --> 00:08:30,700
+repara que a frequência de baixo e a
+de cima têm o mesmo bloco com a raiz
+
+137
+00:08:30,740 --> 00:08:33,300
+quadrada, mudando apenas
+o sinal do atrito.
+
+138
+00:08:33,340 --> 00:08:37,800
+Então, na hora de subtrair, a raiz
+quadrada inteira vai embora e a largura do
+
+139
+00:08:37,840 --> 00:08:41,980
+pico sobra limpíssima: só a constante
+de amortecimento sobre a massa.
+
+140
+00:08:42,020 --> 00:08:45,760
+Exato, sem aproximação nenhuma,
+e a mola nem aparece:
+
+141
+00:08:45,800 --> 00:08:49,110
+quem dita a largura é só o
+atrito por unidade de massa.
+
+142
+00:08:49,160 --> 00:08:51,700
+Ainda sai um detalhe
+bonito dessas duas raízes:
+
+143
+00:08:51,740 --> 00:08:54,260
+multiplicando a frequência
+de baixo pela de cima,
+
+144
+00:08:54,300 --> 00:08:58,320
+os termos com o atrito se
+cancelam e sobra ω₀ ao quadrado.
+
+145
+00:08:58,360 --> 00:09:02,720
+A frequência natural fica no centro do
+pico, no sentido da média geométrica.
+
+146
+00:09:02,760 --> 00:09:07,500
+Vamos aos números da bancada. Na água,
+divide o atrito pela massa e a largura dá
+
+147
+00:09:07,540 --> 00:09:09,880
+zero vírgula oito radiano por segundo.
+
+148
+00:09:09,920 --> 00:09:12,440
+O pico se espalha em volta
+da frequência natural,
+
+149
+00:09:12,480 --> 00:09:16,090
+de pouco menos de seis até
+pouco mais de seis vírgula sete.
+
+150
+00:09:16,160 --> 00:09:19,160
+Agora olha a curva do ar:
+como o atrito é um quarto,
+
+151
+00:09:19,200 --> 00:09:23,240
+a largura também é um quarto, zero
+vírgula dois radiano por segundo.
+
+152
+00:09:23,280 --> 00:09:25,940
+É exatamente o que a
+bancada do começo mostrou:
+
+153
+00:09:25,980 --> 00:09:30,120
+errar o ritmo em cinco por cento, pouco
+mais de zero vírgula três radiano por
+
+154
+00:09:30,160 --> 00:09:33,120
+segundo, ainda cai dentro
+do pico largo da água,
+
+155
+00:09:33,160 --> 00:09:35,820
+mas já joga o bloco
+fora do pico fino do ar.
+
+156
+00:09:35,860 --> 00:09:40,020
+E como a potência média é proporcional
+ao quadrado da velocidade máxima,
+
+157
+00:09:40,060 --> 00:09:44,840
+que é ω vezes a amplitude, metade da
+potência equivale a dividir a velocidade
+
+158
+00:09:44,880 --> 00:09:48,320
+por raiz de dois, cerca de
+setenta e um por cento do máximo.
+
+159
+00:09:48,360 --> 00:09:52,600
+Por isso muita gente mede a largura de uma
+ressonância a setenta e um por cento da
+
+160
+00:09:52,640 --> 00:09:56,000
+altura. Agora a virada que
+responde à pergunta do começo.
+
+161
+00:09:56,040 --> 00:09:58,560
+Desliga o motor e deixa o bloco sozinho.
+
+162
+00:09:58,600 --> 00:10:01,580
+Lembra das oscilações
+amortecidas? Com pouco atrito,
+
+163
+00:10:01,620 --> 00:10:04,700
+a amplitude cai como uma
+exponencial com taxa γ,
+
+164
+00:10:04,740 --> 00:10:08,000
+que é a constante de amortecimento
+sobre duas vezes a massa.
+
+165
+00:10:08,040 --> 00:10:10,700
+Como a energia vai com
+o quadrado da amplitude,
+
+166
+00:10:10,740 --> 00:10:15,600
+o expoente dobra: a energia cai com a taxa
+constante de amortecimento sobre massa.
+
+167
+00:10:15,640 --> 00:10:19,240
+Por isso, o tempo para a energia
+cair a trinta e sete por cento,
+
+168
+00:10:19,280 --> 00:10:23,080
+um sobre o número de Euler, é a massa
+sobre a constante de amortecimento:
+
+169
+00:10:23,120 --> 00:10:26,860
+um vírgula vinte e cinco segundo
+na água, cinco segundos no ar.
+
+170
+00:10:26,900 --> 00:10:29,840
+Agora multiplica esse
+tempo pela largura do pico:
+
+171
+00:10:29,880 --> 00:10:34,560
+dá exatamente um. A mesmíssima razão,
+constante de amortecimento sobre
+
+172
+00:10:34,600 --> 00:10:39,420
+massa, aparece nos dois lados. Quem
+demora quatro vezes mais para parar tem,
+
+173
+00:10:39,460 --> 00:10:42,510
+obrigatoriamente, um pico
+quatro vezes mais fino.
+
+174
+00:10:42,560 --> 00:10:45,040
+Essa é a resposta que o
+ensino médio não mostra:
+
+175
+00:10:45,080 --> 00:10:49,500
+o tempo que um oscilador toca sozinho e
+a largura da ressonância dele são a mesma
+
+176
+00:10:49,540 --> 00:10:52,520
+informação. Então vamos
+dar nome a essa informação.
+
+177
+00:10:52,560 --> 00:10:56,880
+Os físicos definem o fator de qualidade,
+que aparece na tela pela letra Q,
+
+178
+00:10:56,920 --> 00:11:01,700
+como dois π vezes a energia guardada no
+oscilador dividida pela energia que ele
+
+179
+00:11:01,740 --> 00:11:05,200
+perde a cada ciclo. Esse
+dois π parece detalhe agora,
+
+180
+00:11:05,240 --> 00:11:07,420
+mas já já limpa todas as contas.
+
+181
+00:11:07,460 --> 00:11:11,660
+Pensa num reservatório: de um lado,
+quanta energia fica guardada balançando;
+
+182
+00:11:11,700 --> 00:11:16,500
+do outro, quanto vaza por volta. Um
+oscilador bom guarda muito e perde pouco.
+
+183
+00:11:16,540 --> 00:11:21,120
+Na ressonância, a energia guardada é
+aquela metade da constante da mola vezes
+
+184
+00:11:21,160 --> 00:11:23,400
+amplitude ao quadrado, parada no tempo.
+
+185
+00:11:23,440 --> 00:11:26,840
+E a perda por ciclo é a
+potência média vezes o período:
+
+186
+00:11:26,880 --> 00:11:31,860
+trocando o período por dois π sobre
+ω₀, um ω corta e sobra π vezes
+
+187
+00:11:31,900 --> 00:11:36,300
+a constante de amortecimento,
+vezes ω₀, vezes amplitude ao quadrado.
+
+188
+00:11:36,340 --> 00:11:39,000
+Na nossa água, com quase
+dezesseis centímetros,
+
+189
+00:11:39,040 --> 00:11:42,100
+o reservatório guarda zero
+vírgula vinte e cinco joule.
+
+190
+00:11:42,140 --> 00:11:46,040
+E a cada volta escoam zero vírgula
+dois joule pelo amortecedor,
+
+191
+00:11:46,080 --> 00:11:49,980
+que o motor repõe. Quase tudo o
+que está guardado vaza numa volta:
+
+192
+00:11:50,020 --> 00:11:52,360
+a água é um oscilador bem ruinzinho.
+
+193
+00:11:52,400 --> 00:11:57,200
+Agora vamos juntar os dois pedaços. Monta
+a fração com energia guardada em cima e
+
+194
+00:11:57,240 --> 00:12:00,840
+perda por ciclo embaixo.
+O dois π corta com o π e o meio,
+
+195
+00:12:00,880 --> 00:12:03,700
+e a amplitude ao quadrado
+sai de cima e de baixo:
+
+196
+00:12:03,740 --> 00:12:08,140
+sobra a constante da mola sobre a
+constante de amortecimento vezes ω₀.
+
+197
+00:12:08,180 --> 00:12:11,500
+Como a amplitude cancelou, esse
+número é do próprio oscilador,
+
+198
+00:12:11,540 --> 00:12:16,060
+não depende do motor. Trocando a
+constante da mola por massa vezes ω₀ ao
+
+199
+00:12:16,100 --> 00:12:20,620
+quadrado, um ω cancela: o fator
+de qualidade fica massa vezes
+
+200
+00:12:20,660 --> 00:12:23,450
+ω₀ sobre a constante de amortecimento.
+
+201
+00:12:23,500 --> 00:12:26,430
+Ou, escrito só com o que
+a gente mede na bancada:
+
+202
+00:12:26,480 --> 00:12:31,170
+raiz da constante da mola vezes a massa,
+sobre a constante de amortecimento.
+
+203
+00:12:31,300 --> 00:12:36,410
+Mola dura e bloco pesado guardam
+energia; amortecedor forte joga fora.
+
+204
+00:12:36,480 --> 00:12:39,380
+Na água, essa conta fecha
+em sete vírgula nove.
+
+205
+00:12:39,420 --> 00:12:43,600
+No ar, com um quarto do atrito,
+sobe para trinta e um vírgula seis:
+
+206
+00:12:43,640 --> 00:12:47,040
+quatro vezes mais.
+Um número puro, sem unidade,
+
+207
+00:12:47,080 --> 00:12:49,460
+que agora vai responder
+tudo o que a gente viu.
+
+208
+00:12:49,500 --> 00:12:52,160
+Esse número aparece com
+três caras diferentes.
+
+209
+00:12:52,200 --> 00:12:54,980
+Primeira cara: altura.
+Olha o primeiro painel.
+
+210
+00:12:55,020 --> 00:12:58,460
+A amplitude no ritmo dividida
+pela amplitude bem devagar,
+
+211
+00:12:58,500 --> 00:13:03,120
+quando o bloco só acompanha o curso da
+mão, devolve exatamente a mesma fração:
+
+212
+00:13:03,160 --> 00:13:06,720
+o fator de qualidade. Na bancada
+com curso de dois centímetros,
+
+213
+00:13:06,760 --> 00:13:10,880
+o pico era quase dezesseis:
+sete vírgula nove vezes mais.
+
+214
+00:13:10,920 --> 00:13:15,560
+A ressonância multiplica o curso do
+motor exatamente pelo fator de qualidade.
+
+215
+00:13:15,600 --> 00:13:17,990
+Está respondido o "máxima quanto".
+
+216
+00:13:18,080 --> 00:13:21,260
+Segunda cara: largura.
+Passa para o segundo painel.
+
+217
+00:13:21,300 --> 00:13:25,580
+A frequência natural dividida pela
+largura do pico cai na mesma fórmula:
+
+218
+00:13:25,620 --> 00:13:29,020
+massa vezes ω₀ sobre a
+constante de amortecimento.
+
+219
+00:13:29,060 --> 00:13:32,200
+Divide a frequência natural
+pela largura na água e cai,
+
+220
+00:13:32,240 --> 00:13:36,400
+de novo, em sete vírgula nove. Um
+oscilador com fator de qualidade igual a
+
+221
+00:13:36,440 --> 00:13:40,220
+mil tem um pico com apenas um
+milésimo da frequência de largura.
+
+222
+00:13:40,260 --> 00:13:43,920
+E a terceira cara: o tempo.
+Volta para o oscilador sozinho.
+
+223
+00:13:43,960 --> 00:13:48,410
+Quanto ele decai durante tantas idas e
+voltas quanto vale o fator de qualidade?
+
+224
+00:13:48,460 --> 00:13:52,100
+γ vezes essa quantidade de
+períodos dá exatamente π.
+
+225
+00:13:52,140 --> 00:13:56,520
+Então, depois desse número de idas e
+voltas, a amplitude cai para a exponencial
+
+226
+00:13:56,560 --> 00:13:59,060
+de menos π, cerca de quatro por cento.
+
+227
+00:13:59,100 --> 00:14:02,560
+Água, fator perto de oito:
+oito idas e voltas e acabou.
+
+228
+00:14:02,600 --> 00:14:06,140
+Ar, perto de trinta e dois:
+trinta e duas idas e voltas.
+
+229
+00:14:06,180 --> 00:14:09,540
+É o contador lá do começo.
+Agora olha o título aí em cima:
+
+230
+00:14:09,580 --> 00:14:12,120
+"quando apropriado".
+Por que essa ressalva?
+
+231
+00:14:12,160 --> 00:14:16,880
+A razão entre γ e ω₀ é um sobre
+duas vezes o fator de qualidade.
+
+232
+00:14:16,920 --> 00:14:20,380
+Com isso, tudo o que o atrito
+faz vira conta com esse fator.
+
+233
+00:14:20,420 --> 00:14:23,800
+A frequência da oscilação livre
+fica um pouco abaixo da natural,
+
+234
+00:14:23,840 --> 00:14:28,700
+e o pico da amplitude também escorrega: os
+dois desvios caem com o inverso do fator
+
+235
+00:14:28,740 --> 00:14:32,000
+de qualidade ao quadrado.
+Na água, com fator perto de oito,
+
+236
+00:14:32,040 --> 00:14:34,960
+isso dá menos de meio
+por cento. Invisível.
+
+237
+00:14:35,000 --> 00:14:39,770
+Mas começa a descer esse fator. Em um
+meio, chegamos ao amortecimento crítico:
+
+238
+00:14:39,880 --> 00:14:43,260
+não oscila mais. Abaixo de
+zero vírgula setenta e um,
+
+239
+00:14:43,300 --> 00:14:47,800
+a amplitude nem tem pico. Olha a
+tabela: com fator cem ou trinta,
+
+240
+00:14:47,840 --> 00:14:52,220
+a perda real por ciclo praticamente
+bate com dois π dividido pelo fator de
+
+241
+00:14:52,260 --> 00:14:55,540
+qualidade. Com fator oito,
+já desvia: com motor,
+
+242
+00:14:55,580 --> 00:14:58,580
+a conta do reservatório
+segue exata; sem motor,
+
+243
+00:14:58,620 --> 00:15:03,300
+a energia já cai bastante numa única
+volta, e a perda real fica menor que dois
+
+244
+00:15:03,340 --> 00:15:07,080
+π sobre o fator. Só quando o fator
+de qualidade passa de uns dez,
+
+245
+00:15:07,120 --> 00:15:12,120
+com dois π lá embaixo, perto de seis,
+a fração por volta fica pequena e as três
+
+246
+00:15:12,160 --> 00:15:15,020
+caras dizem a mesma coisa.
+Com fator igual a um,
+
+247
+00:15:15,060 --> 00:15:17,600
+não faz sentido nenhum
+contar idas e voltas.
+
+248
+00:15:17,640 --> 00:15:20,800
+O que sobrevive para
+qualquer atrito é a largura:
+
+249
+00:15:20,840 --> 00:15:25,300
+a largura do pico de potência é
+sempre ω₀ sobre o fator de qualidade.
+
+250
+00:15:25,340 --> 00:15:28,100
+Por isso ele funciona como
+régua para oscilador bom:
+
+251
+00:15:28,140 --> 00:15:31,040
+de uns dez para cima,
+as três caras coincidem,
+
+252
+00:15:31,080 --> 00:15:34,120
+e aí esse número vira a
+nota oficial do oscilador.
+
+253
+00:15:34,160 --> 00:15:36,560
+Para quem trabalha com
+fator de qualidade alto,
+
+254
+00:15:36,600 --> 00:15:38,980
+existe uma versão bem mais limpa da curva.
+
+255
+00:15:39,020 --> 00:15:43,520
+O termo da mola e da inércia vira massa
+vezes a diferença de quadrados entre
+
+256
+00:15:43,560 --> 00:15:48,400
+ω₀ e ω, tudo sobre ω, e diferença
+de quadrados abre em soma
+
+257
+00:15:48,440 --> 00:15:52,900
+vezes diferença. Bem perto
+do pico, ω está colado em ω₀,
+
+258
+00:15:52,940 --> 00:15:57,740
+então a soma sobre ω vale praticamente
+dois: sobra duas vezes a massa
+
+259
+00:15:57,780 --> 00:16:02,540
+vezes a distância até o pico. Com isso,
+a potência vira o máximo vezes uma fração
+
+260
+00:16:02,580 --> 00:16:07,180
+simples, somando a distância até o pico
+ao quadrado com meia largura ao quadrado.
+
+261
+00:16:07,220 --> 00:16:10,340
+Metade da potência,
+a meia largura de cada lado.
+
+262
+00:16:10,380 --> 00:16:14,420
+Essa forma tem nome famoso:
+na óptica é a curva lorentziana,
+
+263
+00:16:14,460 --> 00:16:17,360
+e na física nuclear é
+o pico de Breit-Wigner.
+
+264
+00:16:17,400 --> 00:16:20,840
+Um átomo absorvendo luz,
+um núcleo capturando um nêutron,
+
+265
+00:16:20,880 --> 00:16:24,060
+uma antena ou a nossa bancada:
+perto da ressonância,
+
+266
+00:16:24,100 --> 00:16:27,700
+todo mundo desenha a mesma curva,
+mudando só dois números:
+
+267
+00:16:27,740 --> 00:16:30,160
+onde fica o pico e quão largo ele é.
+
+268
+00:16:30,200 --> 00:16:34,520
+Agora imagina juntar todos os
+amortecedores possíveis numa figura só.
+
+269
+00:16:34,560 --> 00:16:38,620
+Para cada constante de amortecimento,
+levantamos a curva da potência;
+
+270
+00:16:38,660 --> 00:16:41,200
+enfileirando todas, nasce uma cordilheira.
+
+271
+00:16:41,240 --> 00:16:44,680
+Olhando de frente, aparece
+a família inteira de picos:
+
+272
+00:16:44,720 --> 00:16:48,000
+na frente os de muito
+atrito, baixos e largos;
+
+273
+00:16:48,040 --> 00:16:51,420
+lá atrás os de pouco
+atrito, altos e finos.
+
+274
+00:16:51,460 --> 00:16:56,459
+De lado, a crista vai descendo: a altura
+do pico é a força máxima ao quadrado
+
+275
+00:16:56,499 --> 00:16:59,540
+dividida por duas vezes a
+constante de amortecimento.
+
+276
+00:16:59,580 --> 00:17:03,840
+E olhando de cima, as duas linhas
+de meia potência abrem em cunha.
+
+277
+00:17:03,880 --> 00:17:08,300
+Elas seguem essa expressão aí na coluna,
+com a frequência natural e meia largura
+
+278
+00:17:08,340 --> 00:17:12,720
+para cada lado, e a distância entre as
+duas cresce em linha reta perfeita com o
+
+279
+00:17:12,760 --> 00:17:16,060
+atrito: sempre a constante de
+amortecimento sobre a massa,
+
+280
+00:17:16,100 --> 00:17:20,720
+em qualquer ponto da cordilheira. Nem
+a mola nem o motor mudam essa largura.
+
+281
+00:17:20,760 --> 00:17:23,940
+E por que alguém quer um pico
+tão fino? Pensa no rádio.
+
+282
+00:17:23,980 --> 00:17:27,920
+A largura em frequência comum é a
+frequência da estação dividida pelo fator
+
+283
+00:17:27,960 --> 00:17:31,200
+de qualidade: o dois π
+cancela em cima e embaixo,
+
+284
+00:17:31,240 --> 00:17:36,000
+então a conta vale direto em hertz. As
+estações de rádio AM ficam separadas por
+
+285
+00:17:36,040 --> 00:17:39,760
+dez quilohertz umas das outras,
+ali perto de mil quilohertz.
+
+286
+00:17:39,800 --> 00:17:42,480
+Para escutar uma emissora
+e deixar a vizinha de fora,
+
+287
+00:17:42,520 --> 00:17:45,460
+a largura precisa ficar
+abaixo de dez quilohertz:
+
+288
+00:17:45,500 --> 00:17:48,880
+fator de qualidade de cem para
+cima. Com fator cinquenta,
+
+289
+00:17:48,920 --> 00:17:52,000
+as vizinhas já invadem o
+som com metade da potência.
+
+290
+00:17:52,040 --> 00:17:56,900
+É a sintonia do ensino médio, agora com
+a conta exata de quão fino o pico precisa
+
+291
+00:17:56,940 --> 00:18:01,340
+ser. E o rádio nem tem mola: ele
+usa bobina, resistor e capacitor,
+
+292
+00:18:01,380 --> 00:18:04,560
+mas a equação é a mesma:
+a bobina faz o papel da massa,
+
+293
+00:18:04,600 --> 00:18:09,520
+o resistor faz o papel do amortecedor, e o
+inverso do capacitor faz o papel da mola.
+
+294
+00:18:09,560 --> 00:18:13,180
+Por isso, o fator de qualidade
+do circuito sai da mesma conta:
+
+295
+00:18:13,220 --> 00:18:17,480
+um sobre a resistência vezes a raiz
+da indutância sobre a capacitância.
+
+296
+00:18:17,520 --> 00:18:20,620
+Esse circuito a gente vai ver
+no módulo de corrente alternada.
+
+297
+00:18:20,660 --> 00:18:25,360
+Só que existe um preço, e ele mora naquela
+conta de largura vezes tempo dar um.
+
+298
+00:18:25,400 --> 00:18:30,000
+Pico fino quer dizer tempo longo:
+um oscilador muito seletivo demora para
+
+299
+00:18:30,040 --> 00:18:33,600
+embalar quando o sinal chega e
+demora para parar quando ele sai.
+
+300
+00:18:33,640 --> 00:18:36,360
+O relógio de quartzo
+transforma isso em vantagem:
+
+301
+00:18:36,400 --> 00:18:40,540
+o cristal vibra trinta e duas mil
+setecentas e sessenta e oito vezes por
+
+302
+00:18:40,580 --> 00:18:45,580
+segundo, que é dois elevado a quinze,
+fácil de dividir por dois quinze vezes até
+
+303
+00:18:45,620 --> 00:18:49,740
+dar um pulso por segundo, e tem um fator
+de qualidade na casa das dezenas de
+
+304
+00:18:49,780 --> 00:18:54,620
+milhares. Ele só aceita um ritmo e
+guarda essa cadência volta após volta:
+
+305
+00:18:54,660 --> 00:18:59,000
+é por isso que marca bem a hora. Já a
+suspensão do carro quer o contrário:
+
+306
+00:18:59,040 --> 00:19:01,860
+fator de qualidade perto
+de meio, o crítico.
+
+307
+00:19:01,900 --> 00:19:04,660
+Ela tem que responder a
+qualquer buraco e parar logo.
+
+308
+00:19:04,700 --> 00:19:07,620
+Um alto-falante também quer
+fator de qualidade baixo,
+
+309
+00:19:07,660 --> 00:19:11,940
+senão zumbe numa nota só. Nenhum é melhor:
+cada oscilador escolhe o fator de
+
+310
+00:19:11,980 --> 00:19:16,340
+qualidade do trabalho que tem que fazer.
+A pergunta do começo está respondida.
+
+311
+00:19:16,380 --> 00:19:19,240
+No regime estacionário,
+o motor só paga o atrito:
+
+312
+00:19:19,280 --> 00:19:22,540
+a potência que ele entrega é
+idêntica à que o amortecedor queima,
+
+313
+00:19:22,580 --> 00:19:25,320
+e bem na ressonância isso
+vale a cada instante.
+
+314
+00:19:25,360 --> 00:19:28,560
+O pico dessa potência fica
+cravado na frequência natural,
+
+315
+00:19:28,600 --> 00:19:31,980
+e a largura dele é a constante
+de amortecimento sobre a massa,
+
+316
+00:19:32,020 --> 00:19:36,120
+o mesmo número que diz quão depressa a
+energia de um oscilador livre vai embora.
+
+317
+00:19:36,160 --> 00:19:40,580
+E o fator de qualidade junta tudo: ele é
+a altura do pico em relação ao curso do
+
+318
+00:19:40,620 --> 00:19:45,440
+motor, a frequência natural em larguras e
+o número de idas e voltas até o oscilador
+
+319
+00:19:45,480 --> 00:19:50,240
+se calar. Quem demora a parar é exigente
+com o ritmo porque guarda muito e perde
+
+320
+00:19:50,280 --> 00:19:55,080
+pouco, e isso é uma coisa só. Se agora
+você entende por que quem demora a parar é
+
+321
+00:19:55,120 --> 00:19:58,040
+exigente com o ritmo,
+se inscreve no Parallax Lab,
+
+322
+00:19:58,080 --> 00:20:02,360
+ativa o sininho e manda para aquele amigo
+que acha que sintonizar rádio é só girar
+
+323
+00:20:02,400 --> 00:20:04,860
+um botão. E antes de
+sair, fica um desafio.
+
+324
+00:20:04,900 --> 00:20:08,800
+Um diapasão de quatrocentos e quarenta
+hertz tem fator de qualidade mil.
+
+325
+00:20:08,840 --> 00:20:13,040
+Quantas idas e voltas ele faz até a
+energia cair a trinta e sete por cento,
+
+326
+00:20:13,080 --> 00:20:15,980
+e quanto tempo isso dura?
+Deixa a conta nos comentários.
+
+327
+00:20:16,020 --> 00:20:16,950
+Até a próxima!

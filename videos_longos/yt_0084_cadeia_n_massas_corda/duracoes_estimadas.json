@@ -1,0 +1,646 @@
+{
+ "fonte": "narração v2, estimado (0,15 + palavras/3 + 0,35)",
+ "total_s": 1501.97,
+ "ancoras": {
+  "H1": {
+   "palavras": 185,
+   "ini": 0.0,
+   "fim": 62.17,
+   "dur": 62.17,
+   "gatilhos": [
+    [
+     "Mesmo fio, mesma tensão, a mesma massa por metro.",
+     10.483
+    ],
+    [
+     "Agora troca por duas contas, depois três, sete, quinze, quarenta e sete.",
+     20.483
+    ],
+    [
+     "E o período vai encostando num número redondo: dois segundos.",
+     30.483
+    ],
+    [
+     "Olha os outros dois jeitos de balançar.",
+     38.817
+    ],
+    [
+     "Com quarenta e sete, eles ficam dois, um e dois terços de segundo: a mesma escada de uma corda de violão,",
+     45.483
+    ],
+    [
+     "Então em algum momento uma fileira de contas vira uma corda. Quantas contas fazem uma corda? E de onde sai essa escada?",
+     54.483
+    ]
+   ]
+  },
+  "A1": {
+   "palavras": 142,
+   "ini": 62.17,
+   "fim": 110.0,
+   "dur": 47.83,
+   "gatilhos": [
+    [
+     "Hoje a gente sai de duas massas presas por molas e chega numa corda de violão, sem pular nenhum degrau.",
+     64.653
+    ],
+    [
+     "Quando as duas saem juntas, para o mesmo lado, a mola do meio nem trabalha, e elas balançam a quatro radianos por segundo.",
+     74.987
+    ],
+    [
+     "Quando saem em sentidos opostos, a mola do meio é esticada dos dois lados, e o ritmo dobra: oito radianos por segundo.",
+     82.653
+    ],
+    [
+     "Dois graus de liberdade, dois modos.",
+     89.987
+    ]
+   ]
+  },
+  "R1": {
+   "palavras": 97,
+   "ini": 110.0,
+   "fim": 142.83,
+   "dur": 32.83,
+   "gatilhos": [
+    [
+     "A frequência do harmônico de número n é n vezes a velocidade da onda sobre duas vezes o comprimento da corda.",
+     112.817
+    ],
+    [
+     "A velocidade vem pronta: raiz da tensão sobre a massa por metro.",
+     119.817
+    ],
+    [
+     "E a figura é uma onda estacionária, com nós presos nas pontas.",
+     123.817
+    ],
+    [
+     "Por que só números inteiros? E de onde sai essa raiz?",
+     129.483
+    ]
+   ]
+  },
+  "B1-1": {
+   "palavras": 246,
+   "ini": 142.83,
+   "fim": 225.33,
+   "dur": 82.5,
+   "gatilhos": [
+    [
+     "Na primeira, a mola da parede puxa de volta na proporção do deslocamento dela, e a mola do meio puxa com capa vezes o quanto ela foi esticada, que é a diferença entre os dois deslocamentos.",
+     150.98
+    ],
+    [
+     "Na segunda é a mesma história, só trocando os papéis.",
+     162.98
+    ],
+    [
+     "Abrindo os parênteses e juntando os termos parecidos,",
+     166.313
+    ],
+    [
+     "Isso é uma matriz.",
+     181.647
+    ],
+    [
+     "Colocando os números do nosso sistema, a matriz das molas sai simétrica, com o mesmo menos doze dos dois lados da diagonal:",
+     198.647
+    ],
+    [
+     "Agora solta só a primeira massa.",
+     212.647
+    ]
+   ]
+  },
+  "B1-2": {
+   "palavras": 244,
+   "ini": 225.33,
+   "fim": 307.16,
+   "dur": 81.83,
+   "gatilhos": [
+    [
+     "É um padrão de deslocamentos, um vetor v, que balança inteiro num ritmo só:",
+     227.147
+    ],
+    [
+     "Derivando duas vezes, a aceleração é menos ômega ao quadrado vezes o mesmo padrão.",
+     237.48
+    ],
+    [
+     "Colocando na equação, o cosseno sai dos dois lados.",
+     242.147
+    ],
+    [
+     "E sobra a condição: a matriz das molas aplicada no padrão dá o mesmo padrão, só multiplicado por ômega ao quadrado e pela massa.",
+     245.147
+    ],
+    [
+     "Gira o ponto:",
+     286.147
+    ],
+    [
+     "Só em duas direções ela aponta reto de volta para o centro:",
+     292.147
+    ]
+   ]
+  },
+  "B1-3": {
+   "palavras": 219,
+   "ini": 307.16,
+   "fim": 380.66,
+   "dur": 73.5,
+   "gatilhos": [
+    [
+     "Passa tudo para o mesmo lado: a matriz das molas menos ômega ao quadrado vezes a matriz das massas, aplicada no padrão, dá zero.",
+     307.31
+    ],
+    [
+     "E matriz sem inversa é matriz com determinante zero.",
+     326.643
+    ],
+    [
+     "Coloca os números do nosso sistema:",
+     329.643
+    ],
+    [
+     "Determinante dois por dois, aquele de sempre: produto da diagonal principal menos o produto da outra.",
+     338.31
+    ],
+    [
+     "Um quadrado que vale doze ao quadrado só tem duas saídas: o que está dentro vale mais doze ou menos doze.",
+     349.977
+    ],
+    [
+     "E saem as duas frequências: quatro e oito radianos por segundo.",
+     366.643
+    ]
+   ]
+  },
+  "B1-4": {
+   "palavras": 175,
+   "ini": 380.66,
+   "fim": 439.49,
+   "dur": 58.83,
+   "gatilhos": [
+    [
+     "Para a primeira frequência, sobra doze na diagonal e uma linha da matriz vira menos a outra.",
+     384.143
+    ],
+    [
+     "E as duas dizem a mesma coisa: a amplitude da primeira massa é igual à da segunda. O padrão é um, um:",
+     389.81
+    ],
+    [
+     "Para a segunda frequência, a matriz fica toda com menos doze.",
+     399.143
+    ],
+    [
+     "E a linha agora diz que uma amplitude é menos a outra: um, menos um,",
+     402.81
+    ],
+    [
+     "A bancada mostra os dois,",
+     409.143
+    ],
+    [
+     "E agora a receita escala: N massas dão uma matriz N por N, o determinante dá uma equação de grau N em ômega ao quadrado, e saem N modos.",
+     425.81
+    ]
+   ]
+  },
+  "B2-1": {
+   "palavras": 319,
+   "ini": 439.49,
+   "fim": 546.32,
+   "dur": 106.83,
+   "gatilhos": [
+    [
+     "Olha de perto uma conta e as duas vizinhas.",
+     454.307
+    ],
+    [
+     "Para ângulo pequeno, o seno do ângulo téta é praticamente a tangente,",
+     475.307
+    ],
+    [
+     "E a tangente sai do triângulo: a diferença de altura sobre a distância entre as contas.",
+     486.973
+    ],
+    [
+     "Cada pedaço de fio puxa a conta para cima se a vizinha daquele lado estiver mais alta, e para baixo se estiver mais baixa,",
+     492.307
+    ],
+    [
+     "Juntando os dois, aparece a altura da vizinha da frente, menos duas vezes a altura da conta, mais a altura da vizinha de trás.",
+     514.307
+    ],
+    [
+     "E isso tem uma leitura linda: cada conta é puxada para a média das duas vizinhas.",
+     527.973
+    ]
+   ]
+  },
+  "B2-2": {
+   "palavras": 219,
+   "ini": 546.32,
+   "fim": 619.82,
+   "dur": 73.5,
+   "gatilhos": [
+    [
+     "Para cada conta vale a mesma equação, e as pontas presas são contas que nunca se mexem: altura zero.",
+     546.47
+    ],
+    [
+     "Escrevendo as três de uma vez, aparece uma matriz com dois na diagonal e menos um logo do lado,",
+     552.803
+    ],
+    [
+     "O fator da frente é a tensão sobre massa vezes distância, que tem unidade de ômega ao quadrado, e com o nosso fio dá dezesseis por segundo ao quadrado,",
+     571.803
+    ],
+    [
+     "Procurando um modo, cada conta faz um cosseno com a mesma frequência; e a equação de cada conta vira: um número vezes a amplitude dela, menos as amplitudes das vizinhas, igual a zero.",
+     591.803
+    ],
+    [
+     "Esse número aparece tanto que merece um nome: c, dois menos ômega ao quadrado sobre ômega zero ao quadrado.",
+     602.803
+    ]
+   ]
+  },
+  "B2-3": {
+   "palavras": 225,
+   "ini": 619.82,
+   "fim": 695.32,
+   "dur": 75.5,
+   "gatilhos": [
+    [
+     "Para existir um modo, o determinante dessa matriz tem que ser zero, como antes.",
+     619.97
+    ],
+    [
+     "A gente abre pela primeira linha: c vezes o determinante pequeno que sobra, menos o menos um vezes o outro determinante pequeno, e o zero não contribui.",
+     626.637
+    ],
+    [
+     "Juntando os termos: sobra c ao cubo menos dois c, e o c sai em evidência.",
+     641.303
+    ],
+    [
+     "Um produto só dá zero se um dos fatores for zero: ou o próprio c é zero, ou c ao quadrado é dois, e aí vale raiz de dois com os dois sinais.",
+     646.637
+    ],
+    [
+     "Voltando para ômega: ômega ao quadrado é ômega zero ao quadrado vezes dois menos c, e com o dezesseis do nosso fio saem as três frequências, uma perto de três, outra perto de cinco e meio e a última perto de sete e meio radianos por segundo.",
+     657.637
+    ]
+   ]
+  },
+  "B2-4": {
+   "palavras": 169,
+   "ini": 695.32,
+   "fim": 752.15,
+   "dur": 56.83,
+   "gatilhos": [
+    [
+     "Para c igual a raiz de dois: um, raiz de dois, um. As três sobem juntas, a do meio mais alta. É o modo mais grave,",
+     704.803
+    ],
+    [
+     "Para c igual a zero: a do meio fica parada e as das pontas vão em oposição.",
+     715.803
+    ],
+    [
+     "Para c igual a menos raiz de dois: as das pontas sobem e a do meio desce, mais fundo.",
+     731.137
+    ],
+    [
+     "Quanto mais o fio dobra entre as contas, maior a inclinação, maior a força que puxa cada conta de volta, e mais rápido o modo balança.",
+     739.137
+    ]
+   ]
+  },
+  "B2-5": {
+   "palavras": 268,
+   "ini": 752.15,
+   "fim": 841.98,
+   "dur": 89.83,
+   "gatilhos": [
+    [
+     "Multiplica entrada por entrada e soma: o produto escalar de dois modos diferentes dá zero.",
+     754.633
+    ],
+    [
+     "Puxa só a conta do meio e solta.",
+     776.967
+    ],
+    [
+     "Esse começo, zero, um, zero, é uma soma dos três modos,",
+     779.633
+    ],
+    [
+     "produto escalar com o modo, dividido pelo tamanho do modo ao quadrado.",
+     789.967
+    ],
+    [
+     "Entra um pouco do primeiro, a mesma quantidade com o sinal trocado do terceiro, e nada do segundo.",
+     793.967
+    ],
+    [
+     "O terceiro modo é um mais raiz de dois vezes mais rápido que o primeiro: dois vírgula quarenta e um, um número quebrado.",
+     818.633
+    ]
+   ]
+  },
+  "B3-1": {
+   "palavras": 187,
+   "ini": 841.98,
+   "fim": 904.81,
+   "dur": 62.83,
+   "gatilhos": [
+    [
+     "Desenha um seno por cima do primeiro modo, de uma ponta presa à outra.",
+     845.13
+    ],
+    [
+     "As alturas são o seno de quarenta e cinco, de noventa e de cento e trinta e cinco graus:",
+     852.13
+    ],
+    [
+     "O segundo modo é um seno que dá uma volta inteira: noventa, cento e oitenta, duzentos e setenta graus.",
+     865.13
+    ],
+    [
+     "E o terceiro, um seno ainda mais apertado.",
+     871.463
+    ],
+    [
+     "a amplitude da conta de número j é o seno de j vezes um ângulo phi,",
+     881.463
+    ],
+    [
+     "E a equação que cada conta tem que cumprir é a mesma de antes:",
+     892.797
+    ]
+   ]
+  },
+  "B3-2": {
+   "palavras": 207,
+   "ini": 904.81,
+   "fim": 974.31,
+   "dur": 69.5,
+   "gatilhos": [
+    [
+     "O seno de um ângulo mais phi, somado com o seno do mesmo ângulo menos phi, dá duas vezes o seno do ângulo vezes o cosseno de phi.",
+     908.96
+    ],
+    [
+     "No desenho: soma as duas vizinhas",
+     918.293
+    ],
+    [
+     "Colocando na equação da conta, o seno de j phi aparece nos dois termos e sai em evidência.",
+     926.627
+    ],
+    [
+     "O número c é dois cosseno de phi.",
+     951.293
+    ],
+    [
+     "Voltando para ômega: ômega ao quadrado sobre ômega zero ao quadrado é dois menos dois cosseno de phi, que pela fórmula do arco metade é quatro seno ao quadrado de phi sobre dois.",
+     953.96
+    ],
+    [
+     "Tirando a raiz: ômega é duas vezes ômega zero vezes o seno de phi sobre dois.",
+     964.96
+    ]
+   ]
+  },
+  "B3-3": {
+   "palavras": 222,
+   "ini": 974.31,
+   "fim": 1048.81,
+   "dur": 74.5,
+   "gatilhos": [
+    [
+     "Na ponta da esquerda, a conta zero, o seno de zero já é zero: de graça.",
+     983.793
+    ],
+    [
+     "Na ponta da direita, a conta N mais um, o seno de N mais um vezes phi também tem que dar zero.",
+     989.127
+    ],
+    [
+     "Isso só acontece quando N mais um vezes phi é um múltiplo de pi: phi é n pi sobre N mais um.",
+     996.46
+    ],
+    [
+     "tenta n igual a quatro:",
+     1006.46
+    ],
+    [
+     "E cinco:",
+     1014.127
+    ],
+    [
+     "Então n vai de um até N, e acabou: N contas, N modos,",
+     1037.46
+    ]
+   ]
+  },
+  "B3-4": {
+   "palavras": 208,
+   "ini": 1048.81,
+   "fim": 1118.64,
+   "dur": 69.83,
+   "gatilhos": [
+    [
+     "Juntando tudo: a frequência do modo n é duas vezes ômega zero vezes o seno de n pi sobre duas vezes N mais um.",
+     1048.96
+    ],
+    [
+     "Conferindo com três contas, cada seno fazendo a sua parte, saem os mesmos três números do determinante,",
+     1060.627
+    ],
+    [
+     "O seno nunca passa de um, então nenhum modo passa de duas vezes ômega zero.",
+     1074.96
+    ],
+    [
+     "Com dez contas",
+     1079.96
+    ],
+    [
+     "O modo mais alto é aquele em que cada conta vai contra as vizinhas, um ziguezague:",
+     1092.293
+    ]
+   ]
+  },
+  "B4-1": {
+   "palavras": 214,
+   "ini": 1118.64,
+   "fim": 1190.47,
+   "dur": 71.83,
+   "gatilhos": [
+    [
+     "Então a distância entre as contas é o comprimento sobre N mais um, e a massa de cada conta é a massa por metro vezes essa distância.",
+     1129.79
+    ],
+    [
+     "O ômega zero cresce: a massa vezes a distância cai com o quadrado de N mais um, então a raiz da tensão sobre ela cresce com N mais um, e com o nosso fio dá N mais um radianos por segundo.",
+     1141.123
+    ],
+    [
+     "Olha o modo mais grave com três contas:",
+     1166.79
+    ],
+    [
+     "Com sete contas,",
+     1171.123
+    ],
+    [
+     "Com quinze,",
+     1173.123
+    ],
+    [
+     "Com quarenta e sete,",
+     1174.79
+    ],
+    [
+     "O número está encostando em pi!",
+     1182.457
+    ]
+   ]
+  },
+  "B4-2": {
+   "palavras": 243,
+   "ini": 1190.47,
+   "fim": 1271.97,
+   "dur": 81.5,
+   "gatilhos": [
+    [
+     "Para os primeiros modos, n bem menor que N, o ângulo dentro do seno é pequeno, e seno de um ângulo pequeno é o próprio ângulo,",
+     1191.953
+    ],
+    [
+     "Então ômega ene fica duas vezes ômega zero vezes n pi sobre duas vezes N mais um, e N mais um é o comprimento sobre a distância entre as contas:",
+     1201.287
+    ],
+    [
+     "E aqui está a mágica: ômega zero vezes a distância é a raiz da tensão vezes a distância sobre a massa da conta. Mas a massa da conta é a massa por metro vezes a distância, e a distância some.",
+     1216.62
+    ],
+    [
+     "Resultado: ômega ene é n pi sobre o comprimento, vezes a raiz da tensão sobre a massa por metro.",
+     1244.287
+    ],
+    [
+     "E a forma: o seno de j phi ene vira o seno de n pi x sobre L,",
+     1254.62
+    ],
+    [
+     "Olha os outros modos:",
+     1264.287
+    ]
+   ]
+  },
+  "B4-3": {
+   "palavras": 213,
+   "ini": 1271.97,
+   "fim": 1343.47,
+   "dur": 71.5,
+   "gatilhos": [
+    [
+     "Para passar para frequência em hertz, divide por dois pi: n sobre duas vezes o comprimento, vezes a raiz da tensão sobre a massa por metro.",
+     1272.12
+    ],
+    [
+     "Chama essa raiz de v, e olha o cartão: é a fórmula do ensino médio, e a velocidade da onda que vinha pronta.",
+     1280.787
+    ],
+    [
+     "E o comprimento de onda de cada modo é a velocidade sobre a frequência: duas vezes o comprimento da corda sobre n.",
+     1295.453
+    ],
+    [
+     "Testa num contrabaixo gigante:",
+     1314.453
+    ],
+    [
+     "Passa os gramas para quilos, e a velocidade da onda sai duzentos metros por segundo,",
+     1320.787
+    ],
+    [
+     "A fundamental é essa velocidade sobre duas vezes o comprimento: vinte hertz,",
+     1328.787
+    ]
+   ]
+  },
+  "B4-4": {
+   "palavras": 240,
+   "ini": 1343.47,
+   "fim": 1423.97,
+   "dur": 80.5,
+   "gatilhos": [
+    [
+     "O erro do modo mais grave cai com o quadrado do número de contas: com três, dois vírgula seis por cento; com quarenta e sete, dois centésimos de por cento.",
+     1346.62
+    ],
+    [
+     "E uma corda de aço de violão,",
+     1374.953
+    ],
+    [
+     "A corda ganha infinitos modos, a escada de harmônicos exata, e perde o teto.",
+     1386.62
+    ],
+    [
+     "Num cristal,",
+     1400.287
+    ],
+    [
+     "Ali a cadeia aparece de verdade: as vibrações têm frequência máxima,",
+     1406.62
+    ],
+    [
+     "Então a corda é a cadeia vista de longe,",
+     1416.62
+    ]
+   ]
+  },
+  "S1": {
+   "palavras": 123,
+   "ini": 1423.97,
+   "fim": 1465.47,
+   "dur": 41.5,
+   "gatilhos": [
+    [
+     "Um modo normal é um padrão que a matriz das molas só estica: um autovetor, com ômega ao quadrado como autovalor, e o determinante escolhe as frequências.",
+     1424.453
+    ],
+    [
+     "Numa fileira de N contas, os autovetores são senos amostrados nas contas, há exatamente N deles, e as frequências caem num arco de seno com teto.",
+     1433.453
+    ],
+    [
+     "E quantas contas fazem uma corda? Tantas que a ondulação não enxerga mais o espaço entre elas.",
+     1442.12
+    ]
+   ]
+  },
+  "S2": {
+   "palavras": 108,
+   "ini": 1465.47,
+   "fim": 1501.97,
+   "dur": 36.5,
+   "gatilhos": [
+    [
+     "No próximo vídeo, a gente junta tudo do módulo em exercícios: duas massas, batimento e a cadeia de contas.",
+     1465.62
+    ]
+   ]
+  }
+ }
+}

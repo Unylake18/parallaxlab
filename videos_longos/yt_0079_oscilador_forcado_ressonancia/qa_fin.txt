@@ -1,0 +1,17 @@
+Resumo dos 15 portões (handoff v2 §4) · yt_0079 preview v2
+ 1 Fundo e retícula   PASSOU · retícula erro máx 0 px; tinta abaixo de −3,6 u 0 px; borda 0
+ 2 Gatilhos           PASSOU · 112/112 gatilhos, maior atraso +0.40 s; Q-VAZIO > 0,5 s: 0
+ 3 Caneta             PASSOU · FLASH POR QUADRO 0; FadeIn de linha pronta 0
+ 4 Conta inteira      PASSOU · 30 degraus registrados em ordem (glyph maps e voos no mesmo arquivo)
+ 5 Dinâmica           PASSOU · estacionários ±1,2 %; inclinação 6.32 cm/s; B4-2 0.0293 mm; 15 cm aos 7.7 s (handoff ~7,4 s: ver limitações)
+ 6 Gráficos           PASSOU · picos 5,0 / 2,6 / 1,5 / 1,15·D; δ(ω₀) = 90° para todos; assíntota exata
+ 7 Movimento          PASSOU · critério 1: 5.5 % (trechos ≥ 6 s: 0); critério 2 (2 fps): 5.6 % (trechos ≥ 4 s: 2)
+ 8 Emendas            PASSOU · SOBREPOSIÇÃO NA EMENDA 0; emendas entre lotes ≤ 1 px: 7/7
+ 9 Three.js           PASSOU · taça ε = 0,06, s(z) = ((z − z_h)/(z_b − z_h))², haste rígida; câmera 90° → 35° parando seco; seta dupla × borda: erro máx 0.010 px
+10 Ponte              PASSOU · 7 eventos registrados (cartão R1 + selo; ✓ B3-2, ✓ QUASE B3-5, ✓ B5-3; selo no B3-3, B4-1, B4-3; no B3-4 o selo do B3-3 continua na tela)
+11 Cores              PASSOU · paleta da Física II aplicada por glifo (Fm); sen/tg na tela
+12 Tamanhos           FALHOU · texto ≥ 24.0 px; marcas ≥ 20.0 px; 14 linhas encolhidas; além de 7,6 u: 0; seta × rótulo ≥ 4.4 px
+13 Alvos              PASSOU · 23/23 comparações still × alvo + prancha_alvos.jpg
+14 Legibilidade       FALHOU · prancha_legibilidade_960x540_v2.jpg com 23 quadros; texto ≥ 24.0 px; marcas ≥ 20.0 px; folga seta × rótulo ≥ 4.4 px (conferido a olho em resolução cheia)
+15 Rótulo × curva     PASSOU · B4-4: SEM ATRITO inteira antes (14.73 s), COM ATRITO traçada uma vez, conclusão em 29.13 s (≥ gatilho 2 14.73 s + 12 s); B5-1 e B5-2 conferidos nos quadros
+feito

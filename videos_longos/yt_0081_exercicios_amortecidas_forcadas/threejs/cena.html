@@ -1,0 +1,559 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
+<body><script type="module">
+// yt_0081 · FÍSICA II · EP. 09 · camada Three.js ortográfica dos aparatos (kit do EP. 08).
+// Câmera ortográfica = quadro Manim 16 × 9 u (origem no centro, 1 u = 120 px a 1080p).
+// Sem sombra projetada, brilho estourado, reflexo no piso, respingo ou partícula.
+import * as THREE from 'three';
+import { RoomEnvironment } from './RoomEnvironment.js';
+import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
+
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1); r.setClearColor(0x000000, 0);
+r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.ACESFilmicToneMapping;
+r.toneMappingExposure = 1.05;
+r.autoClear = false;
+document.body.appendChild(r.domElement);
+
+const cam = new THREE.OrthographicCamera(-8, 8, 4.5, -4.5, 0.1, 100);
+cam.position.set(0, 0, 30); cam.lookAt(0, 0, 0);
+const pcam = new THREE.OrthographicCamera(-8, 8, 4.5, -4.5, 0.1, 400);   // v2 (A3): espiral em câmera ORTOGRÁFICA (1 u = 120 px), com deslocamento de tela ox
+
+const pm = new THREE.PMREMGenerator(r);
+const env = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+const C = (h) => new THREE.Color(h);
+
+const LIQ_COR = {
+  'ÁGUA': '#6EC6FF', 'AGUA': '#6EC6FF',
+  'ÓLEO': '#F2D16B', 'OLEO': '#F2D16B',
+  'MEL': '#C97A2B',
+  'AR': '#C9D6E3',
+};
+
+const MAT = {
+  aco:      () => new THREE.MeshStandardMaterial({ color: C('#9AA8BA'), metalness: .76, roughness: .28, envMap: env, envMapIntensity: .9 }),
+  acoclaro: () => new THREE.MeshStandardMaterial({ color: C('#C8D4E2'), metalness: .72, roughness: .24, envMap: env, envMapIntensity: .95 }),
+  acoesc:   () => new THREE.MeshStandardMaterial({ color: C('#4E5A6A'), metalness: .78, roughness: .32, envMap: env, envMapIntensity: .85 }),
+  trilho:   () => new THREE.MeshStandardMaterial({ color: C('#627082'), metalness: .72, roughness: .36, envMap: env, envMapIntensity: .8 }),
+  bloco:    () => new THREE.MeshStandardMaterial({ color: C('#232D3B'), metalness: .45, roughness: .42, envMap: env, envMapIntensity: .75 }),
+  borda_m:  () => new THREE.MeshStandardMaterial({ color: C('#FF7EB6'), metalness: .25, roughness: .35, envMap: env, envMapIntensity: .6 }),
+  molak:    () => new THREE.MeshStandardMaterial({ color: C('#9CC7FF'), metalness: .65, roughness: .26, envMap: env, envMapIntensity: .95 }),
+  mola_aco: () => new THREE.MeshStandardMaterial({ color: C('#93A5BC'), metalness: .74, roughness: .28, envMap: env, envMapIntensity: .9 }),
+  vidro:    () => new THREE.MeshPhysicalMaterial({ color: C('#D6EFF7'), metalness: 0.05, roughness: .12, transmission: 0, transparent: true, opacity: .18, envMap: env, envMapIntensity: .9, side: THREE.DoubleSide, depthWrite: false }),
+  vidro_b:  () => new THREE.MeshStandardMaterial({ color: C('#8FA7BA'), metalness: .5, roughness: .28, envMap: env, envMapIntensity: .7 }),
+  vedacao:  () => new THREE.MeshStandardMaterial({ color: C('#1A222C'), metalness: .1, roughness: .75 }),
+  furo:     () => new THREE.MeshBasicMaterial({ color: C('#081A22') }),
+  turq:     () => new THREE.MeshStandardMaterial({ color: C('#2EE6D0'), metalness: .2, roughness: .38, envMap: env, envMapIntensity: .6 }),
+  heat:     () => new THREE.MeshStandardMaterial({ color: C('#FF5A36'), metalness: .2, roughness: .42, envMap: env, envMapIntensity: .5 }),
+  carro:    () => new THREE.MeshStandardMaterial({ color: C('#1E303E'), metalness: .52, roughness: .36, envMap: env, envMapIntensity: .85 }),
+  carro_ln: () => new THREE.MeshStandardMaterial({ color: C('#7A8FA6'), metalness: .65, roughness: .3, envMap: env, envMapIntensity: .85 }),
+  vidro_c:  () => new THREE.MeshStandardMaterial({ color: C('#0C1C26'), metalness: .2, roughness: .2, transparent: true, opacity: .82, envMap: env, envMapIntensity: .6 }),
+  pneu:     () => new THREE.MeshStandardMaterial({ color: C('#151C24'), metalness: .08, roughness: .72 }),
+  geo:      () => new THREE.MeshStandardMaterial({ color: C('#B8C4DA'), metalness: .3, roughness: .45, envMap: env, envMapIntensity: .6 }),
+  vel:      () => new THREE.MeshStandardMaterial({ color: C('#9C8CFF'), metalness: .25, roughness: .4, envMap: env, envMapIntensity: .6 }),
+};
+
+function matLiq(liq, op = 0.38) {
+  const cor = LIQ_COR[liq] || liq || '#C9A24A';
+  return new THREE.MeshStandardMaterial({
+    color: C(cor), emissive: C(cor), emissiveIntensity: 0.22,
+    metalness: 0.0, roughness: 0.45,
+    transparent: true, opacity: op, envMap: env, envMapIntensity: 0.12, depthWrite: false,
+  });
+}
+
+let raiz = null;
+// yt_0080: bancada reduzida (S1) = escala uniforme esc a partir do ponto (ox, oy)
+function escala(g, o) {
+  if (!o.esc || Math.abs(o.esc - 1) < 1e-6) return;
+  g.scale.set(o.esc, o.esc, o.esc);
+  g.position.set((o.ox ?? 0) * (1 - o.esc), (o.oy ?? 0) * (1 - o.esc), 0);
+}
+let PTS = {};
+function add(g, par = raiz) { par.add(g); return g; }
+
+function cil(a, b, rad, mat, seg = 24, rad2) {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), L = d.length();
+  if (L < 1e-5) return new THREE.Group();
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(rad2 ?? rad, rad, L, seg), mat);
+  m.position.copy(A.clone().add(B).multiplyScalar(.5));
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  return m;
+}
+
+function heliceMesh(A, B, n = 9, R = 0.14, fio = 0.022, mat = null, lead = null) {
+  const d = B.clone().sub(A), L = d.length();
+  if (L < 0.05) return new THREE.Group();
+  const u = d.clone().normalize();
+  const nn = new THREE.Vector3(-u.y, u.x, 0).normalize();
+  const zz = new THREE.Vector3(0, 0, 1);
+  const e = lead !== null ? Math.min(lead, L * 0.3) : Math.min(0.06, L * 0.12);
+  const P = [A.clone()];
+  const steps = Math.max(180, n * 36);
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const ph = t * n * 2 * Math.PI;
+    const w = Math.min(1, Math.min(t, 1 - t) * 14);
+    P.push(A.clone()
+      .addScaledVector(u, e + (L - 2 * e) * t)
+      .addScaledVector(nn, R * w * Math.sin(ph))
+      .addScaledVector(zz, R * w * Math.cos(ph)));
+  }
+  P.push(B.clone());
+  const geo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), steps, fio, 8, false);
+  return new THREE.Mesh(geo, mat || MAT.mola_aco());
+}
+
+// ── 1. BANCADA DE LABORATÓRIO COM AMORTECEDOR EM CORTE 3D ─────────────────────────────────
+function bancada_a(o) {
+  const g = new THREE.Group();
+  const piso = o.piso;
+  const parede = o.parede ?? -7.4;
+  const eq = o.eq ?? -4.6;
+  const d = o.d ?? 0.0;
+  const s = o.s ?? 0.8;
+  const cil0 = o.cil0 ?? (eq + 1.1);
+  const cil1 = o.cil1 ?? (eq + 2.7);
+  const comAmort = o.com_amort !== false;
+  const slide = o.amort_slide ?? 0.0;          // 0 = encaixado; >0 = deslizado para a direita (A1)
+  const yc = piso + s / 2;
+  const bx = eq + d - s / 2;
+  const xfim = o.xfim ?? (comAmort ? cil1 + 0.44 : eq + 2.4);
+
+  // Parede esquerda chanfrada + flange de ancoragem
+  const hpar = o.hpar ?? s * 1.65;
+  const par = new THREE.Mesh(new RoundedBoxGeometry(0.18, hpar, 0.72, 3, 0.025), MAT.acoesc());
+  par.position.set(parede - 0.09, piso + hpar / 2 - 0.03, 0);
+  g.add(par);
+  // Conector da mola na parede
+  const conP = new THREE.Mesh(new THREE.CylinderGeometry(0.055 * (s / 0.8), 0.055 * (s / 0.8), 0.07, 16), MAT.aco());
+  conP.rotation.z = Math.PI / 2; conP.position.set(parede + 0.03, yc, 0); g.add(conP);
+
+  // Trilho / piso metálico fresado (fica logo abaixo de y = piso)
+  const tr0 = o.trilho0 ?? (parede - 0.18);   // v2: o trilho pode começar antes do suporte móvel (S2)
+  const lenP = Math.max(1.0, xfim - tr0);
+  const tr = new THREE.Mesh(new RoundedBoxGeometry(lenP, 0.085, 0.78, 2, 0.015), MAT.trilho());
+  tr.position.set(tr0 + lenP / 2, piso - 0.045, 0);
+  g.add(tr);
+  const friso = new THREE.Mesh(new THREE.BoxGeometry(lenP - 0.04, 0.014, 0.80), MAT.aco());
+  friso.position.set(tr0 + lenP / 2, piso - 0.008, 0);
+  g.add(friso);
+  // yt_0081: piso com atrito (hachura fina sob o trilho, atrito seco do E8)
+  if (o.hach) {
+    const hm = MAT.acoesc();
+    for (let xx = tr0 + 0.12; xx < tr0 + lenP - 0.05; xx += 0.2) {
+      const hb = new THREE.Mesh(new THREE.BoxGeometry(0.022, 0.2, 0.05), hm);
+      hb.position.set(xx - 0.05, piso - 0.17, 0.36); hb.rotation.z = 0.62; g.add(hb);
+    }
+    const rug = new THREE.Mesh(new THREE.BoxGeometry(lenP - 0.04, 0.018, 0.80), MAT.geo());
+    rug.position.set(tr0 + lenP / 2, piso - 0.004, 0); g.add(rug);
+  }
+
+  // Mola helicoidal 3D (azul-gelo sutil se k_cor='k', senão aço claro)
+  const mMat = o.mola_k ? MAT.molak() : MAT.mola_aco();
+  const rMola = o.rmola ?? 0.14 * (s / 0.8);
+  const fioMola = o.fio ?? 0.022 * Math.sqrt(s / 0.8);
+  g.add(heliceMesh(new THREE.Vector3(parede + 0.04, yc, 0), new THREE.Vector3(bx, yc, 0), o.espiras ?? 9, rMola, fioMola, mMat, o.lead ?? null));
+
+  // Bloco chanfrado + moldura rosa (identidade de massa)
+  const bl = new THREE.Mesh(new RoundedBoxGeometry(s, s, s * 0.72, 4, 0.055 * (s / 0.8)), MAT.bloco());
+  bl.position.set(eq + d, yc, 0);
+  g.add(bl);
+  PTS.bloco = proj(eq + d, yc);
+  // Aro rosa frontal (quatro filetes em volta da face frontal, sem tampar o 'm' central)
+  const bw = 0.028 * Math.sqrt(s / 0.8), zb = s * 0.365;
+  const fmat = MAT.borda_m();
+  const hseg = s - 0.07 * (s / 0.8);
+  for (const sy of [-1, 1]) {
+    const b1 = new THREE.Mesh(new THREE.BoxGeometry(hseg, bw, 0.016), fmat);
+    b1.position.set(eq + d, yc + sy * (s / 2 - bw * 0.65), zb); g.add(b1);
+  }
+  for (const sx of [-1, 1]) {
+    const b2 = new THREE.Mesh(new THREE.BoxGeometry(bw, hseg, 0.016), fmat);
+    b2.position.set(eq + d + sx * (s / 2 - bw * 0.65), yc, zb); g.add(b2);
+  }
+
+  // Trava retrátil opcional (H1 antes de soltar)
+  if (o.trava && o.trava > 0.01) {
+    const xTr = eq + d + s / 2 + 0.055;
+    const hTr = (s * 0.72) * o.trava;
+    const pin = new THREE.Mesh(new RoundedBoxGeometry(0.06, hTr, 0.22, 2, 0.012), MAT.turq());
+    pin.position.set(xTr, piso + hTr / 2, 0.12);
+    g.add(pin);
+  }
+
+  // Amortecedor hidráulico em corte 3D
+  if (comAmort) {
+    const ag = new THREE.Group();
+    const lc = cil1 - cil0;
+    const Rc = s * 0.45;
+    const xc = (cil0 + cil1) / 2;
+    const xp = cil0 + (o.pist_off ?? 0.45) + d;
+    const rHaste = 0.028 * Math.sqrt(s / 0.8);
+
+    // Suporte direito do cilindro
+    const sup = new THREE.Mesh(new RoundedBoxGeometry(0.14, hpar, 0.66, 3, 0.02), MAT.acoesc());   // v2: mesma altura da parede esquerda
+    sup.position.set(cil1 + 0.32, piso + hpar / 2 - 0.03, 0);
+    ag.add(sup);
+    // Haste traseira de fixação do cilindro ao suporte
+    ag.add(cil([cil1, yc, 0], [cil1 + 0.26, yc, 0], rHaste * 1.15, MAT.aco(), 16));
+
+    // Haste do pistão (do bloco até o pistão)
+    const xBdir = bx + s;
+    ag.add(cil([xBdir - slide, yc, 0], [xp, yc, 0], rHaste, MAT.acoclaro(), 18));
+
+    // Pistão interno com 3 furos/orifícios de passagem
+    const pThick = Math.max(0.09, 0.12 * (s / 0.8));
+    const pRad = Rc * 0.89;
+    const pist = new THREE.Mesh(new THREE.CylinderGeometry(pRad, pRad, pThick, 32), MAT.acoclaro());
+    pist.rotation.z = Math.PI / 2;
+    pist.position.set(xp, yc, 0);
+    ag.add(pist);
+    // Anel central de vedação do pistão
+    const oring = new THREE.Mesh(new THREE.TorusGeometry(pRad * 0.99, 0.012 * (s / 0.8), 10, 32), MAT.vedacao());
+    oring.rotation.y = Math.PI / 2; oring.position.set(xp, yc, 0); ag.add(oring);
+    // Três orifícios visíveis em corte na frente do pistão
+    const rFuro = 0.032 * (s / 0.8);
+    for (const fy of [-0.52, 0.0, 0.52]) {
+      const f = new THREE.Mesh(new THREE.BoxGeometry(pThick + 0.015, rFuro * 1.65, pRad * 0.35), matLiq(o.liq, 0.85));
+      f.position.set(xp, yc + fy * pRad, pRad * 0.78);
+      ag.add(f);
+      const bk = new THREE.Mesh(new THREE.BoxGeometry(pThick + 0.02, rFuro * 1.0, 0.02), MAT.furo());
+      bk.position.set(xp, yc + fy * pRad, pRad * 0.98);
+      ag.add(bk);
+    }
+
+    // Tampas metálicas (esquerda com bucha da haste, direita fechada)
+    const tW = 0.055;
+    const tL = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 1.05, Rc * 1.05, tW, 32), MAT.acoesc());
+    tL.rotation.z = Math.PI / 2; tL.position.set(cil0, yc, 0); ag.add(tL);
+    const bucha = new THREE.Mesh(new THREE.CylinderGeometry(rHaste * 2.1, rHaste * 2.1, 0.08, 20), MAT.aco());
+    bucha.rotation.z = Math.PI / 2; bucha.position.set(cil0 - 0.03, yc, 0); ag.add(bucha);
+    const tR = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 1.05, Rc * 1.05, tW, 32), MAT.acoesc());
+    tR.rotation.z = Math.PI / 2; tR.position.set(cil1, yc, 0); ag.add(tR);
+
+    // Fluido interno translúcido (35 % opacidade, sem respingo)
+    if ((o.liq_op ?? 0.35) > 0.001) {
+      const flu = new THREE.Mesh(new THREE.CylinderGeometry(Rc * 0.93, Rc * 0.93, lc - tW, 32), matLiq(o.liq, o.liq_op ?? 0.35));
+      flu.rotation.z = Math.PI / 2; flu.position.set(xc, yc, 0); flu.renderOrder = 2;
+      ag.add(flu);
+    }
+
+    // Cilindro externo de vidro borossilicato (aberto nas tampas) + filetes de borda superior/inferior
+    const vid = new THREE.Mesh(new THREE.CylinderGeometry(Rc, Rc, lc, 36, 1, true), MAT.vidro());
+    vid.rotation.z = Math.PI / 2; vid.position.set(xc, yc, 0); vid.renderOrder = 4;
+    ag.add(vid);
+    for (const sy of [-1, 1]) {
+      const bord = cil([cil0, yc + sy * Rc, 0], [cil1, yc + sy * Rc, 0], 0.014 * Math.sqrt(s / 0.8), MAT.vidro_b(), 10);
+      ag.add(bord);
+    }
+
+    ag.position.x = slide;
+    if (o.amort_op !== undefined && o.amort_op < 0.999) alfa(ag, o.amort_op);
+    g.add(ag);
+  }
+  escala(g, o);
+  add(g);
+}
+
+
+// ═══════════════════════════════ yt_0081 · primitivas novas ═══════════════════════════════
+// Todas em unidades do Manim (1 u = 120 px a 1080p), câmera ortográfica frontal fixa.
+// Profundidade só por tom (faces e chanfros sob a mesma luz fixa); sem sombra projetada, sem reflexo, sem brilho.
+function proj(x, y, z = 0) {
+  const v = new THREE.Vector3(x, y, z).project(cam);
+  return [+(((v.x + 1) / 2) * 1920).toFixed(2), +(((1 - v.y) / 2) * 1080).toFixed(2)];
+}
+const MAT81 = {
+  madeira:  () => new THREE.MeshStandardMaterial({ color: C('#3A2A1C'), metalness: .05, roughness: .78, envMap: env, envMapIntensity: .35 }),
+  madeira2: () => new THREE.MeshStandardMaterial({ color: C('#4A3524'), metalness: .05, roughness: .72, envMap: env, envMapIntensity: .35 }),
+  borda_md: () => new THREE.MeshStandardMaterial({ color: C('#C9A27A'), metalness: .1, roughness: .55, envMap: env, envMapIntensity: .45 }),
+  boca:     () => new THREE.MeshBasicMaterial({ color: C('#120C08') }),
+  diap:     () => new THREE.MeshStandardMaterial({ color: C('#C9D3E0'), metalness: .70, roughness: .30, envMap: env, envMapIntensity: .8 }),
+  clipe:    () => new THREE.MeshStandardMaterial({ color: C('#B8C4DA'), metalness: .6, roughness: .32, envMap: env, envMapIntensity: .7 }),
+  cubo:     () => new THREE.MeshStandardMaterial({ color: C('#55606E'), metalness: .62, roughness: .38, envMap: env, envMapIntensity: .75 }),
+  gota:     () => new THREE.MeshStandardMaterial({ color: C('#8FD3FF'), emissive: C('#8FD3FF'), emissiveIntensity: .25, metalness: 0, roughness: .65 }),
+  predio:   () => new THREE.MeshStandardMaterial({ color: C('#1A2A3A'), metalness: .25, roughness: .55, envMap: env, envMapIntensity: .5 }),
+  janela:   () => new THREE.MeshBasicMaterial({ color: C('#2C4458') }),
+  mao:      () => new THREE.MeshStandardMaterial({ color: C('#B8C4DA'), metalness: .15, roughness: .55, envMap: env, envMapIntensity: .5 }),
+  borracha: () => new THREE.MeshStandardMaterial({ color: C('#3B2F33'), metalness: .05, roughness: .8 }),
+  cabo:     () => new THREE.MeshStandardMaterial({ color: C('#8A6A4A'), metalness: .05, roughness: .7 }),
+  bola:     () => new THREE.MeshStandardMaterial({ color: C('#2A3442'), metalness: .45, roughness: .4, envMap: env, envMapIntensity: .7 }),
+};
+
+// filete rosa (identidade de massa) em volta da face frontal de um bloco w × h centrado em (x, y), frente em z
+function aro(g, x, y, w, h, z, cor = MAT.borda_m(), bw = 0.026) {
+  for (const sy of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w - 0.06, bw, 0.016), cor);
+    b.position.set(x, y + sy * (h / 2 - bw * 0.7), z); g.add(b);
+  }
+  for (const sx of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(bw, h - 0.06, 0.016), cor);
+    b.position.set(x + sx * (w / 2 - bw * 0.7), y, z); g.add(b);
+  }
+}
+
+// ── DIAPASÃO NA CAIXA DE RESSONÂNCIA ───────────────────────────────────────────────────────
+// o = {cx, base, s, boca (+1 boca à direita / −1 à esquerda), clipe, a (deflexão da ponta dos braços, u)}
+function diapasao(o) {
+  const g = new THREE.Group();
+  const s = o.s ?? 1.0, cx = o.cx, base = o.base, boca = o.boca ?? 1;
+  const w = 2.0 * s, h = 0.7 * s, dp = 0.9 * s;
+  // caixa de madeira: corpo + tampo levemente mais claro + filete de borda claro
+  const cx0 = new THREE.Mesh(new RoundedBoxGeometry(w, h, dp, 4, 0.05 * s), MAT81.madeira());
+  cx0.position.set(cx, base + h / 2, -dp / 2 + 0.05); g.add(cx0);
+  const tampo = new THREE.Mesh(new RoundedBoxGeometry(w + 0.04 * s, 0.07 * s, dp + 0.04, 3, 0.02), MAT81.madeira2());
+  tampo.position.set(cx, base + h - 0.035 * s, -dp / 2 + 0.05); g.add(tampo);
+  const zf = 0.055;
+  for (const sy of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w - 0.08 * s, 0.03 * s, 0.012), MAT81.borda_md());
+    b.position.set(cx, base + h / 2 + sy * (h / 2 - 0.05 * s), zf); g.add(b);
+  }
+  for (const sx of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(0.03 * s, h - 0.08 * s, 0.012), MAT81.borda_md());
+    b.position.set(cx + sx * (w / 2 - 0.05 * s), base + h / 2, zf); g.add(b);
+  }
+  // boca escura (abertura da caixa) virada para o outro diapasão, com moldura de madeira clara
+  const bx = cx + boca * (w / 2 - 0.2 * s);
+  const bo = new THREE.Mesh(new RoundedBoxGeometry(0.2 * s, h - 0.26 * s, 0.02, 2, 0.02), MAT81.boca());
+  bo.position.set(bx, base + h / 2, zf + 0.01); g.add(bo);
+  const bm = new THREE.Mesh(new RoundedBoxGeometry(0.28 * s, h - 0.18 * s, 0.012, 2, 0.03), MAT81.borda_md());
+  bm.position.set(bx, base + h / 2, zf); g.add(bm);
+  // pés
+  for (const sx of [-1, 1]) {
+    const p = new THREE.Mesh(new RoundedBoxGeometry(0.22 * s, 0.06 * s, dp * 0.9, 2, 0.015), MAT.acoesc());
+    p.position.set(cx + sx * (w / 2 - 0.2 * s), base - 0.03 * s, -dp / 2 + 0.05); g.add(p);
+  }
+  // haste e braços de aço claro (o braço flete pela base, ponta desloca o.a)
+  const top = base + h;
+  const mat = MAT81.diap();
+  const rh = 0.05 * s;
+  g.add(cil([cx, top - 0.02, 0], [cx, top + 0.45 * s, 0], rh, mat, 20));
+  const bh = new THREE.Mesh(new THREE.CylinderGeometry(rh * 1.6, rh * 1.6, 0.06 * s, 20), MAT.acoesc());
+  bh.position.set(cx, top + 0.01, 0); g.add(bh);
+  const gap = 0.16 * s, Hh = 1.9 * s, rb = 0.055 * s, y0 = top + 0.45 * s + 0.12 * s;
+  // fundo em U
+  const u = new THREE.Mesh(new THREE.TorusGeometry(gap, rb, 14, 28, Math.PI), mat);
+  u.rotation.z = Math.PI; u.position.set(cx, y0, 0); g.add(u);
+  const a = o.a ?? 0.0;
+  for (const sx of [-1, 1]) {
+    const ab = new THREE.Group();
+    const br = new THREE.Mesh(new RoundedBoxGeometry(2 * rb, Hh, 2 * rb, 3, rb * 0.9), mat);
+    br.position.set(0, Hh / 2, 0); ab.add(br);
+    if (o.clipe && sx > 0) {
+      const cl = new THREE.Mesh(new RoundedBoxGeometry(0.2 * s, 0.28 * s, 0.16 * s, 2, 0.02), MAT81.clipe());
+      cl.position.set(0, 1.42 * s, 0.02); ab.add(cl);
+      const fio = new THREE.Mesh(new THREE.TorusGeometry(0.075 * s, 0.012, 8, 20), MAT.acoclaro());
+      fio.position.set(0, 1.42 * s, 0.1 * s); ab.add(fio);
+    }
+    ab.position.set(cx + sx * gap, y0, 0);
+    ab.rotation.z = -sx * Math.atan2(a, Hh);       // braços abrem e fecham em oposição (modo do diapasão)
+    g.add(ab);
+  }
+  PTS['braco_' + (cx < 0 ? 'e' : 'd')] = proj(cx + gap + a, y0 + Hh);
+  add(g);
+}
+
+// ── MARTELINHO DE BORRACHA (pivô px, py; ang = rotação do cabo; head = ponta) ─────────────────
+function martelo(o) {
+  const g = new THREE.Group();
+  const s = o.s ?? 1.0, L = 1.1 * s;
+  const gg = new THREE.Group();
+  gg.add(cil([0, 0, 0.2], [0, -L, 0.2], 0.035 * s, MAT81.cabo(), 14));
+  const hd = new THREE.Mesh(new THREE.CylinderGeometry(0.13 * s, 0.13 * s, 0.34 * s, 24), MAT81.borracha());
+  hd.rotation.z = Math.PI / 2; hd.position.set(0, -L, 0.2); gg.add(hd);
+  const an = new THREE.Mesh(new THREE.CylinderGeometry(0.06 * s, 0.06 * s, 0.36 * s, 16), MAT.acoclaro());
+  an.rotation.z = Math.PI / 2; an.position.set(0, -L, 0.2); gg.add(an);
+  gg.position.set(o.px, o.py, 0); gg.rotation.z = o.ang ?? 0;
+  g.add(gg);
+  add(g);
+}
+
+// ── RECIPIENTE COM MEL, MOLA VERTICAL E CUBO (E7) ────────────────────────────────────────────
+function recipiente(o) {
+  const g = new THREE.Group();
+  const cx = o.cx ?? -2.0, teto = o.teto ?? 3.1, x0 = o.x0 ?? -3.0, x1 = o.x1 ?? -1.0;
+  const y0 = o.y0 ?? -2.35, y1 = o.y1 ?? 0.75, zc = o.zc ?? -0.9, A = o.aresta ?? 0.8;
+  const t0 = o.tx0 ?? -3.2, t1 = o.tx1 ?? -0.8;
+  // teto: barra de aço + hachura fina acima
+  const tb = new THREE.Mesh(new RoundedBoxGeometry(t1 - t0, 0.08, 0.6, 2, 0.015), MAT.acoesc());
+  tb.position.set((t0 + t1) / 2, teto + 0.04, -0.1); g.add(tb);
+  for (let xx = t0 + 0.08; xx < t1; xx += 0.18) {
+    const hb = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.2, 0.04), MAT.acoesc());
+    hb.position.set(xx + 0.05, teto + 0.17, 0.25); hb.rotation.z = -0.62; g.add(hb);
+  }
+  // gancho no teto + mola vertical até o topo do cubo
+  g.add(cil([cx, teto, 0], [cx, teto - 0.1, 0], 0.03, MAT.aco(), 12));
+  g.add(heliceMesh(new THREE.Vector3(cx, teto - 0.08, 0), new THREE.Vector3(cx, zc + A / 2 + 0.02, 0), o.espiras ?? 12, 0.2, 0.03, MAT.mola_aco(), 0.25));
+  // fluido (mel 35 %) + vidro fino (paredes e fundo) — o cubo fica dentro, à frente do fundo do fluido
+  const dp = 0.9;
+  // o mel fica atrás da face do cubo (a face e o aro rosa leem limpos) + um véu fino de mel na frente
+  const flu = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0 - 0.04, y1 - y0 - 0.06, 0.5), matLiq('MEL', o.liq_op ?? 0.35));
+  flu.position.set((x0 + x1) / 2, (y0 + y1) / 2 - 0.03, -0.3); flu.renderOrder = 1; g.add(flu);
+  const veu = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0 - 0.04, y1 - y0 - 0.06, 0.01), matLiq('MEL', 0.10));
+  veu.position.set((x0 + x1) / 2, (y0 + y1) / 2 - 0.03, 0.4); veu.renderOrder = 6; g.add(veu);
+  // superfície do mel (linha levemente mais clara)
+  const sup = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0 - 0.05, 0.018, dp - 0.08), matLiq('MEL', 0.7));
+  sup.position.set((x0 + x1) / 2, y1 - 0.06, 0.0); sup.renderOrder = 3; g.add(sup);
+  const vm = MAT.vidro_b();
+  for (const xx of [x0, x1]) {
+    const pw = new THREE.Mesh(new RoundedBoxGeometry(0.045, y1 - y0, dp, 2, 0.012), vm);
+    pw.position.set(xx, (y0 + y1) / 2, -0.05); g.add(pw);
+  }
+  const fd = new THREE.Mesh(new RoundedBoxGeometry(x1 - x0 + 0.045, 0.05, dp, 2, 0.012), vm);
+  fd.position.set((x0 + x1) / 2, y0, -0.05); g.add(fd);
+  // cubo de aço com aresta rosa e argola no topo
+  const cb = new THREE.Mesh(new RoundedBoxGeometry(A, A, A * 0.7, 4, 0.05), MAT81.cubo());
+  cb.position.set(cx, zc, 0); cb.renderOrder = 2; g.add(cb);
+  aro(g, cx, zc, A, A, A * 0.35 + 0.01);
+  const arg = new THREE.Mesh(new THREE.TorusGeometry(0.05, 0.014, 8, 18), MAT.aco());
+  arg.position.set(cx, zc + A / 2 + 0.03, 0); g.add(arg);
+  PTS.cubo = proj(cx, zc);
+  add(g);
+}
+
+// ── MÃO ESTILIZADA SEGURANDO A PONTA A DE UMA MOLA VERTICAL + MASSA NA PONTA B (E9) ─────────
+function mao(o) {
+  const g = new THREE.Group();
+  const hx = o.hx ?? -6.0, hy = o.hy ?? 2.0, my = o.my ?? -1.0, w = 1.0;
+  const mm = new THREE.MeshStandardMaterial({ color: C('#D9DEE8'), metalness: .1, roughness: .6, envMap: env, envMapIntensity: .45 });
+  const corpo = new THREE.Mesh(new RoundedBoxGeometry(0.7, 0.4, 0.34, 4, 0.12), mm);
+  corpo.position.set(hx, hy + 0.2, 0); g.add(corpo);
+  const ant = new THREE.Mesh(new RoundedBoxGeometry(0.16, o.ant ?? 0.34, 0.2, 3, 0.05), mm);
+  ant.position.set(hx, hy + 0.4 + (o.ant ?? 0.34) / 2 - 0.04, -0.02); g.add(ant);
+  // filete GEO em volta do corpo (borda)
+  const bg = MAT.geo();
+  for (const sy of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.022, 0.012), bg);
+    b.position.set(hx, hy + 0.2 + sy * 0.185, 0.175); g.add(b);
+  }
+  for (const sx of [-1, 1]) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(0.022, 0.34, 0.012), bg);
+    b.position.set(hx + sx * 0.33, hy + 0.2, 0.175); g.add(b);
+  }
+  g.add(cil([hx, hy, 0], [hx, hy - 0.25, 0], 0.02, MAT.aco(), 12));
+  g.add(heliceMesh(new THREE.Vector3(hx, hy - 0.25, 0), new THREE.Vector3(hx, my + w / 2 + 0.25, 0), o.espiras ?? 9, o.rmola ?? 0.26, 0.034, MAT.mola_aco()));
+  g.add(cil([hx, my + w / 2 + 0.25, 0], [hx, my + w / 2, 0], 0.02, MAT.aco(), 12));
+  const bl = new THREE.Mesh(new RoundedBoxGeometry(w, w, w * 0.72, 4, 0.06), MAT.bloco());
+  bl.position.set(hx, my, 0); g.add(bl);
+  aro(g, hx, my, w, w, w * 0.36 + 0.01);
+  PTS.mao = proj(hx, hy); PTS.massa = proj(hx, my);
+  add(g);
+}
+
+// ── GOTA (esfera azul-clara fosca) ─────────────────────────────────────────────────────────────
+function gota(o) {
+  const g = new THREE.Group();
+  const m = new THREE.Mesh(new THREE.SphereGeometry(o.r ?? 0.16, 40, 24), MAT81.gota());
+  m.position.set(o.x, o.y, 0); g.add(m);
+  PTS.gota = proj(o.x, o.y);
+  add(g);
+}
+
+// ── PRÉDIO (dois blocos com borda GEO e janelas em tom) ─────────────────────────────────────────
+function predio(o) {
+  const g = new THREE.Group();
+  for (const b of o.blocos) {
+    const [x, base, w, h] = b;
+    const m = new THREE.Mesh(new RoundedBoxGeometry(w, h, 0.5, 2, 0.02), MAT81.predio());
+    m.position.set(x, base + h / 2, -0.25); g.add(m);
+    aro(g, x, base + h / 2, w, h, 0.005, MAT.geo(), 0.02);
+    const nx = 2, ny = Math.max(2, Math.floor((h - 0.15) / 0.22));
+    for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
+      const jn = new THREE.Mesh(new THREE.BoxGeometry(w * 0.22, 0.09, 0.01), MAT81.janela());
+      jn.position.set(x - w * 0.2 + i * w * 0.4, base + 0.16 + j * 0.22, 0.01); g.add(jn);
+    }
+  }
+  add(g);
+}
+
+// ── PÊNDULOS ACOPLADOS (S2) ─────────────────────────────────────────────────────────────────────
+function pendulos(o) {
+  const g = new THREE.Group();
+  const py = o.py ?? 1.9, L = o.L ?? 2.6, R = o.r ?? 0.3, lm = o.lm ?? 1.4, xs = o.xs ?? [-1.6, 1.6];
+  const ths = [o.th1 ?? 0, o.th2 ?? 0];
+  const barra = new THREE.Mesh(new RoundedBoxGeometry(xs[1] - xs[0] + 1.8, 0.1, 0.5, 2, 0.02), MAT.acoesc());
+  barra.position.set((xs[0] + xs[1]) / 2, py + 0.05, -0.15); g.add(barra);
+  const pm = [];
+  xs.forEach((px, i) => {
+    const th = ths[i], bx = px + L * Math.sin(th), by = py - L * Math.cos(th);
+    const piv = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.2, 18), MAT.aco());
+    piv.rotation.x = Math.PI / 2; piv.position.set(px, py, 0.05); g.add(piv);
+    g.add(cil([px, py, 0], [bx, by, 0], 0.025, MAT.geo(), 12));
+    const b = new THREE.Mesh(new THREE.SphereGeometry(R, 40, 24), MAT81.bola());
+    b.position.set(bx, by, 0); g.add(b);
+    const ar = new THREE.Mesh(new THREE.TorusGeometry(R * 0.96, 0.022, 10, 40), MAT.borda_m());
+    ar.position.set(bx, by, 0.06); g.add(ar);
+    pm.push(new THREE.Vector3(px + lm * Math.sin(th), py - lm * Math.cos(th), 0.03));
+  });
+  g.add(heliceMesh(pm[0], pm[1], 8, 0.14, 0.026, MAT.molak()));
+  add(g);
+}
+const F = { bancada_a, diapasao, martelo, recipiente, mao, gota, predio, pendulos };
+const cena = new THREE.Scene();
+cena.add(new THREE.HemisphereLight(0xd8ecff, 0x0a1a22, 0.72));
+const dl = new THREE.DirectionalLight(0xffffff, 1.85); dl.position.set(-5, 7, 10); cena.add(dl);
+const dl2 = new THREE.DirectionalLight(0x9fe8ff, 0.45); dl2.position.set(6, -2, 6); cena.add(dl2);
+
+function alfa(g, a) {
+  g.traverse(m => {
+    if (m.material) {
+      const t = m.material;
+      if (t.transmission) t.transmission = 0;
+      t.transparent = true;
+      t.opacity = (t.opacity ?? 1) * a;
+      if (a < 0.99) t.depthWrite = false;
+    }
+  });
+}
+function limpa(g) {
+  g.traverse(m => {
+    if (m.geometry) m.geometry.dispose();
+    if (m.material) m.material.dispose();
+  });
+}
+
+window.montar = (spec) => {
+  if (raiz) { cena.remove(raiz); limpa(raiz); }
+  PTS = {}; r.clear();
+  const tudo = new THREE.Group(); cena.add(tudo);
+  for (const persp of [true, false]) {
+    const ob = spec.objs.filter(o => (o.t === 'espiral3d' || o.t === 'taca') === persp);
+    if (!ob.length) continue;
+    const passo = new THREE.Group(); tudo.add(passo);
+    let camP = pcam;
+    for (const o of ob) {
+      if (o.t === 'taca' && o.cam) {
+        camP = tcam;
+        tcam.fov = o.cam.fov; tcam.aspect = W / H; tcam.up.set(...o.cam.up);
+        tcam.position.set(...o.cam.pos); tcam.lookAt(...o.cam.alvo);
+        tcam.setViewOffset(W, H, -o.cam.sx_px * W / 1920, -o.cam.sy_px * H / 1080, W, H);
+        tcam.updateProjectionMatrix(); tcam.updateMatrixWorld();
+      } else if (o.cam) {
+        const oxs = o.cam.ox || 0, oys = o.cam.oy || 0, hz = o.cam.zoom || 1;
+        pcam.left = (-8 - oxs) / hz; pcam.right = (8 - oxs) / hz; pcam.top = (4.5 - oys) / hz; pcam.bottom = (-4.5 - oys) / hz;
+        pcam.updateProjectionMatrix();
+        pcam.up.set(0, 1, 0);
+        pcam.position.set(...o.cam.pos);
+        pcam.lookAt(...o.cam.alvo);
+        pcam.updateMatrixWorld();
+      }
+      raiz = new THREE.Group(); passo.add(raiz);
+      F[o.t](o);
+      if (o.alpha !== undefined && o.alpha < 1) alfa(raiz, o.alpha);
+    }
+    r.clearDepth();
+    r.render(cena, persp ? camP : cam);
+    passo.visible = false;
+  }
+  raiz = tudo;
+  return PTS;
+};
+window.montarPng = (spec) => {
+  const pts = window.montar(spec);
+  return { pts, png: r.domElement.toDataURL('image/png') };
+};
+window.cenaPronta = true;
+</script></body></html>

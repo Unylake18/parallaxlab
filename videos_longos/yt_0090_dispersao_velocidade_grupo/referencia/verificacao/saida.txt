@@ -1,0 +1,76 @@
+OK    A1 μ = m/a = 0,20/0,10 = 2,0 kg/m (a mesma massa por metro da corda lisa)
+OK    A1 v = √(F_T/μ) = √(2,0/2,0) = 1,0 m/s
+OK    B1-2 ω₀ = √(F_T/(m a)) = √(2,0/0,020) = 10 rad/s
+OK    B1-2 m a = 0,20 · 0,10 = 0,020 kg·m
+OK    B1-1 F_y = (F_T/a)(y_{j+1} − 2y_j + y_{j−1})
+OK    B1-1 inclinação 0.1: sen θ ≈ tg θ (erro 0.5 %)
+OK    B1-1 inclinação 0.157: sen θ ≈ tg θ (erro 1.2 %)
+OK    B1-1 inclinação 0.2: sen θ ≈ tg θ (erro 1.9 %)
+OK    B1-2 cos(k(x+a) − ωt) + cos(k(x−a) − ωt) = 2cos(ka)·cos(kx − ωt)
+OK    B1-2 y_{j+1} − 2y_j + y_{j−1} = (2cos ka − 2)·y_j
+OK    B1-2 ÿ_j = −ω² y_j
+OK    B1-2 ω² = (2F_T/(m a))(1 − cos ka)
+OK    B1-2 1 − cos ka = 2 sen²(ka/2)
+OK    B1-2 ω² = 4ω₀² sen²(ka/2) ⇒ ω = 2ω₀ sen(ka/2)
+OK    B1-3 teto: ka/2 = π/2 ⇒ k = π/a = 31,4 rad/m
+OK    B1-3 ω_máx = 2ω₀ = 20 rad/s
+OK    B1-3 f_máx = 20/2π = 3,18 Hz
+OK    B1-3 λ_mín = 2π/k_máx = 2a = 0,20 m
+OK    B1-3 ka ≪ 1: 2ω₀ sen(ka/2) ≈ ω₀ a k − ω₀ a³k³/24
+OK    B1-3 ω₀ a = √(F_T/(m a))·a = √(F_T a/m) = √(F_T/μ) com μ = m/a
+OK    B1-3 bancada ω₀ a = 10 · 0,10 = 1,0 m/s = v
+OK    B1-4 λ = 2.00 m: k = 3.14 rad/m, ω = 3.13 rad/s, f = 0.50 Hz, v_φ = 0.996 m/s
+OK    B1-4 λ = 1.00 m: k = 6.28 rad/m, ω = 6.18 rad/s, f = 0.98 Hz, v_φ = 0.984 m/s
+OK    B1-4 λ = 0.40 m: k = 15.71 rad/m, ω = 14.14 rad/s, f = 2.25 Hz, v_φ = 0.900 m/s
+OK    B1-4 λ = 0.30 m: k = 20.94 rad/m, ω = 17.32 rad/s, f = 2.76 Hz, v_φ = 0.827 m/s
+OK    B1-4 λ = 0.25 m: k = 25.13 rad/m, ω = 19.02 rad/s, f = 3.03 Hz, v_φ = 0.757 m/s
+OK    B1-4 λ = 0.20 m: k = 31.42 rad/m, ω = 20.00 rad/s, f = 3.18 Hz, v_φ = 0.637 m/s
+OK    B1-4 λ = 0,40 m: ka/2 = 15,7·0,10/2 = π/4
+OK    B1-4 ω = 20 sen(π/4) = 20·√2/2 = 10√2 ≈ 14,1 rad/s
+OK    B1-4 v_φ = ω/k = 14,1/15,7 = 0,90 m/s (exato 2√2/π)
+OK    B1-4 v_φ(λ) = v·sen(ka/2)/(ka/2): fórmula fechada confere
+OK    B2-1 cos P + cos Q = 2 cos((P − Q)/2) cos((P + Q)/2)
+OK    B2-1 (P − Q)/2 = (Δk/2)x − (Δω/2)t
+OK    B2-1 (P + Q)/2 = k̄ x − ω̄ t
+OK    B2-2 crista: d(k̄x − ω̄t)/dt = 0 ⇒ v_φ = ω̄/k̄
+OK    B2-2 envoltória: d((Δk/2)x − (Δω/2)t)/dt = 0 ⇒ v_g = Δω/Δk
+OK    B2-3 λ₁ = 0,38 m: k₁ = 16.53, ω₁ = 14.71; λ₂ = 0,42 m: k₂ = 14.96, ω₂ = 13.60
+OK    B2-3 Δω/Δk = 1.11/1.57 = 0.706 ≈ 0,71 m/s
+OK    B2-3 comprimento do grupo (meio período da envoltória) = 2π/Δk = 3.99 m ≈ 4,0 m
+OK    B2-4 corda lisa ω = v k: dω/dk = ω/k = v
+OK    B3-1 dω/dk = 2ω₀ · cos(ka/2) · a/2 = ω₀ a cos(ka/2)
+OK    B3-1 λ = 0,40 m: cos(π/4) = √2/2 (triângulo 45°) ⇒ v_g = 1,0·0,707 = 0,71 m/s
+OK    B3-1 v_g/v_φ = cos(π/4)/(sen(π/4)/(π/4)) = π/4 = 0,785
+OK    B3-1 crista anda dentro do grupo a v_φ − v_g = 0,90 − 0,71 = 0,19 m/s
+OK    B3-1 conferência pela forma do Moysés: v_φ + k dv_φ/dk = dω/dk
+OK    B3-3 λ = 2a = 0,20 m: v_g = cos(π/2) = 0 (grupo parado)
+OK    B1-4 v2 λ = 0,25 m (3º exemplo que anda): ka/2 = 2π/5 = 72°, ω = 20 sen 72° = 19,0 rad/s, v_φ = 19,0/25,1 ≈ 0,76 m/s
+OK    B3-3 v2 λ = 2a: A cos(πj − ωt) = A(−1)^j cos ωt (ziguezague parado, nenhuma crista anda)
+OK    B3-3 v2 k = +π/a e k = −π/a dão o mesmo deslocamento em todas as contas
+OK    B3-3 λ = 0,20 m: sen(k a j) com ka = π ⇒ contas vizinhas em oposição (ziguezague)
+OK    S2 desafio: v_g = v/2 ⇔ cos(ka/2) = 1/2 ⇔ ka/2 = π/3 ⇔ λ = 3a (= 0,30 m aqui; 15 cm com a = 5 cm)
+OK    B3-4 4,0 Hz: ω = 25.1 rad/s > 20 ⇒ cos(ka) = 1 − ω²/2ω₀² = -2.16 < −1 (sem k real)
+OK    B3-4 4,0 Hz: amplitude cai 0.25× por conta, com sinal trocado (y_j ∝ (−1)^j e^(−κ a j), κa = 1.40)
+OK    B3-4 perfil evanescente satisfaz m ÿ_j = (F_T/a)(y_{j+1} − 2y_j + y_{j−1})
+OK    B5-1 λ = 2π/k ⇒ gλ/2π = g/k ⇒ v_φ = √(g/k)
+OK    B5-1 ω = k v_φ = k √(g/k) = √(g k)
+OK    B5-1 dω/dk = g / (2√(g k)) = ½ √(g/k)
+OK    B5-1 v_g = ½ v_φ
+OK    B5-2 λ = 1,0 m: v_φ = √(9,8·1,0/2π) = 1.25 m/s
+OK    B5-2 λ = 1,0 m: v_g = 1,25/2 = 0.62 m/s
+OK    B5-2 λ = 1,0 m: k = 6,28 rad/m, ω = √(9,8·6,28) = 7.85 rad/s, T = 0.80 s
+OK    B5-2 análise dimensional: √(g λ) tem unidade de velocidade
+OK    B5-3 λ = 4,0 m: v_φ = √(9,8·4,0/2π) = 2,50 m/s (4× o comprimento, 2× a velocidade)
+OK    SIM centro da energia anda a 0.698 m/s ≈ v_g = 0,707 (não 0,90)
+OK    SIM crista anda a 0.897 m/s ≈ v_φ = 0,900
+OK    SIM o grupo se espalha: largura da energia 0.359 → 0.467 m em 6,0 s (cresce)
+OK    SIM ω''(k₀) = −ω₀ a² sen(k₀a/2)/2 = -0.0354 m²/s (origem do espalhamento)
+OK    SIM energia total conservada: 443.1135 → 443.1135 mJ
+OK    SIM v2 ziguezague: centro do grupo deriva 0.00 cm em 6 s (< 3 cm; grupo parado)
+OK    SIM v2 ziguezague: envoltória só alarga, 0.42 → 0.55 m
+OK    SIM v2 ziguezague: contas soltas do repouso (velocidade inicial nula)
+OK    SIM v2 fila D = 6,5 m (um trem a cada 9.2 s): sempre ≥ 1 trem no palco de 6 m em 62 s (mín 1, máx 2)
+OK    SIM v2 cadeia_modos.py: ziguezague parado (deriva 0.00 mm)
+OK    SIM v2 B4-2: em 8,0 s o trem da cadeia fica 4.6× mais largo; o da corda lisa 1.00× (não muda)
+
+74/74 OK

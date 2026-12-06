@@ -1,0 +1,74 @@
+OK   B1-1 |F| = F_T (componentes)
+OK   B1-1 sen θ ≈ tg θ (1ª ordem): sen θ − tg θ = O(θ³)
+OK   B1-1 inclinação 0,20: sen θ = 0,196 (erro de 2 %)
+OK   B1-1 cos θ = 0,981 ≈ 1 (F_x ≈ −F_T)
+OK   B1-3 ∂y/∂t = −v ∂y/∂x para f(x − vt)
+OK   B1-3 P = F_T v (∂y/∂x)²  (≥ 0)
+OK   B1-3 P = μ v (∂y/∂t)² usando F_T = μ v²
+OK   B1-3 g(x + vt): P = −F_T v (∂y/∂x)² (energia para a esquerda)
+OK   B1-3 rampa do pulso: P = 2,0·1,0·0,20² = 0,080 W
+OK   B2-1 dK = ½ (μ dx) v_y² ⇒ u_K = ½ μ (∂y/∂t)²
+OK   B2-2 √(1 + ε²) = 1 + ε²/2 + O(ε⁴)
+OK   B2-2 inclinação 0,20: √1,04 = 1,0198 ≈ 1,02 (erro 0,02 %)
+OK   B2-2 F_T (ds − dx)/dx ≈ ½ F_T (∂y/∂x)²
+OK   B2-3 u_U = ½ F_T (v_y/v)² = ½ (F_T/v²) v_y²
+OK   B2-3 com F_T = μ v²: u_U = u_K
+OK   B2-3 u = μ (∂y/∂t)²
+OK   B2-3 P = v u (a energia anda com v)
+OK   B2-4 f(x − vt): ∂u/∂t + ∂P/∂x = 0
+OK   B2-4 qualquer y: ∂u/∂t + ∂P/∂x = (∂y/∂t)(μ ∂²y/∂t² − F_T ∂²y/∂x²)
+OK   B3-1 ∂y/∂t = ωA sen(kx − ωt)
+OK   B3-1 ∂y/∂x = −kA sen(kx − ωt)
+OK   B3-1 P = F_T k ω A² sen²(kx − ωt)
+OK   B3-1 F_T k = μ v² (ω/v) = μ v ω
+OK   B3-1 P = μ v ω² A² sen²(kx − ωt)
+OK   B3-1 μ v = √(μ F_T)
+OK   B3-2 ⟨sen²⟩ = ⟨cos²⟩ no período
+OK   B3-2 sen² + cos² = 1 ⇒ ⟨sen²⟩ = ½
+OK   B3-2 sen² tem período T/2 (a potência pulsa 2 vezes por período)
+OK   B3-2 P_méd = ½ μ v ω² A²
+OK   B3-3 v = √(2,0/2,0) = 1,0 m/s
+OK   B3-3 ω = 2π·0,50 = π rad/s
+OK   B3-3 λ = 2,0 m, T = 2,0 s
+OK   B3-3 μ v = 2,0 kg/s
+OK   B3-3 ω² A² = π²·0,0025 = 0,0247 m²/s²
+OK   B3-3 P_máx = 2,0·1,0·π²·(0,050)² = 0,0493 W ≈ 49 mW
+OK   B3-3 P_méd = 0,0247 W ≈ 25 mW
+OK   B3-3 u_méd = ½ μ ω² A² = 0,0247 J/m
+OK   B3-3 P_méd = v·u_méd
+OK   B3-3 energia num λ: u_méd·λ = 0,0493 J = P_méd·T (uma batida da mão)
+OK   B3-3 velocidade máxima da conta ωA = 0,157 m/s
+OK   H1 crista (fase 0): ∂y/∂t = 0 e ∂y/∂x = 0 ⇒ u = 0
+OK   H1 cruzamento por zero: u = μ ω² A² = 0,0493 J/m (máximo, o dobro da média)
+OK   H1 cruzamento por zero: u_K = u_U = 0,0247 J/m
+OK   B3-4 dobrar A ⇒ P × 4
+OK   B3-4 dobrar f ⇒ P × 4
+OK   B3-4 F_T × 4 (8,0 N): v × 2 e P × 2 → P_méd = 0,0493 W
+OK   B3-4 F_T × 4: u_méd não muda (½ μ ω² A² não tem F_T)
+OK   B3-4 Teste 15.5: (ii) = 2 × (i)
+OK   B3-4 Teste 15.5: (iii) = 16 × (i)
+OK   B3-4 Teste 15.5: (iv) = 4√2 ≈ 5,66 × (i)
+OK   B3-4 Teste 15.5: ordem iii > iv > ii > i
+OK   B4-1 v = √(36,0/0,250) = √144 = 12,0 m/s
+OK   B4-1 √(μF_T) = √9,00 = 3,00 kg/s = μ v
+OK   B4-1 ω = 4π = 12,6 rad/s; ω² = 158 rad²/s²
+OK   B4-1 A² = 0,005625 m²
+OK   B4-1 P_máx = 3,00·158·0,005625 = 2,66 W
+OK   B4-1 P_méd = 1,33 W
+OK   B4-1 A ÷ 10 (7,50 mm) ⇒ P ÷ 100 = 13,3 mW
+OK   B4-1 conta do varal: velocidade máxima ωA = 0,942 m/s
+OK   B5-1 I = P/S = 1,0·10⁻³ W / 2,0·10⁻⁴ m² = 5,0 W/m²
+OK   B5-1 2,0 cm² = 2,0·10⁻⁴ m²
+OK   B5-1 P_méd não depende de x (corda sem perdas)
+OK   Reserva Moysés P1(c): μ = 0,10 kg/m, v = 10 m/s, λ = 2,0 m, I = ½ μ v ω² A² = 0,444 W
+OK   Reserva Sears 15.22: piano, μ = 3,75 g/m, v = 81,6 m/s, P_méd = 0,223 W; A/2 ⇒ ÷4
+OK   Pulso: energia ideal μ v² (0,20)²·0,60 m = 0,048 J; arredondado (quinas de 10 cm) ≈ 0,042 J
+   (pulso arredondado: E = 0.0424 J)
+OK   Pulso: no bico (inclinação 0) u = 0
+OK   v2 B3-4 quatro cordas (μ e f iguais): λ ∝ √F_T ⇒ 1 : 2 : 1 : √2
+OK   v2 H1 congelado em t = 7,0 s: barras zero (< 0,1 %) em todas as cristas e vales (0 a 4,0 m)
+OK   v2 H1 em t = 5,0 s reprovaria: vale em x = 4,0 m com barra > 2 % (envelope)
+OK   v2 B4-1 conta da tela: 3,00·157,9·0,005625 = 2,66 W (com 158 daria 2,67)
+OK   v2 B3-3 na tela com 3 algarismos: P_méd·T = 0,0247·2,0 = 0,0493 J ≈ u_méd·λ
+
+71 OK, 0 FALHA(S)
