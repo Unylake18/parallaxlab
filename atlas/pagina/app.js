@@ -600,8 +600,8 @@ function textoYT(slot){
   const abrir = slot => { const r = textoYT(slot); if (!r) { toast('Sem plano para este vídeo.'); return; }
     const li = v => `<li>${esc(v.t)} <small>${v.id.replace('_', ' ')}${v.pub && v.pub.d ? ' · ' + esc(v.pub.d) : ''}</small></li>`;
     $('#dsh').innerHTML = `<small>${esc(r.rot)}</small>${esc(r.titulo)}`;
-    $('#dscit').innerHTML = (r.citar.length ? `<b>Pode citar (já no ar)</b><ul>${r.citar.map(li).join('')}</ul>` : '<b>Pode citar</b><p>Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar.</p>')
-      + (r.naoCitar.length ? `<b class="nc">Entregues sem link: não citar até publicar</b><ul>${r.naoCitar.map(li).join('')}</ul>` : '');
+    $('#dscit').innerHTML = (r.citar.length ? `<b>Pode citar (já no ar)</b><ul>${r.citar.map(li).join('')}</ul>` : '<b>Pode citar</b><p>Todo vídeo anterior deste módulo e dos pré-requisitos já estará no ar; o prompt lista os títulos.</p>')
+      + (r.naoCitar.length ? `<b>Entregues, link ainda não registrado (podem ser citados)</b><ul>${r.naoCitar.map(li).join('')}</ul>` : '');
     $('#dstx').value = r.texto; dlg.hidden = false; $('#dscopy').focus(); };
   $('#spdesc').addEventListener('click', () => { const pop = $('#stpop'); pop.hidden = true; abrir(pop.dataset.slot); });
   $('#dsx').addEventListener('click', fechar);
@@ -625,7 +625,7 @@ const PM_REGRAS = `SOBRE O CANAL E O PADRÃO DE PRODUÇÃO (valem para todo víd
 - Nada de efeito visual que eu não pedi: partículas, brilho, sombras, 3D complexo. Física: fundo azul espacial, nunca quase preto (a Física II tem padrão próprio: fundo parado e grade só nos painéis de gráfico). Cálculo I–IV: fundo violeta liso com grade de papel que nasce dos eixos, nas cenas 2D de borda a borda.
 - Canto superior esquerdo em duas linhas: título do vídeo pequeno e apagado; título da cena em branco. No quadro do Manim de 16 × 9, 1 unidade = 120 px a 1080p.
 - NARRAÇÃO: português do Brasil, estilo professor de cursinho, variáveis pelo nome, com conectivos. A tela mostra a conta; a voz conversa: nas contas mecânicas diz a ação e o resultado, sem ler número por número; nos conceitos explica com exemplos e aplicações, sempre com rigor. Letras são soletradas; θ é sempre "téta". Audio tags do ElevenLabs v4 entre colchetes [ ] (nunca "slowly"). Cada âncora traz gatilhos (coluna e palco) com intervalos de 5 a 40 s. A voz é um áudio contínuo; a cena segue a voz.
-- Nunca cite como existente um vídeo que não está no ar. Para o que ainda não existe, diga só "vamos ver no módulo de …". O vídeo termina com um CTA com prévia. Descrições para publicar: sem emojis, só texto.
+- Vídeos anteriores do módulo e dos pré-requisitos já estarão publicados: pode citá-los. Nunca cite como existente um vídeo posterior a este. Para o que ainda não existe, diga só "vamos ver no módulo de …". O vídeo termina com um CTA com prévia. Descrições para publicar: sem emojis, só texto.
 - Todo handoff para o Claude Code (a ferramenta de código que implementa no meu repositório) precisa ser AUTOCONTIDO: ela não enxerga as minhas pastas de pautas. Matemática, física, storyboard, textos e critérios de QA que eu aprovar são especificação de implementação.
 
 FLUXO DE TRABALHO (nesta ordem; avalio e aprovo cada etapa)
@@ -693,10 +693,11 @@ function promptVideo(slot, etapa){
   if (pl.n) L.push(`Nota do plano: ${limpaT(pl.n)}`);
   if (o.nv) L.push(`NOTA DESTE VÍDEO: ${limpaT(o.nv)}`);
   L.push('', 'O QUE PODE SER CITADO');
-  if (yt && yt.citar.length) L.push('Já no ar (pode citar e pedir para assistir antes):', ...yt.citar.map(vl));
-  else L.push('Nenhum vídeo anterior deste módulo ou dos pré-requisitos está marcado como no ar: não cite nenhum.');
-  if (yt && yt.naoCitar.length) L.push('Entregues, mas sem link: não cite até publicar:', ...yt.naoCitar.map(vl));
-  L.push('Qualquer outro vídeo do plano ainda não existe: não o trate como existente; no máximo "vamos ver no módulo de …".');
+  const antes = pl.t.slice(0, isE ? pl.t.length : n).filter(q => typeof q === 'string' || !isRe(q)).map((q, i) => `${disp}-T${i + 1} · ${typeof q === 'string' ? q : q.t}`);
+  L.push('Todo vídeo anterior deste módulo e dos módulos pré-requisitos já estará publicado quando este for ao ar: pode citá-los pelo título e pedir para assistir antes.');
+  if (antes.length) L.push('Anteriores neste módulo:', ...antes.map(x => `- ${x}`));
+  if (yt && yt.citar.length) L.push('Com link já registrado:', ...yt.citar.map(vl));
+  L.push('Vídeos posteriores a este no plano ainda não existem: não os trate como existentes; no máximo "vamos ver no módulo de …" (em série numerada, "No próximo vídeo" e o cartão PRÓXIMO VÍDEO podem ficar).');
   L.push('', PM_REGRAS, '', 'O QUE FAZER AGORA', (PM_ETAPAS[etapa] || PM_ETAPAS.tudo).t + (PM_FORMATO[etapa] || PM_FORMATO.proposta));
   return {rot: `${SH[dk] || serie} · ${me.lab}`, titulo: me.t, texto: L.join('\n')};
 }
