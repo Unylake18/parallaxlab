@@ -133,6 +133,7 @@
     "topics": [
      "espaços vetoriais reais;",
      "subespaços;",
+     "soma e soma direta de subespaços;",
      "independência linear;",
      "coordenadas e base;",
      "dimensão;",
@@ -141,7 +142,7 @@
     "f": {
      "Pré-requisitos": "13.11.",
      "Âncora sugerida": "“O que polinômios, funções e setas têm em comum?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.1–4.2 · T2: Anton e Rorres 4.3 · T3: Anton e Rorres 4.4–4.5 · T4: Anton e Rorres 4.6 · apoio: Boldrini cap. 4"
+     "Base bibliográfica": "T1: Anton e Rorres 4.1–4.2; Axler 1C · T2: Anton e Rorres 4.3 · T3: Anton e Rorres 4.4–4.5 · T4: Anton e Rorres 4.6 · apoio: Boldrini cap. 4"
     },
     "disp": "1.5"
    },
@@ -171,13 +172,14 @@
      "propriedades: injetiva, sobrejetiva, composição;",
      "geometria dos operadores em ℝ²;",
      "computação gráfica;",
+     "núcleo, imagem e o teorema do núcleo e da imagem;",
      "transformações lineares gerais e isomorfismo;",
      "matriz de uma transformação e semelhança."
     ],
     "f": {
      "Pré-requisitos": "13.12.",
      "Âncora sugerida": "“Como uma matriz gira, reflete e cisalha uma imagem?”",
-     "Base bibliográfica": "T1: Anton e Rorres 4.9–4.10 · T2: Anton e Rorres 4.11, 10.10 · T3: Anton e Rorres 8.1–8.5 · apoio: Boldrini cap. 5"
+     "Base bibliográfica": "T1: Anton e Rorres 4.9–4.10 · T2: Anton e Rorres 4.11, 10.10 · T3: Anton e Rorres 8.1–8.5; Axler 3B · apoio: Boldrini cap. 5"
     },
     "disp": "1.7"
    },
@@ -461,7 +463,8 @@
      "t": "Espaços vetoriais e subespaços",
      "d": [
       "Espaços vetoriais reais",
-      "Subespaços"
+      "Subespaços",
+      "Soma e soma direta de subespaços"
      ],
      "a": "AL-1.5-T1"
     },
@@ -497,7 +500,8 @@
      "Independência linear",
      "Coordenadas e base",
      "Dimensão",
-     "Mudança de base"
+     "Mudança de base",
+     "Soma e soma direta de subespaços"
     ]
    ],
    "ea": [
@@ -559,6 +563,7 @@
      "t": "Transformações lineares gerais, isomorfismo e semelhança",
      "d": [
       "Transformações lineares gerais e isomorfismo",
+      "Núcleo, imagem e o teorema do núcleo e da imagem",
       "Matriz de uma transformação e semelhança"
      ],
      "a": "AL-1.7-T3"
@@ -572,6 +577,7 @@
      "Propriedades: injetiva, sobrejetiva, composição",
      "Geometria dos operadores em ℝ²",
      "Computação gráfica",
+     "Núcleo, imagem e o teorema do núcleo e da imagem",
      "Transformações lineares gerais e isomorfismo",
      "Matriz de uma transformação e semelhança"
     ]
