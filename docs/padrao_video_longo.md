@@ -1,5 +1,7 @@
 # Padrão do vídeo longo (horizontal)
 
+> **Padrão por série (desde 2026-12-07).** Padrão comum = este documento + `docs/series/PADRAO_COMUM_longos.md`. Cada série tem um arquivo em `docs/series/SERIE_*.md` (fundo, paleta, cabeçalho, 3D, didática própria). Ao implementar ou roteirizar um longo, leia o comum e o arquivo da série da unidade (campo `padrao_serie:` da ficha). As seções "Série ..." no fim deste documento continuam valendo.
+
 Registrado em 2026-10-24 a partir dos longos `yt_0008` (Ampère), `yt_0009` (Quem empurra as cargas?) e, principalmente, `yt_0010` (FEM de movimento),
 com as cores herdadas de `yt_0005`/`yt_0006`. Vale para todo `longo_horizontal` novo, salvo decisão diferente no briefing de Produção.
 Complementa `docs/formatos.md` (campos da ficha, regras de formato) e `docs/roteiro_voz_elevenlabs_v4.md` (geração da voz).
@@ -65,7 +67,7 @@ ordens funcionam, mas a padrão é com o hook primeiro.
 
 ## 4. Cores das grandezas
 
-Base: `template/config_horizontal.py` (fundo `#050816`, texto `#F5F7FF`, `PRIMARY_COLOR` = ciano `#35D9FF`). Na MathTex, cada grandeza
+Base: `template/config_horizontal.py` (texto `#F5F7FF`, PRIMARY_COLOR ciano `#35D9FF`; o fundo liso `#050816` é o da série Eletromagnetismo, e as outras séries têm o fundo em `docs/series/`). Na MathTex, cada grandeza
 leva a sua cor por token (dicionário `TOK`/`TOKCOL` + `M(*partes)`); operadores e números ficam brancos.
 
 ### Definidas (usadas em yt_0005–yt_0010)
@@ -160,7 +162,8 @@ Geração, voz, modelo e regras gerais das tags: `docs/roteiro_voz_elevenlabs_v4
 
 ## 7. Fundo e entrada de fórmulas (regras permanentes, 2026-11-06)
 
-1. **Fundo de estrelas** (exceto Cálculo I–IV: ver a seção "Série Cálculo I–IV (exceção de fundo)" no fim deste documento). Movimento contínuo **para a esquerda**, em velocidade constante por camada (3 camadas, parallax), calculado em **relógio global do
+1. **Superado para vídeos novos (Kaio, 2026-12-07):** nenhuma série nova usa estrelas. Mecânica = céu azul com faixa de baixo rosa, parado; Eletromagnetismo = liso #050816; Cálculo e Física II nas seções próprias. A regra abaixo vale só para manutenção dos vídeos antigos (yt_0019–yt_0025).
+   **Fundo de estrelas** (exceto Cálculo I–IV: ver a seção "Série Cálculo I–IV (exceção de fundo)" no fim deste documento). Movimento contínuo **para a esquerda**, em velocidade constante por camada (3 camadas, parallax), calculado em **relógio global do
    vídeo** (`t = início do lote na voz + clk do lote`), independente da sincronia (`play`, `plano()`, `LEAD`). Nunca reinicia por lote/cena, nunca para, nunca
    volta, sem balanço vertical. A reciclagem (mod) das estrelas acontece só **fora da tela** (campo ≥ tela + 2 u de folga de cada lado); nenhuma estrela
    surge ou some dentro da área visível. Cena parada resolve-se com movimento do conteúdo, nunca acelerando o fundo nem somando camadas. QA de
@@ -278,6 +281,7 @@ Superposição e famílias de curvas: laranja-claro #F2A65E, laranja #D2823A, la
 1. **Como você viu no ensino médio:** cartão com o selo `ENSINO MÉDIO` (borda cinza GEO #B8C4DA) e as fórmulas como costumam ser decoradas, nas cores das grandezas.
 2. **De onde isso vem:** a construção de nível superior, na escada da conta inteira, chega na mesma fórmula; o cartão volta pequeno no canto e ganha um ✓ turquesa.
 3. **O que o ensino médio não mostra:** selo `O QUE O ENSINO MÉDIO NÃO MOSTRA` com borda turquesa #2EE6D0 no ganho que só a ferramenta nova revela.
+- No máximo ~5 menções ao ensino médio por vídeo (cartão e ✓ contam), só onde a comparação ensina algo; tom de extensão/outra perspectiva, nunca disputa (Kaio, 2026-12-03).
 - Nunca citar livro na tela ou na fala (fontes só na descrição).
 
 ### 5. Pronúncia e notação

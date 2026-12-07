@@ -153,6 +153,11 @@ ver abaixo) · possíveis derivados curtos (opcional).
 `F1-1.12-E1`, `C3-3.11-T1`, `EM-7.2-T2`. O ID nunca muda; consulte `atlas/IDS.md`. `uv run python atlas/atlas.py --validar`
 acusa ficha com `atlas_id` inexistente ou diferente do atlas.
 
+**`padrao_serie:` (longo, desde 2026-12-07).** Uma linha perto de `formato:`, com o arquivo de padrão da série da
+unidade em `docs/series/`, ex.: `padrao_serie: docs/series/SERIE_fisica2_oscilacoes_ondas.md`. O agente lê
+`docs/series/PADRAO_COMUM_longos.md` e esse arquivo antes de implementar ou roteirizar. Vale para fichas novas;
+fichas existentes não são editadas. Série nova sem `SERIE_*.md` no repo não é implementada (ver o fim do §6 do padrão comum).
+
 **Status no atlas (curto e longo).** O atlas calcula a situação pelo repositório: pasta com `ficha.md` = em
 produção; `situacao: entregue` na ficha (gravado por `videos/entregar.py`) ou entrada em
 `videos/entregas_registro.json` = entregue. Campos opcionais, uma linha cada, perto de `formato:`:
