@@ -1,0 +1,43 @@
+OK    C1 y1+y2 = 2A cos(δ/2) cos(ωt − k(r1+r2)/2), δ = k(r2−r1) 
+OK    C1b identidade 1 + cos δ = 2 cos²(δ/2) 
+OK    C1c A² = 2A²(1+cos δ) = 4A² cos²(δ/2) 
+OK    C2 λ = v/f = 6,0 cm 
+OK    C2 ω = 10π rad/s e k = 2π/λ 
+OK    C3 Δr = 0 cm → δ = 0 → I/I0 = 4 (δ = 0, I/I0 = 4, 2cos(δ/2) = 2)
+OK    C3 Δr = 1.0 cm → δ = pi/3 → I/I0 = 3 (δ = pi/3, I/I0 = 3, 2cos(δ/2) = sqrt(3))
+OK    C3 Δr = 1.5 cm → δ = pi/2 → I/I0 = 2 (δ = pi/2, I/I0 = 2, 2cos(δ/2) = sqrt(2))
+OK    C3 Δr = 2.0 cm → δ = 2*pi/3 → I/I0 = 1 (δ = 2*pi/3, I/I0 = 1, 2cos(δ/2) = 1)
+OK    C3 Δr = 3.0 cm → δ = pi → I/I0 = 0 (δ = pi, I/I0 = 0, 2cos(δ/2) = 0)
+OK    C3b amplitudes (mm): 8,0 · 6,93 · 5,66 · 4,0 · 0 
+OK    C4 Δr = 3,0 cm, Δt = Δr/v = 0,10 s, ωΔt = π = kΔr 
+OK    C5 boia Q: (0.000; 13.748) cm, r1 = 15.000, r2 = 15.000, I/I0 = 4.000 
+OK    C5 boia R: (-2.667; 14.625) cm, r1 = 15.000, r2 = 17.000, I/I0 = 1.000 
+OK    C5 boia P: (-4.125; 14.882) cm, r1 = 15.000, r2 = 18.000, I/I0 = 0.000 
+OK    C6 média de 4cos²(δ/2) numa volta de δ = 2 (= I1 + I2) 
+OK    C6b área acima de 2 = área abaixo (numérico) 
+OK    C6c limite: P_total/P_0 = 2(1 + J0(kd)) = 2.315 para d = 2λ (→ 2 só para d >> λ); o vídeo diz 'média ao longo das franjas' 
+OK    C6d média angular em 2π = 2(1+J0(kd)) 
+OK    C7 2A sen(ωt − kx) = 2A cos(kx − ωt + π/2) 
+OK    C7 δ12 = π/3 
+OK    C7 A² = 7A0² → A = √7·2 mm = 5.292 mm 
+OK    C7 fase da resultante δ = 70.89° = 1.2373 rad (tg δ = 5/√3) 
+OK    C7 soma numérica = √7 A cos(kx − ωt + δ) 
+OK    C7 μ = 6.283 g/m, v = 282.1 m/s, ω = 200π; I = ½μvω²A² = 9.796 W 
+OK    C7 razão I_max/I_min = ((A1+A2)/(A1−A2))² = 9 (I_max = 12.595 W; I_min = 1.3995 W) 
+OK    C7 I_resultante / (I1 + I2) = 7/5 (δ12 = π/3 está acima da média) 
+OK    C8a antirruído com 90 % da amplitude e fase exata: resíduo 0,10 A, intensidade 1 % do ruído 
+      f = 1000 Hz, atraso 20 µs → ε = 0.1257 rad, resíduo 0.1256 A, intensidade 1.58 % do ruído
+      f = 10000 Hz, atraso 20 µs → ε = 1.2566 rad, resíduo 1.1756 A, intensidade 138.20 % do ruído
+OK    C8b f = 1 kHz, atraso 20 µs: ε = 0,1257 rad, resíduo 0,1256 A, intensidade 1,58 % 
+OK    C8c f = 10 kHz, atraso 20 µs: ε = 1,2566 rad, resíduo 1,1756 A, intensidade 138 % (pior que sem fone) 
+OK    C8d f* em que ε = π/3 (intensidade = 100 %): f = 1/(6Δt) = 8,33 kHz 
+OK    C8e I_res/I_ruído = 4 sen²(π f Δt): = 1 em f = 1/(6Δt) e máximo 4 em f = 1/(2Δt) = 25 kHz 
+OK    C9 máximos em sen θ = n/2 (d = 2λ): θ = 0°, 30° e 90° (n = 0, ±1, ±2; o de 90° é rasante) 
+OK    C9 mínimos em sen θ = (n+½)/2: θ = 14.48°, 48.59° (4 linhas paradas, como no EP. 17) 
+OK    C9b mapa I(x,y) numérico: máximos exatos de I/I0 em Δr = 0, ±6 cm e zeros em ±3, ±9 cm 
+OK    C9c |Δr| ≤ d: 4 linhas paradas porque (n + ½)·6 < 12 ⇒ n = 0, 1 (e negativos) 
+OK    C10 fonte 2 atrasada de meio período, boia Q: δ = 1.000π ⇒ I/I0 = 0.000 
+OK    C10 fonte 2 atrasada de meio período, boia P: δ = 2.000π ⇒ I/I0 = 4.000 
+OK    C10 fonte 2 atrasada de meio período, boia R: δ = 1.667π ⇒ I/I0 = 3.000 
+
+RESULTADO: 39/39 OK
