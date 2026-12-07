@@ -301,7 +301,18 @@
     },
     "disp": "1.13"
    }
-  ]
+  ],
+  "serie": {
+   "arq": "docs/series/SERIE_algebra_linear.md (padrão da série, com o banco de aplicações em docs/series/SERIE_algebra_linear_aplicacoes.md; se ainda não estiverem no repositório, estão nos arquivos do projeto em pautas/padroes_series/)",
+   "fios": {
+    "Sistemas e matrizes": "Ax = b em duas janelas: linhas (retas e planos que se cruzam) e colunas (x₁, x₂, x₃ como alavancas das colunas coloridas). Matriz como máquina (produto = máquinas em série; inversa = marcha à ré); det = quanto a máquina esmaga área e volume.",
+    "Espaços vetoriais": "Até onde as setas alcançam: span, base, dimensão; malha de ladrilhos na mudança de base; coluna = o que a matriz alcança, núcleo = o que ela apaga.",
+    "Transformações e autovalores": "Grade elástica e trilhos dourados: o quadradinho deformado, os autovetores como trilhos, a nuvem de estados escorregando no tempo; complexos = os trilhos somem.",
+    "Ortogonalidade": "A sombra e o ângulo reto, com um esquadro de 90° recorrente: projetar, endireitar eixos, girar até os eixos da cônica, mover rígido, separar frequências.",
+    "Álgebra linear no computador": "O salto de escala: do 3×3 do papel a milhões de números (matriz-mosaico + contador de operações); a foto entra só no SVD."
+   }
+  },
+  "fontes": "Sumários com página em docs\\livros_ocr\\algebra_linear\\ (anton_, axler_, boldrini_sumario.txt). Anton: os números de página são do PDF (e-book sem paginação impressa). Axler: página do livro = página do PDF − 14. Boldrini: escaneado, 2 páginas do livro por página do PDF; use o OCR em docs\\livros_ocr\\. Exercícios: fim de cada seção do Anton e seções \"Exercícios\" do Boldrini; os mais difíceis do Axler."
  },
  "plano": {
   "1.1": {
@@ -312,7 +323,11 @@
       "Sistemas lineares e matriz aumentada",
       "Interpretação geométrica: nenhuma, uma ou infinitas soluções"
      ],
-     "a": "AL-1.1-T1"
+     "a": "AL-1.1-T1",
+     "sec": [
+      "Sistemas e matriz aumentada: Anton 1.1 (p. 11); Boldrini 2.1–2.2 (p. 29–33)",
+      "Interpretação geométrica, nenhuma/uma/infinitas soluções: Anton 1.1; Anton 3.4 (p. 295)"
+     ]
     },
     {
      "t": "Eliminação de Gauss e forma escalonada",
@@ -320,14 +335,21 @@
       "Operações elementares e forma escalonada",
       "Eliminação de Gauss–Jordan e variáveis livres"
      ],
-     "a": "AL-1.1-T2"
+     "a": "AL-1.1-T2",
+     "sec": [
+      "Operações elementares, forma escalonada, Gauss e Gauss–Jordan, variáveis livres, sistemas homogêneos: Anton 1.2 (p. 27); Boldrini 2.3–2.5 (p. 35–41)",
+      "Demonstrações (unicidade da forma escalonada reduzida): Boldrini 2.7 (p. 60)"
+     ]
     },
     {
      "t": "Os Nove Capítulos: a eliminação antes de Gauss",
      "d": [
       "Os primeiros usos da álgebra linear"
      ],
-     "a": "AL-1.1-T3"
+     "a": "AL-1.1-T3",
+     "sec": [
+      "Primeiros usos da álgebra linear (problemas chineses e babilônicos): Anton 10.3 (p. 945)"
+     ]
     }
    ],
    "e": 1,
@@ -353,7 +375,11 @@
       "Operações com matrizes",
       "Propriedades algébricas e a matriz identidade"
      ],
-     "a": "AL-1.2-T1"
+     "a": "AL-1.2-T1",
+     "sec": [
+      "Operações com matrizes: Anton 1.3 (p. 50); Boldrini 1.1–1.3 (p. 1–5)",
+      "Propriedades algébricas, identidade, potências e polinômios de matriz: Anton 1.4 (p. 75)"
+     ]
     },
     {
      "t": "A inversa: matrizes elementares e o algoritmo",
@@ -361,7 +387,12 @@
       "Matrizes elementares e cálculo da inversa",
       "Matrizes diagonais, triangulares e simétricas"
      ],
-     "a": "AL-1.2-T2"
+     "a": "AL-1.2-T2",
+     "sec": [
+      "Matrizes elementares e algoritmo da inversa: Anton 1.5 (p. 99); Boldrini 3.8–3.9 (p. 86)",
+      "Mais sobre sistemas e invertibilidade: Anton 1.6 (p. 118)",
+      "Diagonais, triangulares e simétricas: Anton 1.7 (p. 127); Boldrini 1.2 (p. 3)"
+     ]
     },
     {
      "t": "Redes, circuitos e balanceamento químico",
@@ -369,14 +400,20 @@
       "Fluxo em redes e circuitos",
       "Balanceamento de equações químicas"
      ],
-     "a": "AL-1.2-T3"
+     "a": "AL-1.2-T3",
+     "sec": [
+      "Redes, circuitos, balanceamento químico e polinômio interpolador: Anton 1.8 (p. 141)"
+     ]
     },
     {
      "t": "O modelo de Leontief",
      "d": [
       "Modelos de entrada e saída de Leontief"
      ],
-     "a": "AL-1.2-T4"
+     "a": "AL-1.2-T4",
+     "sec": [
+      "Leontief, economias aberta e fechada: Anton 1.9 (p. 159); Anton 10.8 (p. 1019)"
+     ]
     }
    ],
    "e": 1,
@@ -403,7 +440,10 @@
      "d": [
       "Expansão em cofatores"
      ],
-     "a": "AL-1.3-T1"
+     "a": "AL-1.3-T1",
+     "sec": [
+      "Cofatores e expansão de Laplace: Anton 2.1 (p. 174); Boldrini 3.3–3.4 (p. 66–69)"
+     ]
     },
     {
      "t": "Determinante por escalonamento e suas propriedades",
@@ -411,7 +451,11 @@
       "Cálculo por escalonamento",
       "Propriedades e determinante do produto"
      ],
-     "a": "AL-1.3-T2"
+     "a": "AL-1.3-T2",
+     "sec": [
+      "Determinante por escalonamento: Anton 2.2 (p. 188)",
+      "Propriedades, det(AB), invertibilidade: Anton 2.3 (p. 199)"
+     ]
     },
     {
      "t": "Determinante como área e volume; regra de Cramer",
@@ -419,7 +463,11 @@
       "Determinante como fator de área e volume",
       "Regra de Cramer e a adjunta"
      ],
-     "a": "AL-1.3-T3"
+     "a": "AL-1.3-T3",
+     "sec": [
+      "Área e volume (produto vetorial e misto): Anton 3.5 (p. 308)",
+      "Cramer, adjunta e posto por determinantes: Anton 2.3; Boldrini 3.5–3.7 (p. 72–80)"
+     ]
     }
    ],
    "e": 1,
@@ -445,14 +493,21 @@
       "Vetores em ℝⁿ",
       "Norma, produto escalar e distância"
      ],
-     "a": "AL-1.4-T1"
+     "a": "AL-1.4-T1",
+     "sec": [
+      "Vetores em ℝ², ℝ³ e ℝⁿ: Anton 3.1 (p. 228); Boldrini 4.1 (p. 97)",
+      "Norma, produto escalar, distância, Cauchy–Schwarz e desigualdade triangular: Anton 3.2 (p. 253)"
+     ]
     },
     {
      "t": "Ortogonalidade e projeções em ℝ² e ℝ³",
      "d": [
       "Ortogonalidade e projeção de um vetor sobre outro e sobre um plano, em ℝ² e ℝ³"
      ],
-     "a": "AL-1.4-T2"
+     "a": "AL-1.4-T2",
+     "sec": [
+      "Ortogonalidade, projeção sobre vetor e sobre plano, teorema de Pitágoras, distância ponto–reta e ponto–plano: Anton 3.3 (p. 280)"
+     ]
     },
     {
      "t": "A geometria dos sistemas e o produto vetorial",
@@ -460,7 +515,11 @@
       "Geometria dos sistemas lineares",
       "Produto vetorial"
      ],
-     "a": "AL-1.4-T3"
+     "a": "AL-1.4-T3",
+     "sec": [
+      "Geometria dos sistemas lineares (forma vetorial e paramétrica, núcleo × solução particular): Anton 3.4 (p. 295)",
+      "Produto vetorial: Anton 3.5 (p. 308)"
+     ]
     }
    ],
    "e": 1,
@@ -487,14 +546,22 @@
       "Subespaços",
       "Soma e soma direta de subespaços"
      ],
-     "a": "AL-1.5-T1"
+     "a": "AL-1.5-T1",
+     "sec": [
+      "Espaços vetoriais reais: Anton 4.1 (p. 330); Axler 1B (p. 12)",
+      "Subespaços: Anton 4.2 (p. 340); Boldrini 4.2–4.3 (p. 103–105); Axler 1C (p. 18)",
+      "Soma e soma direta: Axler 1C, Direct Sums (p. 21)"
+     ]
     },
     {
      "t": "Independência linear",
      "d": [
       "Independência linear"
      ],
-     "a": "AL-1.5-T2"
+     "a": "AL-1.5-T2",
+     "sec": [
+      "Combinação linear, geradores, independência linear, Wronskiano: Anton 4.3 (p. 359); Boldrini 4.4–4.5 (p. 112–114); Axler 2A (p. 28)"
+     ]
     },
     {
      "t": "Base, coordenadas e dimensão",
@@ -502,14 +569,21 @@
       "Coordenadas e base",
       "Dimensão"
      ],
-     "a": "AL-1.5-T3"
+     "a": "AL-1.5-T3",
+     "sec": [
+      "Base e coordenadas: Anton 4.4 (p. 377); Boldrini 4.6 (p. 116); Axler 2B (p. 39)",
+      "Dimensão: Anton 4.5 (p. 391); Axler 2C (p. 44)"
+     ]
     },
     {
      "t": "Mudança de base",
      "d": [
       "Mudança de base"
      ],
-     "a": "AL-1.5-T4"
+     "a": "AL-1.5-T4",
+     "sec": [
+      "Mudança de base e matriz de transição: Anton 4.6 (p. 404); Boldrini 4.7 (p. 123)"
+     ]
     }
    ],
    "e": 1,
@@ -536,7 +610,10 @@
      "d": [
       "Espaço linha, espaço coluna e núcleo"
      ],
-     "a": "AL-1.6-T1"
+     "a": "AL-1.6-T1",
+     "sec": [
+      "Espaço linha, espaço coluna e núcleo: Anton 4.7 (p. 420)"
+     ]
     },
     {
      "t": "Posto, nulidade e o quadro dos quatro subespaços",
@@ -546,7 +623,12 @@
       "Fatoração coluna–linha A = CR e o quadro dos quatro subespaços",
       "Grafos e matriz de incidência: as leis de Kirchhoff pelos quatro subespaços"
      ],
-     "a": "AL-1.6-T2"
+     "a": "AL-1.6-T2",
+     "sec": [
+      "Posto, nulidade, teorema do posto e os quatro subespaços: Anton 4.8 (p. 439); Axler 3B, Fundamental Theorem of Linear Maps (p. 62)",
+      "Fatoração A = CR: Axler 3C, Column–Row Factorization and Rank (p. 77)",
+      "Grafos, matriz de incidência e Kirchhoff: Anton 10.6 (p. 986); Anton 1.8 (p. 141)"
+     ]
     }
    ],
    "e": 1,
@@ -572,7 +654,11 @@
       "Transformações matriciais",
       "Propriedades: injetiva, sobrejetiva, composição"
      ],
-     "a": "AL-1.7-T1"
+     "a": "AL-1.7-T1",
+     "sec": [
+      "Transformações matriciais: Anton 4.9 (p. 456); Boldrini 5.1, 5.4 (p. 142, 157)",
+      "Injetiva, sobrejetiva, composição e inversa: Anton 4.10 (p. 481); Anton 8.3 (p. 811); Axler 3B (p. 59)"
+     ]
     },
     {
      "t": "Rotação, reflexão, cisalhamento e projeção no plano",
@@ -580,7 +666,12 @@
       "Geometria dos operadores em ℝ²",
       "Computação gráfica"
      ],
-     "a": "AL-1.7-T2"
+     "a": "AL-1.7-T2",
+     "sec": [
+      "Operadores em ℝ²: rotação, reflexão, cisalhamento, projeção, expansão: Anton 4.11 (p. 501); Boldrini 5.2 (p. 147)",
+      "Computação gráfica: Anton 10.10 (p. 1038)",
+      "Óptica e polarizadores (aplicação): Boldrini 5.5 (p. 167)"
+     ]
     },
     {
      "t": "Transformações lineares gerais, isomorfismo e semelhança",
@@ -589,7 +680,12 @@
       "Núcleo, imagem e o teorema do núcleo e da imagem",
       "Matriz de uma transformação e semelhança"
      ],
-     "a": "AL-1.7-T3"
+     "a": "AL-1.7-T3",
+     "sec": [
+      "Transformações lineares gerais e isomorfismo: Anton 8.1–8.2 (p. 779, 799); Axler 3A, 3D (p. 52, 82); Boldrini 5.3 (p. 150)",
+      "Núcleo, imagem e teorema do núcleo e da imagem: Axler 3B (p. 59–62)",
+      "Matriz de uma transformação e semelhança: Anton 8.4–8.5 (p. 823, 839); Axler 3C–3D (p. 69, 90)"
+     ]
     }
    ],
    "e": 1,
@@ -617,21 +713,30 @@
       "Autovalores e autovetores",
       "Polinômio característico"
      ],
-     "a": "AL-1.8-T1"
+     "a": "AL-1.8-T1",
+     "sec": [
+      "Autovalores, autovetores, polinômio característico, autoespaços: Anton 5.1 (p. 540); Boldrini 6.1–6.2 (p. 178–185)"
+     ]
     },
     {
      "t": "Diagonalização",
      "d": [
       "Diagonalização e potências de matrizes"
      ],
-     "a": "AL-1.8-T2"
+     "a": "AL-1.8-T2",
+     "sec": [
+      "Diagonalização, multiplicidades e potências: Anton 5.2 (p. 559); Boldrini 7.1 (p. 199)"
+     ]
     },
     {
      "t": "Autovalores complexos: a rotação escondida",
      "d": [
       "Espaços vetoriais complexos e autovalores complexos"
      ],
-     "a": "AL-1.8-T3"
+     "a": "AL-1.8-T3",
+     "sec": [
+      "Espaços complexos e autovalores complexos (rotação–escala): Anton 5.3 (p. 576)"
+     ]
     }
    ],
    "e": 1,
@@ -655,14 +760,20 @@
      "d": [
       "Sistemas dinâmicos e cadeias de Markov"
      ],
-     "a": "AL-1.9-T1"
+     "a": "AL-1.9-T1",
+     "sec": [
+      "Sistemas dinâmicos e cadeias de Markov: Anton 4.12 (p. 517); Anton 10.5 (p. 970); Boldrini 1.5 (p. 14)"
+     ]
     },
     {
      "t": "Sistemas de EDO lineares pela diagonalização",
      "d": [
       "Sistemas de equações diferenciais lineares"
      ],
-     "a": "AL-1.9-T2"
+     "a": "AL-1.9-T2",
+     "sec": [
+      "Sistemas de EDO lineares pela diagonalização: Anton 5.4 (p. 594); Boldrini 12 (p. 316)"
+     ]
     },
     {
      "t": "Matriz de Leslie: a população por faixa etária",
@@ -670,7 +781,12 @@
       "Crescimento populacional por idade (Leslie)",
       "Manejo e colheita sustentável"
      ],
-     "a": "AL-1.9-T3"
+     "a": "AL-1.9-T3",
+     "sec": [
+      "Leslie: Anton 10.17 (p. 1148)",
+      "Colheita sustentável: Anton 10.18 (p. 1162)",
+      "Genética (aplicação opcional): Anton 10.16 (p. 1132)"
+     ]
     }
    ],
    "e": 1,
@@ -696,7 +812,12 @@
       "Ângulo e ortogonalidade em espaços com produto interno",
       "Correlação estatística como cosseno entre vetores"
      ],
-     "a": "AL-1.10-T1"
+     "a": "AL-1.10-T1",
+     "sec": [
+      "Produtos internos gerais: Anton 6.1 (p. 608); Boldrini 8.1 (p. 219)",
+      "Ângulo e ortogonalidade, complemento ortogonal: Anton 6.2 (p. 625); Boldrini 8.3, 8.5 (p. 226, 234)",
+      "Correlação como cosseno: Boldrini 8.7 (p. 236)"
+     ]
     },
     {
      "t": "Gram–Schmidt e a decomposição QR",
@@ -704,7 +825,10 @@
       "Processo de Gram–Schmidt",
       "Decomposição QR"
      ],
-     "a": "AL-1.10-T2"
+     "a": "AL-1.10-T2",
+     "sec": [
+      "Gram–Schmidt e QR: Anton 6.3 (p. 639); Boldrini 8.4 (p. 230)"
+     ]
     },
     {
      "t": "Melhor aproximação e mínimos quadrados",
@@ -712,14 +836,22 @@
       "Melhor aproximação e mínimos quadrados",
       "Ajuste de dados"
      ],
-     "a": "AL-1.10-T3"
+     "a": "AL-1.10-T3",
+     "sec": [
+      "Melhor aproximação e mínimos quadrados: Anton 6.4 (p. 664)",
+      "Ajuste de dados: Anton 6.5 (p. 678); Boldrini 8.8 (p. 239)",
+      "Aplicação: modelos da audição, Anton 10.19 (p. 1173)"
+     ]
     },
     {
      "t": "Aproximação de funções e séries de Fourier",
      "d": [
       "Aproximação de funções e séries de Fourier"
      ],
-     "a": "AL-1.10-T4"
+     "a": "AL-1.10-T4",
+     "sec": [
+      "Aproximação de funções e séries de Fourier: Anton 6.6 (p. 689); Boldrini 8.2 (p. 225)"
+     ]
     }
    ],
    "e": 1,
@@ -748,7 +880,11 @@
       "Matrizes ortogonais",
       "Diagonalização ortogonal de matrizes simétricas"
      ],
-     "a": "AL-1.11-T1"
+     "a": "AL-1.11-T1",
+     "sec": [
+      "Matrizes ortogonais: Anton 7.1 (p. 702); Boldrini 9.2 (p. 258)",
+      "Diagonalização ortogonal de simétricas, teorema espectral e decomposição espectral: Anton 7.2 (p. 714); Boldrini 9.3 (p. 261)"
+     ]
     },
     {
      "t": "Formas quadráticas, cônicas e quádricas",
@@ -756,7 +892,11 @@
       "Formas quadráticas e eixos principais de cônicas",
       "Quádricas em ℝ³ pela diagonalização"
      ],
-     "a": "AL-1.11-T2"
+     "a": "AL-1.11-T2",
+     "sec": [
+      "Formas quadráticas e eixos principais das cônicas: Anton 7.3 (p. 727); Boldrini 10 (p. 269–277), 11.4 (p. 289), 11.7 (p. 308)",
+      "Quádricas em ℝ³: Boldrini 11.5 (p. 298)"
+     ]
     },
     {
      "t": "Positivas definidas, Hessiana e otimização com formas quadráticas",
@@ -764,7 +904,11 @@
       "Matrizes positivas definidas e o teste da Hessiana",
       "Otimização com formas quadráticas"
      ],
-     "a": "AL-1.11-T3"
+     "a": "AL-1.11-T3",
+     "sec": [
+      "Positivas definidas (autovalores, menores principais) e Hessiana: Anton 7.3–7.4 (p. 727, 746); Axler 7C (p. 251)",
+      "Otimização com formas quadráticas restrita à esfera: Anton 7.4 (p. 746)"
+     ]
     }
    ],
    "e": 1,
@@ -791,21 +935,30 @@
       "Isometrias do plano: translação, rotação, reflexão e reflexão com deslizamento",
       "Matrizes ortogonais com determinante ±1"
      ],
-     "a": "AL-1.12-T1"
+     "a": "AL-1.12-T1",
+     "sec": [
+      "Isometrias do plano e matrizes ortogonais com det ±1: Anton 7.1 (p. 702); Anton 4.11 (p. 501); Axler 7D, Isometries (p. 258); Boldrini 9.2 (p. 258)"
+     ]
     },
     {
      "t": "Matrizes hermitianas, unitárias e normais",
      "d": [
       "Matrizes hermitianas, unitárias e normais"
      ],
-     "a": "AL-1.12-T2"
+     "a": "AL-1.12-T2",
+     "sec": [
+      "Hermitianas, unitárias e normais: Anton 7.5 (p. 759); Boldrini 8.6 (p. 235)"
+     ]
     },
     {
      "t": "Matriz de Fourier e a FFT",
      "d": [
       "Matriz de Fourier e a FFT: matrizes unitárias na prática"
      ],
-     "a": "AL-1.12-T3"
+     "a": "AL-1.12-T3",
+     "sec": [
+      "Matriz de Fourier e FFT: Anton 6.6 (p. 689) e 7.5 (unitárias); referência numérica: Burden 8.6 (Cálculo Numérico)"
+     ]
     }
    ],
    "e": 1,
@@ -829,7 +982,10 @@
      "d": [
       "Decomposição LU"
      ],
-     "a": "AL-1.13-T1"
+     "a": "AL-1.13-T1",
+     "sec": [
+      "Decomposição LU (e PA = LU): Anton 9.1 (p. 857)"
+     ]
     },
     {
      "t": "Método da potência e o PageRank",
@@ -837,7 +993,12 @@
       "Método da potência",
       "Mecanismos de busca e PageRank"
      ],
-     "a": "AL-1.13-T2"
+     "a": "AL-1.13-T2",
+     "sec": [
+      "Método da potência: Anton 9.2 (p. 872)",
+      "Mecanismos de busca e PageRank: Anton 9.3 (p. 884)",
+      "Comparação de custo dos métodos: Anton 9.4 (p. 889)"
+     ]
     },
     {
      "t": "SVD e compressão de imagens",
@@ -845,7 +1006,11 @@
       "Decomposição em valores singulares",
       "Compressão de dados com SVD"
      ],
-     "a": "AL-1.13-T3"
+     "a": "AL-1.13-T3",
+     "sec": [
+      "SVD: Anton 9.5 (p. 896); Axler 7E (p. 270)",
+      "Compressão de dados com SVD: Anton 9.6 (p. 909); Axler 7F (p. 280)"
+     ]
     },
     {
      "t": "Pseudoinversa e PCA",
@@ -853,7 +1018,11 @@
       "Pseudoinversa",
       "PCA: componentes principais pela SVD"
      ],
-     "a": "AL-1.13-T4"
+     "a": "AL-1.13-T4",
+     "sec": [
+      "Pseudoinversa e solução de menor norma: Axler 6C, Pseudoinverse (p. 220)",
+      "PCA (sem seção própria; derivar da SVD, dados centralizados): Axler 7F, Approximation by Linear Maps with Lower-Dimensional Range (p. 283); Anton 9.5"
+     ]
     }
    ],
    "e": 1,

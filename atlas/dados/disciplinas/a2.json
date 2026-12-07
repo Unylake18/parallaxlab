@@ -89,7 +89,8 @@
      "matrizes triangulares superiores;",
      "critérios de diagonalização;",
      "operadores que comutam;",
-     "diagonalização simultânea."
+     "diagonalização simultânea;",
+     "discos de Gershgorin."
     ],
     "f": {
      "Pré-requisitos": "A2 1.2.",
@@ -231,7 +232,12 @@
     },
     "disp": "1.11"
    }
-  ]
+  ],
+  "fontes": "Sumários com página em docs\\livros_ocr\\algebra_linear\\ (anton_, axler_, boldrini_sumario.txt). Anton: os números de página são do PDF (e-book sem paginação impressa). Axler: página do livro = página do PDF − 14. Boldrini: escaneado, 2 páginas do livro por página do PDF; use o OCR em docs\\livros_ocr\\. Exercícios: fim de cada seção do Anton e seções \"Exercícios\" do Boldrini; os mais difíceis do Axler.",
+  "serie": {
+   "arq": "docs/series/SERIE_algebra_linear.md (padrão da série; se ainda não estiver no repositório, está nos arquivos do projeto em pautas/padroes_series/)",
+   "fios": {}
+  }
  },
  "plano": {
   "1.1": {
@@ -243,7 +249,10 @@
       "Espaços quociente",
       "Primeiro teorema do isomorfismo e propriedade universal do quociente"
      ],
-     "a": "A2-1.1-T1"
+     "a": "A2-1.1-T1",
+     "sec": [
+      "Produtos e quocientes, projeção natural, 1º teorema do isomorfismo: Axler 3E, Quotient Spaces (p. 96–98)"
+     ]
     },
     {
      "t": "Espaço dual e funcionais lineares",
@@ -252,7 +261,11 @@
       "Base dual e transformação dual",
       "Bidual"
      ],
-     "a": "A2-1.1-T2"
+     "a": "A2-1.1-T2",
+     "sec": [
+      "Dualidade, base dual, transformação dual, anulador: Axler 3F (p. 105)",
+      "Bidual: exercícios de Axler 3F"
+     ]
     }
    ],
    "e": 1,
@@ -279,7 +292,11 @@
       "Subespaços invariantes",
       "Existência de autovalores em espaços complexos"
      ],
-     "a": "A2-1.2-T1"
+     "a": "A2-1.2-T1",
+     "sec": [
+      "Polinômios: Axler 4 (p. 119)",
+      "Subespaços invariantes e existência de autovalores: Axler 5A (p. 133)"
+     ]
     },
     {
      "t": "O polinômio mínimo",
@@ -287,7 +304,10 @@
       "Polinômio mínimo",
       "Cayley–Hamilton pelo polinômio mínimo"
      ],
-     "a": "A2-1.2-T2"
+     "a": "A2-1.2-T2",
+     "sec": [
+      "Polinômio mínimo: Axler 5B (p. 143); Boldrini 7.2 (p. 206)"
+     ]
     }
    ],
    "e": 1,
@@ -311,14 +331,22 @@
      "d": [
       "Matrizes triangulares superiores"
      ],
-     "a": "A2-1.3-T1"
+     "a": "A2-1.3-T1",
+     "sec": [
+      "Triangular superior: Axler 5C (p. 154)"
+     ]
     },
     {
      "t": "Operadores diagonalizáveis",
      "d": [
-      "Critérios de diagonalização"
+      "Critérios de diagonalização",
+      "Discos de Gershgorin"
      ],
-     "a": "A2-1.3-T2"
+     "a": "A2-1.3-T2",
+     "sec": [
+      "Diagonalizáveis: Axler 5D (p. 163)",
+      "Discos de Gershgorin: Axler 5D, Gershgorin Disk Theorem (p. 170)"
+     ]
     },
     {
      "t": "Operadores que comutam e diagonalização simultânea",
@@ -326,7 +354,10 @@
       "Operadores que comutam",
       "Diagonalização simultânea"
      ],
-     "a": "A2-1.3-T3"
+     "a": "A2-1.3-T3",
+     "sec": [
+      "Operadores que comutam: Axler 5E (p. 175)"
+     ]
     }
    ],
    "e": 1,
@@ -336,7 +367,8 @@
      "Matrizes triangulares superiores",
      "Critérios de diagonalização",
      "Operadores que comutam",
-     "Diagonalização simultânea"
+     "Diagonalização simultânea",
+     "Discos de Gershgorin"
     ]
    ],
    "ea": [
@@ -351,7 +383,10 @@
       "Produto interno complexo e norma",
       "Desigualdade de Cauchy–Schwarz"
      ],
-     "a": "A2-1.4-T1"
+     "a": "A2-1.4-T1",
+     "sec": [
+      "Produto interno e norma: Axler 6A (p. 182)"
+     ]
     },
     {
      "t": "Bases ortonormais e Gram–Schmidt",
@@ -359,7 +394,11 @@
       "Bases ortonormais",
       "Teorema de representação de Riesz"
      ],
-     "a": "A2-1.4-T2"
+     "a": "A2-1.4-T2",
+     "sec": [
+      "Bases ortonormais e Gram–Schmidt: Axler 6B (p. 197)",
+      "Teorema de Riesz: Axler 6B (p. 204)"
+     ]
     },
     {
      "t": "Complemento ortogonal e problemas de minimização",
@@ -367,7 +406,10 @@
       "Complemento ortogonal e projeções",
       "Problemas de minimização"
      ],
-     "a": "A2-1.4-T3"
+     "a": "A2-1.4-T3",
+     "sec": [
+      "Complemento ortogonal, projeções e minimização: Axler 6C (p. 211)"
+     ]
     }
    ],
    "e": 1,
@@ -393,7 +435,10 @@
      "d": [
       "Operador adjunto"
      ],
-     "a": "A2-1.5-T1"
+     "a": "A2-1.5-T1",
+     "sec": [
+      "Adjunto: Axler 7A (p. 228)"
+     ]
     },
     {
      "t": "Operadores autoadjuntos e normais",
@@ -401,7 +446,10 @@
       "Operadores autoadjuntos e autovalores reais",
       "Operadores normais"
      ],
-     "a": "A2-1.5-T2"
+     "a": "A2-1.5-T2",
+     "sec": [
+      "Autoadjuntos e normais: Axler 7A (p. 228)"
+     ]
     }
    ],
    "e": 1,
@@ -424,14 +472,20 @@
      "d": [
       "Teorema espectral complexo"
      ],
-     "a": "A2-1.6-T1"
+     "a": "A2-1.6-T1",
+     "sec": [
+      "Teorema espectral complexo: Axler 7B (p. 243)"
+     ]
     },
     {
      "t": "Teorema espectral real e matrizes simétricas",
      "d": [
       "Teorema espectral real"
      ],
-     "a": "A2-1.6-T2"
+     "a": "A2-1.6-T2",
+     "sec": [
+      "Teorema espectral real: Axler 7B (p. 243); Anton 7.2 (p. 714)"
+     ]
     }
    ],
    "e": 1,
@@ -454,7 +508,10 @@
       "Operadores positivos",
       "Raiz quadrada de um operador"
      ],
-     "a": "A2-1.7-T1"
+     "a": "A2-1.7-T1",
+     "sec": [
+      "Operadores positivos e raiz quadrada: Axler 7C (p. 251)"
+     ]
     },
     {
      "t": "Isometrias, operadores unitários e decomposição polar",
@@ -462,7 +519,11 @@
       "Isometrias e operadores unitários",
       "Fatorações: polar, QR e Cholesky"
      ],
-     "a": "A2-1.7-T2"
+     "a": "A2-1.7-T2",
+     "sec": [
+      "Isometrias, unitários, QR e Cholesky: Axler 7D (p. 258, Cholesky p. 266)",
+      "Decomposição polar: Axler 7F (p. 285)"
+     ]
     }
    ],
    "e": 1,
@@ -486,7 +547,10 @@
      "d": [
       "Valores singulares e SVD"
      ],
-     "a": "A2-1.8-T1"
+     "a": "A2-1.8-T1",
+     "sec": [
+      "Valores singulares e SVD: Axler 7E (p. 270)"
+     ]
     },
     {
      "t": "Norma do operador e aproximação de posto baixo",
@@ -494,14 +558,20 @@
       "Norma do operador",
       "Aproximação de posto baixo"
      ],
-     "a": "A2-1.8-T2"
+     "a": "A2-1.8-T2",
+     "sec": [
+      "Norma do operador (p. 280), posto baixo (p. 283), elipsoides (p. 287) e volume via valores singulares (p. 291): Axler 7F"
+     ]
     },
     {
      "t": "SVD na prática: compressão de imagens",
      "d": [
       "Compressão de imagens com SVD"
      ],
-     "a": "A2-1.8-T3"
+     "a": "A2-1.8-T3",
+     "sec": [
+      "Compressão: Anton 9.5–9.6 (p. 896, 909)"
+     ]
     }
    ],
    "e": 1,
@@ -525,7 +595,10 @@
      "d": [
       "Autovetores generalizados"
      ],
-     "a": "A2-1.9-T1"
+     "a": "A2-1.9-T1",
+     "sec": [
+      "Autovetores generalizados: Axler 8A (p. 298)"
+     ]
     },
     {
      "t": "Operadores nilpotentes e a decomposição em autoespaços generalizados",
@@ -533,7 +606,10 @@
       "Operadores nilpotentes",
       "Decomposição em autoespaços generalizados"
      ],
-     "a": "A2-1.9-T2"
+     "a": "A2-1.9-T2",
+     "sec": [
+      "Nilpotentes e decomposição em autoespaços generalizados: Axler 8A–8B (p. 298, 308)"
+     ]
     }
    ],
    "e": 1,
@@ -556,21 +632,30 @@
      "d": [
       "Forma canônica de Jordan"
      ],
-     "a": "A2-1.10-T1"
+     "a": "A2-1.10-T1",
+     "sec": [
+      "Raiz quadrada de operador e forma de Jordan: Axler 8C (p. 319); Boldrini 7.4 (p. 211)"
+     ]
     },
     {
      "t": "O traço",
      "d": [
       "Traço de um operador"
      ],
-     "a": "A2-1.10-T2"
+     "a": "A2-1.10-T2",
+     "sec": [
+      "Traço: Axler 8D (p. 326)"
+     ]
     },
     {
      "t": "Exponencial de matriz e sistemas de EDO",
      "d": [
       "Exponencial de matriz e sistemas lineares de EDO"
      ],
-     "a": "A2-1.10-T3"
+     "a": "A2-1.10-T3",
+     "sec": [
+      "Exponencial de matriz e EDO: Anton 5.4 (p. 594); Axler 8C"
+     ]
     }
    ],
    "e": 1,
@@ -593,7 +678,10 @@
      "d": [
       "Formas bilineares e quadráticas"
      ],
-     "a": "A2-1.11-T1"
+     "a": "A2-1.11-T1",
+     "sec": [
+      "Formas bilineares e quadráticas: Axler 9A (p. 333); Boldrini 10 (p. 269)"
+     ]
     },
     {
      "t": "Formas alternadas e o determinante",
@@ -601,14 +689,20 @@
       "Formas multilineares alternadas",
       "Determinante como forma alternada"
      ],
-     "a": "A2-1.11-T2"
+     "a": "A2-1.11-T2",
+     "sec": [
+      "Formas multilineares alternadas e determinante: Axler 9B–9C (p. 346, 354)"
+     ]
     },
     {
      "t": "Produto tensorial",
      "d": [
       "Produto tensorial"
      ],
-     "a": "A2-1.11-T3"
+     "a": "A2-1.11-T3",
+     "sec": [
+      "Produto tensorial: Axler 9D (p. 370)"
+     ]
     }
    ],
    "e": 1,

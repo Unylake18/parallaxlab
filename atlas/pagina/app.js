@@ -681,10 +681,22 @@ function promptVideo(slot, etapa){
     `- Tipo: ${isE ? 'exercícios integradores do módulo, cerca de 30 min' : o.t.startsWith('Complemento') ? 'complemento (extensão), 15–20 min' : 'teoria, 15–20 min, uma ideia única'}`,
     `- Situação hoje: ${v ? (v.s === 'entregue' ? `já entregue (${v.id})` : `em produção (${v.id})`) : 'ainda não existe; a numeração yt_NNNN · EP. NN é provisória e eu confirmo'}`,
     `- Livros de referência: ${livros}`];
+  if (d.serie) { const bl = (d.blocks || []).find(b => (b.ids || []).includes(mod.id)), fio = bl && d.serie.fios && d.serie.fios[bl.name];
+    L.push(`- Padrão visual e de forma da série: ${d.serie.arq}. Siga-o à risca (fundo, paleta, tipografia, legenda de símbolos, aplicações sem repetir).`);
+    if (fio) L.push(`- Fio condutor do bloco "${bl.name}": ${fio}`); }
   if (f['Âncora sugerida']) L.push(`- Pergunta-âncora do módulo: ${limpaT(f['Âncora sugerida'])}`);
   if (f['Pré-requisitos']) L.push(`- Pré-requisitos: ${nomeRef(f['Pré-requisitos'])}`);
   if (f['Pontes']) L.push(`- Pontes: ${nomeRef(f['Pontes'])}`);
   if (f['Observação editorial']) L.push(`- Observação editorial: ${nomeRef(f['Observação editorial'])}`);
+  const bib = String(f['Base bibliográfica'] || '').split(/\s+·\s+/).map(x => x.trim()).filter(Boolean);
+  const bT = {}, bApoio = []; bib.forEach(x => { const m = x.match(/^T(\d+):\s*(.*)$/); if (m) bT[+m[1]] = m[2]; else bApoio.push(x.replace(/^apoio:\s*/, '')); });
+  const secs = isE ? pl.t.flatMap((t, i) => (t && t.sec ? t.sec.map(x => `${disp}-T${i + 1} · ${x}`) : [])) : (o.sec || []);
+  const meus = secs.length ? secs : isE ? Object.keys(bT).map(k => `${disp}-T${k}: ${bT[k]}`) : (bT[n + 1] ? [bT[n + 1]] : []);
+  L.push('', isE ? 'SEÇÕES DOS LIVROS QUE ESTE INTEGRADOR COBRE (todas as do módulo; fonte de verdade do conteúdo)' : 'SEÇÕES DOS LIVROS QUE ESTE VÍDEO COBRE (fonte de verdade do conteúdo)');
+  if (meus.length) L.push(...meus.map(x => `- ${limpaT(x)}`)); else L.push('- (o Atlas ainda não fixa a seção deste vídeo: localize-a nos livros de referência pelo sumário e diga qual usou)');
+  if (bApoio.length) L.push(...bApoio.map(x => `- Apoio: ${limpaT(x)}`));
+  L.push('Os PDFs ficam em docs\\livros e os sumários e OCR em docs\\livros_ocr, no PC do Kaio (fora do Git). Se você não enxergar essas pastas, peça ao Kaio os PDFs ou os sumários antes de escrever.' + (d.fontes ? ' ' + d.fontes : ''));
+  L.push(isE ? 'Monte a lista a partir dos exercícios dessas seções, cobrindo todas elas. Feche a proposta com um CHECKLIST DE COBERTURA: cada seção → os exercícios que a cobrem. Nenhuma seção sem exercício.' : 'Antes de escrever, abra cada seção indicada e leia-a inteira: definições, teoremas (com hipóteses), exemplos resolvidos, observações e aplicações. Tudo o que essas seções ensinam entra no vídeo, na ordem didática do livro base, com a conta inteira na tela. Se algo ficar de fora por pertencer a outro vídeo do plano, diga para qual. Feche a proposta com um CHECKLIST DE COBERTURA: cada definição/teorema/exemplo das seções indicadas → em que âncora do vídeo aparece (ou o vídeo do plano que o trata). Nenhum item sem destino.');
   L.push('', isE ? 'PROBLEMAS E TÓPICOS QUE ESTE VÍDEO INTEGRA' : 'O QUE ESTE VÍDEO TRATA (pontos do plano)');
   L.push(...(pontos.length ? pontos.map(z => `- ${limpaT(z)}`) : ['- (o plano ainda não detalha; proponha a partir dos tópicos do módulo)']));
   if (isE) L.push('Monte um conjunto progressivo de problemas dos livros indicados (base: o livro didático; os mais difíceis do livro de rigor), resolvidos com a conta inteira.');
