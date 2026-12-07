@@ -1,0 +1,3177 @@
+1
+00:00:00,080 --> 00:00:04,900
+Uma corda comprida, pendurada pelo teto,
+sem nada preso na ponta de baixo.
+
+2
+00:00:04,940 --> 00:00:07,540
+Dá um tapinha na ponta e
+manda um pulso para cima.
+
+3
+00:00:07,580 --> 00:00:10,960
+Você acompanha o pulso com um
+cronômetro, metro por metro.
+
+4
+00:00:11,000 --> 00:00:14,630
+O primeiro metro leva sessenta
+e quatro centésimos de segundo.
+
+5
+00:00:14,680 --> 00:00:18,310
+O segundo metro, só vinte
+e seis. O terceiro, vinte.
+
+6
+00:00:18,360 --> 00:00:22,500
+Os intervalos vão encolhendo, e o gráfico
+da posição pelo tempo vira uma curva que
+
+7
+00:00:22,540 --> 00:00:26,160
+entorta para cima. Se a onda
+subisse com velocidade constante,
+
+8
+00:00:26,200 --> 00:00:30,020
+cada metro levaria o mesmo tempo,
+e esse gráfico seria uma linha reta.
+
+9
+00:00:30,060 --> 00:00:34,320
+Então a pergunta é essa: a velocidade
+da onda muda quando ela sobe pela corda
+
+10
+00:00:34,360 --> 00:00:38,820
+pendurada? Ela acelera sozinha? Esse
+desafio ficou no ar no vídeo Pulsos e
+
+11
+00:00:38,860 --> 00:00:42,540
+ondas progressivas, e a resposta
+sai no meio dos exercícios de hoje,
+
+12
+00:00:42,580 --> 00:00:44,850
+com a conta inteira. Fica comigo até lá.
+
+13
+00:00:44,900 --> 00:00:49,020
+Bem-vindos ao Parallax Lab, e a mais
+um episódio da nossa Física Dois.
+
+14
+00:00:49,060 --> 00:00:52,860
+Hoje é dia de exercício:
+o módulo de ondas mecânicas inteiro,
+
+15
+00:00:52,900 --> 00:00:55,840
+resolvido do começo ao fim,
+com a conta inteira.
+
+16
+00:00:55,880 --> 00:01:00,260
+A gente começa lendo uma função de onda
+e vendo o que é a velocidade de uma onda,
+
+17
+00:01:00,300 --> 00:01:03,200
+comparada com a velocidade
+da água que sobe e desce.
+
+18
+00:01:03,240 --> 00:01:07,880
+Depois vêm uma corda de vinte metros, um
+fio de aço medido pelo tempo de um pulso,
+
+19
+00:01:07,920 --> 00:01:10,580
+e a corda pendurada daquele
+desafio. Em seguida,
+
+20
+00:01:10,620 --> 00:01:13,640
+três fios emendados,
+um pulso que bate na parede,
+
+21
+00:01:13,680 --> 00:01:17,740
+a potência que uma onda carrega, uma
+formiga que fica sem peso em cima de uma
+
+22
+00:01:17,780 --> 00:01:20,380
+corda e a cuba de ondas, com duas fontes.
+
+23
+00:01:20,420 --> 00:01:23,540
+No fim, a corda presa nas
+duas pontas com seus modos,
+
+24
+00:01:23,580 --> 00:01:26,700
+a corda de piano e a dispersão,
+que fecha o módulo.
+
+25
+00:01:26,740 --> 00:01:29,420
+Cada exercício é um pouco
+mais difícil que o anterior:
+
+26
+00:01:29,460 --> 00:01:33,240
+os dois primeiros são para aquecer.
+Se você ainda não viu os vídeos do módulo,
+
+27
+00:01:33,280 --> 00:01:36,460
+Pulsos e ondas progressivas,
+Equação de onda em cordas,
+
+28
+00:01:36,500 --> 00:01:41,240
+Energia, potência e intensidade,
+Reflexão, transmissão e ondas em 2D e
+
+29
+00:01:41,280 --> 00:01:44,260
+Dispersão e velocidade de
+grupo, vale assistir antes:
+
+30
+00:01:44,300 --> 00:01:48,780
+aqui a gente usa tudo. Pega papel e
+caneta, pausa antes de cada resolução para
+
+31
+00:01:48,820 --> 00:01:51,800
+tentar sozinho, e bora.
+Antes do primeiro exercício,
+
+32
+00:01:51,840 --> 00:01:55,240
+um combinado. Toda onda numa
+corda tem dois personagens:
+
+33
+00:01:55,280 --> 00:02:00,200
+o meio e a fonte. O meio, a corda com
+a sua tensão e a sua densidade linear,
+
+34
+00:02:00,240 --> 00:02:03,800
+decide a velocidade da onda.
+A fonte, a mão que balança,
+
+35
+00:02:03,840 --> 00:02:07,220
+decide a frequência. E o
+comprimento de onda sai da conta:
+
+36
+00:02:07,260 --> 00:02:10,340
+a velocidade dividida pela
+frequência. Guarda essa frase,
+
+37
+00:02:10,380 --> 00:02:12,780
+porque ela resolve metade
+dos problemas de hoje.
+
+38
+00:02:12,820 --> 00:02:15,760
+Com isso na mão, vamos à
+receita em quatro passos.
+
+39
+00:02:15,800 --> 00:02:20,590
+Primeiro passo: lê o problema e
+separa quem é o meio e quem é a fonte.
+
+40
+00:02:20,700 --> 00:02:23,840
+Segundo: escolhe a ferramenta.
+São cinco no módulo:
+
+41
+00:02:23,880 --> 00:02:27,360
+a velocidade pela raiz da
+tensão sobre a densidade linear;
+
+42
+00:02:27,400 --> 00:02:30,800
+a velocidade como comprimento
+de onda vezes frequência;
+
+43
+00:02:30,840 --> 00:02:34,780
+a função de onda; a equação
+de onda; e a potência média.
+
+44
+00:02:34,820 --> 00:02:38,120
+Terceiro: faz a conta
+inteira, sem pular degrau.
+
+45
+00:02:38,160 --> 00:02:41,700
+E o quarto passo é conferir:
+a unidade, um caso-limite,
+
+46
+00:02:41,740 --> 00:02:45,640
+e se a inclinação da corda é pequena,
+porque todas essas fórmulas só valem
+
+47
+00:02:45,680 --> 00:02:49,360
+assim. Todo exercício de hoje
+fecha com essa conferência final.
+
+48
+00:02:49,400 --> 00:02:53,900
+Primeiro aquecimento: alguém te entrega
+uma função de onda e pede tudo sobre ela.
+
+49
+00:02:53,940 --> 00:02:56,960
+A amplitude, o comprimento
+de onda, a frequência,
+
+50
+00:02:57,000 --> 00:03:01,260
+a velocidade e o sentido. O truque
+é pôr ao lado a forma padrão:
+
+51
+00:03:01,300 --> 00:03:05,480
+a amplitude vezes o cosseno de dois
+pi, multiplicando a posição sobre o
+
+52
+00:03:05,520 --> 00:03:08,480
+comprimento de onda menos
+o tempo sobre o período.
+
+53
+00:03:08,520 --> 00:03:11,840
+Cada pedaço da função casa
+com um pedaço da forma.
+
+54
+00:03:11,880 --> 00:03:14,760
+A amplitude é seis vírgula
+cinquenta milímetros,
+
+55
+00:03:14,800 --> 00:03:17,460
+o comprimento de onda é
+vinte e oito centímetros,
+
+56
+00:03:17,500 --> 00:03:22,180
+que dá zero vírgula vinte e oito metros,
+e o período é trinta e seis milésimos de
+
+57
+00:03:22,220 --> 00:03:27,160
+segundo. A frequência é um sobre o
+período: vinte e sete vírgula oito hertz.
+
+58
+00:03:27,200 --> 00:03:30,240
+O número de onda, dois pi
+sobre o comprimento de onda,
+
+59
+00:03:30,280 --> 00:03:33,080
+dá vinte e dois vírgula
+quatro radianos por metro,
+
+60
+00:03:33,120 --> 00:03:37,640
+e a frequência angular, ômega, dá cento
+e setenta e quatro vírgula cinco radianos
+
+61
+00:03:37,680 --> 00:03:42,400
+por segundo. A velocidade da onda é o
+comprimento de onda vezes a frequência:
+
+62
+00:03:42,440 --> 00:03:45,180
+sete vírgula setenta e
+oito metros por segundo.
+
+63
+00:03:45,220 --> 00:03:48,100
+Essa conta de vezes você já
+usa desde o ensino médio.
+
+64
+00:03:48,140 --> 00:03:51,160
+E dá o mesmo valor que ômega
+sobre o número de onda.
+
+65
+00:03:51,200 --> 00:03:55,980
+E o sentido? Olha o sinal dentro do
+cosseno: a posição e o tempo aparecem com
+
+66
+00:03:56,020 --> 00:04:00,920
+sinais opostos. Isso é a assinatura de
+uma onda que anda para o sentido positivo.
+
+67
+00:04:00,960 --> 00:04:03,860
+Para acompanhar a mesma crista
+enquanto o tempo avança,
+
+68
+00:04:03,900 --> 00:04:07,380
+a posição precisa aumentar junto.
+Se os sinais fossem iguais,
+
+69
+00:04:07,420 --> 00:04:10,620
+ela andaria para trás.
+Segundo pedaço do aquecimento:
+
+70
+00:04:10,660 --> 00:04:14,100
+uma onda de verdade precisa
+obedecer à equação de onda.
+
+71
+00:04:14,140 --> 00:04:17,239
+Ela diz que a aceleração
+de um pedacinho da corda,
+
+72
+00:04:17,279 --> 00:04:22,420
+a derivada parcial segunda no tempo, é a
+velocidade ao quadrado vezes a curvatura,
+
+73
+00:04:22,460 --> 00:04:24,820
+a derivada parcial segunda na posição.
+
+74
+00:04:24,860 --> 00:04:29,160
+Quanto mais dobrada a corda está num
+ponto, maior a força puxando esse trecho
+
+75
+00:04:29,200 --> 00:04:33,840
+de volta. E derivada parcial é só isso:
+deriva numa variável e deixa a outra
+
+76
+00:04:33,880 --> 00:04:38,540
+congelada. Pega o primeiro caso, com
+posição e tempo juntos dentro do cosseno.
+
+77
+00:04:38,580 --> 00:04:43,220
+Derivando duas vezes no tempo, a regra
+da cadeia derruba menos ômega ao quadrado
+
+78
+00:04:43,260 --> 00:04:47,080
+multiplicando a própria função.
+Derivando duas vezes na posição,
+
+79
+00:04:47,120 --> 00:04:49,380
+derruba menos o número
+de onda ao quadrado.
+
+80
+00:04:49,420 --> 00:04:54,040
+Colocando na equação de onda, o sinal de
+menos e a própria função cancelam dos dois
+
+81
+00:04:54,080 --> 00:04:58,260
+lados: sobra que a velocidade precisa
+ser ômega sobre o número de onda,
+
+82
+00:04:58,300 --> 00:05:01,720
+e a igualdade fecha. Para o
+seno, a conta é igualzinha.
+
+83
+00:05:01,760 --> 00:05:06,300
+Agora o terceiro caso, que separa
+posição e tempo em dois cossenos somados.
+
+84
+00:05:06,340 --> 00:05:11,240
+Derivando duas vezes no tempo, o termo
+da posição zera e sobra só o cosseno do
+
+85
+00:05:11,280 --> 00:05:14,520
+tempo com menos ômega ao
+quadrado. Do lado da posição,
+
+86
+00:05:14,560 --> 00:05:18,620
+quem zera é o termo do tempo, e
+multiplicando pela velocidade ao quadrado
+
+87
+00:05:18,660 --> 00:05:23,560
+sobra o cosseno da posição. Mas uma função
+só do tempo nunca pode ser igual a uma
+
+88
+00:05:23,600 --> 00:05:27,200
+função só da posição em todo
+ponto e em todo instante.
+
+89
+00:05:27,240 --> 00:05:31,020
+Nenhuma velocidade salva essa
+igualdade: isso não é uma onda.
+
+90
+00:05:31,060 --> 00:05:34,920
+O que essa soma faz é subir e
+descer a corda inteira em bloco,
+
+91
+00:05:34,960 --> 00:05:38,160
+mantendo a forma parada,
+sem nenhuma crista viajando.
+
+92
+00:05:38,200 --> 00:05:42,220
+Conferindo com os números da função
+anterior: a razão entre ômega e o número
+
+93
+00:05:42,260 --> 00:05:45,660
+de onda, elevada ao quadrado,
+dá sessenta vírgula cinco,
+
+94
+00:05:45,700 --> 00:05:48,960
+que bate em cima com o quadrado
+da velocidade que a gente achou.
+
+95
+00:05:49,000 --> 00:05:51,400
+A função lida na tela cumpre a equação.
+
+96
+00:05:51,440 --> 00:05:54,540
+Segundo aquecimento:
+o tsunami de dois mil e quatro.
+
+97
+00:05:54,580 --> 00:05:58,880
+Os satélites mediram oitocentos
+quilômetros de uma crista até a seguinte e
+
+98
+00:05:58,920 --> 00:06:01,760
+um período de uma hora.
+Qual é a velocidade da onda?
+
+99
+00:06:01,800 --> 00:06:05,860
+É a mesma ideia de antes: o comprimento
+de onda dividido pelo período.
+
+100
+00:06:05,900 --> 00:06:10,080
+Oitocentos quilômetros em uma hora
+são oitocentos quilômetros por hora,
+
+101
+00:06:10,120 --> 00:06:12,900
+que dá duzentos e vinte e
+dois metros por segundo.
+
+102
+00:06:12,940 --> 00:06:16,480
+É velocidade de avião comercial
+em cruzeiro, literalmente.
+
+103
+00:06:16,520 --> 00:06:20,860
+Por isso o tsunami chega à costa tão
+depressa que quase ninguém consegue fugir
+
+104
+00:06:20,900 --> 00:06:25,460
+se o aviso vem tarde. E nota a diferença:
+uma hora entre cristas é o período,
+
+105
+00:06:25,500 --> 00:06:28,180
+o ritmo com que a onda
+passa por um ponto fixo,
+
+106
+00:06:28,220 --> 00:06:30,420
+e não o tempo de viagem até a praia.
+
+107
+00:06:30,460 --> 00:06:34,720
+E dá para conferir: a velocidade de
+uma onda tão longa na água é a raiz da
+
+108
+00:06:34,760 --> 00:06:37,680
+aceleração da gravidade
+vezes a profundidade.
+
+109
+00:06:37,720 --> 00:06:40,760
+Invertendo, a profundidade
+dá uns cinco quilômetros,
+
+110
+00:06:40,800 --> 00:06:44,820
+que é justamente o fundo do oceano.
+Mesmo com cinco quilômetros de água,
+
+111
+00:06:44,860 --> 00:06:48,960
+perto de oitocentos quilômetros de
+comprimento de onda o oceano inteiro se
+
+112
+00:06:49,000 --> 00:06:52,440
+comporta como água rasa.
+Bate certinho com a realidade.
+
+113
+00:06:52,480 --> 00:06:56,620
+E a velocidade da água, quanto vale?
+Para uma onda de um metro de amplitude,
+
+114
+00:06:56,660 --> 00:06:59,440
+com que rapidez a superfície sobe e desce?
+
+115
+00:06:59,480 --> 00:07:03,320
+A velocidade da partícula é a
+derivada de y em relação ao tempo,
+
+116
+00:07:03,360 --> 00:07:07,560
+o ponto em cima do y. O máximo
+dela é ômega vezes a amplitude:
+
+117
+00:07:07,600 --> 00:07:10,880
+um metro vezes dois pi
+sobre três mil e seiscentos,
+
+118
+00:07:10,920 --> 00:07:13,510
+quase dois milésimos de metro por segundo.
+
+119
+00:07:13,580 --> 00:07:16,460
+Um vírgula setenta e cinco
+milímetros por segundo,
+
+120
+00:07:16,500 --> 00:07:19,720
+contra duzentos e vinte e dois
+metros por segundo da onda.
+
+121
+00:07:19,760 --> 00:07:23,820
+A onda corre a oitocentos quilômetros
+por hora e a água mal se mexe.
+
+122
+00:07:23,860 --> 00:07:26,960
+Um navio em alto-mar nem sente
+o tsunami passar por baixo,
+
+123
+00:07:27,000 --> 00:07:30,220
+porque sobe e desce um metro
+ao longo de uma hora inteira.
+
+124
+00:07:30,260 --> 00:07:32,680
+Quem viaja é a forma, não a água.
+
+125
+00:07:32,720 --> 00:07:37,180
+Dividindo uma velocidade pela outra,
+o ômega cancela e sobra o número de onda
+
+126
+00:07:37,220 --> 00:07:42,040
+vezes a amplitude: sete vírgula oitenta
+e cinco vezes dez elevado a menos seis,
+
+127
+00:07:42,080 --> 00:07:46,580
+quase oito milionésimos. E esse produto
+do número de onda pela amplitude é
+
+128
+00:07:46,620 --> 00:07:48,940
+justamente a inclinação máxima da onda.
+
+129
+00:07:48,980 --> 00:07:53,660
+A água só sobe rápido perto da velocidade
+da onda quando a crista é bem íngreme.
+
+130
+00:07:53,700 --> 00:07:57,840
+No caso-limite, se a amplitude fosse
+o comprimento de onda sobre dois pi,
+
+131
+00:07:57,880 --> 00:08:01,940
+as duas velocidades se igualariam, e a
+onda teria inclinação de quarenta e cinco
+
+132
+00:08:01,980 --> 00:08:05,440
+graus. É quando a tangente do
+ângulo de inclinação chega em um.
+
+133
+00:08:05,480 --> 00:08:07,980
+Guarda esse produto do número
+de onda pela amplitude:
+
+134
+00:08:08,020 --> 00:08:10,380
+ele volta já já no exercício da potência.
+
+135
+00:08:10,420 --> 00:08:12,880
+Terceiro exercício, o primeiro de verdade.
+
+136
+00:08:12,920 --> 00:08:17,280
+Uma corda de vinte metros, dois
+quilos, esticada com dez newtons.
+
+137
+00:08:17,320 --> 00:08:20,940
+Alguém balança uma ponta com três
+centímetros de amplitude e cinco
+
+138
+00:08:20,980 --> 00:08:24,840
+oscilações por segundo. Qual é a
+velocidade, o comprimento de onda,
+
+139
+00:08:24,880 --> 00:08:27,620
+e a função de onda?
+Primeiro a gente lê o meio,
+
+140
+00:08:27,660 --> 00:08:31,160
+que é a corda: dividindo os
+dois quilos pelos vinte metros,
+
+141
+00:08:31,200 --> 00:08:34,240
+a densidade linear dá um
+décimo de quilo por metro.
+
+142
+00:08:34,280 --> 00:08:38,340
+Com a tensão e a densidade na mão,
+a velocidade sai da raiz da razão entre
+
+143
+00:08:38,380 --> 00:08:40,980
+elas: dez metros por segundo redondos.
+
+144
+00:08:41,020 --> 00:08:44,380
+A fonte é a mão, mandando
+cinco oscilações por segundo.
+
+145
+00:08:44,420 --> 00:08:48,140
+O comprimento de onda sai dividindo
+essa velocidade pela frequência:
+
+146
+00:08:48,180 --> 00:08:50,700
+dois metros entre uma crista e a próxima.
+
+147
+00:08:50,740 --> 00:08:52,900
+Passando para a linguagem
+de radianos na tela,
+
+148
+00:08:52,940 --> 00:08:56,780
+a frequência angular ômega fecha
+em dez pi radianos por segundo,
+
+149
+00:08:56,820 --> 00:08:59,400
+e o número de onda em
+pi radianos por metro.
+
+150
+00:08:59,440 --> 00:09:02,000
+Falta só um dado para
+travar a expressão inteira:
+
+151
+00:09:02,040 --> 00:09:06,760
+a fase inicial. A função tem a forma
+padrão: a amplitude vezes o cosseno de
+
+152
+00:09:06,800 --> 00:09:10,660
+ômega vezes o tempo, menos o
+número de onda vezes a posição,
+
+153
+00:09:10,700 --> 00:09:14,980
+mais a fase. Vamos usar a pista do
+enunciado, de que no instante zero a ponta
+
+154
+00:09:15,020 --> 00:09:17,820
+já começa um e meio
+centímetro acima do meio.
+
+155
+00:09:17,860 --> 00:09:20,880
+No instante zero a ponta
+está em um e meio centímetro:
+
+156
+00:09:20,920 --> 00:09:23,840
+a amplitude vezes cosseno
+da fase dá um e meio,
+
+157
+00:09:23,880 --> 00:09:28,700
+então o cosseno da fase é um meio,
+e a fase é mais ou menos pi sobre três.
+
+158
+00:09:28,740 --> 00:09:31,860
+Dois valores possíveis,
+e o enunciado, de propósito,
+
+159
+00:09:31,900 --> 00:09:34,780
+não diz qual. Estar na
+metade da altura não basta,
+
+160
+00:09:34,820 --> 00:09:37,920
+porque a ponta pode passar
+por ali subindo ou descendo:
+
+161
+00:09:37,960 --> 00:09:42,660
+a velocidade dela é menos a amplitude
+vezes ômega vezes o seno da fase.
+
+162
+00:09:42,700 --> 00:09:46,700
+Se está subindo, essa velocidade é
+positiva, o seno da fase tem que ser
+
+163
+00:09:46,740 --> 00:09:50,180
+negativo, e a fase escolhida
+é menos pi sobre três.
+
+164
+00:09:50,220 --> 00:09:52,580
+Se estivesse descendo,
+seria o sinal oposto.
+
+165
+00:09:52,620 --> 00:09:57,060
+Esse tipo de informação sobre o movimento
+inicial é exatamente o que a fase guarda.
+
+166
+00:09:57,100 --> 00:10:01,920
+E um cuidado de sinal: esse menos pi sobre
+três vale porque aqui o tempo entra com
+
+167
+00:10:01,960 --> 00:10:06,140
+sinal positivo dentro do cosseno;
+escrevendo posição menos tempo,
+
+168
+00:10:06,180 --> 00:10:09,980
+como no primeiro exercício,
+a fase viraria mais pi sobre três.
+
+169
+00:10:10,020 --> 00:10:13,610
+Com a fase fechada, a função de
+onda fica montada ali na tela,
+
+170
+00:10:13,660 --> 00:10:18,220
+válida depois que a frente chega no ponto
+e antes de ela bater na outra extremidade.
+
+171
+00:10:18,260 --> 00:10:22,620
+Como a onda anda a dez metros por segundo,
+em dois segundos ela cobre os vinte
+
+172
+00:10:22,660 --> 00:10:26,620
+metros da corda. Agora a potência
+média que a mão entrega para a corda:
+
+173
+00:10:26,660 --> 00:10:29,700
+juntamos a densidade linear,
+a velocidade da onda,
+
+174
+00:10:29,740 --> 00:10:32,960
+o quadrado da frequência angular
+e o quadrado da amplitude,
+
+175
+00:10:33,000 --> 00:10:36,080
+tudo com o fator meio na frente,
+como está montado na tela.
+
+176
+00:10:36,120 --> 00:10:40,180
+Fechando a conta, dá zero vírgula
+quatrocentos e quarenta e quatro watts.
+
+177
+00:10:40,220 --> 00:10:43,540
+Quase meio watt sempre
+fluindo da mão para a corda.
+
+178
+00:10:43,580 --> 00:10:48,260
+E olha a conferência das unidades na tela:
+cada metro e segundo se cancela até
+
+179
+00:10:48,300 --> 00:10:51,620
+sobrar quilograma metro
+quadrado por segundo ao cubo,
+
+180
+00:10:51,660 --> 00:10:54,640
+que é exatamente o watt. Quarto exercício.
+
+181
+00:10:54,680 --> 00:10:58,360
+Um fio de aço de três vírgula
+oitenta metros preso no teto,
+
+182
+00:10:58,400 --> 00:11:02,120
+com um bloco de cinquenta e quatro
+quilos pendurado na ponta de baixo.
+
+183
+00:11:02,160 --> 00:11:06,060
+Um pulso sobe pelo fio em quarenta
+e nove milésimos de segundo.
+
+184
+00:11:06,100 --> 00:11:10,440
+Qual é a massa do fio? A tensão no
+fio vem do peso do bloco pendurado:
+
+185
+00:11:10,480 --> 00:11:13,380
+multiplicando os cinquenta e
+quatro quilos pela gravidade,
+
+186
+00:11:13,420 --> 00:11:16,140
+a gente chega em quinhentos
+e vinte e nove newtons.
+
+187
+00:11:16,180 --> 00:11:19,920
+Como o pulso percorre os três vírgula
+oitenta metros em menos de cinco
+
+188
+00:11:19,960 --> 00:11:24,480
+centésimos de segundo, a velocidade
+dele passa de setenta e sete metros por
+
+189
+00:11:24,520 --> 00:11:27,840
+segundo. Agora a gente inverte
+a receita do exercício anterior.
+
+190
+00:11:27,880 --> 00:11:31,000
+Isolando a densidade linear
+na fórmula da velocidade,
+
+191
+00:11:31,040 --> 00:11:34,300
+ela é a tensão dividida
+pela velocidade ao quadrado:
+
+192
+00:11:34,340 --> 00:11:38,220
+oitenta e oito vírgula sete gramas
+por metro, quase oitenta e nove.
+
+193
+00:11:38,260 --> 00:11:42,620
+Multiplicando pelo comprimento do fio,
+a massa fica em trezentos e trinta e sete
+
+194
+00:11:42,660 --> 00:11:46,880
+gramas. Conferindo por outro caminho:
+juntando tudo numa expressão só,
+
+195
+00:11:46,920 --> 00:11:50,320
+a massa do fio é a tensão
+vezes o tempo ao quadrado,
+
+196
+00:11:50,360 --> 00:11:54,540
+dividida pelo comprimento. Dá os mesmos
+trezentos e trinta e sete gramas.
+
+197
+00:11:54,580 --> 00:11:57,340
+É o princípio usado em
+cabos de pontes estaiadas:
+
+198
+00:11:57,380 --> 00:12:01,930
+dá um toque, cronometra o pulso e
+descobre a tensão sem desmontar nada.
+
+199
+00:12:01,980 --> 00:12:04,240
+Falta saber quanto confiar nesse número.
+
+200
+00:12:04,280 --> 00:12:07,580
+Se a tensão muda um pouquinho,
+a velocidade muda quanto?
+
+201
+00:12:07,620 --> 00:12:12,060
+Deriva a raiz: a variação percentual
+da velocidade é metade da variação
+
+202
+00:12:12,100 --> 00:12:16,160
+percentual da tensão. Quadruplicar
+a tensão só dobra a velocidade.
+
+203
+00:12:16,200 --> 00:12:19,560
+Para a massa, que depende da
+tensão e do tempo ao quadrado,
+
+204
+00:12:19,600 --> 00:12:22,240
+os erros somam, e o do
+tempo conta em dobro.
+
+205
+00:12:22,280 --> 00:12:24,960
+Como o tempo entra ao
+quadrado na fórmula da massa,
+
+206
+00:12:25,000 --> 00:12:28,320
+qualquer errinho no cronômetro
+dobra de peso no resultado.
+
+207
+00:12:28,360 --> 00:12:32,200
+Com meio por cento de incerteza
+na tensão e um por cento no tempo,
+
+208
+00:12:32,240 --> 00:12:36,720
+o erro total chega em dois e meio por
+cento: trezentos e trinta e sete gramas,
+
+209
+00:12:36,760 --> 00:12:41,180
+mais ou menos nove gramas. Aqui
+somamos os dois desvios diretamente,
+
+210
+00:12:41,220 --> 00:12:45,700
+como o erro máximo possível: é o jeito
+mais seguro de estimar o pior cenário.
+
+211
+00:12:45,740 --> 00:12:49,610
+E uma última checagem: a gente
+ignorou o peso do próprio fio.
+
+212
+00:12:49,660 --> 00:12:54,480
+Ele pesa três vírgula três newtons,
+seis décimos de um por cento da tensão.
+
+213
+00:12:54,520 --> 00:12:57,990
+Menos que o erro do cronômetro,
+então a aproximação é honesta.
+
+214
+00:12:58,060 --> 00:13:01,360
+Quinto exercício, e chegou
+a hora do desafio do começo.
+
+215
+00:13:01,400 --> 00:13:04,480
+Uma corda pesada de seis
+metros pendurada no teto,
+
+216
+00:13:04,520 --> 00:13:07,200
+com uma massa de meio
+quilo na ponta. Primeiro,
+
+217
+00:13:07,240 --> 00:13:11,480
+a densidade linear: a corda pesa
+vinte e nove vírgula quatro newtons,
+
+218
+00:13:11,520 --> 00:13:15,230
+que é três quilos, em seis
+metros: meio quilo por metro.
+
+219
+00:13:15,280 --> 00:13:18,960
+Agora a ideia nova: a tensão
+não é a mesma em todo ponto.
+
+220
+00:13:19,000 --> 00:13:23,580
+Em cada altura, a corda segura a massa
+da ponta mais o pedaço de corda que está
+
+221
+00:13:23,620 --> 00:13:26,100
+abaixo. A tensão cresce com a altura.
+
+222
+00:13:26,140 --> 00:13:28,640
+E a velocidade da onda,
+que depende da tensão,
+
+223
+00:13:28,680 --> 00:13:33,500
+cresce junto. Quanto mais alto o pulso
+sobe, mais corda fica pendurada abaixo
+
+224
+00:13:33,540 --> 00:13:36,490
+puxando, a tensão aumenta
+e o pulso acelera.
+
+225
+00:13:36,540 --> 00:13:40,360
+Na ponta de baixo, a tensão segura
+só o peso da massa pendurada:
+
+226
+00:13:40,400 --> 00:13:44,920
+quatro vírgula nove newtons, o que dá uma
+velocidade de três vírgula treze metros
+
+227
+00:13:44,960 --> 00:13:49,700
+por segundo. Subindo até o meio da corda,
+a tensão quadruplica para dezenove
+
+228
+00:13:49,740 --> 00:13:54,340
+vírgula seis newtons e a velocidade
+dobra para seis vírgula vinte e seis.
+
+229
+00:13:54,380 --> 00:13:59,380
+Lá no topo, segurando tudo, a tensão chega
+a trinta e quatro vírgula três newtons
+
+230
+00:13:59,420 --> 00:14:03,200
+e a onda já corre a oito vírgula
+vinte e oito metros por segundo.
+
+231
+00:14:03,240 --> 00:14:07,820
+Uma pegadinha clássica: a tensão no
+meio é mesmo a média das duas pontas,
+
+232
+00:14:07,860 --> 00:14:12,600
+dezenove vírgula seis. Mas a velocidade
+no meio não é a média das velocidades,
+
+233
+00:14:12,640 --> 00:14:17,520
+que daria cinco vírgula setenta e um. A
+velocidade vem da raiz quadrada da tensão,
+
+234
+00:14:17,560 --> 00:14:20,480
+e como a curva da raiz vai
+se achatando para a direita,
+
+235
+00:14:20,520 --> 00:14:24,000
+a raiz da média é sempre
+maior que a média das raízes.
+
+236
+00:14:24,040 --> 00:14:27,460
+A velocidade de um pulso é a
+distância percorrida por tempo:
+
+237
+00:14:27,500 --> 00:14:30,400
+a derivada da altura
+s em relação ao tempo.
+
+238
+00:14:30,440 --> 00:14:33,420
+E, como a gente acabou
+de ver, vale a raiz de g,
+
+239
+00:14:33,460 --> 00:14:36,780
+a aceleração da gravidade,
+vezes s mais s zero,
+
+240
+00:14:36,820 --> 00:14:40,900
+onde s zero é a massa da ponta
+dividida pela densidade linear:
+
+241
+00:14:40,940 --> 00:14:45,680
+um metro. Esse um metro extra equivale
+a trocar o bloco da ponta por mais um
+
+242
+00:14:45,720 --> 00:14:48,060
+metro da própria corda pendurado abaixo.
+
+243
+00:14:48,100 --> 00:14:51,040
+Passando o dt para um
+lado e o ds para o outro,
+
+244
+00:14:51,080 --> 00:14:55,840
+o tempo é a integral de ds
+sobre a raiz de g vezes s mais s
+
+245
+00:14:55,880 --> 00:15:00,680
+zero. A primitiva é dois sobre
+raiz de g, vezes a raiz de s mais s
+
+246
+00:15:00,720 --> 00:15:05,560
+zero. Entre zero e seis metros:
+dois sobre raiz de nove vírgula oito,
+
+247
+00:15:05,600 --> 00:15:08,300
+que é zero vírgula
+seiscentos e trinta e nove,
+
+248
+00:15:08,340 --> 00:15:10,640
+vezes a raiz de sete, menos um.
+
+249
+00:15:10,680 --> 00:15:12,980
+Dá um vírgula zero cinco segundos.
+
+250
+00:15:13,020 --> 00:15:16,340
+Uma simulação numérica da corda
+inteira dá o mesmo número.
+
+251
+00:15:16,380 --> 00:15:20,000
+Agora a resposta do nosso
+desafio: tira a massa da ponta.
+
+252
+00:15:20,040 --> 00:15:23,760
+Esse metro extra some,
+a densidade linear cancela de vez,
+
+253
+00:15:23,800 --> 00:15:27,300
+a velocidade passa a ser a raiz
+da gravidade vezes a altura,
+
+254
+00:15:27,340 --> 00:15:32,040
+e resolvendo a equação a altura cresce com
+um quarto da gravidade vezes o tempo ao
+
+255
+00:15:32,080 --> 00:15:36,760
+quadrado. Derivando duas vezes no tempo,
+a aceleração do pulso dá exatamente
+
+256
+00:15:36,800 --> 00:15:39,040
+metade da gravidade, constante!
+
+257
+00:15:39,080 --> 00:15:43,020
+Ele sobe como um corpo caindo ao
+contrário, acelerando o tempo todo com
+
+258
+00:15:43,060 --> 00:15:47,460
+metade da gravidade — e o detalhe mais
+bonito é que isso não depende do material
+
+259
+00:15:47,500 --> 00:15:51,900
+nem da grossura da corda: uma corda
+pesada e um fio fino sobem juntos.
+
+260
+00:15:51,940 --> 00:15:56,140
+Para a corda de seis metros, o tempo
+total fecha em um vírgula cinquenta e seis
+
+261
+00:15:56,180 --> 00:15:59,980
+segundos. Conferindo: sem a
+massa o pulso leva mais tempo,
+
+262
+00:16:00,020 --> 00:16:02,900
+um vírgula cinquenta e seis
+contra um vírgula zero cinco,
+
+263
+00:16:02,940 --> 00:16:07,080
+porque a ponta de baixo fica sem tensão
+nenhuma e a onda começa praticamente
+
+264
+00:16:07,120 --> 00:16:11,720
+parada. E uma advertência importante:
+a equação exata com tensão variável tem um
+
+265
+00:16:11,760 --> 00:16:14,900
+termo a mais, então essa conta
+vale para um pulso curto,
+
+266
+00:16:14,940 --> 00:16:18,710
+que enxerga a velocidade local sem
+se distorcer demais enquanto sobe.
+
+267
+00:16:18,800 --> 00:16:21,680
+Sexto exercício. Três
+fios do mesmo comprimento,
+
+268
+00:16:21,720 --> 00:16:26,080
+emendados um no outro. O segundo tem
+quatro vezes mais massa por metro que o
+
+269
+00:16:26,120 --> 00:16:29,420
+primeiro, e o terceiro tem um
+quarto dessa massa por metro.
+
+270
+00:16:29,460 --> 00:16:32,330
+Quanto tempo uma onda leva
+para atravessar os três?
+
+271
+00:16:32,380 --> 00:16:37,020
+A tensão é a mesma em todos, então a
+velocidade depende só da densidade linear.
+
+272
+00:16:37,060 --> 00:16:41,100
+O segundo fio, quatro vezes mais
+pesado, é duas vezes mais lento:
+
+273
+00:16:41,140 --> 00:16:45,060
+metade da velocidade do primeiro.
+O terceiro, quatro vezes mais leve,
+
+274
+00:16:45,100 --> 00:16:49,620
+é duas vezes mais rápido. O tempo em
+cada trecho é o comprimento dividido pela
+
+275
+00:16:49,660 --> 00:16:53,220
+velocidade daquele fio: então
+eles entram na proporção um,
+
+276
+00:16:53,260 --> 00:16:58,300
+dois e meio. Somando os três pedaços,
+o tempo total é três e meio vezes o
+
+277
+00:16:58,340 --> 00:17:02,800
+comprimento de um trecho, multiplicado
+pela raiz da densidade do primeiro fio
+
+278
+00:17:02,840 --> 00:17:06,069
+sobre a tensão. E se a gente
+trocar a ordem dos fios?
+
+279
+00:17:06,220 --> 00:17:11,160
+A soma continua dando três e meio: o tempo
+total de viagem não depende da ordem em
+
+280
+00:17:11,200 --> 00:17:14,260
+que eles estão emendados.
+Os tempos só se somam.
+
+281
+00:17:14,300 --> 00:17:17,869
+O que muda com a ordem é outra
+coisa, e é o próximo passo.
+
+282
+00:17:17,980 --> 00:17:21,039
+Mas o pulso não passa como
+se nada tivesse acontecido:
+
+283
+00:17:21,079 --> 00:17:24,400
+em cada emenda uma parte
+volta e uma parte passa.
+
+284
+00:17:24,440 --> 00:17:29,080
+Quando a onda passa de um fio para outro,
+o coeficiente de reflexão é a velocidade
+
+285
+00:17:29,120 --> 00:17:32,520
+do segundo fio menos a do
+primeiro, dividida pela soma,
+
+286
+00:17:32,560 --> 00:17:37,100
+e o de transmissão é duas vezes a
+velocidade do segundo fio sobre a soma.
+
+287
+00:17:37,140 --> 00:17:41,670
+E aqui eu uso o resultado do vídeo
+Reflexão, transmissão e ondas em 2D.
+
+288
+00:17:41,740 --> 00:17:45,900
+Na primeira emenda, de rápido para
+lento: reflexão menos um terço,
+
+289
+00:17:45,940 --> 00:17:50,560
+a parte refletida volta de cabeça
+para baixo; transmissão dois terços.
+
+290
+00:17:50,600 --> 00:17:54,460
+Na segunda, de lento para
+rápido: reflexão três quintos,
+
+291
+00:17:54,500 --> 00:17:58,660
+a parte refletida volta do mesmo
+lado; transmissão oito quintos,
+
+292
+00:17:58,700 --> 00:18:01,340
+a parte transmitida fica
+maior que a incidente.
+
+293
+00:18:01,380 --> 00:18:06,020
+É o mesmo problema do cabo de TV que não
+está casado com a antena e devolve eco.
+
+294
+00:18:06,060 --> 00:18:10,120
+Multiplicando as duas transmissões,
+a amplitude que sai no último fio é
+
+295
+00:18:10,160 --> 00:18:13,020
+dezesseis quinzeavos —
+maior que a original!
+
+296
+00:18:13,060 --> 00:18:16,300
+Mas amplitude maior não
+significa energia maior:
+
+297
+00:18:16,340 --> 00:18:21,040
+o último fio é muito mais leve, então
+sacode mais alto com menos energia;
+
+298
+00:18:21,080 --> 00:18:24,780
+na verdade, só cinquenta e sete
+por cento da energia atravessa.
+
+299
+00:18:24,820 --> 00:18:29,020
+E conferindo em cada emenda na tela,
+a fração de energia refletida mais a
+
+300
+00:18:29,060 --> 00:18:32,780
+transmitida fecha sempre em um,
+sem perder nada na junção.
+
+301
+00:18:32,820 --> 00:18:36,080
+E trocando os dois últimos
+fios, na ordem um, três,
+
+302
+00:18:36,120 --> 00:18:40,560
+dois, o tempo não muda e a energia
+transmitida continua nos mesmos cinquenta
+
+303
+00:18:40,600 --> 00:18:44,060
+e sete por cento, mas a
+amplitude final cai pela metade,
+
+304
+00:18:44,100 --> 00:18:47,480
+para oito quinzeavos.
+Aqui só a primeira passagem,
+
+305
+00:18:47,520 --> 00:18:49,980
+sem contar o vai e vem
+dentro do fio do meio.
+
+306
+00:18:50,020 --> 00:18:52,860
+Se o fio de velocidade
+intermediária fosse para o meio,
+
+307
+00:18:52,900 --> 00:18:56,390
+os degraus ficariam mais
+suaves e passaria mais energia.
+
+308
+00:18:56,580 --> 00:19:00,620
+Sétimo exercício, e desta vez
+um pulso assimétrico de verdade.
+
+309
+00:19:00,660 --> 00:19:03,760
+É a corda de vinte metros,
+com dez metros por segundo,
+
+310
+00:19:03,800 --> 00:19:08,480
+amarrada num poste na ponta de lá. A mão
+sobe dez centímetros em meio segundo,
+
+311
+00:19:08,520 --> 00:19:11,880
+e depois desce em um segundo,
+com metade da velocidade.
+
+312
+00:19:11,920 --> 00:19:16,620
+Como é a forma da corda em um vírgula
+sete segundos e em dois vírgula seis?
+
+313
+00:19:16,660 --> 00:19:20,500
+A ideia é que a corda copia o
+movimento da mão com um atraso:
+
+314
+00:19:20,540 --> 00:19:24,280
+o que acontece num ponto agora é
+exatamente o que a mão fez um tempinho
+
+315
+00:19:24,320 --> 00:19:27,380
+atrás, o tempo que a onda
+levou para viajar até lá.
+
+316
+00:19:27,420 --> 00:19:30,360
+Em um vírgula sete segundos,
+a frente do pulso,
+
+317
+00:19:30,400 --> 00:19:33,120
+que saiu em zero,
+está em dezessete metros.
+
+318
+00:19:33,160 --> 00:19:36,140
+O topo, que saiu em meio
+segundo, está em doze.
+
+319
+00:19:36,180 --> 00:19:39,920
+E o fim da cauda, que saiu em
+um e meio, está em dois metros.
+
+320
+00:19:39,960 --> 00:19:44,340
+Então, na foto da corda, o pulso
+tem uma rampa longa de dez metros,
+
+321
+00:19:44,380 --> 00:19:48,860
+subindo suave de dois até doze,
+e uma rampa curta de cinco metros,
+
+322
+00:19:48,900 --> 00:19:52,460
+descendo de doze até dezessete:
+cinco metros na frente,
+
+323
+00:19:52,500 --> 00:19:56,400
+dez metros atrás. Note o
+espelhamento entre tempo e espaço:
+
+324
+00:19:56,440 --> 00:20:01,260
+a mão subiu depressa e desceu devagar,
+mas na foto da corda o lado íngreme vai na
+
+325
+00:20:01,300 --> 00:20:04,660
+frente, porque saiu primeiro
+da mão e já viajou mais longe.
+
+326
+00:20:04,700 --> 00:20:08,780
+Em dois vírgula seis segundos a
+frente já bateu no poste e voltou.
+
+327
+00:20:08,820 --> 00:20:11,420
+Para a ponta amarrada,
+usa a corda de mentira:
+
+328
+00:20:11,460 --> 00:20:14,640
+continua a corda além do
+poste com o pulso refletido,
+
+329
+00:20:14,680 --> 00:20:18,360
+de cabeça para baixo.
+A forma é a soma: zero em onze,
+
+330
+00:20:18,400 --> 00:20:21,460
+três centímetros em catorze,
+zero em dezessete,
+
+331
+00:20:21,500 --> 00:20:24,700
+menos dois centímetros em
+dezenove, zero em vinte.
+
+332
+00:20:24,740 --> 00:20:27,800
+No poste o deslocamento é
+sempre zero, como tem que ser:
+
+333
+00:20:27,840 --> 00:20:32,260
+a corda puxa o poste para cima,
+o poste puxa a corda de volta para baixo,
+
+334
+00:20:32,300 --> 00:20:35,310
+e é esse puxão que vira o
+pulso de cabeça para baixo.
+
+335
+00:20:35,380 --> 00:20:39,180
+Segunda parte do sétimo exercício,
+e é uma pergunta de contagem.
+
+336
+00:20:39,220 --> 00:20:41,880
+Uma corda presa de um
+lado e livre do outro.
+
+337
+00:20:41,920 --> 00:20:44,320
+Um pulso triangular está
+indo para a direita.
+
+338
+00:20:44,360 --> 00:20:48,880
+Depois de quanto tempo a corda volta
+exatamente à forma que tinha no começo?
+
+339
+00:20:48,920 --> 00:20:51,840
+Na ponta livre, o pulso
+volta com o mesmo sinal,
+
+340
+00:20:51,880 --> 00:20:55,460
+só espelhado. Na ponta fixa,
+ele volta de cabeça para baixo,
+
+341
+00:20:55,500 --> 00:20:59,500
+também espelhado. Na ponta livre não
+há nada puxando a corda para baixo,
+
+342
+00:20:59,540 --> 00:21:01,720
+então o pulso volta pelo mesmo lado.
+
+343
+00:21:01,760 --> 00:21:06,620
+Quem sai de um ponto, vai até a ponta
+livre, volta até a fixa e retorna ao ponto
+
+344
+00:21:06,660 --> 00:21:10,880
+de partida percorreu exatamente
+duas vezes o comprimento da corda,
+
+345
+00:21:10,920 --> 00:21:13,760
+num tempo de dois comprimentos
+sobre a velocidade.
+
+346
+00:21:13,800 --> 00:21:17,660
+Nesse instante o pulso está no
+mesmo lugar e na mesma orientação,
+
+347
+00:21:17,700 --> 00:21:22,660
+mas de cabeça para baixo, porque passou
+por uma reflexão fixa e uma livre — e só a
+
+348
+00:21:22,700 --> 00:21:27,080
+fixa inverte. Dando mais uma volta
+completa, ele inverte de novo e a corda
+
+349
+00:21:27,120 --> 00:21:31,720
+inteira volta ao estado inicial, em quatro
+vezes o comprimento sobre a velocidade.
+
+350
+00:21:31,760 --> 00:21:35,790
+Com vinte metros e dez metros por
+segundo, isso dá oito segundos.
+
+351
+00:21:35,880 --> 00:21:40,040
+Esses oito segundos são o período de
+uma frequência de um oitavo de hertz.
+
+352
+00:21:40,080 --> 00:21:43,920
+Guarda esse número: daqui a pouco
+esse vai e vem vira onda estacionária.
+
+353
+00:21:43,960 --> 00:21:48,280
+Oitavo exercício: quanta potência
+uma onda leva por uma corda de piano?
+
+354
+00:21:48,320 --> 00:21:52,240
+Três gramas em oitenta centímetros,
+tensão de vinte e cinco newtons,
+
+355
+00:21:52,280 --> 00:21:56,580
+e uma onda de cento e vinte hertz com
+amplitude de um vírgula seis milímetros.
+
+356
+00:21:56,620 --> 00:22:00,200
+A densidade linear é três gramas
+sobre oitenta centímetros:
+
+357
+00:22:00,240 --> 00:22:02,800
+três vírgula setenta e
+cinco gramas por metro.
+
+358
+00:22:02,840 --> 00:22:07,280
+A raiz da densidade linear vezes a
+tensão dá zero vírgula trezentos e seis,
+
+359
+00:22:07,320 --> 00:22:12,200
+e o ômega é dois pi vezes cento e vinte,
+setecentos e cinquenta e quatro radianos
+
+360
+00:22:12,240 --> 00:22:15,640
+por segundo. Ômega ao quadrado
+vezes a amplitude ao quadrado,
+
+361
+00:22:15,680 --> 00:22:18,060
+que é a velocidade máxima
+da corda ao quadrado,
+
+362
+00:22:18,100 --> 00:22:20,720
+dá um vírgula quatrocentos
+e cinquenta e cinco.
+
+363
+00:22:20,760 --> 00:22:25,820
+A potência média é meio vezes zero vírgula
+trezentos e seis vezes um vírgula quatro
+
+364
+00:22:25,860 --> 00:22:28,850
+cinco cinco: duzentos e
+vinte e três miliwatts.
+
+365
+00:22:28,920 --> 00:22:33,300
+Note o peso dos dois quadrados:
+dobrar a amplitude ou dobrar a frequência
+
+366
+00:22:33,340 --> 00:22:35,610
+quadruplica a potência entregue à corda.
+
+367
+00:22:35,660 --> 00:22:39,320
+Se a amplitude cai pela metade,
+a potência cai para um quarto:
+
+368
+00:22:39,360 --> 00:22:41,890
+cinquenta e cinco vírgula sete miliwatts.
+
+369
+00:22:41,960 --> 00:22:46,620
+E, conferindo pela outra forma da fórmula,
+meio vezes a densidade linear vezes a
+
+370
+00:22:46,660 --> 00:22:49,900
+velocidade de oitenta e um
+vírgula seis metros por segundo,
+
+371
+00:22:49,940 --> 00:22:52,860
+vezes ômega ao quadrado
+e amplitude ao quadrado,
+
+372
+00:22:52,900 --> 00:22:55,650
+dá os mesmos duzentos e
+vinte e três miliwatts.
+
+373
+00:22:55,700 --> 00:22:59,120
+A inclinação máxima, o número
+de onda vezes a amplitude,
+
+374
+00:22:59,160 --> 00:23:03,010
+fica em um vírgula cinco por cento:
+a aproximação vale com folga.
+
+375
+00:23:03,100 --> 00:23:05,980
+Ainda no oitavo exercício,
+fazendo o caminho inverso.
+
+376
+00:23:06,020 --> 00:23:09,280
+Dada a potência que a onda tem
+que carregar, qual é a amplitude?
+
+377
+00:23:09,320 --> 00:23:13,680
+Uma corda de seis gramas em oito metros,
+onda de trinta metros por segundo,
+
+378
+00:23:13,720 --> 00:23:17,180
+comprimento de onda de vinte
+centímetros, cinquenta watts.
+
+379
+00:23:17,220 --> 00:23:21,000
+A densidade linear é zero vírgula
+setenta e cinco gramas por metro,
+
+380
+00:23:21,040 --> 00:23:24,840
+e o ômega é dois pi vezes
+trinta sobre zero vírgula vinte,
+
+381
+00:23:24,880 --> 00:23:27,620
+novecentos e quarenta e
+dois radianos por segundo.
+
+382
+00:23:27,660 --> 00:23:32,440
+Isolando a amplitude na fórmula da
+potência, ela ao quadrado é duas vezes a
+
+383
+00:23:32,480 --> 00:23:37,620
+potência sobre densidade linear vezes
+velocidade vezes ômega ao quadrado:
+
+384
+00:23:37,660 --> 00:23:39,940
+dá cinco milésimos de metro quadrado.
+
+385
+00:23:39,980 --> 00:23:43,190
+A amplitude é pouco mais
+de sete centímetros.
+
+386
+00:23:43,240 --> 00:23:46,760
+E se a velocidade dobrar mantendo
+o mesmo comprimento de onda?
+
+387
+00:23:46,800 --> 00:23:51,080
+A frequência angular dobra junto; como a
+potência cresce com a velocidade e com o
+
+388
+00:23:51,120 --> 00:23:56,000
+quadrado de ômega, ela ganha um fator
+dois vezes quatro — oito vezes maior,
+
+389
+00:23:56,040 --> 00:23:59,980
+pulando para quatrocentos watts.
+Mas, antes de comemorar,
+
+390
+00:24:00,020 --> 00:24:04,800
+confere a inclinação: o número de onda
+vezes a amplitude dá dois vírgula dois,
+
+391
+00:24:04,840 --> 00:24:08,820
+o que significa uma corda dobrada
+em até sessenta e seis graus!
+
+392
+00:24:08,860 --> 00:24:12,020
+A fórmula da potência só vale
+para inclinações pequenas,
+
+393
+00:24:12,060 --> 00:24:15,920
+então a conta até solta o número,
+mas o físico desconfia na hora:
+
+394
+00:24:15,960 --> 00:24:19,160
+cinquenta watts passando por
+um fiozinho de seis gramas,
+
+395
+00:24:19,200 --> 00:24:22,580
+esticado com menos de um
+newton, é exagero físico.
+
+396
+00:24:22,620 --> 00:24:26,070
+Conferir é isso: o quarto
+passo existe para te salvar.
+
+397
+00:24:26,160 --> 00:24:28,400
+Nono exercício, e é o mais curioso.
+
+398
+00:24:28,440 --> 00:24:30,880
+Uma formiga parada numa corda esticada.
+
+399
+00:24:30,920 --> 00:24:35,560
+Alguém manda uma onda senoidal. Qual é a
+menor amplitude para a formiga ficar sem
+
+400
+00:24:35,600 --> 00:24:39,380
+peso? Sem peso quer dizer que a
+corda desce junto com a formiga,
+
+401
+00:24:39,420 --> 00:24:43,240
+na mesma aceleração da queda livre.
+É a mesma sensação de despencar numa
+
+402
+00:24:43,280 --> 00:24:47,360
+montanha-russa: o apoio desce junto
+com você e deixa de te empurrar.
+
+403
+00:24:47,400 --> 00:24:51,690
+Isso acontece bem na crista, onde a
+corda tem a maior aceleração para baixo.
+
+404
+00:24:51,740 --> 00:24:56,600
+A aceleração máxima de um pedaço da corda
+é ômega ao quadrado vezes a amplitude,
+
+405
+00:24:56,640 --> 00:25:01,160
+porque a derivada segunda do cosseno
+devolve menos ômega ao quadrado vezes o
+
+406
+00:25:01,200 --> 00:25:04,480
+próprio deslocamento. Igualando
+à aceleração da gravidade,
+
+407
+00:25:04,520 --> 00:25:08,060
+a amplitude mínima é a gravidade
+sobre ômega ao quadrado.
+
+408
+00:25:08,100 --> 00:25:10,540
+E o ômega a gente já
+sabe escrever com o meio:
+
+409
+00:25:10,580 --> 00:25:13,940
+dois pi vezes a velocidade
+sobre o comprimento de onda,
+
+410
+00:25:13,980 --> 00:25:17,780
+com a velocidade sendo a raiz da
+tensão sobre a densidade linear.
+
+411
+00:25:17,820 --> 00:25:21,840
+Elevando ao quadrado e substituindo,
+a expressão na tela mostra tudo:
+
+412
+00:25:21,880 --> 00:25:26,360
+a amplitude mínima cresce com a densidade
+da corda e com o quadrado do comprimento
+
+413
+00:25:26,400 --> 00:25:28,980
+de onda, e cai quando
+você aumenta a tensão.
+
+414
+00:25:29,020 --> 00:25:33,460
+E conferindo as unidades na tela,
+quilos, segundos e newtons se cancelam
+
+415
+00:25:33,500 --> 00:25:38,060
+certinho, deixando só metro. Vamos colocar
+números nessa expressão para sentir o
+
+416
+00:25:38,100 --> 00:25:41,030
+tamanho dessa amplitude.
+Pega uma corda de violão:
+
+417
+00:25:41,140 --> 00:25:45,540
+cem newtons de tensão, dez gramas
+por metro, e uma onda com um metro de
+
+418
+00:25:45,580 --> 00:25:49,120
+comprimento de onda. A velocidade
+é cem metros por segundo,
+
+419
+00:25:49,160 --> 00:25:53,660
+a frequência cem hertz, e o ômega
+seiscentos e vinte e oito radianos por
+
+420
+00:25:53,700 --> 00:25:57,540
+segundo. Dividindo a gravidade pelo
+quadrado dessa frequência angular,
+
+421
+00:25:57,580 --> 00:26:01,500
+a amplitude mínima sai em vinte e
+quatro vírgula oito micrômetros.
+
+422
+00:26:01,540 --> 00:26:05,200
+Isso é quase três vezes menor que
+a espessura de um fio de cabelo.
+
+423
+00:26:05,240 --> 00:26:10,100
+Uma vibração totalmente invisível a olho
+nu já faz a formiga perder o contato com a
+
+424
+00:26:10,140 --> 00:26:14,840
+corda. E dá para conferir: a inclinação
+máxima fica abaixo de dois décimos de
+
+425
+00:26:14,880 --> 00:26:19,880
+milésimo, minúscula, então a aproximação
+de ângulos pequenos vale com folga.
+
+426
+00:26:19,920 --> 00:26:23,440
+Dobrando a frequência, a amplitude
+mínima cai para um quarto.
+
+427
+00:26:23,480 --> 00:26:26,500
+E, no sentido contrário,
+na nossa corda lenta da mesa,
+
+428
+00:26:26,540 --> 00:26:30,060
+de meio hertz, seria preciso
+quase um metro de amplitude.
+
+429
+00:26:30,100 --> 00:26:33,040
+Como a aceleração cresce com
+o quadrado da frequência,
+
+430
+00:26:33,080 --> 00:26:36,610
+a formiga só perde o apoio
+quando a corda oscila bem rápido.
+
+431
+00:26:36,700 --> 00:26:41,720
+Décimo exercício: a onda sai da linha
+reta e passa a viajar em duas dimensões.
+
+432
+00:26:41,760 --> 00:26:46,060
+Numa cuba de ondas, uma fonte de cinco
+hertz faz frentes de onda planas.
+
+433
+00:26:46,100 --> 00:26:50,040
+Na parte funda a velocidade é zero
+vírgula trinta metros por segundo.
+
+434
+00:26:50,080 --> 00:26:53,200
+Sobre uma placa de vidro,
+onde a água é rasa, é a metade.
+
+435
+00:26:53,240 --> 00:26:56,120
+A frente chega à fronteira
+a quarenta e cinco graus.
+
+436
+00:26:56,160 --> 00:26:59,880
+Para onde ela vai? A frequência
+é da fonte, então não muda.
+
+437
+00:26:59,920 --> 00:27:03,100
+O comprimento de onda é a
+velocidade sobre a frequência:
+
+438
+00:27:03,140 --> 00:27:06,480
+seis centímetros na parte funda,
+três centímetros na rasa.
+
+439
+00:27:06,520 --> 00:27:09,740
+A fronteira é a hipotenusa
+comum de dois triângulos:
+
+440
+00:27:09,780 --> 00:27:13,340
+um com cateto de seis centímetros,
+outro com cateto de três.
+
+441
+00:27:13,380 --> 00:27:17,080
+Então o seno do ângulo é
+proporcional ao comprimento de onda,
+
+442
+00:27:17,120 --> 00:27:21,600
+que é proporcional à velocidade. Pense num
+carrinho entrando inclinado do asfalto na
+
+443
+00:27:21,640 --> 00:27:25,560
+areia: a roda que toca primeiro o
+chão lento freia antes da outra,
+
+444
+00:27:25,600 --> 00:27:29,980
+e a frente inteira gira para dentro.
+Como a onda fica mais lenta sobre o vidro,
+
+445
+00:27:30,020 --> 00:27:33,680
+ela dobra em direção à normal:
+multiplicando o seno de quarenta e cinco
+
+446
+00:27:33,720 --> 00:27:38,460
+graus pela razão das velocidades, o ângulo
+refratado fecha em vinte vírgula sete
+
+447
+00:27:38,500 --> 00:27:41,500
+graus. É a lei da refração
+que você viu no ensino médio,
+
+448
+00:27:41,540 --> 00:27:44,450
+nascendo direto da razão
+das velocidades de onda.
+
+449
+00:27:44,560 --> 00:27:48,020
+Agora o caminho contrário:
+indo da parte rasa para a funda,
+
+450
+00:27:48,060 --> 00:27:50,500
+onde a onda acelera e se afasta da normal.
+
+451
+00:27:50,540 --> 00:27:53,640
+Quando o raio refratado raspa
+a fronteira a noventa graus,
+
+452
+00:27:53,680 --> 00:27:57,600
+chegamos no ângulo crítico, cujo
+seno é a razão das velocidades,
+
+453
+00:27:57,640 --> 00:28:01,500
+meio: trinta graus. Acima disso,
+a onda não consegue passar:
+
+454
+00:28:01,540 --> 00:28:04,780
+reflexão total. Esse é o
+princípio da fibra óptica,
+
+455
+00:28:04,820 --> 00:28:07,180
+e da luz entrando num vidro e saindo dele.
+
+456
+00:28:07,220 --> 00:28:11,000
+Passando para três dimensões
+com som: duas fontes sonoras,
+
+457
+00:28:11,040 --> 00:28:16,100
+A e B, em fase, a vinte quilohertz,
+separadas por dez vírgula dois metros.
+
+458
+00:28:16,140 --> 00:28:21,120
+O ponto O está a um terço do caminho,
+a uma distância d da fonte A e o dobro
+
+459
+00:28:21,160 --> 00:28:25,560
+disso da fonte B. Em que posições, no
+plano perpendicular que passa pelo ponto
+
+460
+00:28:25,600 --> 00:28:29,880
+O, as ondas se cancelam num mínimo
+e em quais se reforçam num máximo?
+
+461
+00:28:29,920 --> 00:28:33,400
+O comprimento de onda é a velocidade
+do som sobre a frequência,
+
+462
+00:28:33,440 --> 00:28:38,140
+um vírgula setenta centímetros: justo
+duzentas vezes menor que a distância até a
+
+463
+00:28:38,180 --> 00:28:42,620
+fonte mais próxima. Bem no ponto O, a
+diferença de caminho até as duas fontes é
+
+464
+00:28:42,660 --> 00:28:46,840
+exatamente essa distância, duzentos
+comprimentos de onda certinhos:
+
+465
+00:28:46,880 --> 00:28:51,460
+um máximo. Máximo é diferença de caminho
+igual a um número inteiro de comprimentos
+
+466
+00:28:51,500 --> 00:28:54,430
+de onda; mínimo,
+um número inteiro mais meio.
+
+467
+00:28:54,500 --> 00:28:58,100
+Mas, para ver o que acontece
+fora de O, expande a raiz:
+
+468
+00:28:58,140 --> 00:29:01,440
+a raiz de um mais épsilon
+é um mais meio épsilon.
+
+469
+00:29:01,480 --> 00:29:05,900
+Isso dá uma diferença de caminho de
+d menos x ao quadrado sobre quatro d.
+
+470
+00:29:05,940 --> 00:29:09,720
+Cada meio comprimento de onda a
+menos vira um máximo ou um mínimo,
+
+471
+00:29:09,760 --> 00:29:13,660
+e o x é a raiz de dois vezes
+m vezes lâmbda vezes d.
+
+472
+00:29:13,700 --> 00:29:18,480
+Aqui o m conta quantos meios comprimentos
+de onda o caminho diminuiu em relação ao
+
+473
+00:29:18,520 --> 00:29:22,200
+centro: m ímpar marca
+mínimo e m par marca máximo.
+
+474
+00:29:22,240 --> 00:29:26,180
+Colocando os números, a aproximação marca
+o primeiro mínimo em trinta e quatro
+
+475
+00:29:26,220 --> 00:29:29,200
+centímetros, depois um
+máximo em quarenta e oito,
+
+476
+00:29:29,240 --> 00:29:33,700
+outro mínimo em cinquenta e nove e mais
+um máximo em sessenta e oito centímetros.
+
+477
+00:29:33,740 --> 00:29:37,960
+E conferindo com a conta exata sem
+aproximar, os resultados batem até a casa
+
+478
+00:29:38,000 --> 00:29:41,720
+do centímetro, com só seis
+milímetros de diferença no último.
+
+479
+00:29:41,760 --> 00:29:44,360
+No plano do desenho,
+que contém as duas fontes,
+
+480
+00:29:44,400 --> 00:29:49,140
+os mínimos formam um leque de hipérboles;
+já no plano perpendicular que passa pelo
+
+481
+00:29:49,180 --> 00:29:52,490
+ponto O, eles aparecem
+como anéis concêntricos.
+
+482
+00:29:52,620 --> 00:29:57,300
+Uma última curiosidade desse exercício:
+a razão entre o som no máximo e no
+
+483
+00:29:57,340 --> 00:30:01,700
+mínimo. Cada fonte espalha o som numa
+esfera, então a amplitude cai com o
+
+484
+00:30:01,740 --> 00:30:06,440
+inverso da distância. Perto do ponto
+O, a fonte B está duas vezes mais
+
+485
+00:30:06,480 --> 00:30:10,960
+longe que a fonte A, e por isso chega
+com exatamente metade da amplitude.
+
+486
+00:30:11,000 --> 00:30:16,080
+No máximo, as duas amplitudes somam e dão
+uma vez e meia a da fonte mais próxima;
+
+487
+00:30:16,120 --> 00:30:19,710
+no mínimo, uma subtrai da
+outra e ainda sobra metade.
+
+488
+00:30:19,760 --> 00:30:22,340
+A intensidade vai com a
+amplitude ao quadrado,
+
+489
+00:30:22,380 --> 00:30:25,120
+então a razão é três ao quadrado: nove.
+
+490
+00:30:25,160 --> 00:30:27,540
+E atenção: o mínimo não é zero.
+
+491
+00:30:27,580 --> 00:30:30,900
+Para ele ser zero, as duas
+amplitudes teriam que ser iguais,
+
+492
+00:30:30,940 --> 00:30:33,740
+e aqui a fonte mais
+próxima grita mais alto.
+
+493
+00:30:33,780 --> 00:30:37,680
+Para fechar, o som caindo com o
+inverso do quadrado da distância,
+
+494
+00:30:37,720 --> 00:30:42,400
+num problema de segurança acústica. Você
+está a sete vírgula cinco metros de uma
+
+495
+00:30:42,440 --> 00:30:46,900
+fonte pontual de som e mede zero
+vírgula onze watts por metro quadrado.
+
+496
+00:30:46,940 --> 00:30:49,760
+O limite da dor é um
+watt por metro quadrado.
+
+497
+00:30:49,800 --> 00:30:54,500
+Quão perto dá para chegar? A intensidade
+vezes o quadrado da distância é constante,
+
+498
+00:30:54,540 --> 00:30:58,640
+porque a mesma potência atravessa
+cascas esféricas cada vez maiores:
+
+499
+00:30:58,680 --> 00:31:03,499
+isolando o raio na conta da tela, chegamos
+em dois vírgula quarenta e nove metros.
+
+500
+00:31:03,539 --> 00:31:07,140
+Dá para avançar cinco metros
+antes de cruzar o limiar da dor.
+
+501
+00:31:07,180 --> 00:31:09,920
+E multiplicando essa
+intensidade pela área da esfera,
+
+502
+00:31:09,960 --> 00:31:14,840
+a potência total da fonte fecha em setenta
+e oito watts — tanto faz calcular a sete
+
+503
+00:31:14,880 --> 00:31:17,840
+vírgula cinco metros quanto a
+dois vírgula quarenta e nove,
+
+504
+00:31:17,880 --> 00:31:22,520
+a conta bate no mesmo número. É a potência
+acústica de uma grande caixa de som de
+
+505
+00:31:22,560 --> 00:31:26,220
+show a todo volume. Entramos
+nas ondas estacionárias.
+
+506
+00:31:26,260 --> 00:31:29,720
+Uma corda presa nas duas pontas,
+de oitenta centímetros,
+
+507
+00:31:29,760 --> 00:31:34,180
+sete vírgula cinco gramas por metro,
+esticada com uma tensão desconhecida.
+
+508
+00:31:34,220 --> 00:31:37,540
+Ela vibra numa frequência de
+seiscentos e vinte e quatro hertz,
+
+509
+00:31:37,580 --> 00:31:40,680
+e a próxima frequência possível
+é setecentos e oitenta.
+
+510
+00:31:40,720 --> 00:31:43,020
+Qual é a fundamental, e qual a tensão?
+
+511
+00:31:43,060 --> 00:31:47,220
+Como a corda está presa nas duas pontas,
+tem que haver um nó em cada extremo.
+
+512
+00:31:47,260 --> 00:31:51,000
+Então cabe um número inteiro de meios
+comprimentos de onda ali dentro,
+
+513
+00:31:51,040 --> 00:31:54,780
+e as frequências permitidas são sempre
+múltiplos inteiros da frequência
+
+514
+00:31:54,820 --> 00:31:59,320
+fundamental. Por isso, duas frequências
+consecutivas diferem exatamente da
+
+515
+00:31:59,360 --> 00:32:03,600
+fundamental: setecentos e oitenta menos
+seiscentos e vinte e quatro dá cento e
+
+516
+00:32:03,640 --> 00:32:07,520
+cinquenta e seis hertz. Pense nos
+modos como degraus de uma escada:
+
+517
+00:32:07,560 --> 00:32:10,920
+de um modo ao seguinte você
+sobe sempre um degrau inteiro,
+
+518
+00:32:10,960 --> 00:32:15,120
+igual à frequência fundamental. Dividindo
+seiscentos e vinte e quatro por essa
+
+519
+00:32:15,160 --> 00:32:18,300
+fundamental, a gente descobre
+que era o quarto harmônico;
+
+520
+00:32:18,340 --> 00:32:21,480
+e o comprimento de onda
+fundamental é o dobro da corda,
+
+521
+00:32:21,520 --> 00:32:26,100
+um vírgula sessenta metros. Multiplicando
+esse comprimento de onda pela fundamental,
+
+522
+00:32:26,140 --> 00:32:29,780
+a velocidade dá quase duzentos
+e cinquenta metros por segundo.
+
+523
+00:32:29,820 --> 00:32:32,740
+Usando esse valor sem
+arredondar na conta da tensão,
+
+524
+00:32:32,780 --> 00:32:37,300
+a densidade linear vezes a velocidade ao
+quadrado fecha em quatrocentos e sessenta
+
+525
+00:32:37,340 --> 00:32:41,860
+e sete newtons. E conferindo de volta
+pela raiz da tensão sobre a densidade,
+
+526
+00:32:41,900 --> 00:32:45,680
+recuperamos a mesma velocidade.
+Voltando à corda de vinte metros,
+
+527
+00:32:45,720 --> 00:32:49,620
+fixa de um lado e livre do outro,
+a pergunta passa a ser a das frequências
+
+528
+00:32:49,660 --> 00:32:54,080
+naturais. Ponta fixa obriga um nó;
+ponta livre obriga um ventre.
+
+529
+00:32:54,120 --> 00:32:58,300
+Então na corda sempre cabe um número
+ímpar de quartos de comprimento de onda:
+
+530
+00:32:58,340 --> 00:33:01,200
+um quarto, três quartos, cinco quartos.
+
+531
+00:33:01,240 --> 00:33:05,560
+Isolando a frequência, ela sai como um
+número ímpar vezes a velocidade dividida
+
+532
+00:33:05,600 --> 00:33:08,060
+por quatro vezes o comprimento da corda.
+
+533
+00:33:08,100 --> 00:33:12,880
+Com vinte metros e dez metros por segundo,
+os primeiros modos dão um oitavo,
+
+534
+00:33:12,920 --> 00:33:15,570
+três oitavos e cinco oitavos de hertz.
+
+535
+00:33:15,620 --> 00:33:20,060
+Só os harmônicos ímpares aparecem. Os
+pares ficam de fora porque um número par
+
+536
+00:33:20,100 --> 00:33:23,440
+de quartos de onda poria um
+nó justamente na ponta livre,
+
+537
+00:33:23,480 --> 00:33:27,140
+que não aceita nó. E o fundamental
+tem período de oito segundos,
+
+538
+00:33:27,180 --> 00:33:31,560
+justamente o tempo que o pulso levou para
+voltar à forma inicial no exercício da
+
+539
+00:33:31,600 --> 00:33:36,580
+corda fixa e livre. O pulso que vai e
+volta e o modo estacionário são a mesma
+
+540
+00:33:36,620 --> 00:33:40,560
+coisa vista de dois jeitos.
+Terceiro pedaço das estacionárias:
+
+541
+00:33:40,600 --> 00:33:43,800
+uma corda de três gramas e
+dois vírgula vinte metros,
+
+542
+00:33:43,840 --> 00:33:47,960
+esticada com trezentos e trinta newtons,
+vibrando no modo fundamental.
+
+543
+00:33:48,000 --> 00:33:52,080
+No meio, a velocidade transversal
+máxima é nove metros por segundo.
+
+544
+00:33:52,120 --> 00:33:55,140
+Qual é a amplitude do ventre,
+e a aceleração máxima?
+
+545
+00:33:55,180 --> 00:33:58,980
+A densidade linear é um vírgula
+trinta e seis gramas por metro,
+
+546
+00:33:59,020 --> 00:34:02,900
+a velocidade da onda quatrocentos e
+noventa e dois metros por segundo,
+
+547
+00:34:02,940 --> 00:34:07,430
+e a frequência fundamental é a velocidade
+sobre duas vezes o comprimento da corda:
+
+548
+00:34:07,480 --> 00:34:11,940
+cento e doze hertz. O ômega dá
+setecentos e dois radianos por segundo.
+
+549
+00:34:11,980 --> 00:34:15,020
+O meio da corda se move em
+movimento harmônico simples,
+
+550
+00:34:15,060 --> 00:34:18,519
+então a velocidade máxima
+é ômega vezes a amplitude.
+
+551
+00:34:18,559 --> 00:34:23,260
+A amplitude é nove sobre setecentos
+e dois: doze vírgula oito milímetros.
+
+552
+00:34:23,300 --> 00:34:26,320
+No desenho, a seta de velocidade
+máxima está no ventre,
+
+553
+00:34:26,360 --> 00:34:28,800
+no instante em que a corda
+passa pela horizontal.
+
+554
+00:34:28,840 --> 00:34:32,440
+A aceleração máxima é ômega
+ao quadrado vezes a amplitude,
+
+555
+00:34:32,480 --> 00:34:37,180
+que é ômega vezes a velocidade máxima:
+seis mil e trezentos metros por segundo ao
+
+556
+00:34:37,220 --> 00:34:41,500
+quadrado. Conferindo a inclinação:
+o número de onda vezes a amplitude dá
+
+557
+00:34:41,540 --> 00:34:45,120
+dezoito milésimos, bem pequena,
+então a aproximação vale.
+
+558
+00:34:45,160 --> 00:34:47,940
+Quase seiscentas e
+cinquenta vezes a gravidade,
+
+559
+00:34:47,980 --> 00:34:50,980
+e a corda aguenta. Passamos
+para um clássico do piano:
+
+560
+00:34:51,020 --> 00:34:55,500
+oitocentos newtons de tensão, quarenta
+centímetros de corda e três gramas.
+
+561
+00:34:55,540 --> 00:34:59,640
+Qual é a frequência da fundamental,
+e quantos harmônicos um ouvido de até dez
+
+562
+00:34:59,680 --> 00:35:02,700
+mil hertz consegue escutar?
+Com a massa e o comprimento,
+
+563
+00:35:02,740 --> 00:35:06,140
+a densidade linear dá sete
+vírgula cinco gramas por metro;
+
+564
+00:35:06,180 --> 00:35:10,340
+jogando a tensão na raiz, a onda corre
+a trezentos e vinte e sete metros por
+
+565
+00:35:10,380 --> 00:35:13,840
+segundo, e a fundamental fecha
+em quatrocentos e oito hertz.
+
+566
+00:35:13,880 --> 00:35:17,660
+Fica entre o sol e o sol sustenido,
+bem pertinho do sol sustenido.
+
+567
+00:35:17,700 --> 00:35:20,700
+Os harmônicos são múltiplos
+inteiros dessa fundamental.
+
+568
+00:35:20,740 --> 00:35:25,300
+Dividindo dez mil por quatrocentos e oito,
+cabem vinte e quatro modos até o limite
+
+569
+00:35:25,340 --> 00:35:29,560
+do ouvido; tirando a fundamental,
+sobram vinte e três harmônicos acima dela.
+
+570
+00:35:29,600 --> 00:35:33,620
+No gráfico de espectro, cada harmônico
+acima da fundamental aparece como uma
+
+571
+00:35:33,660 --> 00:35:38,360
+barra igualmente espaçada, e a mistura
+dessas barras extras dá ao piano o timbre
+
+572
+00:35:38,400 --> 00:35:41,240
+que o diferencia de uma
+flauta tocando a mesma nota.
+
+573
+00:35:41,280 --> 00:35:44,040
+Último problema de piano,
+resolvido de ouvido.
+
+574
+00:35:44,080 --> 00:35:47,940
+O afinador toca o lá do diapasão,
+quatrocentos e quarenta hertz,
+
+575
+00:35:47,980 --> 00:35:52,800
+junto com a corda do piano, e escuta o som
+ficar forte e fraco a cada meio segundo.
+
+576
+00:35:52,840 --> 00:35:56,050
+Que ajuste percentual na
+tensão deixa a corda afinada?
+
+577
+00:35:56,180 --> 00:35:59,920
+Forte e fraco a cada meio segundo
+é um batimento de dois hertz:
+
+578
+00:35:59,960 --> 00:36:02,320
+a diferença entre as
+duas frequências é dois.
+
+579
+00:36:02,360 --> 00:36:05,520
+E a frequência da corda é
+proporcional à raiz da tensão,
+
+580
+00:36:05,560 --> 00:36:10,420
+então a variação percentual da frequência
+é metade da variação percentual da tensão.
+
+581
+00:36:10,460 --> 00:36:14,820
+É a conta do exercício da sensibilidade.
+Isolando a variação da tensão na tela,
+
+582
+00:36:14,860 --> 00:36:19,540
+o ajuste necessário fecha em noventa e um
+centésimos por cento — para mais ou para
+
+583
+00:36:19,580 --> 00:36:22,720
+menos, porque o batimento só
+diz o tamanho da diferença,
+
+584
+00:36:22,760 --> 00:36:27,460
+não se a corda está alta ou baixa. Menos
+de um por cento na tensão já muda a nota
+
+585
+00:36:27,500 --> 00:36:30,160
+em dois hertz, e o ouvido percebe na hora.
+
+586
+00:36:30,200 --> 00:36:33,360
+Por isso o afinador gira um
+tiquinho a cravelha e escuta:
+
+587
+00:36:33,400 --> 00:36:36,340
+se o batimento desacelera,
+está indo para o lado certo;
+
+588
+00:36:36,380 --> 00:36:40,270
+se acelera, precisa voltar.
+Exige ouvido e paciência.
+
+589
+00:36:40,400 --> 00:36:43,200
+Agora o desafio que ficou
+do vídeo de dispersão:
+
+590
+00:36:43,240 --> 00:36:46,300
+numa cadeia de contas com
+cinco centímetros entre elas,
+
+591
+00:36:46,340 --> 00:36:50,940
+em que comprimento de onda o grupo anda
+na metade da velocidade das ondas longas?
+
+592
+00:36:50,980 --> 00:36:55,540
+Para ondas longas, a velocidade é ômega
+zero vezes a distância entre as contas:
+
+593
+00:36:55,580 --> 00:36:59,620
+um metro por segundo. A velocidade
+de grupo é a inclinação da curva de
+
+594
+00:36:59,660 --> 00:37:03,140
+dispersão, a derivada de ômega
+em relação ao número de onda,
+
+595
+00:37:03,180 --> 00:37:07,580
+que traz um fator cosseno dependendo do
+produto do número de onda pelo espaçamento
+
+596
+00:37:07,620 --> 00:37:11,480
+entre as contas. Para ela cair à
+metade da velocidade das ondas longas,
+
+597
+00:37:11,520 --> 00:37:16,240
+esse cosseno precisa valer meio, o que
+trava o argumento dele em pi sobre três.
+
+598
+00:37:16,280 --> 00:37:20,040
+Isolando o número de onda na tela,
+descobrimos que o comprimento de onda é
+
+599
+00:37:20,080 --> 00:37:23,360
+exatamente três vezes o
+espaçamento entre as contas:
+
+600
+00:37:23,400 --> 00:37:26,460
+quinze centímetros.
+Conferindo as três velocidades:
+
+601
+00:37:26,500 --> 00:37:31,280
+o grupo anda a meio metro por segundo,
+as cristas a zero vírgula oitenta e três,
+
+602
+00:37:31,320 --> 00:37:33,760
+e as ondas longas a um metro por segundo.
+
+603
+00:37:33,800 --> 00:37:37,660
+A ordem é essa: quanto mais curta
+a onda, mais devagar o grupo.
+
+604
+00:37:37,700 --> 00:37:41,780
+No gráfico, a curva vai se achatando,
+e por isso a inclinação da tangente,
+
+605
+00:37:41,820 --> 00:37:45,900
+que é a velocidade do grupo, fica sempre
+menor que a da reta desde a origem,
+
+606
+00:37:45,940 --> 00:37:49,830
+que é a das cristas. E para
+fechar de vez, a dispersão no mar.
+
+607
+00:37:49,900 --> 00:37:54,040
+Uma tempestade a três mil quilômetros
+da praia manda ondas de cem metros de
+
+608
+00:37:54,080 --> 00:37:57,100
+comprimento de onda. Em quanto
+tempo a ondulação chega?
+
+609
+00:37:57,140 --> 00:38:01,760
+Na água funda, o quadrado da frequência
+angular é a aceleração da gravidade vezes
+
+610
+00:38:01,800 --> 00:38:06,500
+o número de onda. Derivando essa relação,
+a velocidade de grupo sai exatamente
+
+611
+00:38:06,540 --> 00:38:09,110
+igual à metade da velocidade de fase.
+
+612
+00:38:09,160 --> 00:38:13,620
+Para um comprimento de onda de cem metros,
+a velocidade de fase dá doze vírgula
+
+613
+00:38:13,660 --> 00:38:17,300
+cinco metros por segundo,
+o período fecha em oito segundos,
+
+614
+00:38:17,340 --> 00:38:22,100
+e o grupo avança na metade disso: seis
+vírgula vinte e quatro metros por segundo.
+
+615
+00:38:22,140 --> 00:38:26,800
+As cristas nascem atrás do pacote,
+atravessam correndo e somem na frente.
+
+616
+00:38:26,840 --> 00:38:30,080
+Como as ondas mais longas correm
+mais depressa na água funda,
+
+617
+00:38:30,120 --> 00:38:35,039
+cada crista passa pelo pacote, e o reforço
+que forma o grupo avança só na metade
+
+618
+00:38:35,079 --> 00:38:38,940
+da velocidade. E quem carrega a
+energia até a praia é o grupo:
+
+619
+00:38:38,980 --> 00:38:43,740
+atravessar os três mil quilômetros a
+essa velocidade leva quase meio milhão de
+
+620
+00:38:43,780 --> 00:38:47,300
+segundos, ou seja,
+cinco vírgula seis dias.
+
+621
+00:38:47,340 --> 00:38:51,220
+É assim que o surfista sabe, pela
+previsão, que a ondulação chega daqui a
+
+622
+00:38:51,260 --> 00:38:53,780
+quase uma semana. Fechando o módulo.
+
+623
+00:38:53,820 --> 00:38:57,200
+Olha o caminho que a gente
+fez: ler a onda, o tsunami,
+
+624
+00:38:57,240 --> 00:39:01,640
+a corda de vinte metros, o fio de
+aço, a corda que acelera o pulso,
+
+625
+00:39:01,680 --> 00:39:05,700
+os fios emendados, a parede,
+a potência, a formiga,
+
+626
+00:39:05,740 --> 00:39:09,560
+a cuba, os modos da corda,
+o piano e a dispersão.
+
+627
+00:39:09,600 --> 00:39:14,560
+Treze problemas, e em todos a mesma
+frase: o meio manda na velocidade e
+
+628
+00:39:14,600 --> 00:39:17,820
+a fonte manda na frequência.
+E um aviso para a vida:
+
+629
+00:39:17,860 --> 00:39:21,480
+toda fórmula de onda em corda
+supõe inclinações pequenas.
+
+630
+00:39:21,520 --> 00:39:25,200
+Quando o produto do número de onda
+pela amplitude chega perto de um,
+
+631
+00:39:25,240 --> 00:39:27,510
+o físico confere antes de confiar.
+
+632
+00:39:27,580 --> 00:39:31,920
+E parabéns: com este vídeo você
+fechou o módulo de ondas mecânicas,
+
+633
+00:39:31,960 --> 00:39:36,860
+de pulso até a dispersão, passando pelas
+duas fontes e pelos modos de uma corda
+
+634
+00:39:36,900 --> 00:39:40,220
+presa. A Física Dois inteira
+está sendo montada aqui,
+
+635
+00:39:40,260 --> 00:39:44,180
+na ordem de um curso de graduação.
+No próximo vídeo começa o módulo de
+
+636
+00:39:44,220 --> 00:39:49,080
+superposição e ondas estacionárias: o que
+acontece quando dois pulsos se encontram
+
+637
+00:39:49,120 --> 00:39:52,720
+na mesma corda, e a teoria
+completa dos modos de vibração,
+
+638
+00:39:52,760 --> 00:39:55,120
+com o batimento e o som de instrumentos.
+
+639
+00:39:55,160 --> 00:39:58,510
+Os modos que você viu hoje
+no piano são só o aperitivo.
+
+640
+00:39:58,560 --> 00:40:03,180
+Se esse vídeo te ajudou, deixa o seu like,
+se inscreve no canal e ativa o sininho.
+
+641
+00:40:03,220 --> 00:40:05,360
+Compartilha com quem está estudando ondas.
+
+642
+00:40:05,400 --> 00:40:08,700
+E me conta nos comentários qual
+exercício foi o mais difícil:
+
+643
+00:40:08,740 --> 00:40:12,670
+o da formiga, o da corda pendurada,
+o do piano ou o da cuba?
+
+644
+00:40:12,720 --> 00:40:14,720
+Até o próximo vídeo.
