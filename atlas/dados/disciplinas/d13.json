@@ -116,14 +116,15 @@
     "topics": [
      "vetores em ℝⁿ;",
      "norma, produto escalar e distância;",
-     "ortogonalidade e projeção ortogonal;",
+     "ortogonalidade e projeção de um vetor sobre outro e sobre um plano, em ℝ² e ℝ³;",
      "geometria dos sistemas lineares;",
      "produto vetorial."
     ],
     "f": {
      "Pré-requisitos": "13.1; GA 1.5.",
      "Âncora sugerida": "“O que é um vetor de 100 dimensões?”",
-     "Base bibliográfica": "T1: Anton e Rorres 3.1–3.2 · T2: Anton e Rorres 3.3 · T3: Anton e Rorres 3.4–3.5 · apoio: Boldrini cap. 4"
+     "Base bibliográfica": "T1: Anton e Rorres 3.1–3.2 · T2: Anton e Rorres 3.3 · T3: Anton e Rorres 3.4–3.5 · apoio: Boldrini cap. 4",
+     "Pontes": "O caso geral, com produto interno abstrato, vem no 1.10."
     },
     "disp": "1.4"
    },
@@ -224,7 +225,7 @@
     "name": "Produto interno, Gram–Schmidt e mínimos quadrados",
     "novo": false,
     "topics": [
-     "produtos internos;",
+     "produtos internos em espaços vetoriais gerais, generalizando o ℝⁿ do 1.4;",
      "ângulo e ortogonalidade em espaços com produto interno;",
      "processo de Gram–Schmidt;",
      "decomposição QR;",
@@ -237,7 +238,7 @@
      "Pré-requisitos": "13.2; 13.11.",
      "Âncora sugerida": "“Qual é a reta que melhor passa por pontos que não estão alinhados?”",
      "Base bibliográfica": "T1: Anton e Rorres 6.1–6.2; Boldrini 8.7 · T2: Anton e Rorres 6.3 · T3: Anton e Rorres 6.4–6.5 · T4: Anton e Rorres 6.6 · apoio: Boldrini cap. 8",
-     "Pontes": "Probabilidade e Estatística."
+     "Pontes": "A projeção em ℝ² e ℝ³ já foi vista no 1.4; aqui ela vira projeção ortogonal em espaços com produto interno, base de Gram–Schmidt e mínimos quadrados."
     },
     "disp": "1.10"
    },
@@ -295,7 +296,7 @@
     "f": {
      "Pré-requisitos": "13.13; 13.6.",
      "Âncora sugerida": "“Como o Google decidiu qual página aparece primeiro?”",
-     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6; Axler 6C, 7E–7F · apoio: Boldrini cap. 13",
+     "Base bibliográfica": "T1: Anton e Rorres 9.1 · T2: Anton e Rorres 9.2–9.3 · T3: Anton e Rorres 9.5–9.6; Axler 7E–7F · T4: Axler 6C, 7E–7F; Anton e Rorres 9.5 · apoio: Boldrini cap. 13",
      "Pontes": "Mínimos quadrados do 1.10 → pseudoinversa; correlação do 1.10 → PCA; Cálculo Numérico (SVD e compressão)."
     },
     "disp": "1.13"
@@ -447,9 +448,9 @@
      "a": "AL-1.4-T1"
     },
     {
-     "t": "Ortogonalidade e projeções",
+     "t": "Ortogonalidade e projeções em ℝ² e ℝ³",
      "d": [
-      "Ortogonalidade e projeção ortogonal"
+      "Ortogonalidade e projeção de um vetor sobre outro e sobre um plano, em ℝ² e ℝ³"
      ],
      "a": "AL-1.4-T2"
     },
@@ -468,7 +469,7 @@
     [
      "Vetores em ℝⁿ",
      "Norma, produto escalar e distância",
-     "Ortogonalidade e projeção ortogonal",
+     "Ortogonalidade e projeção de um vetor sobre outro e sobre um plano, em ℝ² e ℝ³",
      "Geometria dos sistemas lineares",
      "Produto vetorial"
     ]
@@ -689,9 +690,9 @@
   "1.10": {
    "t": [
     {
-     "t": "Produto interno, ângulo, ortogonalidade e correlação",
+     "t": "Produto interno abstrato, ângulo, ortogonalidade e correlação",
      "d": [
-      "Produtos internos",
+      "Produtos internos em espaços vetoriais gerais (funções, matrizes)",
       "Ângulo e ortogonalidade em espaços com produto interno",
       "Correlação estatística como cosseno entre vetores"
      ],
@@ -725,7 +726,7 @@
    "n": "",
    "ed": [
     [
-     "Produtos internos",
+     "Produtos internos em espaços vetoriais gerais (funções, matrizes)",
      "Ângulo e ortogonalidade em espaços com produto interno",
      "Processo de Gram–Schmidt",
      "Decomposição QR",
@@ -839,14 +840,20 @@
      "a": "AL-1.13-T2"
     },
     {
-     "t": "SVD, compressão, pseudoinversa e PCA",
+     "t": "SVD e compressão de imagens",
      "d": [
       "Decomposição em valores singulares",
-      "Compressão de dados com SVD",
+      "Compressão de dados com SVD"
+     ],
+     "a": "AL-1.13-T3"
+    },
+    {
+     "t": "Pseudoinversa e PCA",
+     "d": [
       "Pseudoinversa",
       "PCA: componentes principais pela SVD"
      ],
-     "a": "AL-1.13-T3"
+     "a": "AL-1.13-T4"
     }
    ],
    "e": 1,
