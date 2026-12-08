@@ -451,6 +451,9 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
                     ap = plans.get(dk, {}).get(rdisp)
                     if rdisp != am["disp"] or not ap or not re.fullmatch(r"T\d+", rt) or int(rt[1:]) > len(ap["t"]):
                         erros.append(f"plano {k} {disp}: reaproveitamento {it['r']} não encontrado em {dk}")
+        for disp, pl in plano.items():
+            if pl.get("eps") and len(pl["eps"]) != len(pl["t"]) + pl.get("e", 0):
+                erros.append(f"plano {k} {disp}: eps tem {len(pl['eps'])} números para {len(pl['t']) + pl.get('e', 0)} vídeos")
         for disp in {m["disp"] for (dk, _), m in por_disp.items() if dk == k} - set(plano):
             avisos.append(f"plano {k}: módulo {disp} sem plano de vídeos")
     for k in {d["key"] for d in data["discs"]} - set(plans):
