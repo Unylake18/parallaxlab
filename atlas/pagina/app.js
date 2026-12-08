@@ -9,10 +9,9 @@ const DATA = __DATA__;
 const PLANS = __PLANS__;
 const planOf = (k, disp) => (PLANS[k] || {})[disp] || null;
 const isRe = x => typeof x !== 'string' && x.r;
-// yt_0100 é o EP. 01 de Álgebra Linear: a Física II pula esse número
-const YTN = ep => 'yt_' + String(72 + ep + (72 + ep >= 100 ? 1 : 0)).padStart(4, '0');
-const epTag = (p, i) => p.eps && p.eps[i] ? ` · EP. ${String(p.eps[i]).padStart(2, '0')} · ${YTN(p.eps[i])}` : '';
-const epChip = (p, i) => p.eps && p.eps[i] ? ` <em class="ept">EP. ${String(p.eps[i]).padStart(2, '0')} · ${YTN(p.eps[i])}</em>` : '';
+const YTN = (p, i) => (p.yts && p.yts[i]) || 'yt_ a reservar';
+const epTag = (p, i) => p.eps && p.eps[i] ? ` · EP. ${String(p.eps[i]).padStart(2, '0')} · ${YTN(p, i)}` : '';
+const epChip = (p, i) => p.eps && p.eps[i] ? ` <em class="ept">EP. ${String(p.eps[i]).padStart(2, '0')} · ${YTN(p, i)}</em>` : '';
 const planCnt = p => { const nt = p.t.filter(x => !isRe(x)).length, rt = p.t.length - nt + (p.er || []).length; const okT = p.t.filter(x => x.ok).length, okX = (p.x || []).filter(x => x.ok).length; return {t: nt, e: p.e, r: rt, ok: okT + okX, min: (nt - okT)*18 + (p.e - okX)*30}; };
 const hrs = m => m >= 60 ? '≈ ' + Math.round(m/60) + ' h' : '≈ ' + m + ' min';
 const planSum = k => { const p = PLANS[k]; if (!p) return null; let t = 0, e = 0, r = 0; let ok = 0, min = 0; Object.values(p).forEach(x => { const c = planCnt(x); t += c.t; e += c.e; r += c.r; ok += c.ok; min += c.min; }); return {t, e, r, ok, min}; };
@@ -679,7 +678,7 @@ function promptVideo(slot, etapa){
     'O VÍDEO',
     `- Título provisório: ${me.t}`,
     `- Código no Atlas: ${aid || me.lab} · ${serie}, módulo ${disp} (${limpaT(mod.name)}), vídeo ${me.lab}`,
-    ...(pl.eps && pl.eps[(isE ? pl.t.length : 0) + n] ? [`- Numeração: ${serie.toUpperCase()} · EP. ${String(pl.eps[(isE ? pl.t.length : 0) + n]).padStart(2, '0')} · ${me.ok || YTN(pl.eps[(isE ? pl.t.length : 0) + n])} (usar no título, na pasta e nos nomes de arquivo)`] : []),
+    ...(pl.eps && pl.eps[(isE ? pl.t.length : 0) + n] ? [`- Numeração: ${serie.toUpperCase()} · EP. ${String(pl.eps[(isE ? pl.t.length : 0) + n]).padStart(2, '0')} · ${me.ok || YTN(pl, (isE ? pl.t.length : 0) + n)} (usar no título, na pasta e nos nomes de arquivo)`] : []),
     `- Tipo: ${isE ? 'exercícios integradores do módulo, cerca de 30 min' : o.t.startsWith('Complemento') ? 'complemento (extensão), 15–20 min' : 'teoria, 15–20 min, uma ideia única'}`,
     `- Situação hoje: ${v ? (v.s === 'entregue' ? `já entregue (${v.id})` : `em produção (${v.id})`) : 'ainda não existe; a numeração yt_NNNN · EP. NN é provisória e eu confirmo'}`,
     `- Livros de referência: ${livros}`];

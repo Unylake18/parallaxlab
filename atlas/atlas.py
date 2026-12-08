@@ -434,6 +434,7 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
 
     # planos
     por_disp = {(mods[i][0], m["disp"]): m for i, (_, m) in mods.items()}
+    yts_vistos: dict[str, str] = {}
     for k, plano in plans.items():
         for disp, p in plano.items():
             if (k, disp) not in por_disp:
@@ -452,6 +453,12 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
                     if rdisp != am["disp"] or not ap or not re.fullmatch(r"T\d+", rt) or int(rt[1:]) > len(ap["t"]):
                         erros.append(f"plano {k} {disp}: reaproveitamento {it['r']} não encontrado em {dk}")
         for disp, pl in plano.items():
+            if pl.get("eps") and len(pl.get("yts") or []) != len(pl["eps"]):
+                erros.append(f"plano {k} {disp}: yts deve ter um yt_NNNN para cada EP")
+            for y in pl.get("yts") or []:
+                if y in yts_vistos:
+                    erros.append(f"{y} repetido: {yts_vistos[y]} e {k} {disp}")
+                yts_vistos[y] = f"{k} {disp}"
             if pl.get("eps") and len(pl["eps"]) != len(pl["t"]) + pl.get("e", 0):
                 erros.append(f"plano {k} {disp}: eps tem {len(pl['eps'])} números para {len(pl['t']) + pl.get('e', 0)} vídeos")
         for disp in {m["disp"] for (dk, _), m in por_disp.items() if dk == k} - set(plano):
