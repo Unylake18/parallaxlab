@@ -257,3 +257,9 @@ Render, QA, documentação e ações de Git devem ser proporcionais à etapa e a
 
 - Decisão do Kaio: a duração-alvo dos longos passa a ser **15–20 min** para vídeo de teoria (antes 8–15 min) e **≈ 30 min** para vídeo de exercícios integradores (antes 25–30 min). Motivo: a média real do Cálculo III ficou entre 15 e 20 min por teoria e ≈ 30 min por exercícios; os 8 min nunca aconteceram e o planejamento não se prende mais a eles.
 - Todo vídeo longo terá um vídeo curto de divulgação, publicado **depois** da postagem do longo.
+
+## 2026-12-07 — Padrão por série
+
+- Padrão comum dos longos + um arquivo por série em `docs/series/` (`PADRAO_COMUM_longos.md` e `SERIE_*.md`); a ficha aponta o da série em `padrao_serie:`.
+- Mecânica sem estrelas: céu azul com a faixa de baixo rosa, parado na câmera (vídeos novos; os entregues não são refeitos).
+- Eletromagnetismo: fundo liso #050816, por enquanto.

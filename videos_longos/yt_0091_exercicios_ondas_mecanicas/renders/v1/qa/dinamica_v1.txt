@@ -1,0 +1,54 @@
+Dinâmica medida nas mesmas funções que movem os corpos e traçam as curvas (fis91.py), ± 1 %:
+  OK  H1 t(s = 1 m): 0.63888 (alvo 0.64) erro 0.18 %
+  OK  H1 t(s = 2 m): 0.90351 (alvo 0.9) erro 0.39 %
+  OK  H1 t(s = 3 m): 1.1066 (alvo 1.11) erro 0.31 %
+  OK  H1 t(s = 4 m): 1.2778 (alvo 1.28) erro 0.18 %
+  OK  H1 t(s = 5 m): 1.4286 (alvo 1.43) erro 0.10 %
+  OK  H1 t(s = 6 m): 1.5649 (alvo 1.56) erro 0.32 %
+  OK  E1 λ: 0.28 (alvo 0.28) erro 0.00 %
+  OK  E1 T: 0.036 (alvo 0.036) erro 0.00 %
+  OK  E2 v: 222.22 (alvo 222.2) erro 0.01 %
+  OK  E3 v: 10 (alvo 10) erro 0.00 %
+  OK  E3 λ: 2 (alvo 2.0) erro 0.00 %
+  OK  E4 v: 77.236 (alvo 77.24) erro 0.01 %
+  OK  E4 tempo: 0.0492 (alvo 0.0492) erro 0.00 %
+  OK  E5 t com massa: 1.0514 (alvo 1.05) erro 0.14 %
+  OK  E5 t sem massa: 1.5649 (alvo 1.565) erro 0.01 %
+  OK  E5 a = g/2 (média de d²s/dt²): 4.9 (alvo 4.9) erro 0.00 %
+  OK  E6 tempos 1 : 2 : ½ (t₂): 2 (alvo 2.0) erro 0.00 %
+  OK  E6 t₃: 0.5 (alvo 0.5) erro 0.00 %
+  OK  E6 ρ₁₂: -0.33333 (alvo -0.3333333333333333) erro 0.00 %
+  OK  E6 τ₁₂: 0.66667 (alvo 0.6666666666666666) erro 0.00 %
+  OK  E6 ρ₂₃: 0.6 (alvo 0.6) erro 0.00 %
+  OK  E6 τ₂₃: 1.6 (alvo 1.6) erro 0.00 %
+  OK  E7 pico em t = 2,6 s (cm): 3 (alvo 3.0) erro 0.00 %
+  OK  E7 posição do pico (m): 14 (alvo 14.0) erro 0.00 %
+  OK  E7 vale (cm): -2 (alvo -2.0) erro 0.00 %
+  OK  E7 posição do vale (m): 19 (alvo 19.0) erro 0.00 %
+  OK  E7 4l/v (s): 8 (alvo 8.0) erro 0.00 %
+  OK  E7 forma em 8,0 s = forma inicial (erro máx + 1): 1 (alvo 1.0) erro 0.00 %
+  OK  E8 P̄ (W): 0.2228 (alvo 0.223) erro 0.09 %
+  OK  E8 8 P̄ (W): 400 (alvo 400) erro 0.00 %
+  OK  E8 A (cm): 7.0736 (alvo 7.07) erro 0.05 %
+  OK  E9 A_mín (µm): 24.824 (alvo 24.8) erro 0.10 %
+  OK  E10 θ₂ (°): 20.705 (alvo 20.7) erro 0.02 %
+  OK  E10 mín 1 (m): 0.34075 (alvo 0.3407) erro 0.01 %
+  OK  E10 máx 1 (m): 0.48295 (alvo 0.4829) erro 0.01 %
+  OK  E10 mín 2 (m): 0.59279 (alvo 0.5928) erro 0.00 %
+  OK  E10 máx 2 (m): 0.686 (alvo 0.686) erro 0.00 %
+  OK  E10 razão I_máx/I_mín: 9 (alvo 9) erro 0.00 %
+  OK  E10 r (m): 2.4875 (alvo 2.49) erro 0.10 %
+  OK  E11 f₁ (Hz): 156 (alvo 156) erro 0.00 %
+  OK  E11 F_T (N): 467.25 (alvo 467) erro 0.05 %
+  OK  E11 ν0 (Hz): 0.125 (alvo 0.125) erro 0.00 %
+  OK  E11 ν1 (Hz): 0.375 (alvo 0.375) erro 0.00 %
+  OK  E11 ν2 (Hz): 0.625 (alvo 0.625) erro 0.00 %
+  OK  E11 A (mm): 12.812 (alvo 12.8) erro 0.09 %
+  OK  E12 f₁ (Hz): 408.25 (alvo 408) erro 0.06 %
+  OK  E12 harmônicos ≤ 10 kHz: 24 (alvo 24) erro 0.00 %
+  OK  E12 ΔF/F (%): 0.90909 (alvo 0.91) erro 0.10 %
+  OK  E13 λ (cm): 15 (alvo 15) erro 0.00 %
+  OK  E13 v_φ: 0.82699 (alvo 0.827) erro 0.00 %
+  OK  E13 v_g: 0.5 (alvo 0.5) erro 0.00 %
+  OK  E13 mar (dias): 5.5605 (alvo 5.6) erro 0.71 %
+Logs de dinâmica gravados no render: [din] E5 a média (sem massa) 4.9 g/2 4.9; [din] E5 t com massa 1.0514 fim da curva 6.0; [din] E5 t sem massa 1.5649; [din] E5 v(0), v(3), v(6) 3.13 6.261 8.283; [din] E6 ordem 1,3,2 amplitude 0.5333333333333333; [din] E6 rho12 tau12 rho23 tau23 (-0.3333333333333333, 0.6666666666666666) (0.6, 1.6); [din] E6 tempos (L/v1) 1.0 2.0 0.5; [din] E7 t=1.7 frente/topo/cauda (m) 17.0 12.0 2.0; [din] E7 t=2.6 y(11,14,17,19,20) cm [np.float64(0.0), np.float64(3.0), np.float64(-0.0), np.float64(-2.0), np.float64(0.0)]; [din] E7-2 4l/v 8.0 erro forma(8 s) - forma(0) 3.1086244689504383e-15

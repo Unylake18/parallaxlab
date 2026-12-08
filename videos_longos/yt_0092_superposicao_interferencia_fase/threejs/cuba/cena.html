@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style></head>
+<body>
+<script type="module">
+// yt_0092 · cuba de ondas (campo de altura) com três boias, para H1 e S1.
+// Mundo em u do palco (1 u = 3,0 cm): X = x da tela 2D, Z = −y, altura Y (ampliada AMPL vezes).
+// A câmera vem pronta no spec (pos, tgt, up, fov), calculada em Python (cuba3d.py) com a MESMA projeção
+// usada pelo Manim para prender réguas e rótulos (alinhamento por construção; o QA confere com proj()).
+// spec: {t (s de tela), cam:{pos,tgt,up,fov}, mix (0 → 1: água achata e vira o mapa de intensidade), dphi}
+import * as THREE from './three.module.js';
+
+const W = window.innerWidth, H = window.innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1);
+r.setSize(W, H);
+r.setClearColor(0x000000, 0);
+r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+
+const cena = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(30, W / H, 0.05, 200);
+cena.add(new THREE.HemisphereLight(0xfff1de, 0x10202a, 1.10));
+const sol = new THREE.DirectionalLight(0xffffff, 1.35);
+sol.position.set(-3, 8, 6);
+cena.add(sol);
+const sol2 = new THREE.DirectionalLight(0x9fc4ff, 0.25);
+sol2.position.set(4, 3, -6);
+cena.add(sol2);
+
+// ── física (§3), tela em câmera lenta 10×: ω = π rad/s, k = π rad/u ──
+const OM = Math.PI, K = Math.PI;
+const A0 = 0.4 / 3.0;          // A = 4,0 mm = 0,1333 u
+const AMPL = 1.5;              // ALTURA AMPLIADA 1,5×
+const HA = A0 * AMPL;
+const F1 = [-6.0, -2.8], F2 = [-2.0, -2.8];
+const X0 = -7.2, X1 = -0.8, Y0 = -3.4, Y1 = 3.3;
+const BOIAS = { Q: [-4.0, 1.78257569], R: [-4.88888889, 2.07498022], P: [-5.375, 2.16078371] };
+const GEO = 0xb8c4da;
+const NX = 240, NY = 250;
+
+const CV = new THREE.Color(0x4a2810), CM = new THREE.Color(0xd2823a), CC = new THREE.Color(0xffd9a8);
+const MAPA0 = new THREE.Color(0x05121a), MAPA1 = new THREE.Color(0x35d9ff);
+const tmp = new THREE.Color(), tmp2 = new THREE.Color();
+function corAgua(u) {          // u = altura / (2·HA) em [−1, 1]
+  u = Math.max(-1, Math.min(1, u));
+  if (u < 0) return tmp.copy(CM).lerp(CV, -u * 0.95);
+  return tmp.copy(CM).lerp(CC, u * 0.9);
+}
+function corMapa(I) {          // mesma curva do Manim (a92.mapa_rgb): γ = 0,8 em I/4
+  const u = Math.pow(Math.max(0, Math.min(1, I / 4)), 0.8);
+  return tmp2.copy(MAPA0).lerp(MAPA1, u);
+}
+
+// água
+const g = new THREE.PlaneGeometry(X1 - X0, Y1 - Y0, NX - 1, NY - 1).rotateX(-Math.PI / 2);
+g.translate((X0 + X1) / 2, 0, -(Y0 + Y1) / 2);
+const n = g.attributes.position.count;
+g.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(n * 3), 3));
+const mat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.42, metalness: 0.0, transparent: true, opacity: 0.95,
+  emissive: 0x2a1404, emissiveIntensity: 0.35, side: THREE.DoubleSide });
+const agua = new THREE.Mesh(g, mat);
+agua.renderOrder = 2;
+cena.add(agua);
+const matMapa = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 1.0, side: THREE.DoubleSide });
+const aguaB = new THREE.Mesh(g, matMapa);        // mesma malha, cores do mapa sem luz (para o fim do S1)
+aguaB.renderOrder = 3;
+cena.add(aguaB);
+
+function tubo(a, b, raio, cor) {
+  const c = new THREE.LineCurve3(new THREE.Vector3(...a), new THREE.Vector3(...b));
+  return new THREE.Mesh(new THREE.TubeGeometry(c, 2, raio, 8, false), new THREE.MeshBasicMaterial({ color: cor }));
+}
+// borda e paredes finas da cuba
+const cantos = [[X0, -Y0], [X1, -Y0], [X1, -Y1], [X0, -Y1], [X0, -Y0]];
+const borda = new THREE.Group();
+for (let i = 0; i < 4; i++) {
+  const [a, b] = [cantos[i], cantos[i + 1]];
+  borda.add(tubo([a[0], 0.02, a[1]], [b[0], 0.02, b[1]], 0.018, GEO));
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const pa = new THREE.Mesh(new THREE.PlaneGeometry(L, 0.55),
+    new THREE.MeshBasicMaterial({ color: 0x9fb2cc, transparent: true, opacity: 0.07, side: THREE.DoubleSide, depthWrite: false }));
+  pa.position.set((a[0] + b[0]) / 2, -0.25, (a[1] + b[1]) / 2);
+  pa.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]);
+  borda.add(pa);
+}
+cena.add(borda);
+
+// pinos das fontes (sobem e descem com a própria fase)
+const pinos = [];
+for (const f of [F1, F2]) {
+  const gp = new THREE.Group();
+  const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.03, 0.9, 16), new THREE.MeshStandardMaterial({ color: 0xc9d4e6, roughness: 0.35 }));
+  haste.position.y = 0.45;
+  const ponta = new THREE.Mesh(new THREE.SphereGeometry(0.06, 20, 12), new THREE.MeshStandardMaterial({ color: 0xeef3fb, roughness: 0.3 }));
+  gp.add(haste, ponta);
+  gp.position.set(f[0], 0, -f[1]);
+  cena.add(gp);
+  pinos.push(gp);
+}
+
+// boias de cortiça: corpo escuro, listra GEO e aro âmbar no topo
+const boias = {};
+for (const [nome, p] of Object.entries(BOIAS)) {
+  const gb = new THREE.Group();
+  const corpo = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.12, 32), new THREE.MeshStandardMaterial({ color: 0x2a3442, roughness: 0.75 }));
+  const listra = new THREE.Mesh(new THREE.CylinderGeometry(0.183, 0.183, 0.03, 32), new THREE.MeshStandardMaterial({ color: GEO, roughness: 0.5 }));
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.026, 10, 40), new THREE.MeshStandardMaterial({ color: 0xffc24d, roughness: 0.4, emissive: 0x3a2400, emissiveIntensity: 0.4 }));
+  aro.rotation.x = Math.PI / 2;
+  aro.position.y = 0.062;
+  gb.add(corpo, listra, aro);
+  gb.position.set(p[0], 0, -p[1]);
+  cena.add(gb);
+  boias[nome] = gb;
+}
+
+function altura(x, y, t, dphi) {
+  const r1 = Math.hypot(x - F1[0], y - F1[1]), r2 = Math.hypot(x - F2[0], y - F2[1]);
+  return HA * (Math.cos(OM * t - K * r1) + Math.cos(OM * t - K * r2 - dphi));
+}
+function intens(x, y, dphi) {
+  const r1 = Math.hypot(x - F1[0], y - F1[1]), r2 = Math.hypot(x - F2[0], y - F2[1]);
+  const d = K * (r2 - r1) + dphi;
+  return 4 * Math.cos(d / 2) ** 2;
+}
+
+function atualiza(s) {
+  const t = s.t, mix = s.mix || 0, dphi = s.dphi || 0;
+  const pos = g.attributes.position, col = g.attributes.color;
+  const colB = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const x = pos.getX(i), y = -pos.getZ(i);
+    const borda = Math.min(1, Math.min(x - X0, X1 - x, y - Y0, Y1 - y) / 0.10);
+    const h = altura(x, y, t, dphi) * Math.max(0, borda) * (1 - mix);
+    pos.setY(i, h);
+    const c = corAgua(h / (2 * HA * (1 - mix) + 1e-9));
+    col.setXYZ(i, c.r, c.g, c.b);
+  }
+  pos.needsUpdate = true;
+  col.needsUpdate = true;
+  g.computeVertexNormals();
+  // mapa (só no fim do S1): segunda malha com cores do mapa, opacidade = mix
+  if (mix > 0) {
+    if (!aguaB.geometry.userData.mapa) {
+      const cb = new Float32Array(n * 3);
+      for (let i = 0; i < n; i++) {
+        const c = corMapa(intens(pos.getX(i), -pos.getZ(i), dphi));
+        cb[3 * i] = c.r; cb[3 * i + 1] = c.g; cb[3 * i + 2] = c.b;
+      }
+      aguaB.geometry = g.clone();
+      aguaB.geometry.setAttribute('color', new THREE.Float32BufferAttribute(cb, 3));
+      aguaB.geometry.userData.mapa = true;
+    }
+    aguaB.geometry.attributes.position.array.set(pos.array);
+    aguaB.geometry.attributes.position.needsUpdate = true;
+  }
+  aguaB.visible = mix > 0;
+  matMapa.opacity = Math.min(1, mix);
+  mat.opacity = 0.95 * (1 - Math.min(1, mix) * 0.0);
+  pinos.forEach((p, k) => { p.position.y = HA * 0.8 * Math.cos(OM * t - (k ? dphi : 0)) * (1 - mix) + 0.02; p.visible = mix < 0.999; });
+  for (const [nome, p] of Object.entries(BOIAS)) {
+    const b = boias[nome];
+    b.position.y = altura(p[0], p[1], t, dphi) * (1 - mix);
+    b.visible = s.boias !== false;
+  }
+  const c = s.cam;
+  cam.fov = c.fov;
+  cam.position.set(...c.pos);
+  cam.up.set(...c.up);
+  cam.lookAt(new THREE.Vector3(...c.tgt));
+  cam.updateProjectionMatrix();
+  cam.updateMatrixWorld(true);
+}
+
+function proj(X, Y, Z) {
+  const v = new THREE.Vector3(X, Y, Z).project(cam);
+  return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
+}
+
+window.montar = s => {
+  atualiza(s);
+  const pts = {};
+  for (const [nome, p] of Object.entries(BOIAS)) pts[nome] = proj(p[0], boias[nome].position.y + 0.062, -p[1]);
+  pts.F1 = proj(F1[0], 0, -F1[1]); pts.F2 = proj(F2[0], 0, -F2[1]);
+  pts.c00 = proj(X0, 0, -Y0); pts.c11 = proj(X1, 0, -Y1);
+  return pts;
+};
+window.montarPng = s => {
+  const pts = window.montar(s);
+  r.render(cena, cam);
+  return { png: r.domElement.toDataURL('image/png'), pts };
+};
+window.cenaPronta = true;
+</script>
+</body></html>

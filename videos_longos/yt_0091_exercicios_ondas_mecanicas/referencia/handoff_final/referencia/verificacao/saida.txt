@@ -1,0 +1,149 @@
+OK   E1 A = 6,50 mm
+OK   E1 f = 27,8 Hz
+OK   E1 ω = 174,5 rad/s
+OK   E1 k = 22,44 rad/m
+OK   E1 v = λ/T = 7,78 m/s
+OK   E1 v = ω/k
+OK   E1 y satisfaz y_tt = v² y_xx
+OK   E1 (ω/k)² = 60,5 m²/s²
+OK   E1 15.9(a) satisfaz a equação de onda
+OK   E1 15.9(b) satisfaz a equação de onda
+OK   E1 15.9(c) NÃO satisfaz a equação de onda
+OK   E1 15.9(d) v_y = ω A cos(kx+ωt), a_y = −ω² y
+OK   E1 v_y máx = 1,14 m/s (≪ v)
+OK   E2 v = 222,2 m/s
+OK   E2 v = 800 km/h
+OK   E2 v_y máx = ωA = 1,75 mm/s (A = 1 m)
+OK   E2 v_y máx / v = kA = 7,85e-6
+OK   E2 v_y máx = v quando A = λ/2π
+OK   E2 (externo) D = v²/g = 5,0 km
+OK   E3 μ = 0,10 kg/m
+OK   E3 v = 10 m/s
+OK   E3 λ = 2,0 m
+OK   E3 k = π rad/m e ω = 10π
+OK   E3 cos φ = 1/2 ⇒ φ = ±π/3
+OK   E3 y(0,0) = 1,5 cm
+OK   E3 ẏ(0,0) > 0 (extremidade subindo, φ = −π/3)
+OK   E3 = gabarito do Moysés 0,03 cos(πx − 10πt + π/3)
+OK   E3 y satisfaz y_tt = v² y_xx
+OK   E3 P̄ = ½ μ v ω² A² = 0,444 W
+OK   E3 = gabarito 0,44 W
+OK   E3 P̄ = ½ √(μF) ω² A²
+OK   E3 a onda atinge x = 20 m em 2,0 s
+OK   E3 v_y máx = 0,94 m/s ≪ v (kA = 0,094)
+OK   E4 F = 529,2 N
+OK   E4 v = 77,24 m/s
+OK   E4 μ = 0,0887 kg/m
+OK   E4 m = 0,337 kg
+OK   E4 m = F t²/L
+OK   E4 P4(a): dv/v = ½ dF/F
+OK   E4 erro 0,5 % em F e 1,0 % em t ⇒ m ±2,5 %
+OK   E4 peso do fio = 3,3 N (0,6 % da tensão)
+OK   E4 diâmetro do aço ≈ 3,8 mm
+OK   E5 μ = 0,50 kg/m
+OK   E5 tensões 4,9 / 19,6 / 34,3 N
+OK   E5 v = 3,13 / 6,26 / 8,28 m/s
+OK   E5 (d) F_meio = média das extremidades
+OK   E5 (d) v_meio ≠ média das v (6,26 × 5,71)
+OK   E5 tempo de subida com a carga = 1,05 s
+OK   E5 integral ∫ds/v = fórmula fechada
+OK   E5 corda livre (s0→0): t = 2√(L/g) = 1,565 s
+OK   E5 corda livre: v = √(g s) ⇒ s(t) = g t²/4 (ds/dt = √(g s))
+OK   E5 aceleração do pulso = g/2 (constante)
+OK   E5 L = g t²/4 ⇒ t = 2√(L/g) (L = 6,0 m: 1,565 s)
+OK   E5 simulação PDE (carga): chegada em 0.821 s ≈ teoria 0.821 s (±3 %)
+OK   E6 t = 3,5 L √(μ1/F)
+OK   E6 tempo independe da ordem
+OK   E6 v2 = v1/2 e v3 = 2 v1
+OK   E6 junção 1→2: ρ = −1/3, τ = 2/3
+OK   E6 junção 2→3: ρ = +3/5, τ = 8/5
+OK   E6 energia 1→2: 1/9 volta, 8/9 passa
+OK   E6 energia 2→3: 9/25 volta, 16/25 passa
+OK   E6 t = (Z_out/Z_in) τ² nas duas junções
+OK   E6 amplitude da 1ª passagem = 16/15
+OK   E6 energia da 1ª passagem = 128/225 = 56,9 %
+OK   E6 ordem 1,3,2: amplitude 8/15 (muda), energia 128/225 (igual)
+OK   E6 na ordem 1,2,3 a potência final = ½Z₃ω²(16A/15)² = potência incidente × 128/225
+OK   E7 t = 1,7 s: pulso de 2 m a 17 m
+OK   E7 t = 1,7 s: pico de 0,10 m em x = 12 m
+OK   E7 (a) = gabarito: frente de 5 m, cauda de 10 m
+OK   E7 t = 2,6 s: não-zero de 11 a 20 m
+OK   E7 t = 2,6 s: pico em x = 14 m
+OK   E7 t = 2,6 s: vale em x = 19 m
+OK   E7 t = 2,6 s: y(20) = 0 (extremidade fixa)
+      cruza o eixo em [16.99]
+OK   E7 t = 2,6 s: cruza o eixo uma vez
+OK   E7 pico y = 3.0 cm, vale y = -2.0 cm
+      (valores medidos: pico 0.0300 m em 14.00; vale -0.0200 m em 19.00)
+OK   E7 P9: em t = 4l/v = 8,0 s a corda volta à forma inicial (erro 1.2 % do pico, malha)
+OK   E7 P9: em t = 2l/v = 4,0 s o pulso está de volta, invertido (erro 0.9 %)
+OK   E7 P9: 4 l/v = 8,0 s para l = 20 m e v = 10 m/s
+OK   E8 μ = 3,75 g/m e v = 81,6 m/s
+OK   E8 P̄ = 0,223 W
+OK   E8 A/2 ⇒ P̄/4 = 55,7 mW
+OK   E8 λ = v/f = 0,680 m e kA = 0,015
+OK   E8 energia por período = P̄/f = 1,86 mJ
+OK   E8 15.63: μ = 0,75 g/m, F = 0,675 N, ω = 942 rad/s
+OK   E8 15.63(a): A = 7,07 cm
+OK   E8 15.63(b): v dobra, λ fixo ⇒ P̄ × 8 = 400 W
+OK   E8 15.63: kA = 2,22 (inclinação máx. 66°): aproximação de ângulo pequeno quebra
+OK   E8 15.63: tensão 0,675 N e potência 50 W: 74 W/N
+OK   E8 P̄ ∝ A² ω² (f dobra → ×4)
+OK   E9 A_min = g λ² μ/(4π² F)
+OK   E9 a_y máx = ω² A = v² k² A (equação de onda)
+OK   E9 F = 100 N, μ = 10 g/m, λ = 1,00 m (f = 100 Hz): A_min = 24,8 µm
+OK   E9 v = 100 m/s, f = v/λ = 100 Hz
+OK   E9 kA = 1,6e-4 ≪ 1
+OK   E9 caso-limite: f → 2 f ⇒ A_min → A_min/4
+OK   E9 bancada da série (f 0,50 Hz): A = 0,99 m, absurdo
+OK   E10 λ1 = 6,0 cm e λ2 = 3,0 cm
+OK   E10 45° ⇒ θ2 = 20,7°
+OK   E10 mesmo f, λ ∝ v: λ1/λ2 = v1/v2 = 2
+OK   E10 ângulo crítico (raso→fundo): sen θc = v2/v1 = 1/2 ⇒ 30°
+OK   E10 hipotenusa comum: λ1/sen θ1 = λ2/sen θ2
+OK   E10 reflexão θ1' = θ1 (Moysés 6.7.1)
+OK   E10 15.26: r = 2,49 m
+OK   E10 15.26: aproxima 5,01 m
+OK   E10 15.26: P = 4π r² I = 77,8 W
+OK   E10 15.26: I·r² constante
+OK   E10 15.25: r = 3,00 km, I(2r) = 0,25 mW/m², P = 113 kW
+OK   E10 amplitude ∝ 1/r (esférica): I ∝ A² ⇒ A ∝ 1/r
+OK   E10 P9: d = 3,40 m, λ = 1,70 cm, d = 200 λ
+OK   E10 P9: em O, Δr = d = 200 λ ⇒ máximo
+      x exato (m): [0.3407, 0.4829, 0.5928, 0.686]  aproximação √(2mλd): [np.float64(0.34), np.float64(0.4808), np.float64(0.5889), np.float64(0.68)]
+OK   E10 P9: 1º mínimo x ≈ 0,34 m e 1º máximo (Δr = 199λ) x ≈ 0,48 m
+OK   E10 P9: 2º mínimo x ≈ 0,593 m e 2º máximo x ≈ 0,686 m
+OK   E10 P9: aproximação Δr ≈ d − x²/4d dá x = √(2mλd) (erro < 1 %)
+OK   E10 P9: razão de intensidades max/min = 9.09 ≈ 9
+OK   E10 P9: razão exata em O = ((1/d+1/2d)/(1/d−1/2d))² = 9
+OK   E10 P9: mínimo NÃO é zero (amplitudes diferentes): A_min/A_max = 1/3
+OK   E11 15.58: f1 = 780 − 624 = 156 Hz
+OK   E11 15.58: 624 = 4 f1 (quarto harmônico) e 780 = 5 f1
+OK   E11 15.58: v = 2 L f1 = 249,6 m/s
+OK   E11 15.58: λ1 = 2L = 1,60 m
+OK   E11 15.58: F = μ v² = 467 N
+OK   E11 15.58: v = √(F/μ) fecha
+OK   E11 P8: f_n = (2n+1) v/4l = 0,125; 0,375; 0,625 Hz
+OK   E11 P8: período fundamental 1/f = 4l/v = 8,0 s (liga com o E7-2)
+OK   E11 P8: l = (2n+1) λ/4 ⇒ λ0 = 4l = 80 m
+OK   E11 15.66: μ = 1,364 g/m; v = 492 m/s
+OK   E11 15.66: f1 = 111,8 Hz; ω = 702 rad/s
+OK   E11 15.66: A = 12,8 mm
+OK   E11 15.66: a_máx = ω v_máx = 6,3·10³ m/s²
+OK   E11 15.66: kA = (π/L) A = 0,018 ≪ 1
+OK   E12 15.40: μ = 7,50 g/m, v = 326,6 m/s, f1 = 408,2 Hz
+OK   E12 15.40: 24 harmônicos até 10 kHz, 23 acima do fundamental
+OK   E12 P4b: batimento 0,5 s ⇒ Δf = 2 Hz
+OK   E12 P4b: ΔF/F = 2Δf/f = 0,91 % (= gabarito)
+OK   E12 f1 ∝ √F: df/f = ½ dF/F
+OK   E13 v (ondas longas) = ω0 a = 1,0 m/s
+OK   E13 v_g = ω0 a cos(ka/2)
+OK   E13 v_g = v/2 em k = 2π/3a (λ = 3a = 15 cm)
+OK   E13 ω = 34,6 rad/s; k = 41,9 rad/m; v_φ = 0,827 m/s
+OK   E13 ordem v_g < v_φ < v: 0,50 < 0,83 < 1,00
+OK   E13 água funda: v_g = ½ ω/k
+OK   E13 swell λ = 100 m: v_φ = 12,5 m/s e v_g = 6,24 m/s
+OK   E13 swell: T = λ/v_φ = 8,0 s
+OK   E13 swell: tempestade a 3 000 km chega em 4,8·10⁵ s = 5,6 dias
+
+144 verificações OK, 0 falhas

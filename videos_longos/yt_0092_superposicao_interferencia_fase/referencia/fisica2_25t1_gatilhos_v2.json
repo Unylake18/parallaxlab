@@ -1,0 +1,590 @@
+[
+ {
+  "n": 1,
+  "ancora": "H1",
+  "negrito": "Duas pontinhas batem na água, juntas, no mesmo ritmo, e três boias de cortiça flutuam bem perto uma da outra.",
+  "dispara": "H1.p1"
+ },
+ {
+  "n": 2,
+  "ancora": "H1",
+  "negrito": "Uma delas sobe e desce o dobro do que subiria com uma pontinha só.",
+  "dispara": "H1.p2"
+ },
+ {
+  "n": 3,
+  "ancora": "H1",
+  "negrito": "A segunda faz exatamente o que faria se existisse uma pontinha só.",
+  "dispara": "H1.p3"
+ },
+ {
+  "n": 4,
+  "ancora": "H1",
+  "negrito": "E a terceira, ali do lado, não se mexe nada.",
+  "dispara": "H1.p4"
+ },
+ {
+  "n": 5,
+  "ancora": "H1",
+  "negrito": "dá para prever esse número antes de olhar a água?",
+  "dispara": "H1.p5"
+ },
+ {
+  "n": 6,
+  "ancora": "A1",
+  "negrito": "Bem-vindos ao Parallax Lab. Hoje a conversa é sobre superposição, interferência e diferença de fase.",
+  "dispara": "A1.p1"
+ },
+ {
+  "n": 7,
+  "ancora": "A1",
+  "negrito": "Neste vídeo a gente vai ver três coisas.",
+  "dispara": "A1.p1 + lista"
+ },
+ {
+  "n": 8,
+  "ancora": "A1",
+  "negrito": "Primeiro, de onde vem a diferença de fase entre duas ondas que chegam ao mesmo ponto.",
+  "dispara": "lista.1"
+ },
+ {
+  "n": 9,
+  "ancora": "A1",
+  "negrito": "Segundo, quanto a água sobe em cada ponto e com que intensidade, com números.",
+  "dispara": "lista.2"
+ },
+ {
+  "n": 10,
+  "ancora": "A1",
+  "negrito": "E terceiro, para onde vai a energia quando duas ondas se anulam.",
+  "dispara": "lista.3"
+ },
+ {
+  "n": 11,
+  "ancora": "A1",
+  "negrito": "Quando duas ondas passam pelo mesmo ponto, o deslocamento é a soma dos dois deslocamentos, instante a instante: é a linearidade da equação de onda.",
+  "dispara": "A1.1 + A1.p2"
+ },
+ {
+  "n": 12,
+  "ancora": "A1",
+  "negrito": "E quando as duas oscilações têm a mesma frequência, cada uma é um ponteiro girando, e somar oscilações é somar ponteiros.",
+  "dispara": "A1.2 + A1.p3"
+ },
+ {
+  "n": 13,
+  "ancora": "A1",
+  "negrito": "Por fim, a intensidade de uma onda é proporcional ao quadrado da amplitude, como no vídeo sobre energia, potência e intensidade.",
+  "dispara": "A1.3 + A1.p4"
+ },
+ {
+  "n": 14,
+  "ancora": "A1",
+  "negrito": "de onde vem o ângulo entre os dois ponteiros quando as ondas viajam pelo espaço.",
+  "dispara": "A1.p4"
+ },
+ {
+  "n": 15,
+  "ancora": "R1",
+  "negrito": "No ensino médio a regra vem em duas linhas.",
+  "dispara": "R1.p1"
+ },
+ {
+  "n": 16,
+  "ancora": "R1",
+  "negrito": "Se a diferença de caminho é um número inteiro de comprimentos de onda, crista encontra crista e a interferência é construtiva.",
+  "dispara": "R1.1"
+ },
+ {
+  "n": 17,
+  "ancora": "R1",
+  "negrito": "Se sobra meio comprimento de onda, crista encontra vale e a interferência é destrutiva.",
+  "dispara": "R1.2"
+ },
+ {
+  "n": 18,
+  "ancora": "R1",
+  "negrito": "Só que ela fala dos dois extremos, o máximo e o zero.",
+  "dispara": "R1.p2"
+ },
+ {
+  "n": 19,
+  "ancora": "R1",
+  "negrito": "É esse \"quanto\" que a gente vai calcular, e a regra do ensino médio vai sair como caso particular.",
+  "dispara": "R1.p3"
+ },
+ {
+  "n": 20,
+  "ancora": "B1-1",
+  "negrito": "Vamos olhar uma boia só, num ponto qualquer da água.",
+  "dispara": "B1-1.1 + B1-1.p1"
+ },
+ {
+  "n": 21,
+  "ancora": "B1-1",
+  "negrito": "Se só a primeira pontinha estivesse batendo, a boia faria um movimento harmônico simples, na frequência da pontinha.",
+  "dispara": "B1-1.2 + B1-1.p2"
+ },
+ {
+  "n": 22,
+  "ancora": "B1-1",
+  "negrito": "Se só a segunda batesse, também: mesma frequência e mesma amplitude, porque as duas pontinhas são iguais.",
+  "dispara": "B1-1.3 + B1-1.p3"
+ },
+ {
+  "n": 23,
+  "ancora": "B1-1",
+  "negrito": "E o que muda de uma para outra? Só o instante em que a onda chega.",
+  "dispara": "B1-1.4 + B1-1.p4"
+ },
+ {
+  "n": 24,
+  "ancora": "B1-1",
+  "negrito": "quanto mais longe a pontinha, maior o atraso.",
+  "dispara": "B1-1.p4"
+ },
+ {
+  "n": 25,
+  "ancora": "B1-1",
+  "negrito": "Na tela, o único número que muda entre as duas linhas é o termo de fase: k vezes a distância que a onda percorreu.",
+  "dispara": "B1-1.p5"
+ },
+ {
+  "n": 26,
+  "ancora": "B1-2",
+  "negrito": "A diferença entre as duas fases de chegada é a diferença de fase, e ela tem endereço: depende de onde a boia está.",
+  "dispara": "B1-2.1 + B1-2.p1"
+ },
+ {
+  "n": 27,
+  "ancora": "B1-2",
+  "negrito": "Ela é k vezes a diferença de caminho, ou seja, dois pi vezes a diferença de caminho dividida pelo comprimento de onda.",
+  "dispara": "B1-2.2"
+ },
+ {
+  "n": 28,
+  "ancora": "B1-2",
+  "negrito": "cada comprimento de onda de diferença é uma volta inteira de fase, meio comprimento é meia volta, um sexto é um sexto de volta.",
+  "dispara": "B1-2.3 + B1-2.p2"
+ },
+ {
+  "n": 29,
+  "ancora": "B1-2",
+  "negrito": "Na nossa cuba, cinco hertz, trinta centímetros por segundo, comprimento de onda de seis centímetros. Vamos montar uma tabela com cinco diferenças de caminho: zero, um, um e meio, dois e três centímetros.",
+  "dispara": "B1-2.4 + B1-2.p3"
+ },
+ {
+  "n": 30,
+  "ancora": "B1-2",
+  "negrito": "Zero dá fase zero. Um centímetro é um sexto de volta: pi sobre três.",
+  "dispara": "B1-2.5"
+ },
+ {
+  "n": 31,
+  "ancora": "B1-2",
+  "negrito": "Um e meio é um quarto de volta, pi sobre dois. Dois centímetros, um terço de volta: dois pi sobre três. E três centímetros, meia volta: pi.",
+  "dispara": "B1-2.6"
+ },
+ {
+  "n": 32,
+  "ancora": "B1-2",
+  "negrito": "Tem um jeito equivalente de enxergar a mesma coisa: a onda que andou mais chega mais tarde.",
+  "dispara": "B1-2.7 + B1-2.p4"
+ },
+ {
+  "n": 33,
+  "ancora": "B1-2",
+  "negrito": "Diferença de caminho e diferença de tempo são a mesma coisa vista de dois lados: fase.",
+  "dispara": "B1-2.p5"
+ },
+ {
+  "n": 34,
+  "ancora": "B2-1",
+  "negrito": "Agora a soma. Na boia, a soma das duas oscilações é a amplitude vezes a soma de dois cossenos.",
+  "dispara": "B2-1.1 + B2-1.p1"
+ },
+ {
+  "n": 35,
+  "ancora": "B2-1",
+  "negrito": "E existe uma identidade da trigonometria que transforma soma de cossenos em produto: duas vezes o cosseno da metade da diferença dos ângulos, vezes o cosseno da média.",
+  "dispara": "B2-1.2 + B2-1.p2"
+ },
+ {
+  "n": 36,
+  "ancora": "B2-1",
+  "negrito": "A metade da diferença é exatamente a metade da diferença de fase. E a média é ômega t menos k vezes a distância média.",
+  "dispara": "B2-1.3 + B2-1.p3"
+ },
+ {
+  "n": 37,
+  "ancora": "B2-1",
+  "negrito": "Olha o que sobrou: uma onda que ainda oscila na frequência ômega, só que a amplitude agora é dois A vezes o cosseno de metade da diferença de fase.",
+  "dispara": "B2-1.4 + B2-1.p4"
+ },
+ {
+  "n": 38,
+  "ancora": "B2-1",
+  "negrito": "a altura que ela alcança.",
+  "dispara": "B2-1.p8"
+ },
+ {
+  "n": 39,
+  "ancora": "B2-1",
+  "negrito": "O mesmo resultado, nos ponteiros: dois ponteiros iguais separados pela diferença de fase. A soma é a diagonal do losango, e a diagonal mede dois A vezes o cosseno de metade da diferença de fase.",
+  "dispara": "B2-1.5 + B2-1.p5"
+ },
+ {
+  "n": 40,
+  "ancora": "B2-1",
+  "negrito": "Diferença de fase zero: os ponteiros coincidem e a soma é dois A. Diferença de fase igual a pi: são opostos e a soma é zero.",
+  "dispara": "B2-1.6 + B2-1.p6"
+ },
+ {
+  "n": 41,
+  "ancora": "B2-1",
+  "negrito": "Completando a tabela, com A igual a quatro milímetros: oito milímetros, seis vírgula nove, cinco vírgula sete, quatro, e zero.",
+  "dispara": "B2-1.7 + B2-1.p7"
+ },
+ {
+  "n": 42,
+  "ancora": "B2-1",
+  "negrito": "Repara na quarta linha: com dois centímetros de diferença de caminho, as duas pontinhas juntas fazem a boia subir exatamente o que uma pontinha só faria.",
+  "dispara": "B2-1.p7"
+ },
+ {
+  "n": 43,
+  "ancora": "B2-2",
+  "negrito": "A intensidade é proporcional ao quadrado da amplitude. Então, comparada com uma pontinha sozinha, a intensidade das duas é quatro vezes o cosseno ao quadrado de metade da diferença de fase.",
+  "dispara": "B2-2.1 + B2-2.p1"
+ },
+ {
+  "n": 44,
+  "ancora": "B2-2",
+  "negrito": "Com fase zero, quatro. Com pi sobre três, o cosseno de trinta graus ao quadrado é três quartos, e quatro vezes três quartos dá três.",
+  "dispara": "B2-2.2 + B2-2.p2"
+ },
+ {
+  "n": 45,
+  "ancora": "B2-2",
+  "negrito": "Pi sobre dois dá dois. Dois pi sobre três dá um. E pi dá zero.",
+  "dispara": "B2-2.3 + B2-2.p3"
+ },
+ {
+  "n": 46,
+  "ancora": "B2-2",
+  "negrito": "Quatro, três, dois, um, zero: números inteiros de graça, só porque os ângulos da tabela são bonitos.",
+  "dispara": "B2-2.4 + B2-2.p4"
+ },
+ {
+  "n": 47,
+  "ancora": "B2-2",
+  "negrito": "E aqui o cartão do começo volta com um visto: a regra do ensino médio está dentro da fórmula.",
+  "dispara": "B2-2.5 + B2-2.p5"
+ },
+ {
+  "n": 48,
+  "ancora": "B2-2",
+  "negrito": "tudo o que existe entre o máximo e o zero.",
+  "dispara": "B2-2.p6"
+ },
+ {
+  "n": 49,
+  "ancora": "B2-2",
+  "negrito": "o máximo é quatro, e não dois.",
+  "dispara": "B2-2.p7"
+ },
+ {
+  "n": 50,
+  "ancora": "B2-3",
+  "negrito": "Agora dá para pintar a cuba inteira.",
+  "dispara": "B2-3.p1"
+ },
+ {
+  "n": 51,
+  "ancora": "B2-3",
+  "negrito": "Cada ponto da água tem a sua diferença de caminho, a sua diferença de fase e a sua intensidade, de zero a quatro.",
+  "dispara": "B2-3.p1"
+ },
+ {
+  "n": 52,
+  "ancora": "B2-3",
+  "negrito": "Os pontos com a mesma diferença de caminho formam uma hipérbole, e ao longo de cada hipérbole a intensidade é a mesma.",
+  "dispara": "B2-3.1 + B2-3.p2"
+ },
+ {
+  "n": 53,
+  "ancora": "B2-3",
+  "negrito": "Isso não é um truque da água:",
+  "dispara": "B2-3.p7"
+ },
+ {
+  "n": 54,
+  "ancora": "B2-3",
+  "negrito": "Agora as três boias do começo.",
+  "dispara": "B2-3.p3"
+ },
+ {
+  "n": 55,
+  "ancora": "B2-3",
+  "negrito": "A primeira, equidistante das duas pontinhas, está numa faixa de intensidade quatro. A segunda, com dois centímetros de diferença, na de intensidade um. A terceira, com três centímetros, na de zero.",
+  "dispara": "B2-3.2 + B2-3.p3"
+ },
+ {
+  "n": 56,
+  "ancora": "B2-3",
+  "negrito": "Longe das fontes, o desenho fica simples: a diferença de caminho é a distância entre as fontes vezes o seno do ângulo.",
+  "dispara": "B2-3.3 + B2-3.p4"
+ },
+ {
+  "n": 57,
+  "ancora": "B2-3",
+  "negrito": "os máximos saem a zero e a trinta graus, e os zeros a catorze e meio e a quarenta e oito vírgula seis graus.",
+  "dispara": "B2-3.4 + B2-3.p5"
+ },
+ {
+  "n": 58,
+  "ancora": "B2-3",
+  "negrito": "Foi com luz, num arranjo desse tipo, que Thomas Young mostrou em mil oitocentos e dois que a luz é uma onda.",
+  "dispara": "B2-3.p6"
+ },
+ {
+  "n": 59,
+  "ancora": "B3-1",
+  "negrito": "Mas duas pontinhas dando quatro vezes a intensidade? Não era para dar o dobro?",
+  "dispara": "B3-1.1 + B3-1.p1"
+ },
+ {
+  "n": 60,
+  "ancora": "B3-1",
+  "negrito": "Uma pontinha entrega uma certa potência; duas entregam o dobro. E mesmo assim, no melhor ponto, a água recebe quatro vezes.",
+  "dispara": "B3-1.p1"
+ },
+ {
+  "n": 61,
+  "ancora": "B3-1",
+  "negrito": "Não, e a conta mostra por quê: é preciso olhar a média sobre todos os pontos, e não um ponto só.",
+  "dispara": "B3-1.2 + B3-1.p2"
+ },
+ {
+  "n": 62,
+  "ancora": "B3-1",
+  "negrito": "Pega a intensidade em função da diferença de fase e tira a média numa volta completa: o cosseno ao quadrado vira um mais o cosseno da diferença de fase, tudo sobre dois, e esse cosseno tem média zero.",
+  "dispara": "B3-1.3"
+ },
+ {
+  "n": 63,
+  "ancora": "B3-1",
+  "negrito": "Sobra quatro vezes um meio: dois.",
+  "dispara": "B3-1.4"
+ },
+ {
+  "n": 64,
+  "ancora": "B3-1",
+  "negrito": "E dois é exatamente a soma das intensidades das duas fontes: uma mais uma.",
+  "dispara": "B3-1.5"
+ },
+ {
+  "n": 65,
+  "ancora": "B3-1",
+  "negrito": "No gráfico: a parte que passa da linha do dois tem a mesma área da parte que fica abaixo.",
+  "dispara": "B3-1.p3"
+ },
+ {
+  "n": 66,
+  "ancora": "B3-1",
+  "negrito": "O que as faixas escuras deixam de receber, as faixas claras recebem a mais. A interferência não cria nem destrói energia: ela decide para onde a energia vai.",
+  "dispara": "B3-1.6 + B3-1.p4"
+ },
+ {
+  "n": 67,
+  "ancora": "B3-1",
+  "negrito": "essa média vale olhando uma faixa com muitas franjas.",
+  "dispara": "B3-1.p5"
+ },
+ {
+  "n": 68,
+  "ancora": "B3-2",
+  "negrito": "Até aqui as duas pontinhas batiam juntas. E se uma delas bater meio período depois da outra?",
+  "dispara": "B3-2.1 + B3-2.p1"
+ },
+ {
+  "n": 69,
+  "ancora": "B3-2",
+  "negrito": "Então a diferença de fase na boia ganha um termo a mais: a parte do caminho, mais a diferença de fase entre as próprias fontes.",
+  "dispara": "B3-2.1"
+ },
+ {
+  "n": 70,
+  "ancora": "B3-2",
+  "negrito": "Com as fontes defasadas de meia volta, a boia do meio, que estava na faixa de intensidade quatro, agora vê as duas ondas opostas e não se mexe.",
+  "dispara": "B3-2.2 + B3-2.p2"
+ },
+ {
+  "n": 71,
+  "ancora": "B3-2",
+  "negrito": "A boia que estava parada passa para a intensidade quatro, subindo o dobro, e a do meio-termo vai da intensidade um para três.",
+  "dispara": "B3-2.3 + B3-2.p3"
+ },
+ {
+  "n": 72,
+  "ancora": "B3-2",
+  "negrito": "E essa é exatamente a ideia do fone de ouvido que vem a seguir: uma segunda fonte feita de propósito para chegar meia volta defasada.",
+  "dispara": "B3-2.p4"
+ },
+ {
+  "n": 73,
+  "ancora": "B4-1",
+  "negrito": "Até aqui as duas ondas tinham a mesma amplitude. E quando não têm? Vamos a um problema clássico: um fio de aço fino, tensionado, com dois vibradores mandando ondas no mesmo sentido, na mesma frequência.",
+  "dispara": "B4-1.1 + B4-1.p1"
+ },
+ {
+  "n": 74,
+  "ancora": "B4-1",
+  "negrito": "A primeira tem dois milímetros de amplitude e fase de trinta graus. A segunda tem o dobro da amplitude e está escrita com seno, que a gente converte para cosseno.",
+  "dispara": "B4-1.2 + B4-1.p2"
+ },
+ {
+  "n": 75,
+  "ancora": "B4-1",
+  "negrito": "Convertendo, as fases são pi sobre seis e pi sobre dois, e a diferença entre elas é pi sobre três.",
+  "dispara": "B4-1.3 + B4-1.p3"
+ },
+ {
+  "n": 76,
+  "ancora": "B4-1",
+  "negrito": "A amplitude da soma sai da lei dos cossenos, a mesma dos ponteiros: raiz de sete vezes dois milímetros, cinco vírgula três milímetros.",
+  "dispara": "B4-1.4 + B4-1.p4"
+ },
+ {
+  "n": 77,
+  "ancora": "B4-1",
+  "negrito": "A fase da soma sai de onde o ponteiro resultante aponta: setenta e um graus.",
+  "dispara": "B4-1.5 + B4-1.p5"
+ },
+ {
+  "n": 78,
+  "ancora": "B4-1",
+  "negrito": "aqui é o caso geral, com amplitudes e fases quaisquer.",
+  "dispara": "B4-1.p10"
+ },
+ {
+  "n": 79,
+  "ancora": "B4-1",
+  "negrito": "Agora a intensidade, que a gente já sabe calcular: um meio, vezes a massa por metro, vezes a velocidade da onda, vezes ômega ao quadrado, vezes a amplitude ao quadrado.",
+  "dispara": "B4-1.6 + B4-1.p6"
+ },
+ {
+  "n": 80,
+  "ancora": "B4-1",
+  "negrito": "Com o fio de um milímetro de diâmetro e o aço a oito gramas por centímetro cúbico, a massa por metro sai seis vírgula três gramas por metro, a velocidade, duzentos e oitenta e dois metros por segundo, e a intensidade, quase dez watts.",
+  "dispara": "B4-1.7 + B4-1.p7"
+ },
+ {
+  "n": 81,
+  "ancora": "B4-1",
+  "negrito": "E se a gente variar a diferença de fase? A amplitude vai de seis milímetros, quando as ondas se somam, até dois, quando se opõem. A razão entre a maior e a menor intensidade é nove.",
+  "dispara": "B4-1.8 + B4-1.p8"
+ },
+ {
+  "n": 82,
+  "ancora": "B4-1",
+  "negrito": "Repara: com amplitudes diferentes o mínimo não é zero. Para zerar, as amplitudes precisam ser iguais.",
+  "dispara": "B4-1.9 + B4-1.p9"
+ },
+ {
+  "n": 83,
+  "ancora": "B4-2",
+  "negrito": "Agora uma aplicação que você provavelmente tem no bolso: o fone com cancelamento de ruído.",
+  "dispara": "B4-2.p1"
+ },
+ {
+  "n": 84,
+  "ancora": "B4-2",
+  "negrito": "Um microfone ouve o ruído, o circuito inverte a onda, e o alto-falante do fone toca o ruído de cabeça para baixo: meia volta de fase, soma zero.",
+  "dispara": "B4-2.1 + B4-2.p1"
+ },
+ {
+  "n": 85,
+  "ancora": "B4-2",
+  "negrito": "Só que nada é perfeito. Se o antirruído sai com noventa por cento da amplitude, sobram dez por cento da amplitude e um por cento da intensidade.",
+  "dispara": "B4-2.2 + B4-2.p2"
+ },
+ {
+  "n": 86,
+  "ancora": "B4-2",
+  "negrito": "E tem o atraso: o fone leva um tempinho, digamos vinte microssegundos, entre ouvir e tocar. Esse atraso é uma diferença de fase, ômega vezes o atraso.",
+  "dispara": "B4-2.3 + B4-2.p3"
+ },
+ {
+  "n": 87,
+  "ancora": "B4-2",
+  "negrito": "Em mil hertz, são treze centésimos de radiano, e sobra um vírgula seis por cento do ruído.",
+  "dispara": "B4-2.4 + B4-2.p4"
+ },
+ {
+  "n": 88,
+  "ancora": "B4-2",
+  "negrito": "Em dez mil hertz, o mesmo atraso vira mais de um radiano, e o que sobra passa de cem por cento: o fone piora o ruído.",
+  "dispara": "B4-2.5 + B4-2.p5"
+ },
+ {
+  "n": 89,
+  "ancora": "B4-2",
+  "negrito": "O gráfico mostra por que esses fones funcionam melhor no grave: a diferença de fase cresce com a frequência, e o mesmo atraso fica cada vez mais crítico para a soma.",
+  "dispara": "B4-2.6 + B4-2.p6"
+ },
+ {
+  "n": 90,
+  "ancora": "B4-2",
+  "negrito": "a ideia de fase é essa,",
+  "dispara": "B4-2.p7"
+ },
+ {
+  "n": 91,
+  "ancora": "S1",
+  "negrito": "Voltando às três boias: uma sobe o dobro, uma sobe o que uma pontinha só faria, e uma não se mexe.",
+  "dispara": "S1.1 + S1.p1"
+ },
+ {
+  "n": 92,
+  "ancora": "S1",
+  "negrito": "O que decide é a diferença de fase, dois pi vezes a diferença de caminho sobre o comprimento de onda.",
+  "dispara": "S1.2 + S1.p2"
+ },
+ {
+  "n": 93,
+  "ancora": "S1",
+  "negrito": "Com ela, a amplitude é dois A vezes o cosseno de metade da diferença de fase, e a intensidade é quatro vezes o cosseno ao quadrado.",
+  "dispara": "S1.3 + S1.p3"
+ },
+ {
+  "n": 94,
+  "ancora": "S1",
+  "negrito": "E a energia não some: a média é a soma das duas fontes, e as faixas escuras emprestam para as claras.",
+  "dispara": "S1.4 + S1.p4"
+ },
+ {
+  "n": 95,
+  "ancora": "S1",
+  "negrito": "Com amplitudes diferentes, o mínimo deixa de ser zero.",
+  "dispara": "S1.p5"
+ },
+ {
+  "n": 96,
+  "ancora": "S1",
+  "negrito": "onde duas ondas se encontram, quem manda é a diferença de fase, e ela é só a diferença de caminho medida em voltas.",
+  "dispara": "S1.p6"
+ },
+ {
+  "n": 97,
+  "ancora": "S2",
+  "negrito": "E se uma das pontinhas bater só um pouquinho mais rápido que a outra? A diferença de fase deixa de ser fixa e cresce com o tempo: a boia sobe e desce, e o tamanho da subida pulsa.",
+  "dispara": "S2.p1"
+ },
+ {
+  "n": 98,
+  "ancora": "S2",
+  "negrito": "No próximo vídeo, os batimentos.",
+  "dispara": "S2.p2"
+ }
+]

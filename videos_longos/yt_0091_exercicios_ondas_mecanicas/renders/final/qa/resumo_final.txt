@@ -1,0 +1,7 @@
+CRF do master: 14.0 -> PASSOU
+15. duração: vídeo 2413.931 s, áudio do master 2413.920 s, WAV 2413.920 s; diferença vídeo×WAV 0.33 quadro(s) -> PASSOU; quadros 72418
+14. gatilhos: 154/154; atraso máximo +0.20 s (PH H1 em 11.07 s do lote); 0 com atraso > 0,2 s; deriva por lote ≤ 0,03 s e montagem encostada na voz (início de cada lote no quadro da 1ª âncora) -> PASSOU
+15. tela parada (2 quadros/s, < 8 px alterados em 240×135): 2.2 % das amostras; trechos ≥ 4 s: 1 [(53, 'A1', 4.0)] -> VER (listados em parado_final.txt)
+17. palco vazio (faixa y 290–490 em 540p): 99 amostras de 4828; maior sequência 29.0 s -> VER [(45, 'A1', 29.0), (2382, 'S1', 16.5)]
+Emendas ±0,5 s: 6 pranchas em C:\Users\KaioOrtiz\PycharmProjects\parallax-long-0091\videos_longos\yt_0091_exercicios_ondas_mecanicas\renders\final\qa\emendas_final.jpg
+16. antes × depois das microcorreções: C:\Users\KaioOrtiz\PycharmProjects\parallax-long-0091\videos_longos\yt_0091_exercicios_ondas_mecanicas\renders\final\qa\antes_depois_final.jpg
