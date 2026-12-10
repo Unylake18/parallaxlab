@@ -115,18 +115,21 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F2-2.15 | 5.16 | Entropia como contagem e a seta do tempo |
 | F3-3.1 | 6.1 | Carga elétrica e lei de Coulomb |
 | F3-3.2 | 6.2 | Campo elétrico |
-| F3-3.3 | 6.3 | Lei de Gauss |
-| F3-3.4 | 6.4 | Potencial elétrico |
+| F3-3.3 | 6.3 | Lei de Gauss e a forma local |
+| F3-3.4 | 6.4 | Potencial elétrico e energia eletrostática |
 | F3-3.5 | 6.5 | Condutores e capacitores |
-| F3-3.6 | 6.6 | Corrente, resistência e circuitos DC |
-| F3-3.7 | 6.7 | Força magnética |
-| F3-3.8 | 6.8 | Campo magnético e Biot–Savart |
-| F3-3.9 | 6.9 | Lei de Ampère |
-| F3-3.11 | 6.10 | Indução eletromagnética |
-| F3-3.12 | 6.11 | Indutância e circuitos com indutores |
-| F3-3.14 | 6.12 | Maxwell e ondas eletromagnéticas |
-| F3-3.13 | 6.13 | Circuitos de corrente alternada |
-| F3-3.10 | 6.14 | Magnetismo na matéria (introdutório) |
+| F3-3.6 | 6.15 | Dielétricos |
+| F3-3.7 | 6.6 | Corrente elétrica e o modelo de Drude |
+| F3-3.8 | 6.16 | Circuitos de corrente contínua |
+| F3-3.9 | 6.7 | Força magnética |
+| F3-3.10 | 6.8 | Campo magnético e Biot–Savart |
+| F3-3.11 | 6.9 | Lei de Ampère e a forma local da magnetostática |
+| F3-3.12 | 6.10 | Indução eletromagnética |
+| F3-3.13 | 6.11 | Indutância e circuitos com indutores |
+| F3-3.14 | 6.13 | Circuitos de corrente alternada |
+| F3-3.15 | 6.14 | Materiais magnéticos |
+| F3-3.16 | 6.12 | Equações de Maxwell e ondas eletromagnéticas |
+| F3-3.17 | 6.17 | Radiação: potenciais retardados e o oscilador de Hertz |
 | F4-4.1 | 7.1 | Ondas eletromagnéticas e luz |
 | F4-4.2 | 7.2 | Óptica geométrica |
 | F4-4.3 | 7.3 | Interferência óptica |
