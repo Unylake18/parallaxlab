@@ -691,15 +691,14 @@ function promptVideo(slot, etapa){
   if (f['Observação editorial']) L.push(`- Observação editorial: ${nomeRef(f['Observação editorial'])}`);
   const bib = String(f['Base bibliográfica'] || '').split(/\s+·\s+/).map(x => x.trim()).filter(Boolean);
   const bT = {}, bApoio = []; bib.forEach(x => { const m = x.match(/^T(\d+):\s*(.*)$/); if (m) bT[+m[1]] = m[2]; else bApoio.push(x.replace(/^apoio:\s*/, '')); });
-  const blE = isE ? (d.blocks || []).find(b => (b.ids || []).includes(mod.id)) : null;
-  const modsE = blE && blE.ids.length > 1 ? blE.ids.map(id => d.mods.find(m => m.id === id)).filter(Boolean) : [mod];
+  const modsE = isE ? d.mods.filter(m => m === mod || ((planOf(dk, m.disp) || {}).n || '') === `exercícios junto com ${disp}`) : [mod];
   const secsDe = mm => { const pp = planOf(dk, mm.disp); if (!pp) return [];
     const r = pp.t.flatMap((t, i) => (t && t.sec ? t.sec.map(x => `${mm.disp}-T${i + 1} · ${x}`) : []));
     if (r.length) return r;
     return String((mm.f || {})['Base bibliográfica'] || '').split(/\s+·\s+/).map(x => x.trim()).filter(x => /^T\d+:/.test(x))
       .map(x => { const m = x.match(/^T(\d+):\s*(.*)$/); return `${mm.disp}-T${m[1]}: ${m[2]}`; }); };
   const meus = isE ? modsE.flatMap(secsDe) : ((o.sec && o.sec.length) ? o.sec : (bT[n + 1] ? [bT[n + 1]] : []));
-  L.push('', isE ? `SEÇÕES DOS LIVROS QUE ESTE INTEGRADOR COBRE (todas as ${modsE.length > 1 ? 'do bloco "' + blE.name + '", módulos ' + modsE.map(m => m.disp).join(', ') : 'do módulo'}; fonte de verdade do conteúdo)` : 'SEÇÕES DOS LIVROS QUE ESTE VÍDEO COBRE (fonte de verdade do conteúdo)');
+  L.push('', isE ? `SEÇÕES DOS LIVROS QUE ESTE INTEGRADOR COBRE (todas as ${modsE.length > 1 ? 'dos módulos ' + modsE.map(m => m.disp).join(', ') : 'do módulo'}; fonte de verdade do conteúdo)` : 'SEÇÕES DOS LIVROS QUE ESTE VÍDEO COBRE (fonte de verdade do conteúdo)');
   if (meus.length) L.push(...meus.map(x => `- ${limpaT(x)}`)); else L.push('- (o Atlas ainda não fixa a seção deste vídeo: localize-a nos livros de referência pelo sumário e diga qual usou)');
   if (bApoio.length) L.push(...bApoio.map(x => `- Apoio: ${limpaT(x)}`));
   L.push('Os PDFs ficam em docs\\livros e os sumários e OCR em docs\\livros_ocr, no PC do Kaio (fora do Git). Se você não enxergar essas pastas, peça ao Kaio os PDFs ou os sumários antes de escrever.' + (d.fontes ? ' ' + d.fontes : ''));
