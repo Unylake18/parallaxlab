@@ -10,7 +10,6 @@
     "name": "Campo elétrico",
     "ids": [
      "6.1",
-     "6.2",
      "6.3"
     ]
    },
@@ -36,8 +35,7 @@
     "name": "Magnetostática",
     "ids": [
      "6.7",
-     "6.8",
-     "6.9"
+     "6.8"
     ]
    },
    {
@@ -58,17 +56,16 @@
    },
    {
     "area": "Eletromagnetismo",
-    "name": "Maxwell e radiação",
+    "name": "Maxwell, ondas e radiação",
     "ids": [
-     "6.12",
-     "6.17"
+     "6.12"
     ]
    }
   ],
   "mods": [
    {
     "id": "6.1",
-    "name": "Carga elétrica e lei de Coulomb",
+    "name": "Carga elétrica, lei de Coulomb e campo elétrico",
     "novo": false,
     "topics": [
      "A interação eletromagnética e suas divisões;",
@@ -76,20 +73,7 @@
      "condutores, isolantes e eletrização por indução;",
      "lei de Coulomb e força elétrica;",
      "superposição e distribuições discretas;",
-     "O campo é exatamente 1/r²? (teste experimental)."
-    ],
-    "f": {
-     "Pré-requisitos": "4.4; vetores (9.6).",
-     "Âncora sugerida": "“Por que um pente atritado atrai pedacinhos de papel neutros?”",
-     "Base bibliográfica": "T1: Moysés 1, 2.1–2.2, 2.5; Sears 21.1–21.2 · T2: Moysés 2.3–2.4; Sears 21.3"
-    },
-    "disp": "3.1"
-   },
-   {
-    "id": "6.2",
-    "name": "Campo elétrico",
-    "novo": false,
-    "topics": [
+     "O campo é exatamente 1/r²? (teste experimental);",
      "definição operacional do campo;",
      "linhas de força;",
      "superposição de campos;",
@@ -101,11 +85,12 @@
      "carga em movimento num campo uniforme."
     ],
     "f": {
-     "Pré-requisitos": "6.1; 8.11.",
-     "Âncora sugerida": "“Onde o campo de um anel carregado é máximo, e por que no centro ele é zero?”",
-     "Base bibliográfica": "T1: Moysés 3.1, 3.3; Sears 21.4, 21.6 · T2: Moysés 3.2; Sears 21.5 · T3: Moysés 4.4; Sears 21.4, 21.7"
+     "Pré-requisitos": "4.4; vetores (9.6); 8.11.",
+     "Âncora sugerida": "“Por que um pente atritado atrai pedacinhos de papel neutros?”",
+     "Base bibliográfica": "T1: Moysés 1, 2.1–2.2, 2.5; Sears 21.1–21.2 · T2: Moysés 2.3–2.4; Sears 21.3 · T3: Moysés 3.1, 3.3; Sears 21.4, 21.6 · T4: Moysés 3.2; Sears 21.5 · T5: Moysés 4.4; Sears 21.4, 21.7",
+     "Observação editorial": "Junta Moysés 2–3.3 e Sears 21 inteiro (Coulomb e campo são o mesmo capítulo no Sears)."
     },
-    "disp": "3.2"
+    "disp": "3.1"
    },
    {
     "id": "6.3",
@@ -124,12 +109,12 @@
      "teorema de Earnshaw: não há equilíbrio estável só com cargas."
     ],
     "f": {
-     "Pré-requisitos": "6.2; 10.10 ajuda.",
+     "Pré-requisitos": "6.1; 10.10 ajuda.",
      "Âncora sugerida": "“Por que o campo dentro de uma casca carregada é zero?”",
      "Base bibliográfica": "T1: Moysés 3.4; Sears 22.1–22.3 · T2: Moysés 3.5; Sears 22.4 · T3: Moysés 3.6; Feynman 3-3, 4-6, 5-2",
      "Pontes": "EM 1–2 (Griffiths aprofunda a forma local)."
     },
-    "disp": "3.3"
+    "disp": "3.2"
    },
    {
     "id": "6.4",
@@ -155,7 +140,7 @@
      "Âncora sugerida": "“Por que um passarinho pousa num fio de alta tensão sem levar choque?”",
      "Base bibliográfica": "T1: Moysés 4.1–4.2; Sears 23.1–23.2 · T2: Moysés 4.3–4.4; Sears 23.3 · T3: Moysés 4.5–4.6; Sears 23.4–23.5 · T4: Moysés 4.8; Feynman 8"
     },
-    "disp": "3.4"
+    "disp": "3.3"
    },
    {
     "id": "6.5",
@@ -178,7 +163,7 @@
      "Base bibliográfica": "T1: Moysés 4.7; Sears 22.5 · T2: Moysés 5.1–5.4; Sears 24.1–24.2 · T3: Moysés 5.5; Sears 24.3",
      "Observação editorial": "Método das imagens fica para o Eletromagnetismo (Feynman 6-7 a 6-9 como leitura)."
     },
-    "disp": "3.5"
+    "disp": "3.4"
    },
    {
     "id": "6.15",
@@ -202,7 +187,7 @@
      "Base bibliográfica": "T1: Moysés 5.6; Sears 24.4 · T2: Moysés 5.6–5.7; Sears 24.6 · T3: Sears 24.5; Feynman 11",
      "Pontes": "EM 4 (Griffiths aprofunda); 7.1 (o índice de refração vem da polarização)."
     },
-    "disp": "3.6"
+    "disp": "3.5"
    },
    {
     "id": "6.6",
@@ -228,7 +213,7 @@
      "Base bibliográfica": "T1: Moysés 6.1–6.2; Sears 25.1 · T2: Moysés 6.3, 6.7; Sears 25.2–25.3, 25.5 · T3: Moysés 6.4; Sears 25.6 · T4: Moysés 6.5–6.6",
      "Pontes": "7.13 (bandas e semicondutores)."
     },
-    "disp": "3.7"
+    "disp": "3.6"
    },
    {
     "id": "6.16",
@@ -253,7 +238,7 @@
      "Âncora sugerida": "“Por que o farol do carro enfraquece quando você dá a partida?” (resistência interna da bateria).",
      "Base bibliográfica": "T1: Moysés 6.8, 10.1; Sears 25.4–25.5 · T2: Moysés 10.2; Sears 26.1–26.2 · T3: Sears 26.3, 26.5 · T4: Moysés 10.3; Sears 26.4"
     },
-    "disp": "3.8"
+    "disp": "3.7"
    },
    {
     "id": "6.7",
@@ -272,15 +257,15 @@
      "motor de corrente contínua."
     ],
     "f": {
-     "Pré-requisitos": "6.2; produto vetorial (9.6).",
+     "Pré-requisitos": "6.1; produto vetorial (9.6).",
      "Âncora sugerida": "“Como o efeito Hall descobre o sinal das cargas que formam a corrente?”",
      "Base bibliográfica": "T1: Moysés 7.1; Sears 27.1–27.4 · T2: Sears 27.5, 27.9; Moysés 7.3 · T3: Moysés 7.2; Sears 27.6–27.8"
     },
-    "disp": "3.9"
+    "disp": "3.8"
    },
    {
     "id": "6.8",
-    "name": "Campo magnético e Biot–Savart",
+    "name": "Fontes do campo magnético: Biot–Savart e Ampère",
     "novo": false,
     "topics": [
      "campo de uma carga em movimento;",
@@ -290,20 +275,7 @@
      "arco e espira circular;",
      "eixo da espira, limites distante e próximo;",
      "força entre correntes paralelas;",
-     "A antiga definição do ampère."
-    ],
-    "f": {
-     "Pré-requisitos": "6.7; 8.11.",
-     "Âncora sugerida": "“Por que dois fios com correntes no mesmo sentido se atraem?”",
-     "Base bibliográfica": "T1: Moysés 8.3; Sears 28.1–28.2 · T2: Moysés 8.3; Sears 28.3, 28.5 · T3: Moysés 8.4; Sears 28.4"
-    },
-    "disp": "3.10"
-   },
-   {
-    "id": "6.9",
-    "name": "Lei de Ampère e a forma local da magnetostática",
-    "novo": false,
-    "topics": [
+     "A antiga definição do ampère;",
      "circulação de B;",
      "lei de Ampère;",
      "simetria;",
@@ -316,12 +288,13 @@
      "potencial escalar magnético (extensão)."
     ],
     "f": {
-     "Pré-requisitos": "6.8; 10.11 ajuda.",
-     "Âncora sugerida": "“Por que o campo dentro de um solenoide longo é uniforme?”",
-     "Base bibliográfica": "T1: Moysés 8.1; Sears 28.6 · T2: Moysés 8.1; Sears 28.7 · T3: Moysés 8.2; Feynman 14",
-     "Pontes": "EM 5 (Griffiths aprofunda o potencial vetor)."
+     "Pré-requisitos": "6.7; 8.11; 10.11 ajuda.",
+     "Âncora sugerida": "“Por que dois fios com correntes no mesmo sentido se atraem?”",
+     "Base bibliográfica": "T1: Moysés 8.3; Sears 28.1–28.2 · T2: Moysés 8.3; Sears 28.3, 28.5 · T3: Moysés 8.4; Sears 28.4 · T4: Moysés 8.1; Sears 28.6 · T5: Moysés 8.1; Sears 28.7 · T6: Moysés 8.2; Feynman 14",
+     "Pontes": "EM 5 (Griffiths aprofunda o potencial vetor).",
+     "Observação editorial": "Junta Moysés 8 e Sears 28.1–28.7 (o mesmo capítulo nos dois livros)."
     },
-    "disp": "3.11"
+    "disp": "3.9"
    },
    {
     "id": "6.10",
@@ -342,11 +315,11 @@
      "supercondutividade (extensão curta)."
     ],
     "f": {
-     "Pré-requisitos": "6.7, 6.9.",
+     "Pré-requisitos": "6.7, 6.8.",
      "Âncora sugerida": "“Por que um ímã cai devagar dentro de um tubo de cobre?”",
      "Base bibliográfica": "T1: Moysés 9.1; Sears 29.1–29.2 · T2: Moysés 9.2; Sears 29.3–29.4 · T3: Moysés 9.4; Sears 29.5; Feynman 17 · T4: Moysés 9.3; Sears 29.6, 29.8"
     },
-    "disp": "3.12"
+    "disp": "3.10"
    },
    {
     "id": "6.11",
@@ -369,7 +342,7 @@
      "Base bibliográfica": "T1: Moysés 9.5–9.6; Sears 30.1–30.3 · T2: Moysés 10.3; Sears 30.4 · T3: Moysés 10.4–10.5; Sears 30.5–30.6",
      "Pontes": "5.1–5.2 (o LC e o RLC são osciladores)."
     },
-    "disp": "3.13"
+    "disp": "3.11"
    },
    {
     "id": "6.13",
@@ -395,7 +368,7 @@
      "Base bibliográfica": "T1: Moysés 10.6; Sears 31.1–31.2 · T2: Moysés 10.7; Sears 31.3, 31.5 · T3: Sears 31.4; Moysés 10.6 · T4: Moysés 10.8–10.9; Sears 31.6",
      "Pontes": "5.2, 14.10."
     },
-    "disp": "3.14"
+    "disp": "3.12"
    },
    {
     "id": "6.14",
@@ -416,17 +389,17 @@
      "transformador com núcleo de ferro."
     ],
     "f": {
-     "Pré-requisitos": "6.9, 6.11.",
+     "Pré-requisitos": "6.8, 6.11.",
      "Âncora sugerida": "“Por que cortar um ímã ao meio dá dois ímãs, e não um polo norte solto?”",
      "Base bibliográfica": "T1: Moysés 11.1–11.2; Feynman 36 · T2: Moysés 11.3–11.5; Sears 28.8 · T3: Moysés 11.6–11.7; Sears 28.8 · T4: Moysés 11.8; Feynman 36",
      "Pontes": "EM 6 (Griffiths aprofunda).",
      "Observação editorial": "Segue a ordem do Moysés (cap. 11, depois de indução e circuitos): histerese e circuitos magnéticos usam indutância e transformador."
     },
-    "disp": "3.15"
+    "disp": "3.13"
    },
    {
     "id": "6.12",
-    "name": "Equações de Maxwell e ondas eletromagnéticas",
+    "name": "Equações de Maxwell, ondas e radiação",
     "novo": false,
     "topics": [
      "recapitulação das leis;",
@@ -438,20 +411,7 @@
      "ondas eletromagnéticas estacionárias;",
      "balanço de energia;",
      "vetor de Poynting;",
-     "momento linear e pressão de radiação."
-    ],
-    "f": {
-     "Pré-requisitos": "6.10, 6.11.",
-     "Âncora sugerida": "“Por que um capacitor carregando cria campo magnético entre as placas, onde não passa corrente?”",
-     "Base bibliográfica": "T1: Moysés 12.1–12.2; Sears 29.7, 32.1 · T2: Moysés 12.3–12.4; Sears 32.2–32.3, 32.5 · T3: Moysés 12.5; Sears 32.4"
-    },
-    "disp": "3.16"
-   },
-   {
-    "id": "6.17",
-    "name": "Radiação: potenciais retardados e o oscilador de Hertz",
-    "novo": true,
-    "topics": [
+     "momento linear e pressão de radiação;",
      "equação de ondas inomogênea;",
      "potenciais retardados;",
      "ondas esféricas de uma fonte;",
@@ -460,17 +420,19 @@
      "A experiência de Hertz e o fecho do eletromagnetismo."
     ],
     "f": {
-     "Pré-requisitos": "6.12.",
-     "Âncora sugerida": "“Como uma antena joga energia no espaço, se o campo de uma carga parada só cai com a distância?”",
-     "Base bibliográfica": "T1: Moysés 12.6–12.7; Feynman 21 · T2: Moysés 12.8–12.9; Feynman 21-4",
-     "Pontes": "7.1 (a luz como onda eletromagnética); EM 11 (Griffiths aprofunda)."
+     "Pré-requisitos": "6.10, 6.11.",
+     "Âncora sugerida": "“Por que um capacitor carregando cria campo magnético entre as placas, onde não passa corrente?”",
+     "Base bibliográfica": "T1: Moysés 12.1–12.2; Sears 29.7, 32.1 · T2: Moysés 12.3–12.4; Sears 32.2–32.3, 32.5 · T3: Moysés 12.5; Sears 32.4 · T4: Moysés 12.6–12.7; Feynman 21 · T5: Moysés 12.8–12.9; Feynman 21-4",
+     "Pontes": "7.1 (a luz como onda eletromagnética); EM 9 e EM 11 (Griffiths aprofunda).",
+     "Observação editorial": "Junta Moysés 12 inteiro (Maxwell, ondas, potenciais retardados e oscilador de Hertz) e Sears 32."
     },
-    "disp": "3.17"
+    "disp": "3.14"
    }
   ],
-  "ordem": "6.1 → 6.2 → 6.3 → 6.4 → 6.5 → 6.15 → 6.6 → 6.16 → 6.7 → 6.8 → 6.9 → 6.10 → 6.11 → 6.13 → 6.14 → 6.12 → 6.17.",
+  "ordem": "6.1 → 6.3 → 6.4 → 6.5 → 6.15 → 6.6 → 6.16 → 6.7 → 6.8 → 6.10 → 6.11 → 6.13 → 6.14 → 6.12.",
   "livros": "Moysés Nussenzveig, Curso de Física Básica 3: Eletromagnetismo (base) · Young e Freedman (Sears e Zemansky), Física III: Eletromagnetismo (14ª ed.) · Feynman, Leighton e Sands, Lições de Física vol. II (apoio conceitual)",
-  "fontes": "Sumários com página em docs\\livros_ocr\\fisica3\\sumarios_fisica3.txt. Moysés 3 é escaneado: use o OCR em docs\\livros_ocr\\ (PDF pesquisável e .txt com \"=== página N ===\"); as páginas citadas são as impressas no livro. Sears III (14ª): página do livro = página do PDF − 19. Feynman II: paginação por capítulo (cap–página); o cap. 1 começa na p. 23 do PDF. Exercícios: Sears = base (fim de cada capítulo); Moysés = os mais difíceis (Problemas no fim de cada capítulo)."
+  "fontes": "Sumários com página em docs\\livros_ocr\\fisica3\\sumarios_fisica3.txt. Moysés 3 é escaneado: use o OCR em docs\\livros_ocr\\ (PDF pesquisável e .txt com \"=== página N ===\"); as páginas citadas são as impressas no livro. Sears III (14ª): página do livro = página do PDF − 19. Feynman II: paginação por capítulo (cap–página); o cap. 1 começa na p. 23 do PDF. Exercícios: Sears = base (fim de cada capítulo); Moysés = os mais difíceis (Problemas no fim de cada capítulo).",
+  "exercicios": "ESCADA DE CADA VÍDEO DE EXERCÍCIOS (30–45 min, conta inteira na tela): (1) aquecimento conceitual, 1–2 questões qualitativas (Sears \"Questões para discussão\"; Feynman como apoio); (2) aplicação direta, 2–3 exercícios por seção (Sears \"Exercícios\"); (3) problemas, 2–3 (Sears \"Problemas\"); (4) desafio, 1–2 das listas do Moysés (o nível de aprofundamento) ou dos \"Problemas desafiadores\" do Sears, e ITA/IME/Fuvest quando couber; (5) fechamento: o que cada problema ensinou e o erro clássico de cada um. Quando o módulo tem E1 e E2, cada um cobre só os pontos listados para ele, sem repetir problema. Listas do Moysés 3 (página do livro): cap. 2 p. 12; cap. 3 p. 38; cap. 4 p. 73; cap. 5 p. 96; cap. 6 p. 125; cap. 7 p. 137; cap. 8 p. 158; cap. 9 p. 186; cap. 10 p. 227; cap. 11 p. 259; cap. 12 p. 299. Sears III: fim de cada capítulo (livro = PDF − 19)."
  },
  "plano": {
   "3.1": {
@@ -502,23 +464,7 @@
       "Exatamente 1/r²?: Feynman 5-8"
      ],
      "a": "F3-3.1-T2"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 3.3",
-   "ed": [],
-   "ea": [],
-   "eps": [
-    1,
-    2
-   ],
-   "yts": [
-    "yt_0156",
-    "yt_0157"
-   ]
-  },
-  "3.2": {
-   "t": [
+    },
     {
      "t": "Campo elétrico, linhas de força e superposição",
      "d": [
@@ -530,7 +476,7 @@
       "Campo elétrico: Moysés 3.1 (p. 15); Sears 21.4",
       "Linhas de força: Moysés 3.3 (p. 20); Sears 21.6; Feynman 4-8"
      ],
-     "a": "F3-3.2-T1"
+     "a": "F3-3.1-T3"
     },
     {
      "t": "Distribuições contínuas: haste, anel e disco",
@@ -542,7 +488,7 @@
      "sec": [
       "Cálculo do campo: Moysés 3.2 (p. 17); Sears 21.5"
      ],
-     "a": "F3-3.2-T2"
+     "a": "F3-3.1-T4"
     },
     {
      "t": "Dipolo elétrico e carga num campo uniforme",
@@ -555,25 +501,60 @@
       "Dipolos elétricos: Moysés 4.4 (p. 51, a parte do campo e do torque); Sears 21.7; Feynman 6-2",
       "Carga em campo uniforme: Sears 21.4 (exemplos de movimento)"
      ],
-     "a": "F3-3.2-T3"
+     "a": "F3-3.1-T5"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.3",
-   "ed": [],
-   "ea": [],
+   "e": 2,
+   "n": "E1: Coulomb, superposição e campo de cargas pontuais · E2: distribuições contínuas e dipolo",
+   "ed": [
+    [
+     "A interação eletromagnética e suas divisões",
+     "Carga, conservação e quantização; a carga elementar",
+     "Condutores, isolantes e eletrização por indução",
+     "Lei de Coulomb e força elétrica",
+     "Superposição e distribuições discretas",
+     "O campo é exatamente 1/r²? (teste experimental)",
+     "Definição operacional do campo",
+     "Linhas de força",
+     "Superposição de campos"
+    ],
+    [
+     "Integração de elementos de carga",
+     "Haste, anel e disco",
+     "Eixo de simetria, máximos e limites",
+     "Campo do dipolo",
+     "Torque e energia do dipolo num campo uniforme",
+     "Carga em movimento num campo uniforme"
+    ]
+   ],
+   "ea": [
+    "F3-3.1-E2",
+    "F3-3.1-E3"
+   ],
    "eps": [
+    1,
+    2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ],
    "yts": [
+    "yt_0156",
+    "yt_0157",
     "yt_0158",
     "yt_0159",
-    "yt_0160"
+    "yt_0160",
+    "yt_0161",
+    "yt_0162"
+   ],
+   "x": [
+    "Exercícios: Coulomb, superposição e campo de cargas pontuais",
+    "Exercícios: distribuições contínuas e dipolo"
    ]
   },
-  "3.3": {
+  "3.2": {
    "t": [
     {
      "t": "Fluxo elétrico e lei de Gauss",
@@ -585,7 +566,7 @@
      "sec": [
       "Fluxo e lei de Gauss: Moysés 3.4 (p. 22); Sears 22.1–22.3; Feynman 4-5 a 4-6"
      ],
-     "a": "F3-3.3-T1"
+     "a": "F3-3.2-T1"
     },
     {
      "t": "Gauss na prática: esfera, cilindro, plano e densidades não uniformes",
@@ -597,7 +578,7 @@
      "sec": [
       "Aplicações: Moysés 3.5 (p. 27); Sears 22.4; Feynman 4-7, 5-5 a 5-7"
      ],
-     "a": "F3-3.3-T2"
+     "a": "F3-3.2-T2"
     },
     {
      "t": "O divergente de E e a equação de Poisson",
@@ -611,28 +592,13 @@
       "Divergência e Poisson: Moysés 3.6 (p. 33); Feynman 3-3, 4-6, 6-1",
       "Earnshaw: Feynman 5-2 a 5-4"
      ],
-     "a": "F3-3.3-T3"
+     "a": "F3-3.2-T3"
     }
    ],
    "e": 1,
-   "n": "cobre F3 3.1–3.3",
+   "n": "",
    "ed": [
     [
-     "A interação eletromagnética e suas divisões",
-     "Carga, conservação e quantização; a carga elementar",
-     "Condutores, isolantes e eletrização por indução",
-     "Lei de Coulomb e força elétrica",
-     "Superposição e distribuições discretas",
-     "O campo é exatamente 1/r²? (teste experimental)",
-     "Definição operacional do campo",
-     "Linhas de força",
-     "Superposição de campos",
-     "Integração de elementos de carga",
-     "Haste, anel e disco",
-     "Eixo de simetria, máximos e limites",
-     "Campo do dipolo",
-     "Torque e energia do dipolo num campo uniforme",
-     "Carga em movimento num campo uniforme",
      "Fluxo elétrico",
      "Lei de Gauss",
      "Superfícies gaussianas",
@@ -646,22 +612,22 @@
     ]
    ],
    "ea": [
-    "F3-3.3-E1"
+    "F3-3.2-E2"
    ],
    "eps": [
-    6,
-    7,
     8,
-    9
+    9,
+    10,
+    11
    ],
    "yts": [
-    "yt_0161",
-    "yt_0162",
     "yt_0163",
-    "yt_0164"
+    "yt_0164",
+    "yt_0165",
+    "yt_0166"
    ]
   },
-  "3.4": {
+  "3.3": {
    "t": [
     {
      "t": "Energia potencial elétrica e potencial",
@@ -673,7 +639,7 @@
      "sec": [
       "Campos conservativos e potencial coulombiano: Moysés 4.1–4.2 (p. 41–44); Sears 23.1–23.2; Feynman 4-3"
      ],
-     "a": "F3-3.4-T1"
+     "a": "F3-3.3-T1"
     },
     {
      "t": "Potencial de distribuições e do dipolo",
@@ -685,7 +651,7 @@
      "sec": [
       "Exemplos e dipolos: Moysés 4.3–4.4 (p. 47–51); Sears 23.3; Feynman 6-2, 6-4 a 6-5"
      ],
-     "a": "F3-3.4-T2"
+     "a": "F3-3.3-T2"
     },
     {
      "t": "E = −∇V, equipotenciais e o rotacional",
@@ -698,7 +664,7 @@
       "Equipotenciais e gradiente: Sears 23.4–23.5; Feynman 4-4, 4-8",
       "Circulação, rotacional e forma local: Moysés 4.5–4.6 (p. 58–65); Feynman 3-5 a 3-7"
      ],
-     "a": "F3-3.4-T3"
+     "a": "F3-3.3-T3"
     },
     {
      "t": "Energia eletrostática de uma distribuição de cargas",
@@ -711,27 +677,56 @@
      "sec": [
       "Energia eletrostática: Moysés 4.8 (p. 71); Sears 23.1 (sistemas de cargas); Feynman 8-1, 8-3, 8-4, 8-6"
      ],
-     "a": "F3-3.4-T4"
+     "a": "F3-3.3-T4"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.6",
-   "ed": [],
-   "ea": [],
+   "e": 2,
+   "n": "E1: potencial de cargas e distribuições · E2: gradiente, rotacional e energia eletrostática",
+   "ed": [
+    [
+     "Campos conservativos",
+     "Energia potencial elétrica e potencial coulombiano",
+     "Diferença de potencial e o elétron-volt",
+     "Potencial de distribuições discretas e contínuas",
+     "Potencial do dipolo",
+     "Aproximação de dipolo para uma distribuição qualquer"
+    ],
+    [
+     "Gradiente de potencial e superfícies equipotenciais",
+     "Circulação e rotacional",
+     "A forma local da eletrostática",
+     "Energia de um sistema de cargas",
+     "Energia de uma esfera uniforme",
+     "Cristal iônico e energia nos núcleos",
+     "A energia de uma carga pontual"
+    ]
+   ],
+   "ea": [
+    "F3-3.3-E1",
+    "F3-3.3-E2"
+   ],
    "eps": [
-    10,
-    11,
     12,
-    13
+    13,
+    14,
+    15,
+    16,
+    17
    ],
    "yts": [
-    "yt_0165",
-    "yt_0166",
     "yt_0167",
-    "yt_0168"
+    "yt_0168",
+    "yt_0169",
+    "yt_0170",
+    "yt_0171",
+    "yt_0172"
+   ],
+   "x": [
+    "Exercícios: potencial de cargas e distribuições",
+    "Exercícios: gradiente, rotacional e energia eletrostática"
    ]
   },
-  "3.5": {
+  "3.4": {
    "t": [
     {
      "t": "Condutores em equilíbrio: cavidades, blindagem e o poder das pontas",
@@ -745,7 +740,7 @@
       "Cargas em condutores: Sears 22.5",
       "Campo de condutores e cavidades: Feynman 5-9 a 5-10, 6-6, 6-11"
      ],
-     "a": "F3-3.5-T1"
+     "a": "F3-3.4-T1"
     },
     {
      "t": "Capacitância: plano, cilindro, esfera e associações",
@@ -757,7 +752,7 @@
      "sec": [
       "Capacitores e associação: Moysés 5.1–5.4 (p. 75–79); Sears 24.1–24.2; Feynman 6-10"
      ],
-     "a": "F3-3.5-T2"
+     "a": "F3-3.4-T2"
     },
     {
      "t": "Energia armazenada e a energia do campo",
@@ -769,25 +764,41 @@
      "sec": [
       "Energia: Moysés 5.5 (p. 80); Sears 24.3; Feynman 8-2, 8-5"
      ],
-     "a": "F3-3.5-T3"
+     "a": "F3-3.4-T3"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.6",
-   "ed": [],
-   "ea": [],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equilíbrio eletrostático e potencial de condutores",
+     "Cavidades, blindagem e gaiola de Faraday",
+     "Poder das pontas",
+     "Capacitância",
+     "Capacitores plano, cilíndrico e esférico",
+     "Associação em série e em paralelo",
+     "Energia armazenada num capacitor",
+     "Densidade de energia do campo elétrico",
+     "Forças em condutores"
+    ]
+   ],
+   "ea": [
+    "F3-3.4-E2"
+   ],
    "eps": [
-    14,
-    15,
-    16
+    18,
+    19,
+    20,
+    21
    ],
    "yts": [
-    "yt_0169",
-    "yt_0170",
-    "yt_0171"
+    "yt_0173",
+    "yt_0174",
+    "yt_0175",
+    "yt_0176"
    ]
   },
-  "3.6": {
+  "3.5": {
    "t": [
     {
      "t": "Constante dielétrica, polarização e cargas de polarização",
@@ -799,7 +810,7 @@
      "sec": [
       "Dielétricos: Moysés 5.6 (p. 86); Sears 24.4; Feynman 10-1 a 10-3"
      ],
-     "a": "F3-3.6-T1"
+     "a": "F3-3.5-T1"
     },
     {
      "t": "O vetor D, Gauss em dielétricos e condições de contorno",
@@ -812,7 +823,7 @@
       "D e Gauss: Moysés 5.6 (p. 86); Sears 24.6; Feynman 10-4 a 10-5",
       "Condições de contorno: Moysés 5.7 (p. 93)"
      ],
-     "a": "F3-3.6-T2"
+     "a": "F3-3.5-T2"
     },
     {
      "t": "Dentro do dielétrico: modelo molecular, Clausius–Mossotti e ferroeletricidade",
@@ -826,35 +837,13 @@
       "Modelo molecular: Sears 24.5",
       "Interior dos dielétricos: Feynman 11-1 a 11-7"
      ],
-     "a": "F3-3.6-T3"
+     "a": "F3-3.5-T3"
     }
    ],
    "e": 1,
-   "n": "cobre F3 3.4–3.6",
+   "n": "",
    "ed": [
     [
-     "Campos conservativos",
-     "Energia potencial elétrica e potencial coulombiano",
-     "Diferença de potencial e o elétron-volt",
-     "Potencial de distribuições discretas e contínuas",
-     "Potencial do dipolo",
-     "Aproximação de dipolo para uma distribuição qualquer",
-     "Gradiente de potencial e superfícies equipotenciais",
-     "Circulação e rotacional",
-     "A forma local da eletrostática",
-     "Energia de um sistema de cargas",
-     "Energia de uma esfera uniforme",
-     "Cristal iônico e energia nos núcleos",
-     "A energia de uma carga pontual",
-     "Equilíbrio eletrostático e potencial de condutores",
-     "Cavidades, blindagem e gaiola de Faraday",
-     "Poder das pontas",
-     "Capacitância",
-     "Capacitores plano, cilíndrico e esférico",
-     "Associação em série e em paralelo",
-     "Energia armazenada num capacitor",
-     "Densidade de energia do campo elétrico",
-     "Forças em condutores",
      "Constante dielétrica",
      "Vetor polarização P",
      "Cargas de polarização",
@@ -868,22 +857,22 @@
     ]
    ],
    "ea": [
-    "F3-3.6-E3"
+    "F3-3.5-E2"
    ],
    "eps": [
-    17,
-    18,
-    19,
-    20
+    22,
+    23,
+    24,
+    25
    ],
    "yts": [
-    "yt_0172",
-    "yt_0173",
-    "yt_0174",
-    "yt_0175"
+    "yt_0177",
+    "yt_0178",
+    "yt_0179",
+    "yt_0180"
    ]
   },
-  "3.7": {
+  "3.6": {
    "t": [
     {
      "t": "Corrente, densidade de corrente e a equação da continuidade",
@@ -895,7 +884,7 @@
      "sec": [
       "Corrente: Moysés 6.1–6.2 (p. 99–101); Sears 25.1; Feynman 13-2"
      ],
-     "a": "F3-3.7-T1"
+     "a": "F3-3.6-T1"
     },
     {
      "t": "Lei de Ohm, resistividade e efeito Joule",
@@ -908,7 +897,7 @@
       "Ohm e condutividade: Moysés 6.3 (p. 103); Sears 25.2–25.3",
       "Efeito Joule: Moysés 6.7 (p. 119); Sears 25.5"
      ],
-     "a": "F3-3.7-T2"
+     "a": "F3-3.6-T2"
     },
     {
      "t": "O modelo de Drude: por que vale a lei de Ohm",
@@ -920,7 +909,7 @@
      "sec": [
       "Modelo cinético: Moysés 6.4 (p. 106); Sears 25.6"
      ],
-     "a": "F3-3.7-T3"
+     "a": "F3-3.6-T3"
     },
     {
      "t": "Elétrons como ondas: condutores, isolantes e semicondutores",
@@ -932,27 +921,55 @@
      "sec": [
       "Ondas e bandas: Moysés 6.5–6.6 (p. 109–114)"
      ],
-     "a": "F3-3.7-T4"
+     "a": "F3-3.6-T4"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.8",
-   "ed": [],
-   "ea": [],
+   "e": 2,
+   "n": "E1: corrente, continuidade, Ohm e Joule · E2: Drude e bandas",
+   "ed": [
+    [
+     "Corrente e densidade de corrente",
+     "Velocidade de deriva",
+     "Conservação da carga e equação da continuidade",
+     "Resistividade e condutividade",
+     "Resistência e lei de Ohm",
+     "Potência dissipada: efeito Joule"
+    ],
+    [
+     "Modelo cinético da condução",
+     "Tempo livre médio",
+     "Resistividade e temperatura",
+     "Propriedades ondulatórias dos elétrons",
+     "Espectro de bandas",
+     "Condutores, isolantes e semicondutores"
+    ]
+   ],
+   "ea": [
+    "F3-3.6-E3",
+    "F3-3.6-E4"
+   ],
    "eps": [
-    21,
-    22,
-    23,
-    24
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
    ],
    "yts": [
-    "yt_0176",
-    "yt_0177",
-    "yt_0178",
-    "yt_0179"
+    "yt_0181",
+    "yt_0182",
+    "yt_0183",
+    "yt_0184",
+    "yt_0185",
+    "yt_0186"
+   ],
+   "x": [
+    "Exercícios: corrente, continuidade, Ohm e Joule",
+    "Exercícios: Drude e bandas"
    ]
   },
-  "3.8": {
+  "3.7": {
    "t": [
     {
      "t": "Força eletromotriz, resistência interna e potência",
@@ -964,7 +981,7 @@
      "sec": [
       "Fem: Moysés 6.8 (p. 120), 10.1 (p. 189); Sears 25.4–25.5"
      ],
-     "a": "F3-3.8-T1"
+     "a": "F3-3.7-T1"
     },
     {
      "t": "Associações e leis de Kirchhoff",
@@ -976,7 +993,7 @@
      "sec": [
       "Kirchhoff: Moysés 10.2 (p. 191); Sears 26.1–26.2; Feynman 22 (redes e leis de Kirchhoff)"
      ],
-     "a": "F3-3.8-T2"
+     "a": "F3-3.7-T2"
     },
     {
      "t": "Instrumentos de medida e a instalação elétrica",
@@ -988,7 +1005,7 @@
      "sec": [
       "Instrumentos e distribuição: Sears 26.3, 26.5"
      ],
-     "a": "F3-3.8-T3"
+     "a": "F3-3.7-T3"
     },
     {
      "t": "Circuitos RC: carga e descarga",
@@ -1000,25 +1017,13 @@
      "sec": [
       "RC: Moysés 10.3 (p. 193, parte R-C); Sears 26.4"
      ],
-     "a": "F3-3.8-T4"
+     "a": "F3-3.7-T4"
     }
    ],
-   "e": 1,
-   "n": "cobre F3 3.7–3.8",
+   "e": 2,
+   "n": "E1: fem, associações, Kirchhoff e instrumentos · E2: circuitos RC",
    "ed": [
     [
-     "Corrente e densidade de corrente",
-     "Velocidade de deriva",
-     "Conservação da carga e equação da continuidade",
-     "Resistividade e condutividade",
-     "Resistência e lei de Ohm",
-     "Potência dissipada: efeito Joule",
-     "Modelo cinético da condução",
-     "Tempo livre médio",
-     "Resistividade e temperatura",
-     "Propriedades ondulatórias dos elétrons",
-     "Espectro de bandas",
-     "Condutores, isolantes e semicondutores",
      "Força eletromotriz",
      "Resistência interna",
      "Energia e potência em circuitos",
@@ -1027,31 +1032,40 @@
      "Circuitos com várias malhas",
      "Amperímetro, voltímetro e ohmímetro",
      "Ponte e potenciômetro",
-     "Distribuição de potência e segurança",
+     "Distribuição de potência e segurança"
+    ],
+    [
      "Carga de um capacitor",
      "Descarga e constante de tempo",
      "Energia no RC"
     ]
    ],
    "ea": [
-    "F3-3.8-E1"
+    "F3-3.7-E2",
+    "F3-3.7-E3"
    ],
    "eps": [
-    25,
-    26,
-    27,
-    28,
-    29
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
    ],
    "yts": [
-    "yt_0180",
-    "yt_0181",
-    "yt_0182",
-    "yt_0183",
-    "yt_0184"
+    "yt_0187",
+    "yt_0188",
+    "yt_0189",
+    "yt_0190",
+    "yt_0191",
+    "yt_0192"
+   ],
+   "x": [
+    "Exercícios: fem, associações, Kirchhoff e instrumentos",
+    "Exercícios: circuitos RC"
    ]
   },
-  "3.9": {
+  "3.8": {
    "t": [
     {
      "t": "Campo magnético e força de Lorentz: o movimento ciclotrônico",
@@ -1063,7 +1077,7 @@
      "sec": [
       "Definição de B: Moysés 7.1 (p. 128); Sears 27.1–27.4; Feynman 13-1"
      ],
-     "a": "F3-3.9-T1"
+     "a": "F3-3.8-T1"
     },
     {
      "t": "Seletor de velocidades, e/m de Thomson, espectrômetro e efeito Hall",
@@ -1077,7 +1091,7 @@
       "Aplicações: Sears 27.5",
       "Efeito Hall: Moysés 7.3 (p. 135); Sears 27.9"
      ],
-     "a": "F3-3.9-T2"
+     "a": "F3-3.8-T2"
     },
     {
      "t": "Força em fios, torque em espiras e o motor de corrente contínua",
@@ -1090,25 +1104,42 @@
       "Força sobre corrente: Moysés 7.2 (p. 132); Sears 27.6–27.7; Feynman 13-3, 15-1",
       "Motor CC: Sears 27.8; Moysés 9.3 (p. 169, parte dos motores)"
      ],
-     "a": "F3-3.9-T3"
+     "a": "F3-3.8-T3"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.11",
-   "ed": [],
-   "ea": [],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de B e força de Lorentz",
+     "Linhas de campo e fluxo magnético",
+     "Raio ciclotrônico e hélices",
+     "Seletor de velocidades",
+     "Medida de e/m de Thomson",
+     "Espectrômetro de massa",
+     "Efeito Hall",
+     "Força sobre um condutor com corrente",
+     "Torque numa espira e momento de dipolo magnético",
+     "Motor de corrente contínua"
+    ]
+   ],
+   "ea": [
+    "F3-3.8-E1"
+   ],
    "eps": [
-    30,
-    31,
-    32
+    38,
+    39,
+    40,
+    41
    ],
    "yts": [
-    "yt_0185",
-    "yt_0186",
-    "yt_0187"
+    "yt_0193",
+    "yt_0194",
+    "yt_0195",
+    "yt_0196"
    ]
   },
-  "3.10": {
+  "3.9": {
    "t": [
     {
      "t": "Lei de Biot–Savart: o campo de cargas e correntes",
@@ -1120,7 +1151,7 @@
      "sec": [
       "Biot–Savart: Moysés 8.3 (p. 147); Sears 28.1–28.2; Feynman 14-7"
      ],
-     "a": "F3-3.10-T1"
+     "a": "F3-3.9-T1"
     },
     {
      "t": "Fio retilíneo, arco e espira",
@@ -1132,7 +1163,7 @@
      "sec": [
       "Fio e espira: Moysés 8.3 (p. 147); Sears 28.3, 28.5"
      ],
-     "a": "F3-3.10-T2"
+     "a": "F3-3.9-T2"
     },
     {
      "t": "Força entre fios paralelos e a definição do ampère",
@@ -1143,26 +1174,8 @@
      "sec": [
       "Forças entre correntes: Moysés 8.4 (p. 156); Sears 28.4"
      ],
-     "a": "F3-3.10-T3"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 3.11",
-   "ed": [],
-   "ea": [],
-   "eps": [
-    33,
-    34,
-    35
-   ],
-   "yts": [
-    "yt_0188",
-    "yt_0189",
-    "yt_0190"
-   ]
-  },
-  "3.11": {
-   "t": [
+     "a": "F3-3.9-T3"
+    },
     {
      "t": "Circulação e lei de Ampère",
      "d": [
@@ -1173,7 +1186,7 @@
      "sec": [
       "Lei de Ampère: Moysés 8.1 (p. 140); Sears 28.6; Feynman 13-4"
      ],
-     "a": "F3-3.11-T1"
+     "a": "F3-3.9-T4"
     },
     {
      "t": "Fio, solenoide e toroide",
@@ -1185,7 +1198,7 @@
      "sec": [
       "Aplicações: Moysés 8.1 (p. 140); Sears 28.7; Feynman 13-5"
      ],
-     "a": "F3-3.11-T2"
+     "a": "F3-3.9-T5"
     },
     {
      "t": "Ampère × Biot–Savart: div B = 0, rotacional de B e potencial escalar magnético",
@@ -1199,23 +1212,13 @@
       "Potencial escalar magnético: Moysés 8.2 (p. 143)",
       "Campos solenoidais e potencial vetor (leitura): Feynman 3-7, 14-1 a 14-5"
      ],
-     "a": "F3-3.11-T3"
+     "a": "F3-3.9-T6"
     }
    ],
-   "e": 1,
-   "n": "cobre F3 3.9–3.11",
+   "e": 2,
+   "n": "E1: Biot–Savart e força entre correntes · E2: lei de Ampère e a forma local",
    "ed": [
     [
-     "Definição de B e força de Lorentz",
-     "Linhas de campo e fluxo magnético",
-     "Raio ciclotrônico e hélices",
-     "Seletor de velocidades",
-     "Medida de e/m de Thomson",
-     "Espectrômetro de massa",
-     "Efeito Hall",
-     "Força sobre um condutor com corrente",
-     "Torque numa espira e momento de dipolo magnético",
-     "Motor de corrente contínua",
      "Campo de uma carga em movimento",
      "Campo de um elemento de corrente",
      "Lei de Biot–Savart",
@@ -1223,7 +1226,9 @@
      "Arco e espira circular",
      "Eixo da espira, limites distante e próximo",
      "Força entre correntes paralelas",
-     "A antiga definição do ampère",
+     "A antiga definição do ampère"
+    ],
+    [
      "Circulação de B",
      "Lei de Ampère",
      "Simetria",
@@ -1237,22 +1242,35 @@
     ]
    ],
    "ea": [
-    "F3-3.11-E1"
+    "F3-3.9-E2",
+    "F3-3.9-E3"
    ],
    "eps": [
-    36,
-    37,
-    38,
-    39
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
    ],
    "yts": [
-    "yt_0191",
-    "yt_0192",
-    "yt_0193",
-    "yt_0194"
+    "yt_0197",
+    "yt_0198",
+    "yt_0199",
+    "yt_0200",
+    "yt_0201",
+    "yt_0202",
+    "yt_0203",
+    "yt_0204"
+   ],
+   "x": [
+    "Exercícios: Biot–Savart e força entre correntes",
+    "Exercícios: lei de Ampère e a forma local"
    ]
   },
-  "3.12": {
+  "3.10": {
    "t": [
     {
      "t": "Fluxo magnético e lei de Faraday",
@@ -1264,7 +1282,7 @@
      "sec": [
       "Lei da indução: Moysés 9.1 (p. 162); Sears 29.1–29.2; Feynman 17-1"
      ],
-     "a": "F3-3.12-T1"
+     "a": "F3-3.10-T1"
     },
     {
      "t": "Lei de Lenz e fem de movimento",
@@ -1276,7 +1294,7 @@
      "sec": [
       "Lenz e fem de movimento: Moysés 9.2 (p. 165); Sears 29.3–29.4"
      ],
-     "a": "F3-3.12-T2"
+     "a": "F3-3.10-T2"
     },
     {
      "t": "O campo elétrico induzido e o bétatron",
@@ -1289,7 +1307,7 @@
       "Campo induzido: Sears 29.5; Feynman 17-2 a 17-4",
       "Bétatron: Moysés 9.4 (p. 172); Feynman 17-3"
      ],
-     "a": "F3-3.12-T3"
+     "a": "F3-3.10-T3"
     },
     {
      "t": "Geradores, correntes de Foucault e supercondutividade",
@@ -1302,27 +1320,55 @@
       "Geradores: Moysés 9.3 (p. 169); Feynman 16-1, 17-5",
       "Foucault e supercondutividade: Sears 29.6, 29.8"
      ],
-     "a": "F3-3.12-T4"
+     "a": "F3-3.10-T4"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.13",
-   "ed": [],
-   "ea": [],
+   "e": 2,
+   "n": "E1: Faraday, Lenz e fem de movimento · E2: campo induzido, bétatron, geradores e Foucault",
+   "ed": [
+    [
+     "Experiências de indução",
+     "Fluxo magnético",
+     "Lei de Faraday",
+     "Lei de Lenz",
+     "Fem de movimento",
+     "Espiras e barras móveis"
+    ],
+    [
+     "Campo elétrico induzido, que não é conservativo",
+     "Exceções à regra do fluxo",
+     "O bétatron",
+     "Geradores de corrente alternada",
+     "Correntes de Foucault e freio magnético",
+     "Supercondutividade (extensão curta)"
+    ]
+   ],
+   "ea": [
+    "F3-3.10-E1",
+    "F3-3.10-E2"
+   ],
    "eps": [
-    40,
-    41,
-    42,
-    43
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
    ],
    "yts": [
-    "yt_0195",
-    "yt_0196",
-    "yt_0197",
-    "yt_0198"
+    "yt_0205",
+    "yt_0206",
+    "yt_0207",
+    "yt_0208",
+    "yt_0209",
+    "yt_0210"
+   ],
+   "x": [
+    "Exercícios: Faraday, Lenz e fem de movimento",
+    "Exercícios: campo induzido, bétatron, geradores e Foucault"
    ]
   },
-  "3.13": {
+  "3.11": {
    "t": [
     {
      "t": "Indutância mútua, autoindutância e energia magnética",
@@ -1335,7 +1381,7 @@
       "Indutâncias: Moysés 9.5 (p. 175); Sears 30.1–30.2; Feynman 17-6 a 17-7",
       "Energia magnética: Moysés 9.6 (p. 182); Sears 30.3; Feynman 17-8"
      ],
-     "a": "F3-3.13-T1"
+     "a": "F3-3.11-T1"
     },
     {
      "t": "Circuitos RL",
@@ -1347,7 +1393,7 @@
      "sec": [
       "RL: Moysés 10.3 (p. 193, parte R-L); Sears 30.4"
      ],
-     "a": "F3-3.13-T2"
+     "a": "F3-3.11-T2"
     },
     {
      "t": "LC e RLC: oscilações eletromagnéticas",
@@ -1359,25 +1405,13 @@
      "sec": [
       "LC e RLC: Moysés 10.4–10.5 (p. 195–198); Sears 30.5–30.6"
      ],
-     "a": "F3-3.13-T3"
+     "a": "F3-3.11-T3"
     }
    ],
    "e": 1,
-   "n": "cobre F3 3.12–3.13",
+   "n": "",
    "ed": [
     [
-     "Experiências de indução",
-     "Fluxo magnético",
-     "Lei de Faraday",
-     "Lei de Lenz",
-     "Fem de movimento",
-     "Espiras e barras móveis",
-     "Campo elétrico induzido, que não é conservativo",
-     "Exceções à regra do fluxo",
-     "O bétatron",
-     "Geradores de corrente alternada",
-     "Correntes de Foucault e freio magnético",
-     "Supercondutividade (extensão curta)",
      "Indutância mútua",
      "Autoindutância",
      "Energia magnética e densidade de energia",
@@ -1390,22 +1424,22 @@
     ]
    ],
    "ea": [
-    "F3-3.13-E1"
+    "F3-3.11-E1"
    ],
    "eps": [
-    44,
-    45,
-    46,
-    47
+    56,
+    57,
+    58,
+    59
    ],
    "yts": [
-    "yt_0199",
-    "yt_0200",
-    "yt_0201",
-    "yt_0202"
+    "yt_0211",
+    "yt_0212",
+    "yt_0213",
+    "yt_0214"
    ]
   },
-  "3.14": {
+  "3.12": {
    "t": [
     {
      "t": "Fasores, reatâncias e impedância",
@@ -1417,7 +1451,7 @@
      "sec": [
       "Circuitos AC: Moysés 10.6 (p. 202); Sears 31.1–31.2; Feynman 22 (impedâncias)"
      ],
-     "a": "F3-3.14-T1"
+     "a": "F3-3.12-T1"
     },
     {
      "t": "RLC série: ressonância e largura de banda",
@@ -1429,7 +1463,7 @@
      "sec": [
       "Ressonância: Moysés 10.7 (p. 211); Sears 31.3, 31.5"
      ],
-     "a": "F3-3.14-T2"
+     "a": "F3-3.12-T2"
     },
     {
      "t": "Potência em CA, valor eficaz e fator de potência",
@@ -1441,7 +1475,7 @@
      "sec": [
       "Potência: Sears 31.4; Moysés 10.6 (p. 202, parte da potência)"
      ],
-     "a": "F3-3.14-T3"
+     "a": "F3-3.12-T3"
     },
     {
      "t": "Transformadores e filtros",
@@ -1454,27 +1488,55 @@
       "Transformadores: Moysés 10.8 (p. 215); Sears 31.6; Feynman 16-2",
       "Filtros: Moysés 10.9 (p. 217); Feynman 22 (circuito escada e filtros)"
      ],
-     "a": "F3-3.14-T4"
+     "a": "F3-3.12-T4"
     }
    ],
-   "e": 0,
-   "n": "exercícios junto com 3.15",
-   "ed": [],
-   "ea": [],
+   "e": 2,
+   "n": "E1: fasores, impedância e ressonância · E2: potência, transformadores e filtros",
+   "ed": [
+    [
+     "Tensão e corrente senoidais; fasores",
+     "Reatâncias capacitiva e indutiva",
+     "Impedância",
+     "Circuito RLC série com fonte senoidal",
+     "Ressonância",
+     "Largura de banda e fator de qualidade"
+    ],
+    [
+     "Potência média",
+     "Valor eficaz",
+     "Fator de potência",
+     "Transformador ideal",
+     "Filtros passa-baixa e passa-alta",
+     "Filtro em escada e bandas de passagem"
+    ]
+   ],
+   "ea": [
+    "F3-3.12-E2",
+    "F3-3.12-E3"
+   ],
    "eps": [
-    48,
-    49,
-    50,
-    51
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
    ],
    "yts": [
-    "yt_0203",
-    "yt_0204",
-    "yt_0205",
-    "yt_0206"
+    "yt_0215",
+    "yt_0216",
+    "yt_0217",
+    "yt_0218",
+    "yt_0219",
+    "yt_0220"
+   ],
+   "x": [
+    "Exercícios: fasores, impedância e ressonância",
+    "Exercícios: potência, transformadores e filtros"
    ]
   },
-  "3.15": {
+  "3.13": {
    "t": [
     {
      "t": "Correntes de magnetização, M e o campo H",
@@ -1486,7 +1548,7 @@
      "sec": [
       "Magnetização e H: Moysés 11.1–11.2 (p. 231–235); Feynman 36 (correntes de magnetização e campo H)"
      ],
-     "a": "F3-3.15-T1"
+     "a": "F3-3.13-T1"
     },
     {
      "t": "Razão giromagnética, diamagnetismo e paramagnetismo",
@@ -1498,7 +1560,7 @@
      "sec": [
       "Giromagnética, dia e para: Moysés 11.3–11.5 (p. 237–242); Sears 28.8; Feynman 34, 35"
      ],
-     "a": "F3-3.15-T2"
+     "a": "F3-3.13-T2"
     },
     {
      "t": "Ferromagnetismo: domínios, histerese e temperatura de Curie",
@@ -1510,7 +1572,7 @@
      "sec": [
       "Crítica clássica e ferromagnetismo: Moysés 11.6–11.7 (p. 245–246); Sears 28.8; Feynman 34, 36–37"
      ],
-     "a": "F3-3.15-T3"
+     "a": "F3-3.13-T3"
     },
     {
      "t": "Circuitos magnéticos: o eletroímã e o transformador real",
@@ -1522,31 +1584,21 @@
      "sec": [
       "Circuitos magnéticos: Moysés 11.8 (p. 253); Feynman 36 (eletroímãs)"
      ],
-     "a": "F3-3.15-T4"
+     "a": "F3-3.13-T4"
     }
    ],
-   "e": 1,
-   "n": "cobre F3 3.14–3.15",
+   "e": 2,
+   "n": "E1: magnetização, H, dia e paramagnetismo · E2: ferromagnetismo e circuitos magnéticos",
    "ed": [
     [
-     "Tensão e corrente senoidais; fasores",
-     "Reatâncias capacitiva e indutiva",
-     "Impedância",
-     "Circuito RLC série com fonte senoidal",
-     "Ressonância",
-     "Largura de banda e fator de qualidade",
-     "Potência média",
-     "Valor eficaz",
-     "Fator de potência",
-     "Transformador ideal",
-     "Filtros passa-baixa e passa-alta",
-     "Filtro em escada e bandas de passagem",
      "Ímãs como coleções de dipolos",
      "Correntes de magnetização e magnetização M",
      "O campo H",
      "Razão giromagnética e o experimento de Einstein–de Haas",
      "Diamagnetismo",
-     "Paramagnetismo e lei de Curie",
+     "Paramagnetismo e lei de Curie"
+    ],
+    [
      "Por que a física clássica não explica o magnetismo",
      "Ferromagnetismo e domínios",
      "Histerese e temperatura de Curie",
@@ -1556,24 +1608,31 @@
     ]
    ],
    "ea": [
-    "F3-3.15-E1"
+    "F3-3.13-E1",
+    "F3-3.13-E2"
    ],
    "eps": [
-    52,
-    53,
-    54,
-    55,
-    56
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
    ],
    "yts": [
-    "yt_0207",
-    "yt_0208",
-    "yt_0209",
-    "yt_0210",
-    "yt_0211"
+    "yt_0221",
+    "yt_0222",
+    "yt_0223",
+    "yt_0224",
+    "yt_0225",
+    "yt_0226"
+   ],
+   "x": [
+    "Exercícios: magnetização, H, dia e paramagnetismo",
+    "Exercícios: ferromagnetismo e circuitos magnéticos"
    ]
   },
-  "3.16": {
+  "3.14": {
    "t": [
     {
      "t": "Corrente de deslocamento e as equações de Maxwell",
@@ -1585,7 +1644,7 @@
      "sec": [
       "Maxwell e deslocamento: Moysés 12.1–12.2 (p. 261–263); Sears 29.7, 32.1; Feynman 18-1 a 18-3"
      ],
-     "a": "F3-3.16-T1"
+     "a": "F3-3.14-T1"
     },
     {
      "t": "A equação de ondas e a velocidade da luz",
@@ -1598,7 +1657,7 @@
      "sec": [
       "Equação de ondas e ondas planas: Moysés 12.3–12.4 (p. 268–271); Sears 32.2–32.3, 32.5; Feynman 18-4 a 18-5, 20-1"
      ],
-     "a": "F3-3.16-T2"
+     "a": "F3-3.14-T2"
     },
     {
      "t": "Energia, vetor de Poynting e pressão de radiação",
@@ -1610,26 +1669,8 @@
      "sec": [
       "Poynting: Moysés 12.5 (p. 274); Sears 32.4"
      ],
-     "a": "F3-3.16-T3"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 3.17",
-   "ed": [],
-   "ea": [],
-   "eps": [
-    57,
-    58,
-    59
-   ],
-   "yts": [
-    "yt_0212",
-    "yt_0213",
-    "yt_0214"
-   ]
-  },
-  "3.17": {
-   "t": [
+     "a": "F3-3.14-T3"
+    },
     {
      "t": "A equação de ondas com fontes e os potenciais retardados",
      "d": [
@@ -1640,7 +1681,7 @@
      "sec": [
       "Potenciais retardados: Moysés 12.6–12.7 (p. 278–282); Feynman 18-6, 21-1 a 21-3"
      ],
-     "a": "F3-3.17-T1"
+     "a": "F3-3.14-T4"
     },
     {
      "t": "O oscilador de Hertz: o dipolo que irradia",
@@ -1652,11 +1693,11 @@
      "sec": [
       "Oscilador de Hertz: Moysés 12.8–12.9 (p. 287–298); Feynman 21-4"
      ],
-     "a": "F3-3.17-T2"
+     "a": "F3-3.14-T5"
     }
    ],
-   "e": 1,
-   "n": "cobre F3 3.16–3.17",
+   "e": 2,
+   "n": "E1: corrente de deslocamento, ondas e Poynting · E2: potenciais retardados e radiação de dipolo",
    "ed": [
     [
      "Recapitulação das leis",
@@ -1668,7 +1709,9 @@
      "Ondas eletromagnéticas estacionárias",
      "Balanço de energia",
      "Vetor de Poynting",
-     "Momento linear e pressão de radiação",
+     "Momento linear e pressão de radiação"
+    ],
+    [
      "Equação de ondas inomogênea",
      "Potenciais retardados",
      "Ondas esféricas de uma fonte",
@@ -1678,17 +1721,30 @@
     ]
    ],
    "ea": [
-    "F3-3.17-E1"
+    "F3-3.14-E2",
+    "F3-3.14-E3"
    ],
    "eps": [
-    60,
-    61,
-    62
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
    ],
    "yts": [
-    "yt_0215",
-    "yt_0216",
-    "yt_0217"
+    "yt_0227",
+    "yt_0228",
+    "yt_0229",
+    "yt_0230",
+    "yt_0231",
+    "yt_0232",
+    "yt_0233"
+   ],
+   "x": [
+    "Exercícios: corrente de deslocamento, ondas e Poynting",
+    "Exercícios: potenciais retardados e radiação de dipolo"
    ]
   }
  }
