@@ -82,21 +82,20 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 
 | Código | ID interno | Módulo |
 | --- | --- | --- |
-| F1-1.1 | 4.1 | Cinemática em uma dimensão |
-| F1-1.2 | 4.2 | Vetores e movimento em duas dimensões |
-| F1-1.3 | 4.3 | Lançamentos |
-| F1-1.4 | 4.4 | Leis de Newton e diagramas de corpo livre |
-| F1-1.5 | 4.5 | Atrito e arrasto |
-| F1-1.6 | 4.6 | Movimento circular |
-| F1-1.8 | 4.7 | Trabalho e teorema trabalho–energia |
-| F1-1.9 | 4.8 | Energia potencial e conservação de energia |
-| F1-1.10 | 4.9 | Momento linear e impulso |
-| F1-1.11 | 4.10 | Colisões |
-| F1-1.12 | 4.11 | Rotação de corpos rígidos |
-| F1-1.14 | 4.12 | Rolamento |
-| F1-1.15 | 4.13 | Gravitação |
-| F1-1.7 | 4.14 | Referenciais não inerciais |
-| F1-1.13 | 4.15 | Equilíbrio estático e elasticidade |
+| F1-1.1 | 4.1 | Medidas e movimento em uma dimensão |
+| F1-1.2 | 4.2 | Vetores e movimento em duas e três dimensões |
+| F1-1.3 | 4.4 | Leis de Newton |
+| F1-1.4 | 4.5 | Atrito, arrasto e dinâmica do movimento circular |
+| F1-1.5 | 4.7 | Trabalho e energia cinética |
+| F1-1.6 | 4.8 | Energia potencial e conservação da energia |
+| F1-1.7 | 4.9 | Momento linear, centro de massa e foguete |
+| F1-1.8 | 4.10 | Colisões |
+| F1-1.9 | 4.11 | Rotação de corpos rígidos e momento angular |
+| F1-1.10 | 4.12 | Rolamento e giroscópio |
+| F1-1.11 | 4.15 | Equilíbrio estático e elasticidade |
+| F1-1.12 | 4.13 | Gravitação universal |
+| F1-1.13 | 4.16 | Movimento sob força central |
+| F1-1.14 | 4.14 | Referenciais não inerciais |
 | F2-2.1 | 5.1 | Movimento harmônico simples |
 | F2-2.2 | 5.2 | Oscilações amortecidas e forçadas |
 | F2-2.4 | 5.3 | Ondas mecânicas |

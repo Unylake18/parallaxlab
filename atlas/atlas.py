@@ -128,7 +128,8 @@ def emitir_ids(data: dict, plans: dict) -> list[str]:
                 if "r" in it or it.get("a"):
                     continue
                 # primeira emissão: número = posição no plano (igual à chave das marcações da página)
-                it["a"] = f"{base}-T{i + 1}" if virgem else prox("T")
+                cand = f"{base}-T{i + 1}"
+                it["a"] = cand if virgem and cand not in usados else prox("T")
                 usados.add(it["a"]); novos.append(it["a"])
             ea = p.setdefault("ea", [])
             while len(ea) < p["e"]:
