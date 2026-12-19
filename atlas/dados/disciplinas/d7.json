@@ -7,7 +7,7 @@
   "blocks": [
    {
     "area": "Óptica",
-    "name": "Luz e óptica geométrica",
+    "name": "Óptica geométrica",
     "ids": [
      "7.1",
      "7.2"
@@ -24,7 +24,7 @@
    },
    {
     "area": "Relatividade",
-    "name": "Relatividade especial",
+    "name": "Relatividade restrita",
     "ids": [
      "7.6"
     ]
@@ -34,89 +34,107 @@
     "name": "Origens da física quântica",
     "ids": [
      "7.7",
-     "7.8",
+     "7.14",
      "7.9"
     ]
    },
    {
     "area": "Física moderna",
-    "name": "Quântica introdutória",
+    "name": "Mecânica quântica introdutória",
     "ids": [
      "7.10",
+     "7.15",
      "7.11"
     ]
    },
    {
     "area": "Física moderna",
-    "name": "Núcleo, partículas e sólidos",
+    "name": "Física moderna aplicada",
     "ids": [
-     "7.12",
-     "7.13"
+     "7.12"
     ]
    }
   ],
   "mods": [
    {
     "id": "7.1",
-    "name": "Ondas eletromagnéticas e luz",
+    "name": "Luz, reflexão, refração e Fermat",
     "novo": false,
     "topics": [
-     "luz como onda eletromagnética;",
-     "intensidade;",
-     "pressão de radiação;",
-     "polarização;",
-     "espectro eletromagnético;",
-     "energia transportada."
+     "de Maxwell à equação de onda: c = 1/√(μ₀ε₀);",
+     "onda plana, E ⊥ B e representação complexa;",
+     "intensidade, vetor de Poynting e pressão de radiação;",
+     "espectro eletromagnético e o raio luminoso;",
+     "propagação retilínea e princípio de Huygens;",
+     "índice de refração e velocidade da luz no meio;",
+     "leis da reflexão e da refração (Snell);",
+     "fermat: caminho óptico estacionário;",
+     "snell e reflexão deduzidas por Fermat;",
+     "meio inomogêneo: miragem e fibras de índice gradual;",
+     "A analogia óptico-mecânica (ponte para a quântica);",
+     "ângulo crítico e reflexão total;",
+     "fibra óptica;",
+     "dispersão e prismas: desvio mínimo;",
+     "arco-íris: o ângulo de 42°."
     ],
     "f": {
-     "Pré-requisitos": "6.12, 5.3.",
-     "Âncora sugerida": "“A luz empurra?” (pressão de radiação e velas solares).",
-     "Pontes": "EM 9."
+     "Pré-requisitos": "6.12 (Maxwell e ondas), 5.3 (ondas).",
+     "Âncora sugerida": "“Por que a luz parece escolher o caminho mais rápido?” (com rigor: o tempo é estacionário, nem sempre mínimo).",
+     "Base bibliográfica": "T1: Moysés 5.1–5.3 (p. 137–144); Hecht 2.2–2.7 (p. 14–27) e 3.2–3.3, 3.6 (p. 44–58, 73); Hecht 1 (p. 1–9) · T2: Moysés 2.1–2.2 (p. 3–10); Hecht 4.3–4.4 (p. 95–105) · T3: Moysés 2.3 (p. 11) e 2.10–2.11 (p. 35–44); Hecht 4.5 (p. 106) e 6.4 (GRIN, p. 273) · T4: Moysés 2.4 (p. 15); Hecht 4.7 (p. 122), 5.5–5.6 (p. 186–200) e 4.9 (p. 131)",
+     "Pontes": "EM 9 (ondas eletromagnéticas em profundidade)."
     },
     "disp": "4.1"
    },
    {
     "id": "7.2",
-    "name": "Óptica geométrica",
+    "name": "Espelhos, lentes e instrumentos ópticos",
     "novo": false,
     "topics": [
-     "reflexão;",
-     "refração;",
-     "lei de Snell;",
-     "reflexão total interna e fibra óptica;",
-     "dispersão e prismas;",
-     "arco-íris: o desvio mínimo;",
-     "princípio de Fermat;",
-     "espelhos;",
-     "lentes;",
-     "formação de imagens;",
-     "instrumentos ópticos;",
-     "aproximação paraxial;",
-     "miragens e índice de refração variável (extensão)."
+     "imagem real e virtual;",
+     "espelho plano;",
+     "espelho esférico: aproximação paraxial e equação dos espelhos;",
+     "aumento e convenção de sinais;",
+     "refração numa superfície esférica;",
+     "equação do fabricante de lentes;",
+     "equação das lentes e aumento;",
+     "associação de lentes;",
+     "O olho e a correção da visão;",
+     "câmera, lupa e microscópio;",
+     "telescópio;",
+     "aberração esférica e cromática."
     ],
     "f": {
-     "Pré-requisitos": "7.1; 8.9 (Fermat como otimização).",
-     "Âncora sugerida": "“Por que a luz parece escolher o caminho mais rápido?” (com rigor: o tempo é estacionário, nem sempre mínimo).",
-     "Pontes": "EM 9."
+     "Pré-requisitos": "7.1.",
+     "Âncora sugerida": "“Por que a colher mostra seu rosto de cabeça para baixo de um lado e direito do outro?”",
+     "Base bibliográfica": "T1: Moysés 2.5–2.6 (p. 16–23); Hecht 5.4 (p. 175) · T2: Moysés 2.7–2.8 (p. 24–31); Hecht 5.2 (p. 150–170) · T3: Moysés 2.9 (p. 32); Hecht 5.7 (p. 201–225) e 5.3 (diafragmas, p. 171); aberrações: Hecht 6.3 (p. 253, só a ideia)"
     },
     "disp": "4.2"
    },
    {
     "id": "7.3",
-    "name": "Interferência óptica",
+    "name": "Interferência",
     "novo": false,
     "topics": [
-     "diferença de caminho;",
-     "coerência;",
-     "dupla fenda;",
-     "filmes finos;",
-     "anéis de Newton;",
-     "interferômetros;",
-     "intensidade de interferência."
+     "superposição de ondas de mesma frequência;",
+     "fasores e diferença de fase;",
+     "diferença de caminho óptico;",
+     "fontes coerentes e incoerentes;",
+     "dupla fenda: posição das franjas;",
+     "distribuição de intensidade I(θ);",
+     "young e a natureza ondulatória da luz;",
+     "inversão de fase na reflexão;",
+     "filmes finos: cores e espessura;",
+     "cunha de ar e anéis de Newton;",
+     "revestimento antirreflexo;",
+     "interferômetro de Michelson;",
+     "fabry–Pérot e interferência de múltiplos feixes;",
+     "coerência temporal e espacial;",
+     "LIGO: medindo 10⁻¹⁸ m."
     ],
     "f": {
-     "Pré-requisitos": "5.4, 7.1.",
-     "Âncora sugerida": "“Por que uma bolha de sabão fica colorida?”"
+     "Pré-requisitos": "5.4 (superposição), 7.1.",
+     "Âncora sugerida": "“Por que uma bolha de sabão fica colorida?”",
+     "Base bibliográfica": "T1: Moysés 3.1 (p. 51); Hecht 7.1 (p. 282) e 9.1–9.2 (p. 386–392) · T2: Moysés 3.2 (p. 56); Hecht 9.3 (p. 393) · T3: Moysés 3.3–3.4 (p. 59–68); Hecht 9.4 (p. 400) e 9.7 (p. 425) · T4: Moysés 3.5–3.6 (p. 69–79); Hecht 9.4, 9.6, 9.8 (p. 400, 416, 431) e 12.2 (p. 562)"
     },
     "disp": "4.3"
    },
@@ -125,384 +143,553 @@
     "name": "Difração",
     "novo": false,
     "topics": [
-     "fenda simples;",
-     "redes de difração;",
-     "limite de resolução;",
+     "princípio de Huygens–Fresnel;",
+     "zonas de Fresnel (ideia) e Fresnel × Fraunhofer;",
+     "fenda simples: mínimos e intensidade;",
+     "abertura retangular;",
+     "abertura circular e disco de Airy;",
      "critério de Rayleigh;",
-     "abertura circular, quando apropriado;",
-     "difração de Fraunhofer × Fresnel, qualitativo;",
-     "conexão Fourier–difração como extensão futura."
+     "limite de resolução do olho, da câmera e do telescópio;",
+     "múltiplas fendas e rede de difração;",
+     "dispersão e poder separador da rede;",
+     "difração de raios X: lei de Bragg;",
+     "holografia (ideia)."
     ],
     "f": {
      "Pré-requisitos": "7.3.",
      "Âncora sugerida": "“Por que um telescópio maior enxerga detalhes menores?”",
-     "Pontes": "15.6."
+     "Base bibliográfica": "T1: Moysés 4.1–4.7 (p. 83–108); Hecht 10.1–10.2 (p. 443–465) e 10.3 (Fresnel, p. 485, só a ideia) · T2: Moysés 4.8 (p. 109); Hecht 10.2 (abertura circular e resolução) · T3: Moysés 4.9–4.12 (p. 113–133); Hecht 10.2 (múltiplas fendas e rede) e 13.3 (p. 623)",
+     "Pontes": "15.6 (Fourier); uma disciplina futura de Óptica aprofunda a óptica de Fourier."
     },
     "disp": "4.4"
    },
    {
     "id": "7.5",
-    "name": "Polarização",
+    "name": "Polarização e a luz nas interfaces",
     "novo": false,
     "topics": [
-     "polarização linear;",
-     "polarizadores;",
+     "polarização linear, circular e elíptica;",
+     "polarizadores e dicroísmo;",
      "lei de Malus;",
-     "polarização por reflexão;",
-     "polarização por espalhamento: a luz do céu;",
-     "estados de polarização em nível introdutório;",
-     "birrefringência e atividade óptica (extensão)."
+     "polarização por espalhamento: o azul do céu;",
+     "condições de contorno e fórmulas de Fresnel;",
+     "refletividade;",
+     "ângulo de Brewster;",
+     "onda evanescente e reflexão total frustrada;",
+     "birrefringência;",
+     "lâminas de quarto e de meia onda;",
+     "atividade óptica;",
+     "cristais líquidos e telas."
     ],
     "f": {
      "Pré-requisitos": "7.1.",
      "Âncora sugerida": "“Por que óculos polarizados apagam o reflexo da água?”",
-     "Pontes": "EM 9 (ângulo de Brewster)."
+     "Base bibliográfica": "T1: Moysés 5.3 (p. 144); Hecht 8.1–8.3 (p. 325–335), 8.5 (p. 344) e 4.2 (Rayleigh, p. 86) · T2: Moysés 5.5–5.10 (p. 152–170); Hecht 4.6 (p. 111) e 8.6 (p. 348) · T3: Moysés 5.4 (p. 149); Hecht 8.4 (p. 336), 8.7 (p. 352), 8.10 (p. 360) e 8.12 (p. 370)",
+     "Pontes": "EM 9 (fórmulas de Fresnel em profundidade)."
     },
     "disp": "4.5"
    },
    {
     "id": "7.6",
-    "name": "Relatividade especial",
+    "name": "Relatividade restrita",
     "novo": false,
     "topics": [
-     "postulados;",
-     "simultaneidade;",
-     "dilatação do tempo;",
+     "relatividade de Galileu e o problema do eletromagnetismo;",
+     "O experimento de Michelson–Morley;",
+     "os postulados de Einstein;",
+     "relatividade da simultaneidade;",
+     "dedução da transformação de Lorentz;",
+     "limite clássico: Galileu de volta;",
+     "relógio de luz e dilatação do tempo;",
+     "múons atravessando a atmosfera;",
      "contração do comprimento;",
-     "transformações de Lorentz;",
      "composição relativística de velocidades;",
-     "energia e momento relativísticos;",
-     "`E = mc²` e energia de ligação;",
-     "efeito Doppler relativístico;",
+     "intervalo e tempo próprio;",
+     "diagramas de Minkowski e cone de luz;",
+     "causalidade;",
      "paradoxo dos gêmeos;",
-     "diagramas espaço-tempo."
+     "efeito Doppler relativístico;",
+     "momento relativístico;",
+     "energia relativística e energia de repouso;",
+     "relação E² = p²c² + m²c⁴;",
+     "inércia da energia e partículas sem massa."
     ],
     "f": {
-     "Pré-requisitos": "4.2 (Galileu), 4.9.",
+     "Pré-requisitos": "4.2 (Galileu), 4.9; 6.12.",
      "Âncora sugerida": "“Por que dois observadores discordam sobre o que aconteceu ao mesmo tempo?”",
-     "Pontes": "EM 12."
+     "Base bibliográfica": "T1: Moysés 6.1–6.2 (p. 175–182); Eisberg apêndice A (p. 829) · T2: Moysés 6.3–6.4 (p. 183–190) · T3: Moysés 6.5–6.6 (p. 191–198) · T4: Moysés 6.7 (p. 199), 6.8 (p. 203) e 6.12 (p. 219) · T5: Moysés 6.9–6.11 (p. 208–218)",
+     "Pontes": "EM 12 (formulação covariante); RG 1.1."
     },
     "disp": "4.6"
    },
    {
     "id": "7.7",
-    "name": "Radiação térmica e nascimento da física quântica",
+    "name": "Corpo negro e fótons",
     "novo": false,
     "topics": [
-     "corpo negro;",
-     "lei de Planck;",
-     "Wien;",
-     "Stefan–Boltzmann;",
-     "catástrofe ultravioleta;",
-     "quantização;",
-     "calor específico dos sólidos como evidência quântica (Einstein, 1907)."
+     "radiação térmica e corpo negro;",
+     "modos numa cavidade e equipartição;",
+     "rayleigh–Jeans e a catástrofe ultravioleta;",
+     "energia quantizada: ε = hν;",
+     "A distribuição de Planck;",
+     "leis de Wien e de Stefan–Boltzmann como consequências;",
+     "O que a teoria ondulatória previa;",
+     "função trabalho e potencial de frenagem;",
+     "E = hν − φ: a hipótese de Einstein;",
+     "millikan confirma;",
+     "momento do fóton: p = h/λ;",
+     "dedução do deslocamento Compton;",
+     "produção de raios X;",
+     "produção e aniquilação de pares."
     ],
     "f": {
-     "Pré-requisitos": "5.8, 7.1.",
-     "Âncora sugerida": "“Por que um metal aquecido fica vermelho antes de ficar branco?”"
+     "Pré-requisitos": "7.6, 7.1; 5.8.",
+     "Âncora sugerida": "“Por que um metal aquecido fica vermelho antes de ficar branco?”",
+     "Base bibliográfica": "T1: Eisberg 1-2 a 1-3 (p. 20–31); Moysés 7.1 (p. 245) · T2: Moysés 7.2 (p. 246); Eisberg 1-4 a 1-7 (p. 32–42); Feynman III 4 (espectro de corpo negro, 4–9) · T3: Moysés 7.3 (p. 249); Eisberg 2-2 a 2-3 (p. 51–58) · T4: Moysés 7.4 (p. 254); Eisberg 2-4 a 2-7 (p. 59–74)",
+     "Pontes": "FE (Física Estatística deduz Planck pela estatística de Bose); FC 1.12 (medidas)."
     },
     "disp": "4.7"
    },
    {
-    "id": "7.8",
-    "name": "Fótons",
-    "novo": false,
+    "id": "7.14",
+    "name": "O átomo nuclear e o modelo de Bohr",
+    "novo": true,
     "topics": [
-     "efeito fotoelétrico;",
-     "energia e momento do fóton;",
-     "espalhamento Compton;",
-     "dualidade onda-partícula;",
-     "produção e aniquilação de pares."
+     "O modelo de Thomson;",
+     "espalhamento de partículas alfa;",
+     "A seção de choque de Rutherford (ideia);",
+     "por que o átomo clássico colapsaria;",
+     "séries espectrais e Rydberg;",
+     "os postulados de Bohr;",
+     "níveis do hidrogênio e raio de Bohr;",
+     "franck–Hertz e o princípio da correspondência."
     ],
     "f": {
-     "Pré-requisitos": "7.7, 7.6.",
-     "Âncora sugerida": "“Por que uma luz azul fraca arranca elétrons de certos metais e uma luz vermelha forte não?”"
+     "Pré-requisitos": "7.7; 6.1.",
+     "Âncora sugerida": "“Por que cada elemento tem um código de barras de cores?”",
+     "Base bibliográfica": "T1: Moysés 7.5 (p. 257); Eisberg 4-1 a 4-3 (p. 123–134) · T2: Moysés 7.6–7.7 (p. 260–271); Eisberg 4-4 a 4-11 (p. 135–159)",
+     "Pontes": "FC 1.13 (Rutherford, Balmer e Franck–Hertz no laboratório)."
     },
     "disp": "4.8"
    },
    {
     "id": "7.9",
-    "name": "Ondas de matéria",
+    "name": "Ondas de matéria e o princípio da incerteza",
     "novo": false,
     "topics": [
-     "de Broglie;",
-     "interferência de matéria;",
-     "princípio de incerteza;",
-     "pacotes de onda em nível introdutório;",
-     "Davisson–Germer e a difração de elétrons como experimento."
+     "λ = h/p;",
+     "davisson–Germer;",
+     "bohr reinterpretado: ondas estacionárias na órbita;",
+     "projéteis, ondas e elétrons;",
+     "observar o elétron destrói a interferência;",
+     "amplitudes de probabilidade e a interpretação de Born;",
+     "velocidade de fase e de grupo;",
+     "pacotes de onda: Δx·Δk;",
+     "relação de incerteza de Heisenberg;",
+     "consequências: tamanho do átomo e energia de ponto zero."
     ],
     "f": {
-     "Pré-requisitos": "7.8, 7.3.",
-     "Âncora sugerida": "“Como elétrons enviados um de cada vez formam uma figura de interferência?”"
+     "Pré-requisitos": "7.14, 7.3.",
+     "Âncora sugerida": "“Como elétrons enviados um de cada vez formam uma figura de interferência?”",
+     "Base bibliográfica": "T1: Moysés 7.8 (p. 272); Eisberg 3-1 (p. 87); Feynman III 2 (difração em um cristal, 2–4) · T2: Moysés 8.1–8.2 (p. 283–290); Feynman III 1 (1–1 a 1–10) e 3 (3–1 a 3–7); Eisberg 3-2 (p. 94) · T3: Moysés 8.10 (p. 315); Eisberg 3-3 a 3-5 (p. 97–113); Hecht 7.2 (velocidade de grupo, p. 294); Feynman III 2 (2–2 a 2–7)",
+     "Pontes": "FC 1.14 (ondas de matéria no laboratório)."
     },
     "disp": "4.9"
    },
    {
     "id": "7.10",
-    "name": "Introdução à equação de Schrödinger",
+    "name": "A equação de Schrödinger",
     "novo": false,
     "topics": [
-     "função de onda;",
-     "interpretação probabilística;",
+     "estados de polarização como vetores;",
+     "observação binária e probabilidade;",
+     "observáveis e autovalores;",
+     "mudança de base;",
+     "argumentos para a equação;",
+     "interpretação estatística de Born;",
+     "normalização;",
+     "operadores posição e momento;",
+     "valores esperados;",
+     "teorema de Ehrenfest;",
+     "corrente e conservação da probabilidade;",
+     "separação de variáveis e equação independente do tempo;",
      "estados estacionários;",
-     "poço infinito;",
-     "barreiras;",
-     "tunelamento;",
-     "oscilador harmônico como extensão."
+     "condições sobre a função de onda;",
+     "partícula livre e pacotes."
     ],
     "f": {
-     "Pré-requisitos": "7.9; 11.11; 4.8 (leitura por `U(x)`).",
-     "Âncora sugerida": "“Como uma partícula atravessa uma barreira para a qual não tem energia?”",
-     "Pontes": "4.8, 15.4."
+     "Pré-requisitos": "7.9; 11.11 (EDO); 14.9; 4.8 (leitura por U(x)).",
+     "Âncora sugerida": "“Se a partícula é uma onda, qual equação essa onda obedece?”",
+     "Base bibliográfica": "T1: Moysés 8.3–8.8 (p. 291–310); Feynman III 5 (5–1 a 5–13) · T2: Moysés 7.9 (p. 275) e 9.1 (p. 333); Eisberg 5-2 a 5-3 (p. 174–188); Griffiths 1.1–1.4 (PDF p. 16–31); Feynman III 16 (16–12) · T3: Moysés 9.2–9.6 (p. 337–346); Eisberg 5-4 (p. 189); Griffiths 1.5 (PDF p. 32) · T4: Moysés 9.7 (p. 347) e 10.1 (p. 359); Eisberg 5-5 a 5-7 (p. 200–215) e 6-2 (p. 234); Griffiths 2.1 e 2.4 (PDF p. 43, 74)",
+     "Pontes": "MQ 1.1–1.2 (formalismo completo)."
     },
     "disp": "4.10"
    },
    {
-    "id": "7.11",
-    "name": "Estrutura atômica",
-    "novo": false,
+    "id": "7.15",
+    "name": "Sistemas quânticos em uma dimensão",
+    "novo": true,
     "topics": [
-     "espectros;",
-     "modelo de Bohr como ponte histórica;",
-     "átomo de hidrogênio;",
-     "níveis de energia;",
-     "números quânticos em nível introdutório;",
-     "spin, princípio de exclusão e a tabela periódica."
+     "condições de contorno;",
+     "autofunções e níveis de energia;",
+     "estados estacionários e superposição;",
+     "solução por regiões;",
+     "equação transcendental e solução gráfica;",
+     "penetração na região proibida;",
+     "pontos quânticos;",
+     "degrau de potencial: reflexão quântica;",
+     "coeficientes de reflexão e transmissão;",
+     "barreira retangular e tunelamento;",
+     "decaimento alfa e microscópio de tunelamento;",
+     "níveis igualmente espaçados;",
+     "energia de ponto zero;",
+     "funções de onda e limite clássico;",
+     "vibração de moléculas."
     ],
     "f": {
      "Pré-requisitos": "7.10.",
-     "Âncora sugerida": "“Por que cada elemento tem um código de barras de cores?”"
+     "Âncora sugerida": "“Como uma partícula atravessa uma barreira para a qual não tem energia?”",
+     "Base bibliográfica": "T1: Moysés 10.3 (p. 369); Eisberg 6-8 (p. 275); Griffiths 2.2 (PDF p. 49) · T2: Moysés 10.3 (p. 369); Eisberg 6-7 (p. 270) e apêndices F–G; Griffiths 2.6 (PDF p. 93) · T3: Moysés 10.2 e 10.4 (p. 361, 379); Eisberg 6-3 a 6-6 (p. 241–269) · T4: Eisberg 6-9 (p. 284) e apêndice H; Griffiths 2.3 (PDF p. 57, parte analítica)",
+     "Pontes": "MQ 1.3–1.4 (potenciais 1D e oscilador por operadores)."
     },
     "disp": "4.11"
    },
    {
-    "id": "7.12",
-    "name": "Física nuclear e partículas — introdução",
+    "id": "7.11",
+    "name": "Átomo de hidrogênio, spin e tabela periódica",
     "novo": false,
     "topics": [
-     "radioatividade;",
-     "decaimento exponencial;",
-     "datação por carbono-14;",
-     "energia de ligação;",
-     "fissão;",
-     "fusão;",
-     "reações nucleares;",
-     "panorama introdutório de partículas, sem transformar o módulo em catálogo."
+     "schrödinger em três dimensões;",
+     "separação em coordenadas esféricas (ideia);",
+     "números quânticos n, l, m e degenerescência;",
+     "estado fundamental;",
+     "densidade de probabilidade radial;",
+     "forma dos orbitais;",
+     "momento angular orbital quantizado;",
+     "momento de dipolo magnético orbital;",
+     "O experimento de Stern–Gerlach;",
+     "spin 1/2;",
+     "filtros de Stern–Gerlach em série;",
+     "partículas idênticas: bósons e férmions;",
+     "princípio de exclusão;",
+     "camadas e a tabela periódica;",
+     "raios X característicos."
     ],
     "f": {
-     "Pré-requisitos": "7.6; 14.5.",
-     "Âncora sugerida": "“Como o carbono-14 diz a idade de um fóssil?”"
+     "Pré-requisitos": "7.15, 7.14; 10.5 e 10.12 (coordenadas esféricas e laplaciano).",
+     "Âncora sugerida": "“Por que o sódio, o potássio e o lítio reagem da mesma forma com a água?”",
+     "Base bibliográfica": "T1: Moysés 9.8 e 10.5 (p. 351, 387); Eisberg 7-1 a 7-5 (p. 301–312); Griffiths 4.1–4.2 (PDF p. 171, 185) · T2: Eisberg 7-6 a 7-8 (p. 313–331); Griffiths 4.3 (PDF p. 201); Feynman III 19 (19–10 a 19–13) · T3: Eisberg 8-2 a 8-3 (p. 345–356); Moysés 10.6 (p. 393); Feynman III 5 (5–1 a 5–8); Griffiths 4.4 (PDF p. 212) · T4: Eisberg 9-2, 9-3, 9-7, 9-8 (p. 388–433); Moysés 10.6 (p. 393); Griffiths 5.1–5.2 (PDF p. 252, 267); Feynman III 4 (4–13) e 19 (19–14)",
+     "Pontes": "MQ 1.8–1.10 e 1.12 (momento angular, hidrogênio, spin e partículas idênticas)."
     },
     "disp": "4.12"
    },
    {
-    "id": "7.13",
-    "name": "Sólidos e semicondutores — introdução",
-    "novo": true,
+    "id": "7.12",
+    "name": "Física moderna aplicada: laser, sólidos e núcleo",
+    "novo": false,
     "topics": [
-     "bandas de energia;",
+     "absorção, emissão espontânea e estimulada;",
+     "inversão de população;",
+     "como funciona o laser;",
+     "elétrons em cristais: de níveis a bandas;",
      "condutores, isolantes e semicondutores;",
-     "dopagem e junção p-n;",
-     "diodo, LED e célula solar (qualitativo);",
-     "laser e emissão estimulada."
+     "dopagem, junção p-n, diodo, LED e célula solar;",
+     "tamanho, massa e energia de ligação;",
+     "decaimentos alfa, beta e gama;",
+     "decaimento exponencial e meia-vida;",
+     "datação por carbono-14;",
+     "fissão e reatores;",
+     "fusão e a energia das estrelas;",
+     "interações fundamentais e quarks."
     ],
     "f": {
-     "Pré-requisitos": "7.10, 7.11.",
-     "Âncora sugerida": "“Por que um semicondutor conduz melhor quando esquenta, ao contrário de um metal?”"
+     "Pré-requisitos": "7.11, 7.6; 14.5.",
+     "Âncora sugerida": "“Como o carbono-14 diz a idade de um fóssil?”",
+     "Base bibliográfica": "T1: Eisberg 8-7 (p. 369) e 11-7 (p. 499); Hecht 13.1 (p. 581) · T2: Moysés 10.7 (p. 395); Eisberg 13-3, 13-8, 13-9 (p. 565, 587, 593); Feynman III 14 (14–1 a 14–11) · T3: Eisberg 15-2, 15-4, 15-5 (p. 643–665) e 16-2 a 16-5 (p. 698–731) · T4: Eisberg 16-9 a 16-10 (p. 751–763); partículas: Eisberg 17-7 e 17-9 (p. 810, 818)",
+     "Pontes": "ES (estado sólido), NU 1.1 (nuclear), PA 1.1 (partículas)."
     },
     "disp": "4.13"
    }
   ],
-  "ordem": "a dos números, de 7.1 a 7.13."
+  "ordem": "7.1 → 7.2 → 7.3 → 7.4 → 7.5 → 7.6 → 7.7 → 7.14 → 7.9 → 7.10 → 7.15 → 7.11 → 7.12.",
+  "livros": "Moysés Nussenzveig, Curso de Física Básica 4: Ótica, Relatividade, Física Quântica (base e ordem) · Hecht, Optics, 4ª ed. (óptica) · Eisberg e Resnick, Física Quântica (origens, átomo, sólidos e núcleo) · Griffiths e Schroeter, Introduction to Quantum Mechanics, 3ª ed. (caps. 1, 2, 4 e 5: só o nível de Física IV) · Feynman, Lições de Física vol. III (intuição: amplitudes, spin, dupla fenda)",
+  "fontes": "Sumários com página em docs\\livros_ocr\\fisica4\\sumarios_fisica4.txt. Moysés 4 é escaneado: use o OCR em docs\\livros_ocr\\; livro = PDF − 9 nos caps. 1–7 e PDF − 6/7 nos caps. 9–10. Hecht: livro = PDF − 7 (PDF − 6 perto do fim). Eisberg: duas páginas por folha, PDF ≈ (página − 5)/2. Griffiths–Schroeter: e-book sem paginação impressa; cite seção e página do PDF; não use o OCR (incompleto). Feynman III: paginação cap–página (cap. 1 começa no PDF 21).",
+  "exercicios": "ESCADA DE CADA VÍDEO DE EXERCÍCIOS (30–45 min, conta inteira na tela): (1) aquecimento conceitual (Eisberg, Questões; Feynman III como apoio); (2) aplicação direta, 2–3 por tópico (Hecht, Problems com solução; Eisberg, Problemas); (3) problemas do Moysés (os \"cabeludos\"); (4) desafio: ITA/IME ou problema de Griffiths caps. 1–2 nos módulos de quântica; (5) fechamento: o que cada problema ensinou e o erro clássico de cada um. Quando o módulo tem E1 e E2, cada um cobre só os pontos listados para ele; quando o E cobre dois módulos, metade para cada. Listas: Moysés \"Problemas do Capítulo N\" no fim de cada capítulo (respostas p. 417); Hecht \"Problems\" no fim de cada capítulo (soluções p. 658); Eisberg \"Questões\" e \"Problemas\" no fim de cada capítulo (respostas apêndice M, p. 913); Griffiths Problems no texto e Further Problems no fim do capítulo. Feynman III não tem lista."
  },
  "plano": {
   "4.1": {
    "t": [
     {
-     "t": "Luz como onda eletromagnética e o espectro",
+     "t": "A luz: onda eletromagnética, energia e espectro",
      "d": [
-      "Luz como onda eletromagnética"
+      "De Maxwell à equação de onda: c = 1/√(μ₀ε₀)",
+      "Onda plana, E ⊥ B e representação complexa",
+      "Intensidade, vetor de Poynting e pressão de radiação",
+      "Espectro eletromagnético e o raio luminoso"
+     ],
+     "sec": [
+      "Ondas e luz: Moysés 5.1–5.3 (p. 137–144); Hecht 2.2–2.7 (p. 14–27) e 3.2–3.3, 3.6 (p. 44–58, 73)",
+      "História da óptica: Hecht 1 (p. 1–9)"
      ],
      "a": "F4-4.1-T1"
     },
     {
-     "t": "Intensidade e pressão de radiação",
+     "t": "Reflexão e refração: índice de refração e lei de Snell",
      "d": [
-      "Intensidade",
-      "Pressão de radiação",
-      "Polarização",
-      "Espectro eletromagnético",
-      "Energia transportada"
+      "Propagação retilínea e princípio de Huygens",
+      "Índice de refração e velocidade da luz no meio",
+      "Leis da reflexão e da refração (Snell)"
+     ],
+     "sec": [
+      "Reflexão e refração: Moysés 2.1–2.2 (p. 3–10); Hecht 4.3–4.4 (p. 95–105)"
      ],
      "a": "F4-4.1-T2"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 4.2",
-   "ea": []
-  },
-  "4.2": {
-   "t": [
+    },
     {
-     "t": "Reflexão, refração e lei de Snell",
+     "t": "Princípio de Fermat, miragens e a analogia óptico-mecânica",
      "d": [
-      "Reflexão",
-      "Refração",
-      "Lei de Snell"
+      "Fermat: caminho óptico estacionário",
+      "Snell e reflexão deduzidas por Fermat",
+      "Meio inomogêneo: miragem e fibras de índice gradual",
+      "A analogia óptico-mecânica (ponte para a quântica)"
      ],
-     "a": "F4-4.2-T1"
+     "sec": [
+      "Fermat: Moysés 2.3 (p. 11) e 2.10–2.11 (p. 35–44); Hecht 4.5 (p. 106) e 6.4 (GRIN, p. 273)"
+     ],
+     "a": "F4-4.1-T3"
     },
     {
      "t": "Reflexão total, fibra óptica, dispersão e arco-íris",
      "d": [
-      "Reflexão total interna e fibra óptica",
-      "Dispersão e prismas",
-      "Arco-íris: o desvio mínimo"
+      "Ângulo crítico e reflexão total",
+      "Fibra óptica",
+      "Dispersão e prismas: desvio mínimo",
+      "Arco-íris: o ângulo de 42°"
+     ],
+     "sec": [
+      "Reflexão total e dispersão: Moysés 2.4 (p. 15); Hecht 4.7 (p. 122), 5.5–5.6 (p. 186–200) e 4.9 (p. 131)"
+     ],
+     "a": "F4-4.1-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "De Maxwell à equação de onda: c = 1/√(μ₀ε₀)",
+     "Onda plana, E ⊥ B e representação complexa",
+     "Intensidade, vetor de Poynting e pressão de radiação",
+     "Espectro eletromagnético e o raio luminoso",
+     "Propagação retilínea e princípio de Huygens",
+     "Índice de refração e velocidade da luz no meio",
+     "Leis da reflexão e da refração (Snell)",
+     "Fermat: caminho óptico estacionário",
+     "Snell e reflexão deduzidas por Fermat",
+     "Meio inomogêneo: miragem e fibras de índice gradual",
+     "A analogia óptico-mecânica (ponte para a quântica)",
+     "Ângulo crítico e reflexão total",
+     "Fibra óptica",
+     "Dispersão e prismas: desvio mínimo",
+     "Arco-íris: o ângulo de 42°"
+    ]
+   ],
+   "ea": [
+    "F4-4.1-E1"
+   ]
+  },
+  "4.2": {
+   "t": [
+    {
+     "t": "Espelhos planos e esféricos",
+     "d": [
+      "Imagem real e virtual",
+      "Espelho plano",
+      "Espelho esférico: aproximação paraxial e equação dos espelhos",
+      "Aumento e convenção de sinais"
+     ],
+     "sec": [
+      "Espelhos: Moysés 2.5–2.6 (p. 16–23); Hecht 5.4 (p. 175)"
+     ],
+     "a": "F4-4.2-T1"
+    },
+    {
+     "t": "Dioptro esférico e lentes delgadas",
+     "d": [
+      "Refração numa superfície esférica",
+      "Equação do fabricante de lentes",
+      "Equação das lentes e aumento",
+      "Associação de lentes"
+     ],
+     "sec": [
+      "Lentes: Moysés 2.7–2.8 (p. 24–31); Hecht 5.2 (p. 150–170)"
      ],
      "a": "F4-4.2-T2"
     },
     {
-     "t": "Princípio de Fermat",
+     "t": "Instrumentos ópticos e aberrações",
      "d": [
-      "Princípio de Fermat"
+      "O olho e a correção da visão",
+      "Câmera, lupa e microscópio",
+      "Telescópio",
+      "Aberração esférica e cromática"
+     ],
+     "sec": [
+      "Instrumentos: Moysés 2.9 (p. 32); Hecht 5.7 (p. 201–225) e 5.3 (diafragmas, p. 171); aberrações: Hecht 6.3 (p. 253, só a ideia)"
      ],
      "a": "F4-4.2-T3"
-    },
-    {
-     "t": "Espelhos: formação de imagens",
-     "d": [
-      "Espelhos",
-      "Lentes",
-      "Formação de imagens"
-     ],
-     "a": "F4-4.2-T4"
-    },
-    {
-     "t": "Lentes finas e aproximação paraxial",
-     "d": [
-      "Aproximação paraxial",
-      "Miragens e índice de refração variável (extensão)"
-     ],
-     "a": "F4-4.2-T5"
-    },
-    {
-     "t": "Instrumentos ópticos",
-     "d": [
-      "Instrumentos ópticos"
-     ],
-     "a": "F4-4.2-T6"
     }
    ],
-   "e": 2,
-   "n": "E1: refração, prismas e Fermat (cobre 4.1) · E2: espelhos, lentes e instrumentos",
+   "e": 1,
+   "n": "",
    "ed": [
     [
-     "Reflexão",
-     "Refração",
-     "Lei de Snell",
-     "Reflexão total interna e fibra óptica",
-     "Dispersão e prismas",
-     "Arco-íris: o desvio mínimo",
-     "Princípio de Fermat"
-    ],
-    [
-     "Espelhos",
-     "Lentes",
-     "Formação de imagens",
-     "Instrumentos ópticos",
-     "Aproximação paraxial",
-     "Miragens e índice de refração variável (extensão)"
+     "Imagem real e virtual",
+     "Espelho plano",
+     "Espelho esférico: aproximação paraxial e equação dos espelhos",
+     "Aumento e convenção de sinais",
+     "Refração numa superfície esférica",
+     "Equação do fabricante de lentes",
+     "Equação das lentes e aumento",
+     "Associação de lentes",
+     "O olho e a correção da visão",
+     "Câmera, lupa e microscópio",
+     "Telescópio",
+     "Aberração esférica e cromática"
     ]
    ],
    "ea": [
-    "F4-4.2-E1",
-    "F4-4.2-E2"
+    "F4-4.2-E1"
    ]
   },
   "4.3": {
    "t": [
     {
-     "t": "Diferença de caminho e coerência",
+     "t": "Superposição, fasores e condições de interferência",
      "d": [
-      "Diferença de caminho",
-      "Coerência"
+      "Superposição de ondas de mesma frequência",
+      "Fasores e diferença de fase",
+      "Diferença de caminho óptico",
+      "Fontes coerentes e incoerentes"
+     ],
+     "sec": [
+      "Interferência de ondas: Moysés 3.1 (p. 51); Hecht 7.1 (p. 282) e 9.1–9.2 (p. 386–392)"
      ],
      "a": "F4-4.3-T1"
     },
     {
-     "t": "Dupla fenda",
+     "t": "O experimento de Young: franjas e intensidade",
      "d": [
-      "Dupla fenda"
+      "Dupla fenda: posição das franjas",
+      "Distribuição de intensidade I(θ)",
+      "Young e a natureza ondulatória da luz"
+     ],
+     "sec": [
+      "Young: Moysés 3.2 (p. 56); Hecht 9.3 (p. 393)"
      ],
      "a": "F4-4.3-T2"
     },
     {
-     "t": "Filmes finos, anéis de Newton e interferômetros",
+     "t": "Lâminas delgadas, anéis de Newton e antirreflexo",
      "d": [
-      "Filmes finos",
-      "Anéis de Newton",
-      "Interferômetros",
-      "Intensidade de interferência"
+      "Inversão de fase na reflexão",
+      "Filmes finos: cores e espessura",
+      "Cunha de ar e anéis de Newton",
+      "Revestimento antirreflexo"
+     ],
+     "sec": [
+      "Lâminas delgadas: Moysés 3.3–3.4 (p. 59–68); Hecht 9.4 (p. 400) e 9.7 (p. 425)"
      ],
      "a": "F4-4.3-T3"
+    },
+    {
+     "t": "Interferômetros e coerência",
+     "d": [
+      "Interferômetro de Michelson",
+      "Fabry–Pérot e interferência de múltiplos feixes",
+      "Coerência temporal e espacial",
+      "LIGO: medindo 10⁻¹⁸ m"
+     ],
+     "sec": [
+      "Interferômetros e coerência: Moysés 3.5–3.6 (p. 69–79); Hecht 9.4, 9.6, 9.8 (p. 400, 416, 431) e 12.2 (p. 562)"
+     ],
+     "a": "F4-4.3-T4"
     }
    ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Diferença de caminho",
-     "Coerência",
-     "Dupla fenda",
-     "Filmes finos",
-     "Anéis de Newton",
-     "Interferômetros",
-     "Intensidade de interferência"
-    ]
-   ],
-   "ea": [
-    "F4-4.3-E1"
-   ]
+   "e": 0,
+   "n": "exercícios junto com 4.4",
+   "ea": []
   },
   "4.4": {
    "t": [
     {
-     "t": "Fenda simples",
+     "t": "Huygens–Fresnel e a fenda simples",
      "d": [
-      "Fenda simples"
+      "Princípio de Huygens–Fresnel",
+      "Zonas de Fresnel (ideia) e Fresnel × Fraunhofer",
+      "Fenda simples: mínimos e intensidade",
+      "Abertura retangular"
+     ],
+     "sec": [
+      "Difração: Moysés 4.1–4.7 (p. 83–108); Hecht 10.1–10.2 (p. 443–465) e 10.3 (Fresnel, p. 485, só a ideia)"
      ],
      "a": "F4-4.4-T1"
     },
     {
-     "t": "Redes de difração",
+     "t": "Abertura circular, disco de Airy e critério de Rayleigh",
      "d": [
-      "Redes de difração",
-      "Limite de resolução"
+      "Abertura circular e disco de Airy",
+      "Critério de Rayleigh",
+      "Limite de resolução do olho, da câmera e do telescópio"
+     ],
+     "sec": [
+      "Abertura circular: Moysés 4.8 (p. 109); Hecht 10.2 (abertura circular e resolução)"
      ],
      "a": "F4-4.4-T2"
     },
     {
-     "t": "Abertura circular e critério de Rayleigh",
+     "t": "Redes de difração, raios X e holografia",
      "d": [
-      "Critério de Rayleigh",
-      "Abertura circular, quando apropriado",
-      "Difração de Fraunhofer × Fresnel, qualitativo",
-      "Conexão Fourier–difração como extensão futura"
+      "Múltiplas fendas e rede de difração",
+      "Dispersão e poder separador da rede",
+      "Difração de raios X: lei de Bragg",
+      "Holografia (ideia)"
+     ],
+     "sec": [
+      "Redes e raios X: Moysés 4.9–4.12 (p. 113–133); Hecht 10.2 (múltiplas fendas e rede) e 13.3 (p. 623)"
      ],
      "a": "F4-4.4-T3"
     }
    ],
    "e": 1,
-   "n": "",
+   "n": "cobre 4.3 e 4.4",
    "ed": [
     [
-     "Fenda simples",
-     "Redes de difração",
-     "Limite de resolução",
+     "Superposição de ondas de mesma frequência",
+     "Fasores e diferença de fase",
+     "Diferença de caminho óptico",
+     "Fontes coerentes e incoerentes",
+     "Dupla fenda: posição das franjas",
+     "Distribuição de intensidade I(θ)",
+     "Young e a natureza ondulatória da luz",
+     "Inversão de fase na reflexão",
+     "Filmes finos: cores e espessura",
+     "Cunha de ar e anéis de Newton",
+     "Revestimento antirreflexo",
+     "Interferômetro de Michelson",
+     "Fabry–Pérot e interferência de múltiplos feixes",
+     "Coerência temporal e espacial",
+     "LIGO: medindo 10⁻¹⁸ m",
+     "Princípio de Huygens–Fresnel",
+     "Zonas de Fresnel (ideia) e Fresnel × Fraunhofer",
+     "Fenda simples: mínimos e intensidade",
+     "Abertura retangular",
+     "Abertura circular e disco de Airy",
      "Critério de Rayleigh",
-     "Abertura circular, quando apropriado",
-     "Difração de Fraunhofer × Fresnel, qualitativo",
-     "Conexão Fourier–difração como extensão futura"
+     "Limite de resolução do olho, da câmera e do telescópio",
+     "Múltiplas fendas e rede de difração",
+     "Dispersão e poder separador da rede",
+     "Difração de raios X: lei de Bragg",
+     "Holografia (ideia)"
     ]
    ],
    "ea": [
@@ -512,27 +699,41 @@
   "4.5": {
    "t": [
     {
-     "t": "Polarização linear e lei de Malus",
+     "t": "Estados de polarização e a lei de Malus",
      "d": [
-      "Polarização linear",
-      "Polarizadores",
-      "Lei de Malus"
+      "Polarização linear, circular e elíptica",
+      "Polarizadores e dicroísmo",
+      "Lei de Malus",
+      "Polarização por espalhamento: o azul do céu"
+     ],
+     "sec": [
+      "Polarização: Moysés 5.3 (p. 144); Hecht 8.1–8.3 (p. 325–335), 8.5 (p. 344) e 4.2 (Rayleigh, p. 86)"
      ],
      "a": "F4-4.5-T1"
     },
     {
-     "t": "Polarização por reflexão e espalhamento",
+     "t": "Fórmulas de Fresnel, Brewster e reflexão total frustrada",
      "d": [
-      "Polarização por reflexão",
-      "Polarização por espalhamento: a luz do céu",
-      "Estados de polarização em nível introdutório"
+      "Condições de contorno e fórmulas de Fresnel",
+      "Refletividade",
+      "Ângulo de Brewster",
+      "Onda evanescente e reflexão total frustrada"
+     ],
+     "sec": [
+      "Interfaces: Moysés 5.5–5.10 (p. 152–170); Hecht 4.6 (p. 111) e 8.6 (p. 348)"
      ],
      "a": "F4-4.5-T2"
     },
     {
-     "t": "Birrefringência e atividade óptica (extensão)",
+     "t": "Birrefringência, lâminas de onda e atividade óptica",
      "d": [
-      "Birrefringência e atividade óptica (extensão)"
+      "Birrefringência",
+      "Lâminas de quarto e de meia onda",
+      "Atividade óptica",
+      "Cristais líquidos e telas"
+     ],
+     "sec": [
+      "Birrefringência: Moysés 5.4 (p. 149); Hecht 8.4 (p. 336), 8.7 (p. 352), 8.10 (p. 360) e 8.12 (p. 370)"
      ],
      "a": "F4-4.5-T3"
     }
@@ -541,13 +742,18 @@
    "n": "",
    "ed": [
     [
-     "Polarização linear",
-     "Polarizadores",
+     "Polarização linear, circular e elíptica",
+     "Polarizadores e dicroísmo",
      "Lei de Malus",
-     "Polarização por reflexão",
-     "Polarização por espalhamento: a luz do céu",
-     "Estados de polarização em nível introdutório",
-     "Birrefringência e atividade óptica (extensão)"
+     "Polarização por espalhamento: o azul do céu",
+     "Condições de contorno e fórmulas de Fresnel",
+     "Refletividade",
+     "Ângulo de Brewster",
+     "Onda evanescente e reflexão total frustrada",
+     "Birrefringência",
+     "Lâminas de quarto e de meia onda",
+     "Atividade óptica",
+     "Cristais líquidos e telas"
     ]
    ],
    "ea": [
@@ -557,116 +763,177 @@
   "4.6": {
    "t": [
     {
-     "t": "Postulados e simultaneidade",
+     "t": "Do éter a Einstein: Michelson–Morley e os postulados",
      "d": [
-      "Postulados",
-      "Simultaneidade"
+      "Relatividade de Galileu e o problema do eletromagnetismo",
+      "O experimento de Michelson–Morley",
+      "Os postulados de Einstein"
+     ],
+     "sec": [
+      "Princípio e Michelson–Morley: Moysés 6.1–6.2 (p. 175–182); Eisberg apêndice A (p. 829)"
      ],
      "a": "F4-4.6-T1"
     },
     {
-     "t": "Dilatação do tempo e contração do comprimento",
+     "t": "Relatividade da simultaneidade e transformação de Lorentz",
      "d": [
-      "Dilatação do tempo",
-      "Contração do comprimento"
+      "Relatividade da simultaneidade",
+      "Dedução da transformação de Lorentz",
+      "Limite clássico: Galileu de volta"
+     ],
+     "sec": [
+      "Lorentz: Moysés 6.3–6.4 (p. 183–190)"
      ],
      "a": "F4-4.6-T2"
     },
     {
-     "t": "Transformações de Lorentz e composição de velocidades",
+     "t": "Dilatação do tempo, contração e composição de velocidades",
      "d": [
-      "Transformações de Lorentz",
+      "Relógio de luz e dilatação do tempo",
+      "Múons atravessando a atmosfera",
+      "Contração do comprimento",
       "Composição relativística de velocidades"
+     ],
+     "sec": [
+      "Efeitos cinemáticos: Moysés 6.5–6.6 (p. 191–198)"
      ],
      "a": "F4-4.6-T3"
     },
     {
-     "t": "Diagramas espaço-tempo e paradoxo dos gêmeos",
+     "t": "Espaço-tempo: intervalo, diagramas de Minkowski e gêmeos",
      "d": [
-      "Diagramas espaço-tempo"
+      "Intervalo e tempo próprio",
+      "Diagramas de Minkowski e cone de luz",
+      "Causalidade",
+      "Paradoxo dos gêmeos",
+      "Efeito Doppler relativístico"
+     ],
+     "sec": [
+      "Espaço-tempo: Moysés 6.7 (p. 199), 6.8 (p. 203) e 6.12 (p. 219)"
      ],
      "a": "F4-4.6-T4"
     },
     {
-     "t": "Momento, energia relativísticos e E = mc²",
+     "t": "Momento, energia e E = mc²",
      "d": [
-      "Energia e momento relativísticos",
-      "`E = mc²` e energia de ligação"
+      "Momento relativístico",
+      "Energia relativística e energia de repouso",
+      "Relação E² = p²c² + m²c⁴",
+      "Inércia da energia e partículas sem massa"
+     ],
+     "sec": [
+      "Dinâmica: Moysés 6.9–6.11 (p. 208–218)"
      ],
      "a": "F4-4.6-T5"
-    },
-    {
-     "t": "Efeito Doppler relativístico",
-     "d": [
-      "Efeito Doppler relativístico",
-      "Paradoxo dos gêmeos"
-     ],
-     "a": "F4-4.6-T6"
     }
    ],
    "e": 2,
-   "n": "E1: cinemática relativística · E2: dinâmica relativística",
+   "n": "E1: cinemática relativística · E2: espaço-tempo e dinâmica relativística",
    "ed": [
     [
-     "Postulados",
-     "Simultaneidade",
-     "Dilatação do tempo",
+     "Relatividade de Galileu e o problema do eletromagnetismo",
+     "O experimento de Michelson–Morley",
+     "Os postulados de Einstein",
+     "Relatividade da simultaneidade",
+     "Dedução da transformação de Lorentz",
+     "Limite clássico: Galileu de volta",
+     "Relógio de luz e dilatação do tempo",
+     "Múons atravessando a atmosfera",
      "Contração do comprimento",
-     "Transformações de Lorentz",
      "Composição relativística de velocidades"
     ],
     [
-     "Energia e momento relativísticos",
-     "`E = mc²` e energia de ligação",
-     "Efeito Doppler relativístico",
+     "Intervalo e tempo próprio",
+     "Diagramas de Minkowski e cone de luz",
+     "Causalidade",
      "Paradoxo dos gêmeos",
-     "Diagramas espaço-tempo"
+     "Efeito Doppler relativístico",
+     "Momento relativístico",
+     "Energia relativística e energia de repouso",
+     "Relação E² = p²c² + m²c⁴",
+     "Inércia da energia e partículas sem massa"
     ]
    ],
    "ea": [
     "F4-4.6-E1",
     "F4-4.6-E2"
+   ],
+   "x": [
+    "Exercícios: cinemática relativística",
+    "Exercícios: espaço-tempo e dinâmica relativística"
    ]
   },
   "4.7": {
    "t": [
     {
-     "t": "Corpo negro e catástrofe ultravioleta",
+     "t": "Radiação térmica e a catástrofe ultravioleta",
      "d": [
-      "Corpo negro",
-      "Lei de Planck",
-      "Wien",
-      "Stefan–Boltzmann",
-      "Catástrofe ultravioleta"
+      "Radiação térmica e corpo negro",
+      "Modos numa cavidade e equipartição",
+      "Rayleigh–Jeans e a catástrofe ultravioleta"
+     ],
+     "sec": [
+      "Radiação térmica: Eisberg 1-2 a 1-3 (p. 20–31); Moysés 7.1 (p. 245)"
      ],
      "a": "F4-4.7-T1"
     },
     {
-     "t": "Lei de Planck e quantização",
+     "t": "A hipótese de Planck: quantização, Wien e Stefan–Boltzmann",
      "d": [
-      "Quantização"
+      "Energia quantizada: ε = hν",
+      "A distribuição de Planck",
+      "Leis de Wien e de Stefan–Boltzmann como consequências"
+     ],
+     "sec": [
+      "Planck: Moysés 7.2 (p. 246); Eisberg 1-4 a 1-7 (p. 32–42); Feynman III 4 (espectro de corpo negro, 4–9)"
      ],
      "a": "F4-4.7-T2"
     },
     {
-     "t": "Calor específico dos sólidos: Einstein, 1907",
+     "t": "O efeito fotoelétrico e o fóton de Einstein",
      "d": [
-      "Calor específico dos sólidos como evidência quântica (Einstein, 1907)"
+      "O que a teoria ondulatória previa",
+      "Função trabalho e potencial de frenagem",
+      "E = hν − φ: a hipótese de Einstein",
+      "Millikan confirma"
+     ],
+     "sec": [
+      "Fotoelétrico: Moysés 7.3 (p. 249); Eisberg 2-2 a 2-3 (p. 51–58)"
      ],
      "a": "F4-4.7-T3"
+    },
+    {
+     "t": "Efeito Compton, raios X e criação de pares",
+     "d": [
+      "Momento do fóton: p = h/λ",
+      "Dedução do deslocamento Compton",
+      "Produção de raios X",
+      "Produção e aniquilação de pares"
+     ],
+     "sec": [
+      "Compton e pares: Moysés 7.4 (p. 254); Eisberg 2-4 a 2-7 (p. 59–74)"
+     ],
+     "a": "F4-4.7-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Corpo negro",
-     "Lei de Planck",
-     "Wien",
-     "Stefan–Boltzmann",
-     "Catástrofe ultravioleta",
-     "Quantização",
-     "Calor específico dos sólidos como evidência quântica (Einstein, 1907)"
+     "Radiação térmica e corpo negro",
+     "Modos numa cavidade e equipartição",
+     "Rayleigh–Jeans e a catástrofe ultravioleta",
+     "Energia quantizada: ε = hν",
+     "A distribuição de Planck",
+     "Leis de Wien e de Stefan–Boltzmann como consequências",
+     "O que a teoria ondulatória previa",
+     "Função trabalho e potencial de frenagem",
+     "E = hν − φ: a hipótese de Einstein",
+     "Millikan confirma",
+     "Momento do fóton: p = h/λ",
+     "Dedução do deslocamento Compton",
+     "Produção de raios X",
+     "Produção e aniquilação de pares"
     ]
    ],
    "ea": [
@@ -676,79 +943,98 @@
   "4.8": {
    "t": [
     {
-     "t": "Efeito fotoelétrico",
+     "t": "De Thomson a Rutherford: a descoberta do núcleo",
      "d": [
-      "Efeito fotoelétrico"
+      "O modelo de Thomson",
+      "Espalhamento de partículas alfa",
+      "A seção de choque de Rutherford (ideia)",
+      "Por que o átomo clássico colapsaria"
+     ],
+     "sec": [
+      "Rutherford: Moysés 7.5 (p. 257); Eisberg 4-1 a 4-3 (p. 123–134)"
      ],
      "a": "F4-4.8-T1"
     },
     {
-     "t": "Fóton, Compton e dualidade onda-partícula",
+     "t": "Espectros atômicos e o modelo de Bohr",
      "d": [
-      "Energia e momento do fóton",
-      "Espalhamento Compton",
-      "Dualidade onda-partícula"
+      "Séries espectrais e Rydberg",
+      "Os postulados de Bohr",
+      "Níveis do hidrogênio e raio de Bohr",
+      "Franck–Hertz e o princípio da correspondência"
+     ],
+     "sec": [
+      "Bohr: Moysés 7.6–7.7 (p. 260–271); Eisberg 4-4 a 4-11 (p. 135–159)"
      ],
      "a": "F4-4.8-T2"
-    },
-    {
-     "t": "Produção e aniquilação de pares",
-     "d": [
-      "Produção e aniquilação de pares"
-     ],
-     "a": "F4-4.8-T3"
     }
    ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Efeito fotoelétrico",
-     "Energia e momento do fóton",
-     "Espalhamento Compton",
-     "Dualidade onda-partícula",
-     "Produção e aniquilação de pares"
-    ]
-   ],
-   "ea": [
-    "F4-4.8-E1"
-   ]
+   "e": 0,
+   "n": "exercícios junto com 4.9",
+   "ea": []
   },
   "4.9": {
    "t": [
     {
-     "t": "de Broglie e interferência de matéria",
+     "t": "De Broglie e a difração de elétrons",
      "d": [
-      "De Broglie",
-      "Interferência de matéria"
+      "λ = h/p",
+      "Davisson–Germer",
+      "Bohr reinterpretado: ondas estacionárias na órbita"
+     ],
+     "sec": [
+      "De Broglie: Moysés 7.8 (p. 272); Eisberg 3-1 (p. 87); Feynman III 2 (difração em um cristal, 2–4)"
      ],
      "a": "F4-4.9-T1"
     },
     {
-     "t": "Incerteza e pacotes de onda",
+     "t": "Dualidade: a dupla fenda partícula por partícula",
      "d": [
-      "Princípio de incerteza",
-      "Pacotes de onda em nível introdutório"
+      "Projéteis, ondas e elétrons",
+      "Observar o elétron destrói a interferência",
+      "Amplitudes de probabilidade e a interpretação de Born"
+     ],
+     "sec": [
+      "Dualidade: Moysés 8.1–8.2 (p. 283–290); Feynman III 1 (1–1 a 1–10) e 3 (3–1 a 3–7); Eisberg 3-2 (p. 94)"
      ],
      "a": "F4-4.9-T2"
     },
     {
-     "t": "Davisson–Germer e a difração de elétrons",
+     "t": "Pacotes de onda e a relação de incerteza",
      "d": [
-      "Davisson–Germer e a difração de elétrons como experimento"
+      "Velocidade de fase e de grupo",
+      "Pacotes de onda: Δx·Δk",
+      "Relação de incerteza de Heisenberg",
+      "Consequências: tamanho do átomo e energia de ponto zero"
+     ],
+     "sec": [
+      "Incerteza: Moysés 8.10 (p. 315); Eisberg 3-3 a 3-5 (p. 97–113); Hecht 7.2 (velocidade de grupo, p. 294); Feynman III 2 (2–2 a 2–7)"
      ],
      "a": "F4-4.9-T3"
     }
    ],
    "e": 1,
-   "n": "",
+   "n": "cobre 4.8 e 4.9",
    "ed": [
     [
-     "De Broglie",
-     "Interferência de matéria",
-     "Princípio de incerteza",
-     "Pacotes de onda em nível introdutório",
-     "Davisson–Germer e a difração de elétrons como experimento"
+     "O modelo de Thomson",
+     "Espalhamento de partículas alfa",
+     "A seção de choque de Rutherford (ideia)",
+     "Por que o átomo clássico colapsaria",
+     "Séries espectrais e Rydberg",
+     "Os postulados de Bohr",
+     "Níveis do hidrogênio e raio de Bohr",
+     "Franck–Hertz e o princípio da correspondência",
+     "λ = h/p",
+     "Davisson–Germer",
+     "Bohr reinterpretado: ondas estacionárias na órbita",
+     "Projéteis, ondas e elétrons",
+     "Observar o elétron destrói a interferência",
+     "Amplitudes de probabilidade e a interpretação de Born",
+     "Velocidade de fase e de grupo",
+     "Pacotes de onda: Δx·Δk",
+     "Relação de incerteza de Heisenberg",
+     "Consequências: tamanho do átomo e energia de ponto zero"
     ]
    ],
    "ea": [
@@ -758,42 +1044,76 @@
   "4.10": {
    "t": [
     {
-     "t": "Função de onda e interpretação probabilística",
+     "t": "Estados quânticos: a polarização do fóton",
      "d": [
-      "Função de onda",
-      "Interpretação probabilística"
+      "Estados de polarização como vetores",
+      "Observação binária e probabilidade",
+      "Observáveis e autovalores",
+      "Mudança de base"
+     ],
+     "sec": [
+      "Vetores de estado: Moysés 8.3–8.8 (p. 291–310); Feynman III 5 (5–1 a 5–13)"
      ],
      "a": "F4-4.10-T1"
     },
     {
-     "t": "Poço infinito e estados estacionários",
+     "t": "A equação de Schrödinger e a interpretação de Born",
      "d": [
-      "Estados estacionários",
-      "Poço infinito"
+      "Argumentos para a equação",
+      "Interpretação estatística de Born",
+      "Normalização"
+     ],
+     "sec": [
+      "Equação: Moysés 7.9 (p. 275) e 9.1 (p. 333); Eisberg 5-2 a 5-3 (p. 174–188); Griffiths 1.1–1.4 (PDF p. 16–31); Feynman III 16 (16–12)"
      ],
      "a": "F4-4.10-T2"
     },
     {
-     "t": "Barreiras e tunelamento",
+     "t": "Operadores, valores esperados e corrente de probabilidade",
      "d": [
-      "Barreiras",
-      "Tunelamento",
-      "Oscilador harmônico como extensão"
+      "Operadores posição e momento",
+      "Valores esperados",
+      "Teorema de Ehrenfest",
+      "Corrente e conservação da probabilidade"
+     ],
+     "sec": [
+      "Operadores: Moysés 9.2–9.6 (p. 337–346); Eisberg 5-4 (p. 189); Griffiths 1.5 (PDF p. 32)"
      ],
      "a": "F4-4.10-T3"
+    },
+    {
+     "t": "Estados estacionários e a partícula livre",
+     "d": [
+      "Separação de variáveis e equação independente do tempo",
+      "Estados estacionários",
+      "Condições sobre a função de onda",
+      "Partícula livre e pacotes"
+     ],
+     "sec": [
+      "Estacionários: Moysés 9.7 (p. 347) e 10.1 (p. 359); Eisberg 5-5 a 5-7 (p. 200–215) e 6-2 (p. 234); Griffiths 2.1 e 2.4 (PDF p. 43, 74)"
+     ],
+     "a": "F4-4.10-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Função de onda",
-     "Interpretação probabilística",
+     "Estados de polarização como vetores",
+     "Observação binária e probabilidade",
+     "Observáveis e autovalores",
+     "Mudança de base",
+     "Argumentos para a equação",
+     "Interpretação estatística de Born",
+     "Normalização",
+     "Operadores posição e momento",
+     "Valores esperados",
+     "Teorema de Ehrenfest",
+     "Corrente e conservação da probabilidade",
+     "Separação de variáveis e equação independente do tempo",
      "Estados estacionários",
-     "Poço infinito",
-     "Barreiras",
-     "Tunelamento",
-     "Oscilador harmônico como extensão"
+     "Condições sobre a função de onda",
+     "Partícula livre e pacotes"
     ]
    ],
    "ea": [
@@ -803,87 +1123,162 @@
   "4.11": {
    "t": [
     {
-     "t": "Espectros e modelo de Bohr",
+     "t": "O poço infinito: a origem da quantização",
      "d": [
-      "Espectros",
-      "Modelo de Bohr como ponte histórica"
+      "Condições de contorno",
+      "Autofunções e níveis de energia",
+      "Estados estacionários e superposição"
+     ],
+     "sec": [
+      "Poço infinito: Moysés 10.3 (p. 369); Eisberg 6-8 (p. 275); Griffiths 2.2 (PDF p. 49)"
      ],
      "a": "F4-4.11-T1"
     },
     {
-     "t": "Átomo de hidrogênio e números quânticos",
+     "t": "Poço finito e estados ligados",
      "d": [
-      "Átomo de hidrogênio",
-      "Níveis de energia",
-      "Números quânticos em nível introdutório"
+      "Solução por regiões",
+      "Equação transcendental e solução gráfica",
+      "Penetração na região proibida",
+      "Pontos quânticos"
+     ],
+     "sec": [
+      "Poço finito: Moysés 10.3 (p. 369); Eisberg 6-7 (p. 270) e apêndices F–G; Griffiths 2.6 (PDF p. 93)"
      ],
      "a": "F4-4.11-T2"
     },
     {
-     "t": "Spin, exclusão e tabela periódica",
+     "t": "Degrau, barreira e tunelamento",
      "d": [
-      "Spin, princípio de exclusão e a tabela periódica"
+      "Degrau de potencial: reflexão quântica",
+      "Coeficientes de reflexão e transmissão",
+      "Barreira retangular e tunelamento",
+      "Decaimento alfa e microscópio de tunelamento"
+     ],
+     "sec": [
+      "Degrau e barreira: Moysés 10.2 e 10.4 (p. 361, 379); Eisberg 6-3 a 6-6 (p. 241–269)"
      ],
      "a": "F4-4.11-T3"
+    },
+    {
+     "t": "O oscilador harmônico quântico",
+     "d": [
+      "Níveis igualmente espaçados",
+      "Energia de ponto zero",
+      "Funções de onda e limite clássico",
+      "Vibração de moléculas"
+     ],
+     "sec": [
+      "Oscilador: Eisberg 6-9 (p. 284) e apêndice H; Griffiths 2.3 (PDF p. 57, parte analítica)"
+     ],
+     "a": "F4-4.11-T4"
     }
    ],
-   "e": 1,
-   "n": "",
+   "e": 2,
+   "n": "E1: poços e estados ligados · E2: barreira, tunelamento e oscilador",
    "ed": [
     [
-     "Espectros",
-     "Modelo de Bohr como ponte histórica",
-     "Átomo de hidrogênio",
-     "Níveis de energia",
-     "Números quânticos em nível introdutório",
-     "Spin, princípio de exclusão e a tabela periódica"
+     "Condições de contorno",
+     "Autofunções e níveis de energia",
+     "Estados estacionários e superposição",
+     "Solução por regiões",
+     "Equação transcendental e solução gráfica",
+     "Penetração na região proibida",
+     "Pontos quânticos"
+    ],
+    [
+     "Degrau de potencial: reflexão quântica",
+     "Coeficientes de reflexão e transmissão",
+     "Barreira retangular e tunelamento",
+     "Decaimento alfa e microscópio de tunelamento",
+     "Níveis igualmente espaçados",
+     "Energia de ponto zero",
+     "Funções de onda e limite clássico",
+     "Vibração de moléculas"
     ]
    ],
    "ea": [
-    "F4-4.11-E1"
+    "F4-4.11-E1",
+    "F4-4.11-E2"
+   ],
+   "x": [
+    "Exercícios: poços e estados ligados",
+    "Exercícios: barreira, tunelamento e oscilador"
    ]
   },
   "4.12": {
    "t": [
     {
-     "t": "Radioatividade e decaimento exponencial",
+     "t": "O átomo de hidrogênio: níveis e números quânticos",
      "d": [
-      "Radioatividade",
-      "Decaimento exponencial",
-      "Datação por carbono-14"
+      "Schrödinger em três dimensões",
+      "Separação em coordenadas esféricas (ideia)",
+      "Números quânticos n, l, m e degenerescência",
+      "Estado fundamental"
+     ],
+     "sec": [
+      "Hidrogênio: Moysés 9.8 e 10.5 (p. 351, 387); Eisberg 7-1 a 7-5 (p. 301–312); Griffiths 4.1–4.2 (PDF p. 171, 185)"
      ],
      "a": "F4-4.12-T1"
     },
     {
-     "t": "Energia de ligação, fissão e fusão",
+     "t": "Orbitais, densidade de probabilidade e momento angular",
      "d": [
-      "Energia de ligação",
-      "Fissão",
-      "Fusão",
-      "Reações nucleares"
+      "Densidade de probabilidade radial",
+      "Forma dos orbitais",
+      "Momento angular orbital quantizado"
+     ],
+     "sec": [
+      "Orbitais: Eisberg 7-6 a 7-8 (p. 313–331); Griffiths 4.3 (PDF p. 201); Feynman III 19 (19–10 a 19–13)"
      ],
      "a": "F4-4.12-T2"
     },
     {
-     "t": "Panorama de partículas",
+     "t": "Stern–Gerlach e o spin do elétron",
      "d": [
-      "Panorama introdutório de partículas, sem transformar o módulo em catálogo"
+      "Momento de dipolo magnético orbital",
+      "O experimento de Stern–Gerlach",
+      "Spin 1/2",
+      "Filtros de Stern–Gerlach em série"
+     ],
+     "sec": [
+      "Spin: Eisberg 8-2 a 8-3 (p. 345–356); Moysés 10.6 (p. 393); Feynman III 5 (5–1 a 5–8); Griffiths 4.4 (PDF p. 212)"
      ],
      "a": "F4-4.12-T3"
+    },
+    {
+     "t": "Exclusão de Pauli e a tabela periódica",
+     "d": [
+      "Partículas idênticas: bósons e férmions",
+      "Princípio de exclusão",
+      "Camadas e a tabela periódica",
+      "Raios X característicos"
+     ],
+     "sec": [
+      "Exclusão: Eisberg 9-2, 9-3, 9-7, 9-8 (p. 388–433); Moysés 10.6 (p. 393); Griffiths 5.1–5.2 (PDF p. 252, 267); Feynman III 4 (4–13) e 19 (19–14)"
+     ],
+     "a": "F4-4.12-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Radioatividade",
-     "Decaimento exponencial",
-     "Datação por carbono-14",
-     "Energia de ligação",
-     "Fissão",
-     "Fusão",
-     "Reações nucleares",
-     "Panorama introdutório de partículas, sem transformar o módulo em catálogo"
+     "Schrödinger em três dimensões",
+     "Separação em coordenadas esféricas (ideia)",
+     "Números quânticos n, l, m e degenerescência",
+     "Estado fundamental",
+     "Densidade de probabilidade radial",
+     "Forma dos orbitais",
+     "Momento angular orbital quantizado",
+     "Momento de dipolo magnético orbital",
+     "O experimento de Stern–Gerlach",
+     "Spin 1/2",
+     "Filtros de Stern–Gerlach em série",
+     "Partículas idênticas: bósons e férmions",
+     "Princípio de exclusão",
+     "Camadas e a tabela periódica",
+     "Raios X característicos"
     ]
    ],
    "ea": [
@@ -893,32 +1288,77 @@
   "4.13": {
    "t": [
     {
-     "t": "Bandas de energia: condutores, isolantes e semicondutores",
+     "t": "Emissão estimulada e o laser",
      "d": [
-      "Bandas de energia",
-      "Condutores, isolantes e semicondutores"
+      "Absorção, emissão espontânea e estimulada",
+      "Inversão de população",
+      "Como funciona o laser"
+     ],
+     "sec": [
+      "Laser: Eisberg 8-7 (p. 369) e 11-7 (p. 499); Hecht 13.1 (p. 581)"
      ],
      "a": "F4-4.13-T1"
     },
     {
-     "t": "Dopagem, junção p-n, diodo, LED e célula solar",
+     "t": "Bandas de energia e semicondutores",
      "d": [
-      "Dopagem e junção p-n",
-      "Diodo, LED e célula solar (qualitativo)"
+      "Elétrons em cristais: de níveis a bandas",
+      "Condutores, isolantes e semicondutores",
+      "Dopagem, junção p-n, diodo, LED e célula solar"
+     ],
+     "sec": [
+      "Sólidos: Moysés 10.7 (p. 395); Eisberg 13-3, 13-8, 13-9 (p. 565, 587, 593); Feynman III 14 (14–1 a 14–11)"
      ],
      "a": "F4-4.13-T2"
     },
     {
-     "t": "Laser e emissão estimulada",
+     "t": "O núcleo: energia de ligação e radioatividade",
      "d": [
-      "Laser e emissão estimulada"
+      "Tamanho, massa e energia de ligação",
+      "Decaimentos alfa, beta e gama",
+      "Decaimento exponencial e meia-vida",
+      "Datação por carbono-14"
+     ],
+     "sec": [
+      "Núcleo: Eisberg 15-2, 15-4, 15-5 (p. 643–665) e 16-2 a 16-5 (p. 698–731)"
      ],
      "a": "F4-4.13-T3"
+    },
+    {
+     "t": "Fissão, fusão e um panorama das partículas",
+     "d": [
+      "Fissão e reatores",
+      "Fusão e a energia das estrelas",
+      "Interações fundamentais e quarks"
+     ],
+     "sec": [
+      "Fissão e fusão: Eisberg 16-9 a 16-10 (p. 751–763); partículas: Eisberg 17-7 e 17-9 (p. 810, 818)"
+     ],
+     "a": "F4-4.13-T4"
     }
    ],
-   "e": 0,
-   "n": "módulo introdutório; problemas qualitativos no próprio vídeo",
-   "ea": []
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Absorção, emissão espontânea e estimulada",
+     "Inversão de população",
+     "Como funciona o laser",
+     "Elétrons em cristais: de níveis a bandas",
+     "Condutores, isolantes e semicondutores",
+     "Dopagem, junção p-n, diodo, LED e célula solar",
+     "Tamanho, massa e energia de ligação",
+     "Decaimentos alfa, beta e gama",
+     "Decaimento exponencial e meia-vida",
+     "Datação por carbono-14",
+     "Fissão e reatores",
+     "Fusão e a energia das estrelas",
+     "Interações fundamentais e quarks"
+    ]
+   ],
+   "ea": [
+    "F4-4.13-E1"
+   ]
   }
  }
 }

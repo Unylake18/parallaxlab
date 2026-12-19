@@ -126,19 +126,19 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | F3-3.12 | 6.13 | Circuitos de corrente alternada |
 | F3-3.13 | 6.14 | Materiais magnéticos |
 | F3-3.14 | 6.12 | Equações de Maxwell, ondas e radiação |
-| F4-4.1 | 7.1 | Ondas eletromagnéticas e luz |
-| F4-4.2 | 7.2 | Óptica geométrica |
-| F4-4.3 | 7.3 | Interferência óptica |
+| F4-4.1 | 7.1 | Luz, reflexão, refração e Fermat |
+| F4-4.2 | 7.2 | Espelhos, lentes e instrumentos ópticos |
+| F4-4.3 | 7.3 | Interferência |
 | F4-4.4 | 7.4 | Difração |
-| F4-4.5 | 7.5 | Polarização |
-| F4-4.6 | 7.6 | Relatividade especial |
-| F4-4.7 | 7.7 | Radiação térmica e nascimento da física quântica |
-| F4-4.8 | 7.8 | Fótons |
-| F4-4.9 | 7.9 | Ondas de matéria |
-| F4-4.10 | 7.10 | Introdução à equação de Schrödinger |
-| F4-4.11 | 7.11 | Estrutura atômica |
-| F4-4.12 | 7.12 | Física nuclear e partículas — introdução |
-| F4-4.13 | 7.13 | Sólidos e semicondutores — introdução |
+| F4-4.5 | 7.5 | Polarização e a luz nas interfaces |
+| F4-4.6 | 7.6 | Relatividade restrita |
+| F4-4.7 | 7.7 | Corpo negro e fótons |
+| F4-4.8 | 7.14 | O átomo nuclear e o modelo de Bohr |
+| F4-4.9 | 7.9 | Ondas de matéria e o princípio da incerteza |
+| F4-4.10 | 7.10 | A equação de Schrödinger |
+| F4-4.11 | 7.15 | Sistemas quânticos em uma dimensão |
+| F4-4.12 | 7.11 | Átomo de hidrogênio, spin e tabela periódica |
+| F4-4.13 | 7.12 | Física moderna aplicada: laser, sólidos e núcleo |
 | ET-1.1 | ET 1.1 | Forças como vetores e o Sistema Internacional |
 | ET-1.2 | ET 1.2 | Vetores cartesianos e forças no espaço |
 | ET-1.3 | ET 1.3 | Equilíbrio de uma partícula |
