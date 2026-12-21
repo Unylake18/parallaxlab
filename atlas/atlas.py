@@ -214,7 +214,10 @@ def incorporar(data: dict, plans: dict, marcas: list[dict]) -> list[str]:
             if prev:
                 drop.add(prev)
             item.pop("ok", None); log.append(f"{o['slot']}: sem vídeo"); continue
-        vid = (o.get("id") or "").strip() or prev or f"novo_{disp}-{sl}"
+        yi = n if is_t else len(pl["t"]) + n
+        yts, ea = pl.get("yts") or [], pl.get("ea") or []
+        vid = ((o.get("id") or "").strip() or prev or (yts[yi] if yi < len(yts) else "")
+               or item.get("a") or (ea[n] if not is_t and n < len(ea) else "") or f"novo_{dk}_{disp}-{sl}")
         item["ok"] = vid
         v = next((v for v in data["vids"] if v["id"] == vid), None)
         if not v and prev:

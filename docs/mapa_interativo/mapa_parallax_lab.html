@@ -1328,7 +1328,7 @@ function applyOV(){
       item = pl.x[n]; if (typeof item === 'string') item = pl.x[n] = {t: item === 'Integrador do módulo' ? 'Exercícios integradores do módulo ' + disp : item}; }
     const prev = item.ok;
     if (o.s === 'sem') { if (prev) drop.add(prev); delete item.ok; return; }
-    const id = (o.id && String(o.id).trim()) || prev || ('novo_' + disp + '-' + sl);
+    const yi = isT ? n : pl.t.length + n, id = (o.id && String(o.id).trim()) || prev || (pl.yts && pl.yts[yi]) || item.a || (pl.ea || [])[n] || ('novo_' + dk + '_' + disp + '-' + sl);
     item.ok = id;
     let v = DATA.vids.find(x => x.id === id);
     if (!v && prev) { v = DATA.vids.find(x => x.id === prev); if (v) v.id = id; }
