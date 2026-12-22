@@ -7,6 +7,7 @@ var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', 
 
 const DATA = __DATA__;
 const PLANS = __PLANS__;
+const PRIO = __PRIO__;
 const planOf = (k, disp) => (PLANS[k] || {})[disp] || null;
 const isRe = x => typeof x !== 'string' && x.r;
 const YTN = (p, i) => (p.yts && p.yts[i]) || 'yt_ a reservar';
@@ -180,7 +181,7 @@ function discView(d){
   return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
 function overview(){
-  return `<section class="view">${planosH()}${discCards()}${dadosH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+  return `<section class="view">${planosH()}${prioH()}${discCards()}${dadosH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
 }
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
@@ -1045,3 +1046,33 @@ document.addEventListener('click', e => {
   const el = document.getElementById('dados'); if (el) { const y = scrollY; el.outerHTML = dadosH(); scrollTo(0, y); }
 });
 document.addEventListener('change', e => { const x = e.target.closest('[data-dsel]'); if (!x) return; DS.d = x.value; const el = document.getElementById('dados'); if (el) el.outerHTML = dadosH(); });
+
+/* ===== Prioridade: ranking das trilhas e rotação (notas em dados/prioridade.json; Feitos e Custo vêm das marcações) ===== */
+var PRIO_ALL = false;
+function prioCalc(){
+  const C = (PRIO && PRIO.criterios) || [], N = (PRIO && PRIO.notas) || {};
+  return DATA.discs.filter(d => N[d.key]).map(d => {
+    const sl = slotsOf(d), st = sl.map(x => slotState(x.slot, x.ok)), tot = sl.length;
+    const ent = st.filter(x => x === 'entregue').length, prod = st.filter(x => x === 'producao').length, feitos = ent + prod, rest = tot - feitos;
+    const sc = Object.assign({}, N[d.key], {cus: Math.min(5, (rest <= 40 ? 5 : rest <= 50 ? 4 : rest <= 60 ? 3 : rest <= 70 ? 2 : 1) + (N[d.key].cus_aj || 0))});
+    const nota = C.reduce((a, c) => a + c[2] * (sc[c[0]] || 0), 0) / 100;
+    return {k: d.key, tot, ent, prod, feitos, rest, sc, nota};
+  }).filter(r => r.tot && r.rest > 0).sort((a, b) => b.nota - a.nota || a.rest - b.rest);
+}
+function prioH(){
+  if (!PRIO || !PRIO.criterios) return '';
+  const R = prioCalc(), pos = {}; R.forEach((r, i) => pos[r.k] = i + 1);
+  const n2 = x => x.toFixed(2).replace('.', ',');
+  const bar = r => `<span class="prb" title="${r.ent} entregue(s), ${r.prod} em produção, ${r.rest} sem vídeo"><i class="e" style="width:${r.ent / r.tot * 100}%"></i><i class="p" style="width:${r.prod / r.tot * 100}%"></i></span>`;
+  const rot = (PRIO.rotacao || []).map(v => { const rr = v.keys.map(k => R.find(r => r.k === k)).filter(Boolean);
+    return `<div class="prv"><b class="prn">${esc(v.vaga)}</b><div>${rr.map(r => `<button type="button" data-tab="${r.k}" class="prt">${esc(FAM[r.k])}<small>${r.feitos}/${r.tot} · ${pos[r.k]}º</small></button>`).join('')}<p>${esc(v.txt)}</p></div></div>`; }).join('');
+  const C = PRIO.criterios, vis = PRIO_ALL ? R : R.slice(0, 10);
+  const th = `<tr><th>#</th><th>Trilha</th><th>Feitos</th>${C.map(c => `<th class="pc" title="${esc(c[3])} · peso ${c[2]}%">${esc(c[1])}<small>${c[2]}%</small></th>`).join('')}<th>Nota</th></tr>`;
+  const tr = vis.map((r, i) => `<tr${PRIO.rotacao && PRIO.rotacao.some(v => v.keys.includes(r.k)) ? ' class="rot"' : ''}><td class="pi">${i + 1}</td><td><button type="button" data-tab="${r.k}" title="${esc(r.sc.pq || '')}">${esc(FAM[r.k])}</button>${r.sc.pq ? `<small class="pq">${esc(r.sc.pq)}</small>` : ''}</td><td class="pf">${bar(r)}<small>${r.feitos}/${r.tot}</small></td>${C.map(c => `<td class="pc s${r.sc[c[0]]}">${r.sc[c[0]]}</td>`).join('')}<td class="pnt"><b>${n2(r.nota)}</b></td></tr>`).join('');
+  return `<section class="prio" id="prio"><div class="sechr"><h2 class="sech">Prioridade</h2><span class="prd">notas de ${esc(PRIO.data || '')} · feitos ao vivo</span></div>
+<p class="prl">Rotação de lançamentos: uma vaga por vez, em ciclo, cada uma andando um módulo inteiro.</p><div class="prot">${rot}</div>
+<ul class="prg">${(PRIO.regras || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+<div class="ptw"><table class="ptab"><thead>${th}</thead><tbody>${tr}</tbody></table></div>
+<div class="pfoot"><button type="button" class="pmore" data-prall>${PRIO_ALL ? 'Mostrar só as 10 primeiras' : `Ver as ${R.length} trilhas`}</button><small>${esc(PRIO.fontes || '')} Destacadas: trilhas em rotação. Passe o mouse no critério para ver o que ele mede.</small></div></section>`;
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-prall]'); if (!b) return; PRIO_ALL = !PRIO_ALL; const el = document.getElementById('prio'); if (el) { const y = scrollY; el.outerHTML = prioH(); scrollTo(0, y); } });

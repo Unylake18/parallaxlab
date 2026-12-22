@@ -1,0 +1,369 @@
+{
+ "data": "2026-12-22",
+ "criterios": [
+  [
+   "pub",
+   "Público",
+   20,
+   "Em quantos cursos a disciplina é obrigatória"
+  ],
+  [
+   "dem",
+   "Demanda",
+   15,
+   "Views de aulas longas em português"
+  ],
+  [
+   "lac",
+   "Lacuna",
+   15,
+   "Conteúdo velho, fraco ou ausente em português"
+  ],
+  [
+   "vis",
+   "Visual",
+   10,
+   "Quanto Manim + Three.js explicam melhor que lousa"
+  ],
+  [
+   "cus",
+   "Custo",
+   10,
+   "Vídeos que faltam no plano (calculado): até 40 = 5, 41–50 = 4, 51–60 = 3, 61–70 = 2, mais = 1 (+1 na EDO, que reaproveita 18 vídeos)"
+  ],
+  [
+   "sin",
+   "Sinergia",
+   15,
+   "Quanto destrava outras trilhas ou reaproveita vídeos"
+  ],
+  [
+   "mom",
+   "Momento",
+   15,
+   "Padrão da série fechado, episódios prontos e audiência própria"
+  ]
+ ],
+ "notas": {
+  "ga": {
+   "pub": 5,
+   "dem": 5,
+   "lac": 5,
+   "vis": 5,
+   "sin": 5,
+   "mom": 5,
+   "pq": "Aulas em português são de 2014, de lousa; 22 views/dia no EP. 01."
+  },
+  "d13": {
+   "pub": 5,
+   "dem": 5,
+   "lac": 5,
+   "vis": 5,
+   "sin": 5,
+   "mom": 5,
+   "pq": "Sem aula longa animada recente em português; melhor views/dia do canal (38–49)."
+  },
+  "d4": {
+   "pub": 5,
+   "dem": 4,
+   "lac": 3,
+   "vis": 5,
+   "sin": 5,
+   "mom": 4,
+   "pq": "Concorrência universitária pouca (Poli-USP 2017, Uai Física 2024)."
+  },
+  "d6": {
+   "pub": 5,
+   "dem": 4,
+   "lac": 4,
+   "vis": 5,
+   "sin": 4,
+   "mom": 4,
+   "pq": "Universitário em português é a Univesp de 2013, de lousa."
+  },
+  "d9": {
+   "pub": 5,
+   "dem": 4,
+   "lac": 3,
+   "vis": 5,
+   "sin": 5,
+   "mom": 2,
+   "pq": "Depende do Cálculo I; padrão dos Cálculos já existe."
+  },
+  "d8": {
+   "pub": 5,
+   "dem": 5,
+   "lac": 3,
+   "vis": 5,
+   "sin": 5,
+   "mom": 2,
+   "pq": "Demanda enorme, mas saturado (Ferretto, Equaciona, Unicamp)."
+  },
+  "d14": {
+   "pub": 5,
+   "dem": 5,
+   "lac": 4,
+   "vis": 4,
+   "sin": 4,
+   "mom": 1,
+   "pq": "Reaproveita 18 vídeos de outras trilhas; entra depois de Cálculo I e II.",
+   "cus_aj": 1
+  },
+  "d5": {
+   "pub": 4,
+   "dem": 3,
+   "lac": 4,
+   "vis": 5,
+   "sin": 3,
+   "mom": 4,
+   "pq": "Oscilações e ondas prontas; faltam fluidos e calor."
+  },
+  "em": {
+   "pub": 3,
+   "dem": 3,
+   "lac": 4,
+   "vis": 5,
+   "sin": 3,
+   "mom": 3,
+   "pq": "Griffiths: bacharelado em física e algumas elétricas."
+  },
+  "d11": {
+   "pub": 4,
+   "dem": 3,
+   "lac": 3,
+   "vis": 4,
+   "sin": 4,
+   "mom": 2,
+   "pq": "Concorrência recente boa (Matemateca, 2023)."
+  },
+  "cn": {
+   "pub": 4,
+   "dem": 3,
+   "lac": 5,
+   "vis": 4,
+   "sin": 3,
+   "mom": 1,
+   "pq": "Pouco conteúdo atual em português."
+  },
+  "pe": {
+   "pub": 5,
+   "dem": 3,
+   "lac": 4,
+   "vis": 3,
+   "sin": 2,
+   "mom": 1,
+   "pq": "Público enorme, mas foge da identidade física e matemática."
+  },
+  "d7": {
+   "pub": 3,
+   "dem": 1,
+   "lac": 5,
+   "vis": 5,
+   "sin": 3,
+   "mom": 3,
+   "pq": "Aula longa mais vista em português: 1,6 mil views."
+  },
+  "ms": {
+   "pub": 4,
+   "dem": 4,
+   "lac": 3,
+   "vis": 4,
+   "sin": 2,
+   "mom": 1,
+   "pq": "Resistência dos materiais tem bons canais em português."
+  },
+  "vc": {
+   "pub": 3,
+   "dem": 2,
+   "lac": 5,
+   "vis": 5,
+   "sin": 3,
+   "mom": 1,
+   "pq": "Mapas conformes rendem muito visual; pouca demanda."
+  },
+  "dn": {
+   "pub": 4,
+   "dem": 2,
+   "lac": 5,
+   "vis": 5,
+   "sin": 2,
+   "mom": 1,
+   "pq": "Busca devolve sobretudo espanhol."
+  },
+  "et": {
+   "pub": 4,
+   "dem": 3,
+   "lac": 4,
+   "vis": 4,
+   "sin": 3,
+   "mom": 1,
+   "pq": "Em português o topo fica em 26–55 mil views; resto em espanhol."
+  },
+  "a2": {
+   "pub": 2,
+   "dem": 2,
+   "lac": 5,
+   "vis": 4,
+   "sin": 3,
+   "mom": 1
+  },
+  "d15": {
+   "pub": 3,
+   "dem": 2,
+   "lac": 5,
+   "vis": 5,
+   "sin": 3,
+   "mom": 1
+  },
+  "fl": {
+   "pub": 4,
+   "dem": 2,
+   "lac": 4,
+   "vis": 5,
+   "sin": 2,
+   "mom": 1
+  },
+  "mq": {
+   "pub": 2,
+   "dem": 3,
+   "lac": 5,
+   "vis": 5,
+   "sin": 3,
+   "mom": 1
+  },
+  "fm": {
+   "pub": 2,
+   "dem": 2,
+   "lac": 5,
+   "vis": 4,
+   "sin": 3,
+   "mom": 1
+  },
+  "tm": {
+   "pub": 3,
+   "dem": 3,
+   "lac": 4,
+   "vis": 3,
+   "sin": 3,
+   "mom": 1
+  },
+  "ma": {
+   "pub": 2,
+   "dem": 2,
+   "lac": 5,
+   "vis": 4,
+   "sin": 3,
+   "mom": 1
+  },
+  "fe": {
+   "pub": 2,
+   "dem": 2,
+   "lac": 5,
+   "vis": 3,
+   "sin": 2,
+   "mom": 1
+  },
+  "fc": {
+   "pub": 2,
+   "dem": 2,
+   "lac": 4,
+   "vis": 3,
+   "sin": 2,
+   "mom": 1
+  },
+  "co": {
+   "pub": 1,
+   "dem": 2,
+   "lac": 5,
+   "vis": 4,
+   "sin": 1,
+   "mom": 1
+  },
+  "pa": {
+   "pub": 1,
+   "dem": 2,
+   "lac": 5,
+   "vis": 3,
+   "sin": 1,
+   "mom": 1
+  },
+  "e2": {
+   "pub": 1,
+   "dem": 2,
+   "lac": 5,
+   "vis": 4,
+   "sin": 1,
+   "mom": 1
+  },
+  "nu": {
+   "pub": 1,
+   "dem": 1,
+   "lac": 5,
+   "vis": 3,
+   "sin": 1,
+   "mom": 1
+  },
+  "rg": {
+   "pub": 1,
+   "dem": 1,
+   "lac": 5,
+   "vis": 4,
+   "sin": 1,
+   "mom": 1
+  },
+  "es": {
+   "pub": 1,
+   "dem": 1,
+   "lac": 5,
+   "vis": 3,
+   "sin": 1,
+   "mom": 1
+  }
+ },
+ "rotacao": [
+  {
+   "vaga": "1",
+   "keys": [
+    "d13"
+   ],
+   "txt": "Segue do EP. 13."
+  },
+  {
+   "vaga": "2",
+   "keys": [
+    "d4"
+   ],
+   "txt": "Segue do EP. 06 (módulo 2)."
+  },
+  {
+   "vaga": "3",
+   "keys": [
+    "ga"
+   ],
+   "txt": "Fecha o bloco do plano no EP. 09."
+  },
+  {
+   "vaga": "4",
+   "keys": [
+    "d6"
+   ],
+   "txt": "Segue do EP. 16."
+  },
+  {
+   "vaga": "5",
+   "keys": [
+    "d5",
+    "d8",
+    "d7"
+   ],
+   "txt": "Rotativa: Física II (fluidos) agora; Cálculo I divide a vaga quando abrir; Física IV a cada dois ciclos."
+  }
+ ],
+ "regras": [
+  "No máximo 5 frentes abertas; cada vaga anda um módulo inteiro antes de trocar.",
+  "Cálculo I abre quando a Geometria Analítica chegar ao EP. 09.",
+  "Depois do Cálculo I, a fila é Cálculo II, EDO e Eletromagnetismo.",
+  "Trilha nova passa pelo questionário e pelo padrão da série antes do EP. 01."
+ ],
+ "fontes": "PDF do vidIQ (10/12), buscas no YouTube e números do canal pelo vidIQ (22/12). Feitos e Custo são recalculados pelas marcações do atlas."
+}

@@ -533,9 +533,26 @@ def _json(o) -> str:
     return json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
 
 
+def prioridade(data: dict) -> dict:
+    """Notas da seção Prioridade (dados/prioridade.json); Feitos e Custo a página calcula."""
+    p = DADOS / "prioridade.json"
+    if not p.exists():
+        return {}
+    o = _ler(p)
+    chaves = {d["key"] for d in data["discs"]}
+    fora = sorted(set(o.get("notas", {})) - chaves) + sorted(
+        k for r in o.get("rotacao", []) for k in r["keys"] if k not in chaves)
+    if fora:
+        sys.exit(f"ERRO: prioridade.json cita disciplinas inexistentes: {fora}")
+    if abs(sum(c[2] for c in o["criterios"]) - 100) > 1e-9:
+        sys.exit("ERRO: os pesos de prioridade.json não somam 100")
+    return o
+
+
 def gerar(data: dict, plans: dict) -> str:
     js = (PAGINA / "app.js").read_text(encoding="utf-8")
     js = js.replace("__DATA__", _json(data), 1).replace("__PLANS__", _json(plans), 1)
+    js = js.replace("__PRIO__", _json(prioridade(data)), 1)
     html = (PAGINA / "estrutura.html").read_text(encoding="utf-8")
     css = (PAGINA / "estilo.css").read_text(encoding="utf-8")
     logo = (PAGINA / "logo.b64").read_text(encoding="utf-8").strip()
