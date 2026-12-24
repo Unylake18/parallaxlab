@@ -70,7 +70,7 @@ Na entrega de um longo, o `videos/entregar.py` chama `atlas/marcar.py`, que acha
 reservado) e guarda em `fila_marcacoes.json` (local, fora do Git) a gravação para a coleção `status` do banco da página. O
 Claude Code grava com a ferramenta de banco do Artifact e tira da fila com `marcar.py --ok yt_NNNN`. O que não for gravado
 continua na fila e reaparece na entrega seguinte. A página recalcula na hora feitos, custo e a ordem de Prioridade
-(`dados/prioridade.json` guarda só as notas fixas e a rotação). Curtos não têm posição no plano: ficam só na ficha e no
+(`dados/prioridade.json` guarda só as notas fixas, a rotação e as regras; o próximo EP. e o "em produção" vêm das marcações). Curtos não têm posição no plano: ficam só na ficha e no
 atlas gerado.
 
 ## Ferramentas do canal (Fase 3)

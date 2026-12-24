@@ -1059,19 +1059,34 @@ function prioCalc(){
     return {k: d.key, tot, ent, prod, feitos, rest, sc, nota};
   }).filter(r => r.tot && r.rest > 0).sort((a, b) => b.nota - a.nota || a.rest - b.rest);
 }
+/* Próximo vídeo de cada trilha e o que está em produção, pelas marcações: nada de EP. escrito à mão */
+function epDoSlot(slot){ const [dk, disp, sl] = slot.split('|'), pl = planOf(dk, disp), n = +sl.slice(1) - 1; return (pl && pl.eps && pl.eps[(sl[0] === 'E' ? pl.t.length : 0) + n]) || 0; }
+function andamento(k){
+  const d = DATA.discs.find(x => x.key === k); if (!d) return '';
+  const S = slotsOf(d).map(x => ({...x, ep: epDoSlot(x.slot), st: slotState(x.slot, x.ok)}));
+  const nome = x => x.ep ? `EP. ${String(x.ep).padStart(2, '0')}` : x.lab, prod = S.filter(x => x.st === 'producao'), prox = S.find(x => x.st === 'sem');
+  return (prod.length ? `<span class="prp">Em produção: ${esc(prod.slice(0, 4).map(nome).join(', ') + (prod.length > 4 ? '…' : ''))}</span>` : '')
+    + (prox ? `<span class="prx">Próximo: ${esc(nome(prox))}, ${esc(prox.t === 'Integrador do módulo' ? 'exercícios do módulo ' + prox.lab.split('-')[0] : prox.t)}</span>` : '');
+}
+function regraTxt(x){
+  if (typeof x === 'string') return esc(x);
+  const [k, ep] = x.ate, d = DATA.discs.find(y => y.key === k); if (!d) return esc(x.txt);
+  const falta = slotsOf(d).filter(y => { const e = epDoSlot(y.slot); return e && e <= ep && slotState(y.slot, y.ok) !== 'entregue'; }).length;
+  return `${esc(x.txt)}: <b>${falta ? (falta === 1 ? 'falta 1 vídeo' : `faltam ${falta} vídeos`) : 'já pode abrir'}</b>.`;
+}
 function prioH(){
   if (!PRIO || !PRIO.criterios) return '';
   const R = prioCalc(), pos = {}; R.forEach((r, i) => pos[r.k] = i + 1);
   const n2 = x => x.toFixed(2).replace('.', ',');
   const bar = r => `<span class="prb" title="${r.ent} entregue(s), ${r.prod} em produção, ${r.rest} sem vídeo"><i class="e" style="width:${r.ent / r.tot * 100}%"></i><i class="p" style="width:${r.prod / r.tot * 100}%"></i></span>`;
   const rot = (PRIO.rotacao || []).map(v => { const rr = v.keys.map(k => R.find(r => r.k === k)).filter(Boolean);
-    return `<div class="prv"><b class="prn">${esc(v.vaga)}</b><div>${rr.map(r => `<button type="button" data-tab="${r.k}" class="prt">${esc(FAM[r.k])}<small>${r.feitos}/${r.tot} · ${pos[r.k]}º</small></button>`).join('')}<p>${esc(v.txt)}</p></div></div>`; }).join('');
+    return `<div class="prv"><b class="prn">${esc(v.vaga)}</b><div>${rr.map(r => `<button type="button" data-tab="${r.k}" class="prt">${esc(FAM[r.k])}<small>${r.feitos}/${r.tot} · ${pos[r.k]}º</small></button><p>${andamento(r.k)}</p>`).join('')}${v.txt ? `<p>${esc(v.txt)}</p>` : ''}</div></div>`; }).join('');
   const C = PRIO.criterios, vis = PRIO_ALL ? R : R.slice(0, 10);
   const th = `<tr><th>#</th><th>Trilha</th><th>Feitos</th>${C.map(c => `<th class="pc" title="${esc(c[3])} · peso ${c[2]}%">${esc(c[1])}<small>${c[2]}%</small></th>`).join('')}<th>Nota</th></tr>`;
   const tr = vis.map((r, i) => `<tr${PRIO.rotacao && PRIO.rotacao.some(v => v.keys.includes(r.k)) ? ' class="rot"' : ''}><td class="pi">${i + 1}</td><td><button type="button" data-tab="${r.k}" title="${esc(r.sc.pq || '')}">${esc(FAM[r.k])}</button>${r.sc.pq ? `<small class="pq">${esc(r.sc.pq)}</small>` : ''}</td><td class="pf">${bar(r)}<small>${r.feitos}/${r.tot}</small></td>${C.map(c => `<td class="pc s${r.sc[c[0]]}">${r.sc[c[0]]}</td>`).join('')}<td class="pnt"><b>${n2(r.nota)}</b></td></tr>`).join('');
   return `<section class="prio" id="prio"><div class="sechr"><h2 class="sech">Prioridade</h2><span class="prd">notas de ${esc(PRIO.data || '')} · feitos ao vivo</span></div>
 <p class="prl">Rotação de lançamentos: uma vaga por vez, em ciclo, cada uma andando um módulo inteiro.</p><div class="prot">${rot}</div>
-<ul class="prg">${(PRIO.regras || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+<ul class="prg">${(PRIO.regras || []).map(x => `<li>${regraTxt(x)}</li>`).join('')}</ul>
 <div class="ptw"><table class="ptab"><thead>${th}</thead><tbody>${tr}</tbody></table></div>
 <div class="pfoot"><button type="button" class="pmore" data-prall>${PRIO_ALL ? 'Mostrar só as 10 primeiras' : `Ver as ${R.length} trilhas`}</button><small>${esc(PRIO.fontes || '')} Destacadas: trilhas em rotação. Passe o mouse no critério para ver o que ele mede.</small></div></section>`;
 }

@@ -819,7 +819,9 @@ body:not(.compact) .pls{margin-top:20px}
 .prn{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--f-display);background:var(--grad);color:#05060f}
 .prv p{margin:6px 0 0;font-size:12.5px;line-height:1.35;color:var(--muted)}
 .prt{display:block;background:none;border:0;padding:0;color:var(--fg);font:700 15px var(--f-display);text-align:left;cursor:pointer}
-.prt+.prt{margin-top:4px}
+.prv p+.prt{margin-top:10px}
+.prp,.prx{display:block}.prp{color:var(--prod)}.prx{color:var(--fg)}
+.prg b{color:var(--fg)}
 .prt small{display:block;font:500 11px var(--f-mono);color:var(--dim)}
 .prt:hover{color:var(--cyan)}
 .prg{margin:12px 0 14px;padding-left:18px;color:var(--muted);font-size:13.5px}

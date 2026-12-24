@@ -326,28 +326,28 @@
    "keys": [
     "d13"
    ],
-   "txt": "Segue do EP. 13."
+   "txt": ""
   },
   {
    "vaga": "2",
    "keys": [
     "d4"
    ],
-   "txt": "Segue do EP. 06 (módulo 2)."
+   "txt": ""
   },
   {
    "vaga": "3",
    "keys": [
     "ga"
    ],
-   "txt": "Fecha o bloco do plano no EP. 09."
+   "txt": ""
   },
   {
    "vaga": "4",
    "keys": [
     "d6"
    ],
-   "txt": "Segue do EP. 16."
+   "txt": ""
   },
   {
    "vaga": "5",
@@ -356,12 +356,18 @@
     "d8",
     "d7"
    ],
-   "txt": "Rotativa: Física II (fluidos) agora; Cálculo I divide a vaga quando abrir; Física IV a cada dois ciclos."
+   "txt": "Rotativa: Física II agora; Cálculo I divide a vaga quando abrir; Física IV a cada dois ciclos."
   }
  ],
  "regras": [
   "No máximo 5 frentes abertas; cada vaga anda um módulo inteiro antes de trocar.",
-  "Cálculo I abre quando a Geometria Analítica chegar ao EP. 09.",
+  {
+   "txt": "Cálculo I abre quando a Geometria Analítica chegar ao EP. 09",
+   "ate": [
+    "ga",
+    9
+   ]
+  },
   "Depois do Cálculo I, a fila é Cálculo II, EDO e Eletromagnetismo.",
   "Trilha nova passa pelo questionário e pelo padrão da série antes do EP. 01."
  ],
