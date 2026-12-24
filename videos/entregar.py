@@ -147,7 +147,7 @@ def copiar(origem, destino, dry):
     return True
 
 
-def entregar(un, dry=False):
+def entregar(un, dry=False, marcar=True):
     master, alt_m = escolher(un, "master")
     leg, alt_l = escolher(un, "legendado")
     if master is None and leg is None:
@@ -193,6 +193,8 @@ def entregar(un, dry=False):
     aviso = " [série/EP inferidos: confirmar]" if inferido else ""
     outras = f" | outras versões finais não copiadas: {len(alt_m) + len(alt_l)}" if (alt_m or alt_l) else ""
     log(f"{'(simulação) ' if dry else ''}{dest.relative_to(BASE.parent) if BASE.parent in dest.parents else dest}: {len(plano)} arquivos, {copiados} copiados{aviso}{outras}")
+    if marcar and not dry:
+        marcar_no_atlas(un)
     return manifesto
 
 
@@ -269,7 +271,7 @@ def main():
     if a.todos:
         for un in unidades():
             try:
-                entregar(un, a.dry_run)
+                entregar(un, a.dry_run, marcar=False)   # reentrega em lote: já marcados no Atlas
             except SystemExit as e:
                 log(f"{un.name}: {e}")
         return
@@ -280,7 +282,6 @@ def main():
     if feito and not a.dry_run:
         marcar_situacao(un)
         atualizar_atlas()
-        marcar_no_atlas(un)
     if feito and a.limpar:
         from limpar_rastro import limpar
         limpar(un, apagar=not a.dry_run)

@@ -16,6 +16,7 @@ sys.modules["atlas"] = atlas
 _spec_m = importlib.util.spec_from_file_location("marcar", Path(__file__).resolve().parents[1] / "marcar.py")
 marcar = importlib.util.module_from_spec(_spec_m)
 _spec_m.loader.exec_module(marcar)
+del sys.modules["atlas"]
 
 
 def mundo():
