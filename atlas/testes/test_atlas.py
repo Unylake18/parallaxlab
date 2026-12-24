@@ -12,11 +12,15 @@ import importlib.util  # noqa: E402
 _spec = importlib.util.spec_from_file_location("atlas_build", Path(__file__).resolve().parents[1] / "atlas.py")
 atlas = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(atlas)
-sys.modules["atlas"] = atlas
+_pacote = sys.modules.get("atlas")
+sys.modules["atlas"] = atlas  # o marcar.py faz "import atlas"
 _spec_m = importlib.util.spec_from_file_location("marcar", Path(__file__).resolve().parents[1] / "marcar.py")
 marcar = importlib.util.module_from_spec(_spec_m)
 _spec_m.loader.exec_module(marcar)
-del sys.modules["atlas"]
+if _pacote:
+    sys.modules["atlas"] = _pacote
+else:
+    del sys.modules["atlas"]
 
 
 def mundo():
