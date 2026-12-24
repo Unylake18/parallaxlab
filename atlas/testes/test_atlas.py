@@ -3,6 +3,7 @@
 Uso: python -m unittest atlas/testes/test_atlas.py   (ou: uv run python -m unittest ...)
 """
 import copy
+import sys
 import unittest
 from pathlib import Path
 
@@ -11,6 +12,10 @@ import importlib.util  # noqa: E402
 _spec = importlib.util.spec_from_file_location("atlas_build", Path(__file__).resolve().parents[1] / "atlas.py")
 atlas = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(atlas)
+sys.modules["atlas"] = atlas
+_spec_m = importlib.util.spec_from_file_location("marcar", Path(__file__).resolve().parents[1] / "marcar.py")
+marcar = importlib.util.module_from_spec(_spec_m)
+_spec_m.loader.exec_module(marcar)
 
 
 def mundo():
@@ -137,6 +142,23 @@ class Marcacoes(unittest.TestCase):
         atlas.incorporar(data, plans, copy.deepcopy(m))
         v = next(v for v in data["vids"] if v["id"] == "yt_0027")
         self.assertEqual(v["pub"], {"d": "2026-11-28", "url": "https://youtu.be/x"})
+
+
+class MarcarEntrega(unittest.TestCase):
+    PLANO = {"d4": {"1.2": {"t": [{"t": "Vetores"}, {"t": "Reuso", "r": "1.1-T1"}, {"t": "Projéteis", "ok": "yt_0009"}],
+                            "e": 1, "yts": ["yt_0001", "yt_0002", "yt_0003", "yt_0004"]}}}
+
+    def test_posicao(self):
+        self.assertEqual(marcar.posicao("yt_0001", self.PLANO), ("d4|1.2|T1", "Vetores"))
+        self.assertEqual(marcar.posicao("yt_0009", self.PLANO), ("d4|1.2|T3", "Projéteis"))
+        self.assertEqual(marcar.posicao("yt_0004", self.PLANO), ("d4|1.2|E1", "Integrador do módulo"))
+        self.assertIsNone(marcar.posicao("yt_0002", self.PLANO))
+        self.assertIsNone(marcar.posicao("yt_9999", self.PLANO))
+
+    def test_operacao(self):
+        op = marcar.operacao("yt_0004", self.PLANO)
+        self.assertEqual(op["path"], "status/d4_1_2_E1")
+        self.assertEqual((op["data"]["s"], op["data"]["id"]), ("entregue", "yt_0004"))
 
 
 if __name__ == "__main__":

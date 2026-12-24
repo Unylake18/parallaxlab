@@ -64,6 +64,15 @@ compara com até 4 disciplinas do atlas e devolve cada item como coberto, parcia
 módulo. A consulta vai para o Claude pela própria página (pede login e permissão na primeira vez); o botão só
 aparece quando a página tem essa capacidade.
 
+## Marcação automática na entrega
+
+Na entrega de um longo, o `videos/entregar.py` chama `atlas/marcar.py`, que acha a posição do vídeo no plano (pelo `yt`
+reservado) e guarda em `fila_marcacoes.json` (local, fora do Git) a gravação para a coleção `status` do banco da página. O
+Claude Code grava com a ferramenta de banco do Artifact e tira da fila com `marcar.py --ok yt_NNNN`. O que não for gravado
+continua na fila e reaparece na entrega seguinte. A página recalcula na hora feitos, custo e a ordem de Prioridade
+(`dados/prioridade.json` guarda só as notas fixas e a rotação). Curtos não têm posição no plano: ficam só na ficha e no
+atlas gerado.
+
 ## Ferramentas do canal (Fase 3)
 
 - **Ritmo de entregas** (Visão geral): entregas por semana nas últimas 8 semanas, média das últimas 4 e previsão

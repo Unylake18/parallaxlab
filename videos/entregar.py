@@ -18,7 +18,8 @@ extensão: «master - 0016.mp4». Dentro de cada entrega:
     manifesto - 0016.json  origem de cada arquivo, tamanho, SHA-256 e dados do vídeo (resolução, fps, duração)
 Nada é movido nem apagado nas pastas de origem: é sempre cópia. Rodar de novo só copia o que mudou.
 Depois de entregar (sem --dry-run), grava `situacao: entregue AAAA-MM-DD` na ficha.md da unidade e regera o atlas
-(atlas/atlas.py); se o atlas acusar erro, a entrega continua valendo e o erro só é mostrado.
+(atlas/atlas.py); se o atlas acusar erro, a entrega continua valendo e o erro só é mostrado. Nos longos, mostra também a
+marcação que o agente grava no Atlas publicado (atlas/marcar.py).
 Série, episódio e assunto vêm de videos/entregas_registro.json ou, se a unidade não estiver lá, da ficha.md
 ('Série pública: NOME · EP. N' e o título '# Assunto').
 """
@@ -233,6 +234,20 @@ def atualizar_atlas():
         log("atlas: não foi regerado (erro acima); a entrega continua valendo")
 
 
+def marcar_no_atlas(un):
+    """Põe o longo na fila de marcações do Atlas publicado e mostra o que o agente precisa gravar."""
+    if not un.name.startswith("yt_"):
+        return
+    sys.path.insert(0, str(ROOT / "atlas"))
+    try:
+        import marcar
+        if not marcar.enfileirar(un.name[:7]):
+            log(f"atlas: {un.name[:7]} sem posição no plano; nada a marcar na página")
+        log(marcar.instrucoes())
+    except Exception as e:  # noqa: BLE001
+        log(f"atlas: marcação não preparada ({e}); a entrega continua valendo")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("unidade", nargs="?", help="vid_NNNN (ou prefixo do nome da pasta)")
@@ -265,6 +280,7 @@ def main():
     if feito and not a.dry_run:
         marcar_situacao(un)
         atualizar_atlas()
+        marcar_no_atlas(un)
     if feito and a.limpar:
         from limpar_rastro import limpar
         limpar(un, apagar=not a.dry_run)

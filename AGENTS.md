@@ -130,6 +130,11 @@ arquivo (`master - 0016.mp4`). Vale para qualquer agente.
 
 - Ao fechar uma versão final: `uv run python videos/entregar.py vid_NNNN` (cópia; não move nem apaga origens) e informar no
   relatório o caminho da pasta em `entregas/`.
+- **Marcar no Atlas publicado (faz parte da entrega dos longos, sem perguntar):** o `entregar.py` termina com o bloco
+  `ATLAS: FALTA MARCAR NA PÁGINA PUBLICADA`. Grave essas operações na coleção `status` do Artifact com a ferramenta de banco
+  do Artifact, releia para conferir e rode `uv run python atlas/marcar.py --ok yt_NNNN`. A página atualiza sozinha feitos, custo
+  e Prioridade; não a republique. Sem a ferramenta na sessão, diga no relatório que a marcação ficou na fila. Kaio autorizou
+  essa gravação para toda entrega (2026-12-24).
 - Não deixar finais soltos em `renders/` nem em `videos/vid_NNNN/renders/` como destino definitivo; previews e
   intermediários podem continuar lá até a aprovação final.
 - Aprovada a versão final, apagar o rastro de construção: `uv run python videos/limpar_rastro.py vid_NNNN` (simula) e
