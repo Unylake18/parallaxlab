@@ -1,0 +1,600 @@
+{
+ "disciplina": {
+  "key": "fm1",
+  "num": 0,
+  "name": "Física Matemática I",
+  "intro": [],
+  "ordem": "",
+  "livros": "Djairo Figueiredo, Análise de Fourier e Equações Diferenciais Parciais · Arfken, Weber e Harris, Mathematical Methods for Physicists · Sagan, Boundary and Eigenvalue Problems in Mathematical Physics (seções a fixar com os PDFs, antes do EP. 01)",
+  "tag": "Corda, calor e potencial: as equações da física e as ferramentas para resolvê-las.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Equações da física e separação de variáveis",
+    "ids": [
+     "FM1 1.1",
+     "FM1 1.2",
+     "FM1 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Fourier",
+    "ids": [
+     "FM1 1.4",
+     "FM1 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Séries de potências e funções especiais",
+    "ids": [
+     "FM1 1.6",
+     "FM1 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Distribuições e funções de Green",
+    "ids": [
+     "FM1 1.8",
+     "FM1 1.9"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FM1 1.1",
+    "name": "De onde vêm as equações da física",
+    "novo": true,
+    "topics": [
+     "equação de onda a partir da segunda lei de Newton na corda;",
+     "hipótese de pequenas oscilações e velocidade da onda;",
+     "lei de Fourier e conservação da energia;",
+     "equação da difusão e o tempo típico `L²/D`;",
+     "equações de Poisson e de Laplace no eletrostático e no calor estacionário;",
+     "média na vizinhança: o que o laplaciano mede."
+    ],
+    "f": {
+     "Pré-requisitos": "5.3; 5.12; 6.4; 9.14; 10.10.",
+     "Âncora sugerida": "“O que uma corda, uma barra quente e um campo elétrico têm em comum?”",
+     "Pontes": "15.7; EM 2."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FM1 1.2",
+    "name": "Condições de contorno e unicidade",
+    "novo": true,
+    "topics": [
+     "condições iniciais;",
+     "condições de Dirichlet, de Neumann e mistas, com o significado físico;",
+     "unicidade pela energia na onda e no calor;",
+     "unicidade na equação de Laplace e a constante do problema de Neumann."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.1.",
+     "Âncora sugerida": "“O que muda no som quando a ponta da corda fica solta?”",
+     "Pontes": "15.9; EM 3."
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FM1 1.3",
+    "name": "Separação de variáveis",
+    "novo": true,
+    "topics": [
+     "separação de variáveis na equação de onda;",
+     "modos normais, frequências e superposição;",
+     "separação de variáveis na equação da difusão;",
+     "decaimento de cada modo: os detalhes finos somem primeiro;",
+     "equação de Laplace no retângulo;",
+     "condições de contorno não homogêneas: estacionário mais transiente."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.2; 9.5; 5.4.",
+     "Âncora sugerida": "“Como uma equação em duas variáveis vira duas equações que você já sabe resolver?”",
+     "Pontes": "15.4; EM 3."
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FM1 1.4",
+    "name": "Séries de Fourier",
+    "novo": true,
+    "topics": [
+     "ortogonalidade de senos e cossenos;",
+     "coeficientes de Fourier, simetria par e ímpar e forma complexa;",
+     "convergência pontual, uniforme e em média quadrática;",
+     "fenômeno de Gibbs;",
+     "identidade de Parseval;",
+     "espectro de energia da corda dedilhada."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.3; 11.9; 13.6.",
+     "Âncora sugerida": "“Como somar senos lisos e obter um degrau?”",
+     "Pontes": "15.5."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FM1 1.5",
+    "name": "Transformada de Fourier",
+    "novo": true,
+    "topics": [
+     "limite de período infinito;",
+     "transformada direta e inversa e o espectro contínuo;",
+     "deslocamento, escala e derivada;",
+     "teorema da convolução e Parseval;",
+     "equação da difusão na reta por transformada;",
+     "pacote de onda e largura em posição e em frequência."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.4; 9.3.",
+     "Âncora sugerida": "“O que sobra da série de Fourier quando a corda fica infinita?”",
+     "Pontes": "15.6; MQ 1.1; FC 1.4."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FM1 1.6",
+    "name": "Séries de potências e a função gama",
+    "novo": true,
+    "topics": [
+     "pontos ordinários e pontos singulares;",
+     "relação de recorrência e raio de convergência;",
+     "equação de Legendre pela separação em coordenadas esféricas;",
+     "solução regular nos polos e polinômios de Legendre;",
+     "funções gama e beta;",
+     "integrais gaussianas;",
+     "fórmula de Stirling."
+    ],
+    "f": {
+     "Pré-requisitos": "11.8; 9.5.",
+     "Âncora sugerida": "“E quando a equação não tem solução com seno, cosseno nem exponencial?”",
+     "Pontes": "14.11; 14.19; FE 1.5."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FM1 1.7",
+    "name": "Legendre e harmônicos esféricos",
+    "novo": true,
+    "topics": [
+     "fórmula de Rodrigues e função geratriz;",
+     "ortogonalidade e séries de Legendre;",
+     "expansão de `1/|r − r′|` em polinômios de Legendre;",
+     "monopolo, dipolo e quadrupolo;",
+     "funções associadas de Legendre;",
+     "harmônicos esféricos: ortogonalidade e formas;",
+     "Laplace em coordenadas esféricas com simetria azimutal;",
+     "esfera condutora em campo uniforme e carga induzida."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.6; FM1 1.4; 10.12.",
+     "Âncora sugerida": "“Como descrever qualquer campo de longe usando poucos números?”",
+     "Pontes": "EM 3; MQ 1.8; 15.12."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FM1 1.8",
+    "name": "Noções de distribuições",
+    "novo": true,
+    "topics": [
+     "delta como limite de densidades concentradas;",
+     "propriedade de filtragem e delta em três dimensões;",
+     "função degrau e sua derivada;",
+     "derivada no sentido das distribuições: primeira visão."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.5; 6.1; 8.11.",
+     "Âncora sugerida": "“Como uma carga sem tamanho cabe dentro de uma densidade?”",
+     "Pontes": "EM 1; 14.13; FM3 1.6."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FM1 1.9",
+    "name": "Funções de Green",
+    "novo": true,
+    "topics": [
+     "função de Green de um operador diferencial linear;",
+     "superposição de impulsos;",
+     "função de Green causal do oscilador amortecido;",
+     "resposta a uma força qualquer;",
+     "função de Green da equação de Poisson no espaço livre;",
+     "função de Green com contorno e o método das imagens."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.8; FM1 1.2; 5.2.",
+     "Âncora sugerida": "“Como resolver para qualquer fonte resolvendo só para uma?”",
+     "Pontes": "EM 3; 15.11; FM3 1.9."
+    },
+    "disp": "1.9"
+   }
+  ],
+  "enfoque": "Física Matemática como é dada aos físicos no IFUSP. Cada tema nasce de um problema físico (corda, calor, potencial, impulso), chega à ferramenta e volta para interpretar o resultado: limites, unidades, simetria. Os teoremas são enunciados com as hipóteses; a demonstração entra quando explica por que o método funciona. A teoria completa fica em EDO e EDP."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "A corda vibrante e a equação de onda",
+     "d": [
+      "Equação de onda a partir da segunda lei de Newton na corda",
+      "Hipótese de pequenas oscilações e velocidade da onda"
+     ],
+     "a": "FM1-1.1-T1"
+    },
+    {
+     "t": "O calor e a equação da difusão",
+     "d": [
+      "Lei de Fourier e conservação da energia",
+      "Equação da difusão e o tempo típico `L²/D`"
+     ],
+     "a": "FM1-1.1-T2"
+    },
+    {
+     "t": "O potencial e a equação de Laplace",
+     "d": [
+      "Equações de Poisson e de Laplace no eletrostático e no calor estacionário",
+      "Média na vizinhança: o que o laplaciano mede"
+     ],
+     "a": "FM1-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Equação de onda a partir da segunda lei de Newton na corda",
+     "Hipótese de pequenas oscilações e velocidade da onda",
+     "Lei de Fourier e conservação da energia",
+     "Equação da difusão e o tempo típico `L²/D`",
+     "Equações de Poisson e de Laplace no eletrostático e no calor estacionário",
+     "Média na vizinhança: o que o laplaciano mede"
+    ]
+   ],
+   "ea": [
+    "FM1-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Dirichlet, Neumann e mistas: ponta presa, ponta livre e parede isolada",
+     "d": [
+      "Condições iniciais",
+      "Condições de Dirichlet, de Neumann e mistas, com o significado físico"
+     ],
+     "a": "FM1-1.2-T1"
+    },
+    {
+     "t": "Por que a solução é única",
+     "d": [
+      "Unicidade pela energia na onda e no calor",
+      "Unicidade na equação de Laplace e a constante do problema de Neumann"
+     ],
+     "a": "FM1-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Condições iniciais",
+     "Condições de Dirichlet, de Neumann e mistas, com o significado físico",
+     "Unicidade pela energia na onda e no calor",
+     "Unicidade na equação de Laplace e a constante do problema de Neumann"
+    ]
+   ],
+   "ea": [
+    "FM1-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "A corda presa e seus modos",
+     "d": [
+      "Separação de variáveis na equação de onda",
+      "Modos normais, frequências e superposição"
+     ],
+     "a": "FM1-1.3-T1"
+    },
+    {
+     "t": "A barra que esfria",
+     "d": [
+      "Separação de variáveis na equação da difusão",
+      "Decaimento de cada modo: os detalhes finos somem primeiro"
+     ],
+     "a": "FM1-1.3-T2"
+    },
+    {
+     "t": "Laplace no retângulo e contorno não homogêneo",
+     "d": [
+      "Equação de Laplace no retângulo",
+      "Condições de contorno não homogêneas: estacionário mais transiente"
+     ],
+     "a": "FM1-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Separação de variáveis na equação de onda",
+     "Modos normais, frequências e superposição",
+     "Separação de variáveis na equação da difusão",
+     "Decaimento de cada modo: os detalhes finos somem primeiro",
+     "Equação de Laplace no retângulo",
+     "Condições de contorno não homogêneas: estacionário mais transiente"
+    ]
+   ],
+   "ea": [
+    "FM1-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Os coeficientes como projeção",
+     "d": [
+      "Ortogonalidade de senos e cossenos",
+      "Coeficientes de Fourier, simetria par e ímpar e forma complexa"
+     ],
+     "a": "FM1-1.4-T1"
+    },
+    {
+     "t": "Convergência e o fenômeno de Gibbs",
+     "d": [
+      "Convergência pontual, uniforme e em média quadrática",
+      "Fenômeno de Gibbs"
+     ],
+     "a": "FM1-1.4-T2"
+    },
+    {
+     "t": "Parseval e a energia de cada harmônico",
+     "d": [
+      "Identidade de Parseval",
+      "Espectro de energia da corda dedilhada"
+     ],
+     "a": "FM1-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Ortogonalidade de senos e cossenos",
+     "Coeficientes de Fourier, simetria par e ímpar e forma complexa",
+     "Convergência pontual, uniforme e em média quadrática",
+     "Fenômeno de Gibbs",
+     "Identidade de Parseval",
+     "Espectro de energia da corda dedilhada"
+    ]
+   ],
+   "ea": [
+    "FM1-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Da série à transformada",
+     "d": [
+      "Limite de período infinito",
+      "Transformada direta e inversa e o espectro contínuo"
+     ],
+     "a": "FM1-1.5-T1"
+    },
+    {
+     "t": "Convolução e propriedades",
+     "d": [
+      "Deslocamento, escala e derivada",
+      "Teorema da convolução e Parseval"
+     ],
+     "a": "FM1-1.5-T2"
+    },
+    {
+     "t": "O calor na reta infinita e o pacote de onda",
+     "d": [
+      "Equação da difusão na reta por transformada",
+      "Pacote de onda e largura em posição e em frequência"
+     ],
+     "a": "FM1-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Limite de período infinito",
+     "Transformada direta e inversa e o espectro contínuo",
+     "Deslocamento, escala e derivada",
+     "Teorema da convolução e Parseval",
+     "Equação da difusão na reta por transformada",
+     "Pacote de onda e largura em posição e em frequência"
+    ]
+   ],
+   "ea": [
+    "FM1-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Solução em série em torno de um ponto",
+     "d": [
+      "Pontos ordinários e pontos singulares",
+      "Relação de recorrência e raio de convergência"
+     ],
+     "a": "FM1-1.6-T1"
+    },
+    {
+     "t": "A equação de Legendre e quando a série termina",
+     "d": [
+      "Equação de Legendre pela separação em coordenadas esféricas",
+      "Solução regular nos polos e polinômios de Legendre"
+     ],
+     "a": "FM1-1.6-T2"
+    },
+    {
+     "t": "A função gama: fatorial, gaussianas e Stirling",
+     "d": [
+      "Funções gama e beta",
+      "Integrais gaussianas",
+      "Fórmula de Stirling"
+     ],
+     "a": "FM1-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Pontos ordinários e pontos singulares",
+     "Relação de recorrência e raio de convergência",
+     "Equação de Legendre pela separação em coordenadas esféricas",
+     "Solução regular nos polos e polinômios de Legendre",
+     "Funções gama e beta",
+     "Integrais gaussianas",
+     "Fórmula de Stirling"
+    ]
+   ],
+   "ea": [
+    "FM1-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Rodrigues, geratriz e ortogonalidade",
+     "d": [
+      "Fórmula de Rodrigues e função geratriz",
+      "Ortogonalidade e séries de Legendre"
+     ],
+     "a": "FM1-1.7-T1"
+    },
+    {
+     "t": "A expansão multipolar do potencial",
+     "d": [
+      "Expansão de `1/|r − r′|` em polinômios de Legendre",
+      "Monopolo, dipolo e quadrupolo"
+     ],
+     "a": "FM1-1.7-T2"
+    },
+    {
+     "t": "Funções associadas e harmônicos esféricos",
+     "d": [
+      "Funções associadas de Legendre",
+      "Harmônicos esféricos: ortogonalidade e formas"
+     ],
+     "a": "FM1-1.7-T3"
+    },
+    {
+     "t": "A esfera num campo uniforme",
+     "d": [
+      "Laplace em coordenadas esféricas com simetria azimutal",
+      "Esfera condutora em campo uniforme e carga induzida"
+     ],
+     "a": "FM1-1.7-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Fórmula de Rodrigues e função geratriz",
+     "Ortogonalidade e séries de Legendre",
+     "Expansão de `1/|r − r′|` em polinômios de Legendre",
+     "Monopolo, dipolo e quadrupolo",
+     "Funções associadas de Legendre",
+     "Harmônicos esféricos: ortogonalidade e formas",
+     "Laplace em coordenadas esféricas com simetria azimutal",
+     "Esfera condutora em campo uniforme e carga induzida"
+    ]
+   ],
+   "ea": [
+    "FM1-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "A delta de Dirac: carga e impulso pontuais",
+     "d": [
+      "Delta como limite de densidades concentradas",
+      "Propriedade de filtragem e delta em três dimensões"
+     ],
+     "a": "FM1-1.8-T1"
+    },
+    {
+     "t": "Derivar o que não tem derivada",
+     "d": [
+      "Função degrau e sua derivada",
+      "Derivada no sentido das distribuições: primeira visão"
+     ],
+     "a": "FM1-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Delta como limite de densidades concentradas",
+     "Propriedade de filtragem e delta em três dimensões",
+     "Função degrau e sua derivada",
+     "Derivada no sentido das distribuições: primeira visão"
+    ]
+   ],
+   "ea": [
+    "FM1-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "A resposta a um impulso",
+     "d": [
+      "Função de Green de um operador diferencial linear",
+      "Superposição de impulsos"
+     ],
+     "a": "FM1-1.9-T1"
+    },
+    {
+     "t": "O oscilador forçado por Green",
+     "d": [
+      "Função de Green causal do oscilador amortecido",
+      "Resposta a uma força qualquer"
+     ],
+     "a": "FM1-1.9-T2"
+    },
+    {
+     "t": "Poisson e o método das imagens",
+     "d": [
+      "Função de Green da equação de Poisson no espaço livre",
+      "Função de Green com contorno e o método das imagens"
+     ],
+     "a": "FM1-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Função de Green de um operador diferencial linear",
+     "Superposição de impulsos",
+     "Função de Green causal do oscilador amortecido",
+     "Resposta a uma força qualquer",
+     "Função de Green da equação de Poisson no espaço livre",
+     "Função de Green com contorno e o método das imagens"
+    ]
+   ],
+   "ea": [
+    "FM1-1.9-E1"
+   ]
+  }
+ }
+}

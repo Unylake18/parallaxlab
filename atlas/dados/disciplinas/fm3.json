@@ -1,0 +1,581 @@
+{
+ "disciplina": {
+  "key": "fm3",
+  "num": 0,
+  "name": "Física Matemática III",
+  "intro": [],
+  "ordem": "",
+  "livros": "Appel, Mathematics for Physics and Physicists · Carmen Lys Ribeiro Braga, Notas de Física-Matemática · Royden, Real Analysis · apoio: Reed e Simon, vol. 1 (seções a fixar com os PDFs, antes do EP. 01)",
+  "tag": "Medida, probabilidade e distribuições: o rigor que a delta de Dirac e a quântica pedem.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Medida e integração",
+    "ids": [
+     "FM3 1.1",
+     "FM3 1.2",
+     "FM3 1.3"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Probabilidade e funcionais",
+    "ids": [
+     "FM3 1.4",
+     "FM3 1.5"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Teoria das distribuições",
+    "ids": [
+     "FM3 1.6",
+     "FM3 1.7",
+     "FM3 1.8"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Funções de Green",
+    "ids": [
+     "FM3 1.9"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FM3 1.1",
+    "name": "Teoria da medida",
+    "novo": true,
+    "topics": [
+     "limites de funções integráveis que deixam de ser;",
+     "o que se espera de uma integral melhor;",
+     "σ-álgebra e medida;",
+     "medida de Lebesgue na reta;",
+     "espaços de medida: contagem, comprimento e massa pontual;",
+     "conjuntos de medida nula e “quase toda parte”;",
+     "funções mensuráveis."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.1; 9.1.",
+     "Âncora sugerida": "“Qual é o tamanho de um conjunto cheio de buracos?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FM3 1.2",
+    "name": "Integral de Lebesgue",
+    "novo": true,
+    "topics": [
+     "funções simples;",
+     "integral de Lebesgue e comparação com a de Riemann;",
+     "teorema da convergência monótona;",
+     "troca de soma e integral;",
+     "teorema da convergência dominada;",
+     "quando o limite não entra na integral;",
+     "derivar sob o sinal de integral."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.1; 11.6.",
+     "Âncora sugerida": "“O que muda se eu fatiar a área na horizontal?”"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FM3 1.3",
+    "name": "O espaço L²",
+    "novo": true,
+    "topics": [
+     "igualdade em quase toda parte e classes de funções;",
+     "espaços `L¹` e `L²`;",
+     "completeza de `L²`;",
+     "função de onda como classe de funções."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.2; FM2 1.5; MQ 1.1.",
+     "Âncora sugerida": "“Duas funções de onda diferentes podem ser o mesmo estado?”",
+     "Pontes": "MQ 1.5."
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FM3 1.4",
+    "name": "Probabilidade como medida",
+    "novo": true,
+    "topics": [
+     "axiomas de Kolmogorov: medida total igual a um;",
+     "espaço amostral, eventos e modelos;",
+     "variável aleatória como função mensurável;",
+     "distribuição e esperança como integral de Lebesgue;",
+     "independência e medida produto;",
+     "função característica;",
+     "teorema do limite central."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.2; PE 1.8.",
+     "Âncora sugerida": "“O que a probabilidade tem a ver com medir áreas?”",
+     "Pontes": "FE 1.2; PE 1.12."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FM3 1.5",
+    "name": "Riesz–Markov",
+    "novo": true,
+    "topics": [
+     "funcionais lineares e positivos;",
+     "exemplos: média, massa total e valor num ponto;",
+     "teorema de Riesz–Markov;",
+     "a delta como medida."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.4; FM2 1.6.",
+     "Âncora sugerida": "“Medir é uma função que age em funções?”"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FM3 1.6",
+    "name": "Teoria das distribuições",
+    "novo": true,
+    "topics": [
+     "funções de teste;",
+     "distribuições regulares e singulares;",
+     "derivada por integração por partes;",
+     "derivadas da delta e o dipolo pontual;",
+     "degrau e delta;",
+     "valor principal de `1/x`;",
+     "convergência de distribuições."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.5; FM1 1.8.",
+     "Âncora sugerida": "“Se a delta não é uma função, o que ela é?”",
+     "Pontes": "15.6; EM 1."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FM3 1.7",
+    "name": "Distribuições temperadas",
+    "novo": true,
+    "topics": [
+     "funções de decaimento rápido;",
+     "Fourier leva o espaço de Schwartz nele mesmo;",
+     "definição e exemplos;",
+     "o que cresce rápido demais e fica de fora."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.6; FM1 1.5.",
+     "Âncora sugerida": "“Que funções aguentam ser derivadas e transformadas à vontade?”"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FM3 1.8",
+    "name": "Fourier de distribuições",
+    "novo": true,
+    "topics": [
+     "transformada de Fourier por dualidade;",
+     "delta, onda plana e degrau;",
+     "derivada vira multiplicação;",
+     "equações diferenciais com fonte singular."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.7.",
+     "Âncora sugerida": "“Qual é a transformada de uma onda que nunca acaba?”",
+     "Pontes": "MQ 1.3; 15.6."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FM3 1.9",
+    "name": "Funções de Green e a solução fundamental",
+    "novo": true,
+    "topics": [
+     "solução fundamental de um operador;",
+     "convolução com a fonte;",
+     "solução fundamental do laplaciano;",
+     "Helmholtz e a condição de radiação;",
+     "núcleo do calor como solução fundamental;",
+     "relação com a gaussiana e o passeio aleatório;",
+     "solução fundamental da equação de onda em 3D;",
+     "causalidade: retardada e avançada."
+    ],
+    "f": {
+     "Pré-requisitos": "FM3 1.8; FM1 1.9.",
+     "Âncora sugerida": "“Por que a luz de uma estrela chega atrasada?”",
+     "Pontes": "EM 10; EM 11; MQ 1.17; 15.14."
+    },
+    "disp": "1.9"
+   }
+  ],
+  "enfoque": "Física Matemática como é dada aos físicos no IFUSP. Noções de análise, probabilidade e distribuições com os olhos no uso em física: cada conceito responde a um incômodo real (a delta que não é função, a onda plana que não se normaliza, a fonte pontual). Os teoremas são enunciados com as hipóteses e testados em exemplos físicos. O tratamento puramente matemático seria um curso de Teoria da Medida."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Onde a integral de Riemann falha",
+     "d": [
+      "Limites de funções integráveis que deixam de ser",
+      "O que se espera de uma integral melhor"
+     ],
+     "a": "FM3-1.1-T1"
+    },
+    {
+     "t": "Medida e σ-álgebra: o que dá para medir",
+     "d": [
+      "σ-álgebra e medida",
+      "Medida de Lebesgue na reta",
+      "Espaços de medida: contagem, comprimento e massa pontual"
+     ],
+     "a": "FM3-1.1-T2"
+    },
+    {
+     "t": "Conjuntos de medida nula e funções mensuráveis",
+     "d": [
+      "Conjuntos de medida nula e “quase toda parte”",
+      "Funções mensuráveis"
+     ],
+     "a": "FM3-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Limites de funções integráveis que deixam de ser",
+     "O que se espera de uma integral melhor",
+     "σ-álgebra e medida",
+     "Medida de Lebesgue na reta",
+     "Espaços de medida: contagem, comprimento e massa pontual",
+     "Conjuntos de medida nula e “quase toda parte”",
+     "Funções mensuráveis"
+    ]
+   ],
+   "ea": [
+    "FM3-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Fatiar pela altura: a integral de Lebesgue",
+     "d": [
+      "Funções simples",
+      "Integral de Lebesgue e comparação com a de Riemann"
+     ],
+     "a": "FM3-1.2-T1"
+    },
+    {
+     "t": "Convergência monótona",
+     "d": [
+      "Teorema da convergência monótona",
+      "Troca de soma e integral"
+     ],
+     "a": "FM3-1.2-T2"
+    },
+    {
+     "t": "Convergência dominada",
+     "d": [
+      "Teorema da convergência dominada",
+      "Quando o limite não entra na integral",
+      "Derivar sob o sinal de integral"
+     ],
+     "a": "FM3-1.2-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções simples",
+     "Integral de Lebesgue e comparação com a de Riemann",
+     "Teorema da convergência monótona",
+     "Troca de soma e integral",
+     "Teorema da convergência dominada",
+     "Quando o limite não entra na integral",
+     "Derivar sob o sinal de integral"
+    ]
+   ],
+   "ea": [
+    "FM3-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Quando duas funções são a mesma",
+     "d": [
+      "Igualdade em quase toda parte e classes de funções",
+      "Espaços `L¹` e `L²`"
+     ],
+     "a": "FM3-1.3-T1"
+    },
+    {
+     "t": "Por que o espaço da quântica precisa de Lebesgue",
+     "d": [
+      "Completeza de `L²`",
+      "Função de onda como classe de funções"
+     ],
+     "a": "FM3-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Igualdade em quase toda parte e classes de funções",
+     "Espaços `L¹` e `L²`",
+     "Completeza de `L²`",
+     "Função de onda como classe de funções"
+    ]
+   ],
+   "ea": [
+    "FM3-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Os axiomas de Kolmogorov",
+     "d": [
+      "Axiomas de Kolmogorov: medida total igual a um",
+      "Espaço amostral, eventos e modelos"
+     ],
+     "a": "FM3-1.4-T1"
+    },
+    {
+     "t": "Variável aleatória e esperança como integral",
+     "d": [
+      "Variável aleatória como função mensurável",
+      "Distribuição e esperança como integral de Lebesgue"
+     ],
+     "a": "FM3-1.4-T2"
+    },
+    {
+     "t": "Independência e o limite central",
+     "d": [
+      "Independência e medida produto",
+      "Função característica",
+      "Teorema do limite central"
+     ],
+     "a": "FM3-1.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Axiomas de Kolmogorov: medida total igual a um",
+     "Espaço amostral, eventos e modelos",
+     "Variável aleatória como função mensurável",
+     "Distribuição e esperança como integral de Lebesgue",
+     "Independência e medida produto",
+     "Função característica",
+     "Teorema do limite central"
+    ]
+   ],
+   "ea": [
+    "FM3-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Funcionais: o ato de medir",
+     "d": [
+      "Funcionais lineares e positivos",
+      "Exemplos: média, massa total e valor num ponto"
+     ],
+     "a": "FM3-1.5-T1"
+    },
+    {
+     "t": "O teorema de Riesz–Markov",
+     "d": [
+      "Teorema de Riesz–Markov",
+      "A delta como medida"
+     ],
+     "a": "FM3-1.5-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funcionais lineares e positivos",
+     "Exemplos: média, massa total e valor num ponto",
+     "Teorema de Riesz–Markov",
+     "A delta como medida"
+    ]
+   ],
+   "ea": [
+    "FM3-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Funções de teste e distribuições",
+     "d": [
+      "Funções de teste",
+      "Distribuições regulares e singulares"
+     ],
+     "a": "FM3-1.6-T1"
+    },
+    {
+     "t": "A derivada de uma distribuição",
+     "d": [
+      "Derivada por integração por partes",
+      "Derivadas da delta e o dipolo pontual"
+     ],
+     "a": "FM3-1.6-T2"
+    },
+    {
+     "t": "Delta, degrau e valor principal",
+     "d": [
+      "Degrau e delta",
+      "Valor principal de `1/x`",
+      "Convergência de distribuições"
+     ],
+     "a": "FM3-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções de teste",
+     "Distribuições regulares e singulares",
+     "Derivada por integração por partes",
+     "Derivadas da delta e o dipolo pontual",
+     "Degrau e delta",
+     "Valor principal de `1/x`",
+     "Convergência de distribuições"
+    ]
+   ],
+   "ea": [
+    "FM3-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "O espaço de Schwartz",
+     "d": [
+      "Funções de decaimento rápido",
+      "Fourier leva o espaço de Schwartz nele mesmo"
+     ],
+     "a": "FM3-1.7-T1"
+    },
+    {
+     "t": "Distribuições temperadas",
+     "d": [
+      "Definição e exemplos",
+      "O que cresce rápido demais e fica de fora"
+     ],
+     "a": "FM3-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções de decaimento rápido",
+     "Fourier leva o espaço de Schwartz nele mesmo",
+     "Definição e exemplos",
+     "O que cresce rápido demais e fica de fora"
+    ]
+   ],
+   "ea": [
+    "FM3-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "A transformada da delta e da onda plana",
+     "d": [
+      "Transformada de Fourier por dualidade",
+      "Delta, onda plana e degrau"
+     ],
+     "a": "FM3-1.8-T1"
+    },
+    {
+     "t": "Resolver equações com a transformada",
+     "d": [
+      "Derivada vira multiplicação",
+      "Equações diferenciais com fonte singular"
+     ],
+     "a": "FM3-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformada de Fourier por dualidade",
+     "Delta, onda plana e degrau",
+     "Derivada vira multiplicação",
+     "Equações diferenciais com fonte singular"
+    ]
+   ],
+   "ea": [
+    "FM3-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "A solução fundamental",
+     "d": [
+      "Solução fundamental de um operador",
+      "Convolução com a fonte"
+     ],
+     "a": "FM3-1.9-T1"
+    },
+    {
+     "t": "Poisson e Helmholtz",
+     "d": [
+      "Solução fundamental do laplaciano",
+      "Helmholtz e a condição de radiação"
+     ],
+     "a": "FM3-1.9-T2"
+    },
+    {
+     "t": "O calor",
+     "d": [
+      "Núcleo do calor como solução fundamental",
+      "Relação com a gaussiana e o passeio aleatório"
+     ],
+     "a": "FM3-1.9-T3"
+    },
+    {
+     "t": "A onda e o potencial retardado",
+     "d": [
+      "Solução fundamental da equação de onda em 3D",
+      "Causalidade: retardada e avançada"
+     ],
+     "a": "FM3-1.9-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Solução fundamental de um operador",
+     "Convolução com a fonte",
+     "Solução fundamental do laplaciano",
+     "Helmholtz e a condição de radiação",
+     "Núcleo do calor como solução fundamental",
+     "Relação com a gaussiana e o passeio aleatório",
+     "Solução fundamental da equação de onda em 3D",
+     "Causalidade: retardada e avançada"
+    ]
+   ],
+   "ea": [
+    "FM3-1.9-E1"
+   ]
+  }
+ }
+}

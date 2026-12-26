@@ -1,0 +1,408 @@
+{
+ "disciplina": {
+  "key": "gt",
+  "num": 0,
+  "name": "Grupos e Tensores",
+  "intro": [],
+  "ordem": "",
+  "livros": "Tinkham, Group Theory and Quantum Mechanics · Arfken, Weber e Harris, Mathematical Methods for Physicists",
+  "tag": "A linguagem da simetria: tensores, grupos e o que eles dizem sobre cristais, átomos e spin.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Tensores",
+    "ids": [
+     "GT 1.1"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Teoria de grupos",
+    "ids": [
+     "GT 1.2",
+     "GT 1.3",
+     "GT 1.4",
+     "GT 1.5",
+     "GT 1.6"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "GT 1.1",
+    "name": "Tensores",
+    "novo": false,
+    "topics": [
+     "transformações de coordenadas e tensores cartesianos;",
+     "tensor métrico e índices covariantes e contravariantes;",
+     "tensores de tensão e de inércia;",
+     "tensor de Maxwell e de energia–momento (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; 9.13.",
+     "Âncora sugerida": "“O que faz de um conjunto de números um tensor?”",
+     "Pontes": "MA 1.7; EM 12."
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "GT 1.2",
+    "name": "Grupos abstratos",
+    "novo": false,
+    "topics": [
+     "definição de grupo e exemplos;",
+     "teorema do rearranjo e grupos cíclicos;",
+     "subgrupos e classes laterais;",
+     "elementos conjugados e estrutura de classes;",
+     "subgrupos normais e grupos quocientes."
+    ],
+    "f": {
+     "Pré-requisitos": "13.3; GA 1.13.",
+     "Âncora sugerida": "“O que as simetrias de um triângulo têm a ver com a física?”",
+     "Base bibliográfica": "T1: Tinkham 2-1–2-4 · T2: Tinkham 2-5–2-9"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "GT 1.3",
+    "name": "Representações e caracteres",
+    "novo": true,
+    "topics": [
+     "representações de grupos;",
+     "teorema da ortogonalidade;",
+     "caracteres e tabelas de caracteres;",
+     "decomposição de representações redutíveis;",
+     "aplicação em mecânica quântica e grupos abelianos;",
+     "funções de base;",
+     "grupos e representações produto direto."
+    ],
+    "f": {
+     "Pré-requisitos": "GT 1.2; 13.5.",
+     "Âncora sugerida": "“Como uma tabela de números resume todas as simetrias de uma molécula?”",
+     "Base bibliográfica": "T1: Tinkham 3-1–3-2 · T2: Tinkham 3-3–3-5 · T3: Tinkham 3-6–3-10"
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "GT 1.4",
+    "name": "Grupos pontuais: simetria de cristais e moléculas",
+    "novo": true,
+    "topics": [
+     "operadores de simetria cristalina;",
+     "os 32 grupos pontuais cristalográficos e suas representações;",
+     "representações elementares do grupo de rotações;",
+     "desdobramento por campo cristalino;",
+     "grupos duplos e efeitos de spin;",
+     "teoremas de elementos de matriz;",
+     "regras de seleção e paridade;",
+     "valência dirigida e hibridização."
+    ],
+    "f": {
+     "Pré-requisitos": "GT 1.3.",
+     "Âncora sugerida": "“Por que o metano é um tetraedro perfeito?”",
+     "Base bibliográfica": "T1: Tinkham 4-1–4-3 · T2: Tinkham 4-4–4-8 · T3: Tinkham 4-9–4-10 · T4: Tinkham 4-11–4-12"
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "GT 1.5",
+    "name": "O grupo das rotações: SO(3) e SU(2)",
+    "novo": true,
+    "topics": [
+     "transformações de rotação e momento angular;",
+     "grupos contínuos;",
+     "ângulos de Euler;",
+     "homomorfismo com o grupo unitário;",
+     "representações do grupo unitário e do grupo de rotações;",
+     "matrizes de representação de rotações;",
+     "modelo vetorial;",
+     "coeficientes de Wigner e de Clebsch–Gordan."
+    ],
+    "f": {
+     "Pré-requisitos": "GT 1.3; MQ 1.8.",
+     "Âncora sugerida": "“Por que existe spin meio-inteiro?”",
+     "Base bibliográfica": "T1: Tinkham 5-1–5-3; Sakurai 3.3 · T2: Tinkham 5-4–5-7 · T3: Tinkham 5-8–5-10"
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "GT 1.6",
+    "name": "Simetria em mecânica quântica: Wigner–Eckart e reversão temporal",
+    "novo": true,
+    "topics": [
+     "operadores tensoriais;",
+     "teorema de Wigner–Eckart;",
+     "coeficientes de Racah e aplicações;",
+     "grupo de rotação–inversão;",
+     "simetria de reversão temporal;",
+     "invariâncias mais gerais."
+    ],
+    "f": {
+     "Pré-requisitos": "GT 1.5; MQ 1.11.",
+     "Âncora sugerida": "“Como a simetria decide quais transições atômicas acontecem?”",
+     "Base bibliográfica": "T1: Tinkham 5-11–5-14 · T2: Tinkham 5-15–5-17"
+    },
+    "disp": "1.6"
+   }
+  ],
+  "enfoque": "Matemática a serviço da física: cada conceito nasce de uma simetria concreta (cristal, molécula, rotação) e volta para prever algo mensurável, como níveis, degenerescências e regras de seleção."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "Tensores cartesianos e transformações",
+     "d": [
+      "Transformações de coordenadas e tensores cartesianos"
+     ],
+     "a": "GT-1.1-T1"
+    },
+    {
+     "t": "Métrica, índices covariantes e contravariantes",
+     "d": [
+      "Tensor métrico e índices covariantes e contravariantes"
+     ],
+     "a": "GT-1.1-T2"
+    },
+    {
+     "t": "Tensores físicos: tensão, inércia e Maxwell",
+     "d": [
+      "Tensores de tensão e de inércia",
+      "Tensor de Maxwell e de energia–momento (extensão)"
+     ],
+     "a": "GT-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformações de coordenadas e tensores cartesianos",
+     "Tensor métrico e índices covariantes e contravariantes",
+     "Tensores de tensão e de inércia",
+     "Tensor de Maxwell e de energia–momento (extensão)"
+    ]
+   ],
+   "ea": [
+    "GT-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Grupos: definições, exemplos e o teorema do rearranjo",
+     "d": [
+      "Definição de grupo e exemplos",
+      "Teorema do rearranjo e grupos cíclicos"
+     ],
+     "a": "GT-1.2-T1"
+    },
+    {
+     "t": "Subgrupos, classes e grupos quocientes",
+     "d": [
+      "Subgrupos e classes laterais",
+      "Elementos conjugados e estrutura de classes",
+      "Subgrupos normais e grupos quocientes"
+     ],
+     "a": "GT-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Definição de grupo e exemplos",
+     "Teorema do rearranjo e grupos cíclicos",
+     "Subgrupos e classes laterais",
+     "Elementos conjugados e estrutura de classes",
+     "Subgrupos normais e grupos quocientes"
+    ]
+   ],
+   "ea": [
+    "GT-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Representações e o teorema da ortogonalidade",
+     "d": [
+      "Representações de grupos",
+      "Teorema da ortogonalidade"
+     ],
+     "a": "GT-1.3-T1"
+    },
+    {
+     "t": "Caracteres e tabelas de caracteres",
+     "d": [
+      "Caracteres e tabelas de caracteres",
+      "Decomposição de representações redutíveis"
+     ],
+     "a": "GT-1.3-T2"
+    },
+    {
+     "t": "Grupos em mecânica quântica: funções de base e produtos diretos",
+     "d": [
+      "Aplicação em mecânica quântica e grupos abelianos",
+      "Funções de base",
+      "Grupos e representações produto direto"
+     ],
+     "a": "GT-1.3-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Representações de grupos",
+     "Teorema da ortogonalidade",
+     "Caracteres e tabelas de caracteres",
+     "Decomposição de representações redutíveis",
+     "Aplicação em mecânica quântica e grupos abelianos",
+     "Funções de base",
+     "Grupos e representações produto direto"
+    ]
+   ],
+   "ea": [
+    "GT-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Operadores de simetria e os 32 grupos pontuais",
+     "d": [
+      "Operadores de simetria cristalina",
+      "Os 32 grupos pontuais cristalográficos e suas representações"
+     ],
+     "a": "GT-1.4-T1"
+    },
+    {
+     "t": "Desdobramento de níveis por campo cristalino",
+     "d": [
+      "Representações elementares do grupo de rotações",
+      "Desdobramento por campo cristalino",
+      "Grupos duplos e efeitos de spin"
+     ],
+     "a": "GT-1.4-T2"
+    },
+    {
+     "t": "Elementos de matriz, regras de seleção e paridade",
+     "d": [
+      "Teoremas de elementos de matriz",
+      "Regras de seleção e paridade"
+     ],
+     "a": "GT-1.4-T3"
+    },
+    {
+     "t": "Valência dirigida: a hibridização vista por grupos",
+     "d": [
+      "Valência dirigida e hibridização"
+     ],
+     "a": "GT-1.4-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores de simetria cristalina",
+     "Os 32 grupos pontuais cristalográficos e suas representações",
+     "Representações elementares do grupo de rotações",
+     "Desdobramento por campo cristalino",
+     "Grupos duplos e efeitos de spin",
+     "Teoremas de elementos de matriz",
+     "Regras de seleção e paridade",
+     "Valência dirigida e hibridização"
+    ]
+   ],
+   "ea": [
+    "GT-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Rotações, grupos contínuos e ângulos de Euler",
+     "d": [
+      "Transformações de rotação e momento angular",
+      "Grupos contínuos",
+      "Ângulos de Euler"
+     ],
+     "a": "GT-1.5-T1"
+    },
+    {
+     "t": "O homomorfismo SU(2)→SO(3) e o spin",
+     "d": [
+      "Homomorfismo com o grupo unitário",
+      "Representações do grupo unitário e do grupo de rotações",
+      "Matrizes de representação de rotações"
+     ],
+     "a": "GT-1.5-T2"
+    },
+    {
+     "t": "Modelo vetorial e coeficientes de Clebsch–Gordan",
+     "d": [
+      "Modelo vetorial",
+      "Coeficientes de Wigner e de Clebsch–Gordan"
+     ],
+     "a": "GT-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Transformações de rotação e momento angular",
+     "Grupos contínuos",
+     "Ângulos de Euler",
+     "Homomorfismo com o grupo unitário",
+     "Representações do grupo unitário e do grupo de rotações",
+     "Matrizes de representação de rotações",
+     "Modelo vetorial",
+     "Coeficientes de Wigner e de Clebsch–Gordan"
+    ]
+   ],
+   "ea": [
+    "GT-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Operadores tensoriais, Wigner–Eckart e Racah",
+     "d": [
+      "Operadores tensoriais",
+      "Teorema de Wigner–Eckart",
+      "Coeficientes de Racah e aplicações"
+     ],
+     "a": "GT-1.6-T1"
+    },
+    {
+     "t": "Rotação–inversão e reversão temporal",
+     "d": [
+      "Grupo de rotação–inversão",
+      "Simetria de reversão temporal",
+      "Invariâncias mais gerais"
+     ],
+     "a": "GT-1.6-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores tensoriais",
+     "Teorema de Wigner–Eckart",
+     "Coeficientes de Racah e aplicações",
+     "Grupo de rotação–inversão",
+     "Simetria de reversão temporal",
+     "Invariâncias mais gerais"
+    ]
+   ],
+   "ea": [
+    "GT-1.6-E1"
+   ]
+  }
+ }
+}

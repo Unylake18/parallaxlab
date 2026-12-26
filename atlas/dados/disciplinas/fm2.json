@@ -1,0 +1,598 @@
+{
+ "disciplina": {
+  "key": "fm2",
+  "num": 0,
+  "name": "Física Matemática II",
+  "intro": [],
+  "ordem": "",
+  "livros": "Kreyszig, Introductory Functional Analysis with Applications · Coddington e Levinson, Theory of Ordinary Differential Equations · Reed e Simon, vol. 1, Functional Analysis (seções a fixar com os PDFs, antes do EP. 01)",
+  "tag": "Espaços de funções, operadores e autofunções: a estrutura por trás dos modos e da quântica.",
+  "blocks": [
+   {
+    "area": "",
+    "name": "Espaços métricos e de Banach",
+    "ids": [
+     "FM2 1.1",
+     "FM2 1.2",
+     "FM2 1.3",
+     "FM2 1.4"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Hilbert e operadores",
+    "ids": [
+     "FM2 1.5",
+     "FM2 1.6",
+     "FM2 1.7"
+    ]
+   },
+   {
+    "area": "",
+    "name": "Sturm–Liouville e autofunções",
+    "ids": [
+     "FM2 1.8",
+     "FM2 1.9",
+     "FM2 1.10"
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "FM2 1.1",
+    "name": "Espaços métricos",
+    "novo": true,
+    "topics": [
+     "métrica e exemplos: `ℝⁿ`, máximo e média quadrática;",
+     "bolas em espaços de funções;",
+     "sequências convergentes;",
+     "conjuntos abertos, fechados e fecho;",
+     "sequências de Cauchy;",
+     "espaços completos e completamento."
+    ],
+    "f": {
+     "Pré-requisitos": "FM1 1.4; 9.6; 11.6.",
+     "Âncora sugerida": "“Quão longe uma função está de outra?”"
+    },
+    "disp": "1.1"
+   },
+   {
+    "id": "FM2 1.2",
+    "name": "Continuidade e compacidade",
+    "novo": true,
+    "topics": [
+     "continuidade por sequências e por abertos;",
+     "continuidade uniforme e aplicações de Lipschitz;",
+     "compacidade por sequências e por coberturas;",
+     "máximos e mínimos de funções contínuas em compactos;",
+     "a bola unitária que não é compacta em dimensão infinita."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.1; 9.16.",
+     "Âncora sugerida": "“O que garante que existe um estado de menor energia?”"
+    },
+    "disp": "1.2"
+   },
+   {
+    "id": "FM2 1.3",
+    "name": "Banach e o ponto fixo",
+    "novo": true,
+    "topics": [
+     "norma e espaços de Banach;",
+     "espaço das funções contínuas com a norma do máximo;",
+     "contrações;",
+     "teorema do ponto fixo e estimativa do erro."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.2.",
+     "Âncora sugerida": "“Por que repetir a mesma conta leva sempre à mesma resposta?”",
+     "Pontes": "CN 1.2."
+    },
+    "disp": "1.3"
+   },
+   {
+    "id": "FM2 1.4",
+    "name": "Existência e unicidade",
+    "novo": true,
+    "topics": [
+     "problema de valor inicial como equação integral;",
+     "teorema de existência e unicidade local;",
+     "falha da condição de Lipschitz;",
+     "exemplos com mais de uma solução e com solução que explode."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.3; 9.5.",
+     "Âncora sugerida": "“O futuro de um sistema mecânico está mesmo determinado?”",
+     "Pontes": "14.8; MA 1.1."
+    },
+    "disp": "1.4"
+   },
+   {
+    "id": "FM2 1.5",
+    "name": "Espaços de Hilbert",
+    "novo": true,
+    "topics": [
+     "produto interno, norma e desigualdade de Cauchy–Schwarz;",
+     "espaços de Hilbert: `ℓ²` e `L²`;",
+     "teorema da projeção;",
+     "melhor aproximação e desigualdade de Bessel;",
+     "conjuntos ortonormais completos;",
+     "identidade de Parseval e expansão em uma base."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.3; 13.6.",
+     "Âncora sugerida": "“Como uma função pode ser um vetor com infinitas componentes?”",
+     "Pontes": "MQ 1.5."
+    },
+    "disp": "1.5"
+   },
+   {
+    "id": "FM2 1.6",
+    "name": "Operadores lineares",
+    "novo": true,
+    "topics": [
+     "operadores lineares limitados e norma;",
+     "continuidade equivale a ser limitado;",
+     "representação de Riesz e operador adjunto;",
+     "operadores autoadjuntos, autovalores reais e autovetores ortogonais;",
+     "operadores não limitados e domínio (extensão);",
+     "simétrico não é o mesmo que autoadjunto (extensão)."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.5; 13.7.",
+     "Âncora sugerida": "“Por que o que se mede no laboratório é sempre um número real?”",
+     "Pontes": "MQ 1.5; MQ 1.6."
+    },
+    "disp": "1.6"
+   },
+   {
+    "id": "FM2 1.7",
+    "name": "Teorema espectral",
+    "novo": true,
+    "topics": [
+     "operadores compactos e de posto finito;",
+     "operadores integrais;",
+     "existência de um autovalor pelo máximo;",
+     "expansão em autovetores e autovalores que tendem a zero."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.6; FM2 1.2.",
+     "Âncora sugerida": "“Dá para diagonalizar uma matriz infinita?”",
+     "Pontes": "MQ 1.5."
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "FM2 1.8",
+    "name": "Sturm–Liouville regular",
+    "novo": true,
+    "topics": [
+     "problema de Sturm–Liouville regular;",
+     "autovalores reais e autofunções ortogonais com peso;",
+     "função de Green como núcleo de um operador compacto;",
+     "completeza das autofunções."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.7; FM1 1.3; FM1 1.9.",
+     "Âncora sugerida": "“Por que os modos de tantos sistemas diferentes são ortogonais?”",
+     "Pontes": "15.13; 14.8."
+    },
+    "disp": "1.8"
+   },
+   {
+    "id": "FM2 1.9",
+    "name": "As famílias da física",
+    "novo": true,
+    "topics": [
+     "funções trigonométricas como caso regular;",
+     "Legendre e harmônicos esféricos: caso singular e completeza;",
+     "equação e funções de Hermite;",
+     "ortogonalidade e completeza na reta inteira;",
+     "equação de Bessel, soluções e zeros;",
+     "ortogonalidade com peso e séries de Bessel."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.8; FM1 1.7; FM1 1.6.",
+     "Âncora sugerida": "“Por que o tambor não tem as notas do violão?”",
+     "Pontes": "15.12; 14.19; MQ 1.4."
+    },
+    "disp": "1.9"
+   },
+   {
+    "id": "FM2 1.10",
+    "name": "Autofunções em ação",
+    "novo": true,
+    "topics": [
+     "modos do tambor circular e linhas nodais;",
+     "modos de uma cavidade cilíndrica;",
+     "partícula na caixa esférica e funções de Bessel esféricas;",
+     "hidrogênio: equação radial e polinômios de Laguerre;",
+     "estados ligados sozinhos não formam uma base completa."
+    ],
+    "f": {
+     "Pré-requisitos": "FM2 1.9; MQ 1.2.",
+     "Âncora sugerida": "“O que um tambor e um átomo têm em comum?”",
+     "Pontes": "EM 9; MQ 1.9."
+    },
+    "disp": "1.10"
+   }
+  ],
+  "enfoque": "Física Matemática como é dada aos físicos no IFUSP. O problema físico (modos de um tambor, níveis de energia, determinismo) pede a estrutura abstrata, e ela volta para explicar o resultado. As definições e os teoremas têm hipóteses completas; demonstram-se as ideias que explicam por que funciona. Atenção: Legendre, Hermite e Bessel são problemas singulares, fora do teorema de Sturm–Liouville regular, e isso deve ser dito. O tratamento puramente matemático seria um curso de Análise Funcional."
+ },
+ "plano": {
+  "1.1": {
+   "t": [
+    {
+     "t": "A distância entre duas funções",
+     "d": [
+      "Métrica e exemplos: `ℝⁿ`, máximo e média quadrática",
+      "Bolas em espaços de funções"
+     ],
+     "a": "FM2-1.1-T1"
+    },
+    {
+     "t": "Convergência, abertos e fechados",
+     "d": [
+      "Sequências convergentes",
+      "Conjuntos abertos, fechados e fecho"
+     ],
+     "a": "FM2-1.1-T2"
+    },
+    {
+     "t": "Completeza: quando o limite não escapa",
+     "d": [
+      "Sequências de Cauchy",
+      "Espaços completos e completamento"
+     ],
+     "a": "FM2-1.1-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Métrica e exemplos: `ℝⁿ`, máximo e média quadrática",
+     "Bolas em espaços de funções",
+     "Sequências convergentes",
+     "Conjuntos abertos, fechados e fecho",
+     "Sequências de Cauchy",
+     "Espaços completos e completamento"
+    ]
+   ],
+   "ea": [
+    "FM2-1.1-E1"
+   ]
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Aplicações contínuas entre espaços métricos",
+     "d": [
+      "Continuidade por sequências e por abertos",
+      "Continuidade uniforme e aplicações de Lipschitz"
+     ],
+     "a": "FM2-1.2-T1"
+    },
+    {
+     "t": "Compacidade e a existência de máximos e mínimos",
+     "d": [
+      "Compacidade por sequências e por coberturas",
+      "Máximos e mínimos de funções contínuas em compactos",
+      "A bola unitária que não é compacta em dimensão infinita"
+     ],
+     "a": "FM2-1.2-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Continuidade por sequências e por abertos",
+     "Continuidade uniforme e aplicações de Lipschitz",
+     "Compacidade por sequências e por coberturas",
+     "Máximos e mínimos de funções contínuas em compactos",
+     "A bola unitária que não é compacta em dimensão infinita"
+    ]
+   ],
+   "ea": [
+    "FM2-1.2-E1"
+   ]
+  },
+  "1.3": {
+   "t": [
+    {
+     "t": "Espaços normados e de Banach",
+     "d": [
+      "Norma e espaços de Banach",
+      "Espaço das funções contínuas com a norma do máximo"
+     ],
+     "a": "FM2-1.3-T1"
+    },
+    {
+     "t": "O teorema do ponto fixo de Banach",
+     "d": [
+      "Contrações",
+      "Teorema do ponto fixo e estimativa do erro"
+     ],
+     "a": "FM2-1.3-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Norma e espaços de Banach",
+     "Espaço das funções contínuas com a norma do máximo",
+     "Contrações",
+     "Teorema do ponto fixo e estimativa do erro"
+    ]
+   ],
+   "ea": [
+    "FM2-1.3-E1"
+   ]
+  },
+  "1.4": {
+   "t": [
+    {
+     "t": "Picard: a solução construída por iteração",
+     "d": [
+      "Problema de valor inicial como equação integral",
+      "Teorema de existência e unicidade local"
+     ],
+     "a": "FM2-1.4-T1"
+    },
+    {
+     "t": "Quando a unicidade falha e o futuro não é determinado",
+     "d": [
+      "Falha da condição de Lipschitz",
+      "Exemplos com mais de uma solução e com solução que explode"
+     ],
+     "a": "FM2-1.4-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Problema de valor inicial como equação integral",
+     "Teorema de existência e unicidade local",
+     "Falha da condição de Lipschitz",
+     "Exemplos com mais de uma solução e com solução que explode"
+    ]
+   ],
+   "ea": [
+    "FM2-1.4-E1"
+   ]
+  },
+  "1.5": {
+   "t": [
+    {
+     "t": "Produto interno e ortogonalidade entre funções",
+     "d": [
+      "Produto interno, norma e desigualdade de Cauchy–Schwarz",
+      "Espaços de Hilbert: `ℓ²` e `L²`"
+     ],
+     "a": "FM2-1.5-T1"
+    },
+    {
+     "t": "Projeção: a melhor aproximação",
+     "d": [
+      "Teorema da projeção",
+      "Melhor aproximação e desigualdade de Bessel"
+     ],
+     "a": "FM2-1.5-T2"
+    },
+    {
+     "t": "Conjuntos ortonormais completos e Parseval",
+     "d": [
+      "Conjuntos ortonormais completos",
+      "Identidade de Parseval e expansão em uma base"
+     ],
+     "a": "FM2-1.5-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Produto interno, norma e desigualdade de Cauchy–Schwarz",
+     "Espaços de Hilbert: `ℓ²` e `L²`",
+     "Teorema da projeção",
+     "Melhor aproximação e desigualdade de Bessel",
+     "Conjuntos ortonormais completos",
+     "Identidade de Parseval e expansão em uma base"
+    ]
+   ],
+   "ea": [
+    "FM2-1.5-E1"
+   ]
+  },
+  "1.6": {
+   "t": [
+    {
+     "t": "Operadores contínuos e norma",
+     "d": [
+      "Operadores lineares limitados e norma",
+      "Continuidade equivale a ser limitado"
+     ],
+     "a": "FM2-1.6-T1"
+    },
+    {
+     "t": "Adjunto e autoadjunto: por que o que se mede é real",
+     "d": [
+      "Representação de Riesz e operador adjunto",
+      "Operadores autoadjuntos, autovalores reais e autovetores ortogonais"
+     ],
+     "a": "FM2-1.6-T2"
+    },
+    {
+     "t": "Posição e momento: o aviso dos operadores não limitados",
+     "d": [
+      "Operadores não limitados e domínio (extensão)",
+      "Simétrico não é o mesmo que autoadjunto (extensão)"
+     ],
+     "a": "FM2-1.6-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores lineares limitados e norma",
+     "Continuidade equivale a ser limitado",
+     "Representação de Riesz e operador adjunto",
+     "Operadores autoadjuntos, autovalores reais e autovetores ortogonais",
+     "Operadores não limitados e domínio (extensão)",
+     "Simétrico não é o mesmo que autoadjunto (extensão)"
+    ]
+   ],
+   "ea": [
+    "FM2-1.6-E1"
+   ]
+  },
+  "1.7": {
+   "t": [
+    {
+     "t": "Operadores compactos",
+     "d": [
+      "Operadores compactos e de posto finito",
+      "Operadores integrais"
+     ],
+     "a": "FM2-1.7-T1"
+    },
+    {
+     "t": "O teorema espectral para compactos autoadjuntos",
+     "d": [
+      "Existência de um autovalor pelo máximo",
+      "Expansão em autovetores e autovalores que tendem a zero"
+     ],
+     "a": "FM2-1.7-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Operadores compactos e de posto finito",
+     "Operadores integrais",
+     "Existência de um autovalor pelo máximo",
+     "Expansão em autovetores e autovalores que tendem a zero"
+    ]
+   ],
+   "ea": [
+    "FM2-1.7-E1"
+   ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "O problema e a ortogonalidade das autofunções",
+     "d": [
+      "Problema de Sturm–Liouville regular",
+      "Autovalores reais e autofunções ortogonais com peso"
+     ],
+     "a": "FM2-1.8-T1"
+    },
+    {
+     "t": "A completeza, pela função de Green",
+     "d": [
+      "Função de Green como núcleo de um operador compacto",
+      "Completeza das autofunções"
+     ],
+     "a": "FM2-1.8-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Problema de Sturm–Liouville regular",
+     "Autovalores reais e autofunções ortogonais com peso",
+     "Função de Green como núcleo de um operador compacto",
+     "Completeza das autofunções"
+    ]
+   ],
+   "ea": [
+    "FM2-1.8-E1"
+   ]
+  },
+  "1.9": {
+   "t": [
+    {
+     "t": "Trigonométricas, Legendre e harmônicos esféricos",
+     "d": [
+      "Funções trigonométricas como caso regular",
+      "Legendre e harmônicos esféricos: caso singular e completeza"
+     ],
+     "a": "FM2-1.9-T1"
+    },
+    {
+     "t": "Hermite e o oscilador",
+     "d": [
+      "Equação e funções de Hermite",
+      "Ortogonalidade e completeza na reta inteira"
+     ],
+     "a": "FM2-1.9-T2"
+    },
+    {
+     "t": "Bessel e o tambor",
+     "d": [
+      "Equação de Bessel, soluções e zeros",
+      "Ortogonalidade com peso e séries de Bessel"
+     ],
+     "a": "FM2-1.9-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Funções trigonométricas como caso regular",
+     "Legendre e harmônicos esféricos: caso singular e completeza",
+     "Equação e funções de Hermite",
+     "Ortogonalidade e completeza na reta inteira",
+     "Equação de Bessel, soluções e zeros",
+     "Ortogonalidade com peso e séries de Bessel"
+    ]
+   ],
+   "ea": [
+    "FM2-1.9-E1"
+   ]
+  },
+  "1.10": {
+   "t": [
+    {
+     "t": "O tambor e a cavidade",
+     "d": [
+      "Modos do tambor circular e linhas nodais",
+      "Modos de uma cavidade cilíndrica"
+     ],
+     "a": "FM2-1.10-T1"
+    },
+    {
+     "t": "Schrödinger na caixa esférica e no átomo de hidrogênio",
+     "d": [
+      "Partícula na caixa esférica e funções de Bessel esféricas",
+      "Hidrogênio: equação radial e polinômios de Laguerre",
+      "Estados ligados sozinhos não formam uma base completa"
+     ],
+     "a": "FM2-1.10-T2"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Modos do tambor circular e linhas nodais",
+     "Modos de uma cavidade cilíndrica",
+     "Partícula na caixa esférica e funções de Bessel esféricas",
+     "Hidrogênio: equação radial e polinômios de Laguerre",
+     "Estados ligados sozinhos não formam uma base completa"
+    ]
+   ],
+   "ea": [
+    "FM2-1.10-E1"
+   ]
+  }
+ }
+}

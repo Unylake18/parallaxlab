@@ -87,7 +87,7 @@ atlas gerado.
 
 ## atlas_id
 
-Prefixo da disciplina (F1–F4, EM, C1–C4, AL, EDO, EDP, MA, MQ, FE, FM, FC, MS, GA, PE) + número exibido do
+Prefixo da disciplina (F1–F4, EM, C1–C4, AL, EDO, EDP, MA, MQ, FE, FM1–FM3, GT, FC, MS, GA, PE) + número exibido do
 módulo + `T`/`E` + nº. Na primeira emissão o nº é a posição no plano (igual à chave das marcações da página).
 Depois disso nunca muda: vídeo novo recebe o próximo nº livre, vídeo removido vai para `ids_retirados.json`.
 As fichas dos longos levam `atlas_id:` logo depois de `formato:`; o build confere.

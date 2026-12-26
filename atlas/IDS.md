@@ -405,24 +405,40 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | FE-1.14 | FE 1.14 | Teoria cinética e equação de Boltzmann |
 | FE-1.15 | FE 1.15 | Processos estocásticos: Langevin, Fokker–Planck e Monte Carlo |
 | FE-1.16 | FE 1.16 | Escala e grupo de renormalização |
-| FM-1.1 | FM 1.1 | Números complexos e funções analíticas |
-| FM-1.2 | FM 1.2 | Integração complexa |
-| FM-1.3 | FM 1.3 | Séries de Laurent e resíduos |
-| FM-1.4 | FM 1.4 | Aplicações dos resíduos |
-| FM-1.5 | FM 1.5 | Funções gama e beta |
-| FM-1.6 | FM 1.6 | Sturm–Liouville e funções ortogonais |
-| FM-1.7 | FM 1.7 | Legendre e harmônicos esféricos |
-| FM-1.8 | FM 1.8 | Funções de Bessel |
-| FM-1.9 | FM 1.9 | Hermite, Laguerre e polinômios ortogonais |
-| FM-1.10 | FM 1.10 | Delta de Dirac e distribuições |
-| FM-1.11 | FM 1.11 | Funções de Green |
-| FM-1.12 | FM 1.12 | Transformadas integrais |
-| FM-1.13 | FM 1.13 | Tensores |
-| FM-1.14 | FM 1.14 | Grupos abstratos |
-| FM-1.15 | FM 1.15 | Representações e caracteres |
-| FM-1.16 | FM 1.16 | Grupos pontuais: simetria de cristais e moléculas |
-| FM-1.17 | FM 1.17 | O grupo das rotações: SO(3) e SU(2) |
-| FM-1.18 | FM 1.18 | Simetria em mecânica quântica: Wigner–Eckart e reversão temporal |
+| FM1-1.1 | FM1 1.1 | De onde vêm as equações da física |
+| FM1-1.2 | FM1 1.2 | Condições de contorno e unicidade |
+| FM1-1.3 | FM1 1.3 | Separação de variáveis |
+| FM1-1.4 | FM1 1.4 | Séries de Fourier |
+| FM1-1.5 | FM1 1.5 | Transformada de Fourier |
+| FM1-1.6 | FM1 1.6 | Séries de potências e a função gama |
+| FM1-1.7 | FM1 1.7 | Legendre e harmônicos esféricos |
+| FM1-1.8 | FM1 1.8 | Noções de distribuições |
+| FM1-1.9 | FM1 1.9 | Funções de Green |
+| FM2-1.1 | FM2 1.1 | Espaços métricos |
+| FM2-1.2 | FM2 1.2 | Continuidade e compacidade |
+| FM2-1.3 | FM2 1.3 | Banach e o ponto fixo |
+| FM2-1.4 | FM2 1.4 | Existência e unicidade |
+| FM2-1.5 | FM2 1.5 | Espaços de Hilbert |
+| FM2-1.6 | FM2 1.6 | Operadores lineares |
+| FM2-1.7 | FM2 1.7 | Teorema espectral |
+| FM2-1.8 | FM2 1.8 | Sturm–Liouville regular |
+| FM2-1.9 | FM2 1.9 | As famílias da física |
+| FM2-1.10 | FM2 1.10 | Autofunções em ação |
+| FM3-1.1 | FM3 1.1 | Teoria da medida |
+| FM3-1.2 | FM3 1.2 | Integral de Lebesgue |
+| FM3-1.3 | FM3 1.3 | O espaço L² |
+| FM3-1.4 | FM3 1.4 | Probabilidade como medida |
+| FM3-1.5 | FM3 1.5 | Riesz–Markov |
+| FM3-1.6 | FM3 1.6 | Teoria das distribuições |
+| FM3-1.7 | FM3 1.7 | Distribuições temperadas |
+| FM3-1.8 | FM3 1.8 | Fourier de distribuições |
+| FM3-1.9 | FM3 1.9 | Funções de Green e a solução fundamental |
+| GT-1.1 | GT 1.1 | Tensores |
+| GT-1.2 | GT 1.2 | Grupos abstratos |
+| GT-1.3 | GT 1.3 | Representações e caracteres |
+| GT-1.4 | GT 1.4 | Grupos pontuais: simetria de cristais e moléculas |
+| GT-1.5 | GT 1.5 | O grupo das rotações: SO(3) e SU(2) |
+| GT-1.6 | GT 1.6 | Simetria em mecânica quântica: Wigner–Eckart e reversão temporal |
 | FC-1.1 | FC 1.1 | Medidas e incertezas |
 | FC-1.2 | FC 1.2 | Propagação de erros e ajuste de curvas |
 | FC-1.3 | FC 1.3 | Instrumentação e sinais |
