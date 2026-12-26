@@ -206,21 +206,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | E2-1.12 | E2 1.12 | Reação da radiação e modelos clássicos do elétron |
 | C1-1.1 | 8.1 | Números reais |
 | C1-1.2 | 8.2 | Funções |
-| C1-1.3 | 8.3 | Limite e continuidade |
-| C1-1.4 | 8.4 | Extensões do conceito de limite |
-| C1-1.5 | 8.5 | Teoremas do anulamento, do valor intermediário e de Weierstrass |
-| C1-1.6 | 8.6 | Funções exponencial e logarítmica |
-| C1-1.7 | 8.7 | Derivadas |
-| C1-1.8 | 8.8 | Funções inversas |
-| C1-1.9 | 8.9 | Estudo da variação das funções |
-| C1-1.10 | 8.10 | Primitivas |
-| C1-1.11 | 8.11 | Integral de Riemann |
-| C1-1.12 | 8.12 | Técnicas de primitivação |
-| C1-1.13 | 8.13 | Aplicações da integral e coordenadas polares |
-| C1-1.14 | 8.14 | Equações diferenciais de 1ª ordem: separáveis e lineares |
-| C1-1.15 | 8.15 | Teoremas de Rolle, do valor médio e de Cauchy |
-| C1-1.16 | 8.16 | Fórmula de Taylor |
-| C1-1.17 | 8.17 | Arquimedes, Pascal, Fermat e o cálculo de áreas |
+| C1-1.3 | 8.3 | Limite |
+| C1-1.4 | 8.5 | Continuidade e seus teoremas |
+| C1-1.5 | 8.6 | Exponencial e logaritmo |
+| C1-1.6 | 8.7 | Derivada: definição e regras |
+| C1-1.7 | 8.8 | Derivada: inversas, implícita e taxas |
+| C1-1.8 | 8.15 | Teorema do valor médio e L’Hospital |
+| C1-1.9 | 8.9 | Gráficos e otimização |
+| C1-1.10 | 8.11 | Integral de Riemann e o Teorema Fundamental |
+| C1-1.11 | 8.12 | Técnicas de integração |
+| C1-1.12 | 8.13 | Aplicações da integral |
+| C1-1.13 | 8.14 | Primeiras equações diferenciais |
+| C1-1.14 | 8.16 | Fórmula de Taylor |
 | C2-2.1 | 9.1 | Funções integráveis |
 | C2-2.2 | 9.2 | Função dada por integral |
 | C2-2.3 | 9.3 | Extensões do conceito de integral |

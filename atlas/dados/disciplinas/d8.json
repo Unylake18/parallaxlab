@@ -16,7 +16,6 @@
     "name": "Limite e continuidade",
     "ids": [
      "8.3",
-     "8.4",
      "8.5"
     ]
    },
@@ -31,215 +30,242 @@
     "ids": [
      "8.7",
      "8.8",
+     "8.15",
      "8.9"
     ]
    },
    {
     "name": "Integral",
     "ids": [
-     "8.10",
      "8.11",
      "8.12",
      "8.13"
     ]
    },
    {
-    "name": "Equações diferenciais, valor médio e Taylor",
+    "name": "Equações diferenciais e Taylor",
     "ids": [
      "8.14",
-     "8.15",
      "8.16"
-    ]
-   },
-   {
-    "name": "Para ir além",
-    "ids": [
-     "8.17"
     ]
    }
   ],
   "mods": [
    {
     "id": "8.1",
-    "disp": "1.1",
     "name": "Números reais",
     "topics": [
      "operações e ordem dos reais;",
      "desigualdades;",
      "módulo e distância;",
      "intervalos;",
-     "propriedade do supremo (aprofundamento)."
+     "racionais e irracionais;",
+     "supremo e ínfimo;",
+     "intervalos encaixantes."
     ],
     "f": {
      "Pré-requisitos": "ensino médio (aritmética e álgebra).",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 1. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Âncora sugerida": "“O que falta na reta quando só existem frações?”",
+     "Base bibliográfica": "Guidorizzi 1: T1 1.1–1.4 · T2 1.5; Ap. A | Apoio: Stewart apêndices; Spivak 1, 2 e 8; Courant–John 1"
+    },
+    "disp": "1.1"
    },
    {
     "id": "8.2",
-    "disp": "1.2",
     "name": "Funções",
     "topics": [
      "conceito de função: domínio, imagem e gráfico;",
-     "operações e composição;",
-     "funções polinomiais e racionais;",
-     "funções trigonométricas;",
+     "funções definidas por partes;",
      "transformações de gráfico, paridade;",
-     "funções definidas por partes."
+     "funções polinomiais;",
+     "funções racionais;",
+     "seno e cosseno no ciclo e no gráfico;",
+     "tangente, secante e as identidades;",
+     "composição de funções;",
+     "função inversa: quando existe e o seu gráfico."
     ],
     "f": {
      "Pré-requisitos": "8.1.",
      "Âncora sugerida": "“O que acontece com o gráfico quando f(x) vira f(x − a), a·f(x) ou f(bx)?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 2. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Base bibliográfica": "Guidorizzi 1: T1 2.1; 2.4 · T2 2.1; 2.4 · T3 2.2–2.3 · T4 2.4; 8.1 | Apoio: Stewart cap. 1; Spivak 3 e 4; Courant–John 1"
+    },
+    "disp": "1.2"
    },
    {
     "id": "8.3",
-    "disp": "1.3",
-    "name": "Limite e continuidade",
+    "name": "Limite",
     "topics": [
-     "ideia de limite e definição;",
+     "ideia intuitiva de limite;",
+     "definição com ε e δ;",
      "propriedades dos limites;",
      "limites laterais;",
-     "teorema do confronto e o limite fundamental sen x / x;",
-     "continuidade e funções contínuas."
+     "limite da função composta;",
+     "teorema do confronto;",
+     "limite fundamental sen x / x;",
+     "limites infinitos;",
+     "assíntotas verticais;",
+     "limites no infinito;",
+     "assíntotas horizontais e oblíquas;",
+     "formas indeterminadas;",
+     "fatoração, conjugado e mudança de variável."
     ],
     "f": {
      "Pré-requisitos": "8.2.",
      "Âncora sugerida": "“Por que `sen x / x` tende a 1 quando x vai a zero?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 3. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
-   },
-   {
-    "id": "8.4",
-    "disp": "1.4",
-    "name": "Extensões do conceito de limite",
-    "topics": [
-     "limites infinitos;",
-     "limites no infinito;",
-     "assíntotas verticais e horizontais;",
-     "indeterminações e técnicas algébricas."
-    ],
-    "f": {
-     "Pré-requisitos": "8.3.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 4. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Pontes": "8.5.",
+     "Base bibliográfica": "Guidorizzi 1: T1 3.1; 3.3 · T2 3.4–3.5; 3.9 · T3 3.6; 3.8 · T4 4.2 · T5 4.1 · T6 3.3; 3.9; 4.1–4.2 | Apoio: Stewart cap. 2; Spivak 5; Courant–John 1"
+    },
+    "disp": "1.3"
    },
    {
     "id": "8.5",
-    "disp": "1.5",
-    "name": "Teoremas do anulamento, do valor intermediário e de Weierstrass",
+    "name": "Continuidade e seus teoremas",
     "topics": [
+     "continuidade num ponto e num intervalo;",
+     "tipos de descontinuidade;",
+     "continuidade das funções elementares;",
      "teorema do anulamento;",
-     "teorema do valor intermediário e existência de raízes;",
-     "teorema de Weierstrass (máximo e mínimo em intervalo fechado)."
+     "teorema do valor intermediário;",
+     "bissecção;",
+     "teorema de Weierstrass;",
+     "contraexemplos: quando uma hipótese falha."
     ],
     "f": {
-     "Pré-requisitos": "8.3, 8.4.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 5. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Pré-requisitos": "8.1; 8.3.",
+     "Âncora sugerida": "“Existe sempre um ponto do equador com a mesma temperatura do ponto oposto?”",
+     "Pontes": "CN 1.2.",
+     "Base bibliográfica": "Guidorizzi 1: T1 3.2; 3.7 · T2 cap. 5; Ap. B · T3 cap. 5; Ap. B | Apoio: Stewart cap. 2; Spivak 6, 7 e 8; Courant–John 1"
+    },
+    "disp": "1.4"
    },
    {
     "id": "8.6",
-    "disp": "1.6",
-    "name": "Funções exponencial e logarítmica",
+    "name": "Exponencial e logaritmo",
     "topics": [
-     "definição e propriedades da exponencial e do logaritmo;",
-     "o número e como limite;",
-     "limites fundamentais;",
-     "exponencial e logaritmo em qualquer base."
+     "potência com expoente real;",
+     "exponencial: propriedades e gráfico;",
+     "número e como limite;",
+     "limites fundamentais da exponencial;",
+     "logaritmo como inversa e suas propriedades;",
+     "mudança de base e escalas logarítmicas;",
+     "funções hiperbólicas."
     ],
     "f": {
-     "Pré-requisitos": "8.2, 8.5.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 6. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Pré-requisitos": "8.2; 8.5.",
+     "Âncora sugerida": "“Quanto rende um real se os juros caírem a cada instante?”",
+     "Base bibliográfica": "Guidorizzi 1: T1 1.7; 6.1 · T2 4.5; 6.3 · T3 6.2 | Apoio: Stewart caps. 1 e 3; Spivak 18; Courant–John 2"
+    },
+    "disp": "1.5"
    },
    {
     "id": "8.7",
-    "disp": "1.7",
-    "name": "Derivadas",
+    "name": "Derivada: definição e regras",
     "topics": [
-     "taxa média e instantânea; definição por limite;",
+     "taxa média e taxa instantânea;",
+     "definição de derivada por limite;",
      "interpretação geométrica e física;",
-     "diferenciabilidade;",
-     "regras de derivação: soma, produto e quociente;",
-     "regra da cadeia;",
-     "derivadas das funções elementares;",
-     "derivação implícita e taxas relacionadas;",
-     "diferencial e aproximação linear."
+     "derivável implica contínua, e a recíproca falha;",
+     "derivadas de potências, exponencial, logaritmo e trigonométricas pela definição;",
+     "soma, produto e quociente;",
+     "derivadas de ordem superior;",
+     "regra da cadeia."
     ],
     "f": {
-     "Pré-requisitos": "8.3; 8.6 para as derivadas de exponencial e logaritmo.",
+     "Pré-requisitos": "8.3; 8.5; 8.6 para as derivadas de exponencial e logaritmo.",
      "Âncora sugerida": "“Como a reta secante vira a reta tangente?”",
      "Pontes": "4.1.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 7. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. E1: definição, regras e cadeia · E2: implícita, taxas relacionadas e diferencial."
-    }
+     "Base bibliográfica": "Guidorizzi 1: T1 7.1–7.2; 7.15 · T2 7.3–7.6 · T3 7.7–7.9 · T4 7.10 | Apoio: Stewart caps. 2 e 3; Spivak 9 e 10; Courant–John 2 e 3"
+    },
+    "disp": "1.6"
    },
    {
     "id": "8.8",
-    "disp": "1.8",
-    "name": "Funções inversas",
+    "name": "Derivada: inversas, implícita e taxas",
     "topics": [
-     "função inversa e sua derivada;",
-     "funções trigonométricas inversas."
+     "derivada da função inversa;",
+     "arco-seno, arco-cosseno e arco-tangente;",
+     "derivação implícita;",
+     "derivação logarítmica;",
+     "taxas relacionadas;",
+     "aproximação linear e diferencial;",
+     "método de Newton para raízes."
     ],
     "f": {
-     "Pré-requisitos": "8.7, 8.6.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 8. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Pré-requisitos": "8.7; 8.6; 8.2.",
+     "Âncora sugerida": "“Se a escada escorrega com velocidade constante no chão, a que velocidade o topo cai?”",
+     "Pontes": "CN 1.2; CN 1.3.",
+     "Base bibliográfica": "Guidorizzi 1: T1 8.1–8.2 · T2 7.11–7.13 · T3 7.13; 7.15 · T4 7.14 | Apoio: Stewart caps. 3 e 4; Spivak 10 e 12; Courant–John 3 e 6"
+    },
+    "disp": "1.7"
+   },
+   {
+    "id": "8.15",
+    "name": "Teorema do valor médio e L’Hospital",
+    "topics": [
+     "Fermat: extremo interior tem derivada nula;",
+     "teorema de Rolle;",
+     "teorema do valor médio;",
+     "derivada nula em um intervalo: função constante;",
+     "sinal da derivada e crescimento;",
+     "desigualdades pelo valor médio;",
+     "teorema de Cauchy;",
+     "regras de L’Hospital."
+    ],
+    "f": {
+     "Pré-requisitos": "8.5; 8.8.",
+     "Âncora sugerida": "“Por que, em algum instante da viagem, o velocímetro marcou exatamente a velocidade média?”",
+     "Pontes": "8.9.",
+     "Base bibliográfica": "Guidorizzi 1: T1 9.7; 15.1–15.2 · T2 9.1–9.2; 10.1 · T3 9.4; 15.3 | Apoio: Stewart cap. 4; Spivak 11; Courant–John 2"
+    },
+    "disp": "1.8"
    },
    {
     "id": "8.9",
-    "disp": "1.9",
-    "name": "Estudo da variação das funções",
+    "name": "Gráficos e otimização",
     "topics": [
-     "crescimento, decrescimento e extremos;",
-     "concavidade e pontos de inflexão;",
+     "crescimento e decrescimento;",
+     "extremos locais e globais;",
+     "testes da primeira e da segunda derivada;",
+     "concavidade;",
+     "pontos de inflexão;",
      "assíntotas e esboço de gráficos;",
      "problemas de máximos e mínimos."
     ],
     "f": {
-     "Pré-requisitos": "8.7, 8.8; a demonstração dos teoremas usados aqui vem em 8.15.",
+     "Pré-requisitos": "8.15.",
      "Âncora sugerida": "“Como desenhar uma função só com o sinal das derivadas?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 9. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. E1: estudo e esboço · E2: otimização.",
-     "Pontes": "4.8 (extremos, equilíbrio e estabilidade)."
-    }
-   },
-   {
-    "id": "8.10",
-    "disp": "1.10",
-    "name": "Primitivas",
-    "topics": [
-     "primitiva e integral indefinida;",
-     "primitivas imediatas e propriedades;",
-     "condição inicial."
-    ],
-    "f": {
-     "Pré-requisitos": "8.7.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 10. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
+     "Pontes": "4.8 (extremos, equilíbrio e estabilidade).",
+     "Base bibliográfica": "Guidorizzi 1: T1 9.2; 9.6–9.8 · T2 9.3 · T3 9.5 · T4 9.6–9.8 | Apoio: Stewart cap. 4; Spivak 11; Courant–John 3"
+    },
+    "disp": "1.9"
    },
    {
     "id": "8.11",
-    "disp": "1.11",
-    "name": "Integral de Riemann",
+    "name": "Integral de Riemann e o Teorema Fundamental",
     "topics": [
-     "somas de Riemann e a definição de integral;",
-     "propriedades da integral e área;",
-     "Teorema Fundamental do Cálculo;",
-     "cálculo de integrais definidas."
+     "áreas antes do Cálculo: Arquimedes, Pascal e Fermat;",
+     "somas de Riemann;",
+     "definição da integral de Riemann;",
+     "funções contínuas são integráveis;",
+     "propriedades da integral e área com sinal;",
+     "primitiva e integral indefinida;",
+     "primitivas imediatas;",
+     "condição inicial;",
+     "Teorema Fundamental do Cálculo: derivar a área e integrar pela primitiva;",
+     "cálculo de integrais definidas;",
+     "logaritmo como área sob 1/x."
     ],
     "f": {
-     "Pré-requisitos": "8.10, 8.5.",
+     "Pré-requisitos": "8.5; 8.15.",
      "Âncora sugerida": "“Como infinitos retângulos finos dão uma área exata?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 11. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro.",
-     "Pontes": "4.1 (deslocamento como área sob v(t)), 6.2."
-    }
+     "Pontes": "4.1 (deslocamento como área sob v(t)), 6.2.",
+     "Base bibliográfica": "Guidorizzi 1: T1 cap. 17; 11.1–11.2 · T2 11.1–11.4 · T3 10.1–10.2 · T4 11.5 · T5 11.5–11.6 | Apoio: Stewart caps. 4 e 5; Spivak 13 e 14 (18 para o logaritmo como área); Courant–John 2"
+    },
+    "disp": "1.10"
    },
    {
     "id": "8.12",
-    "disp": "1.12",
-    "name": "Técnicas de primitivação",
+    "name": "Técnicas de integração",
     "topics": [
      "substituição;",
      "integração por partes;",
@@ -247,177 +273,159 @@
      "frações parciais."
     ],
     "f": {
-     "Pré-requisitos": "8.10, 8.11.",
+     "Pré-requisitos": "8.8; 8.11.",
      "Âncora sugerida": "“Por que a substituição é a regra da cadeia lida de trás para a frente?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 12. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. E1: substituição e partes · E2: trigonométricas e frações parciais."
-    }
+     "Base bibliográfica": "Guidorizzi 1: T1 11.7; 12.1–12.2; 12.4 · T2 12.3 · T3 12.8–12.11 · T4 12.5–12.7 | Apoio: Stewart caps. 5 e 7; Spivak 19; Courant–John 3"
+    },
+    "disp": "1.11"
    },
    {
     "id": "8.13",
-    "disp": "1.13",
-    "name": "Aplicações da integral e coordenadas polares",
+    "name": "Aplicações da integral",
     "topics": [
      "área entre curvas;",
-     "volume de sólidos de revolução;",
-     "comprimento de arco e área de superfície de revolução;",
-     "coordenadas polares e curvas polares;",
-     "área em coordenadas polares."
+     "volume por seções transversais;",
+     "volume de sólidos de revolução por discos e anéis;",
+     "volume por cascas cilíndricas;",
+     "comprimento de arco, também em forma paramétrica;",
+     "área de superfície de revolução;",
+     "área em coordenadas polares;",
+     "comprimento em coordenadas polares;",
+     "trabalho de uma força variável;",
+     "centro de massa."
     ],
     "f": {
-     "Pré-requisitos": "8.11, 8.12.",
+     "Pré-requisitos": "8.12; GA 1.14 (curvas em coordenadas polares).",
      "Âncora sugerida": "“Como fatiar um sólido para descobrir o volume dele?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 13. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. E1: áreas, volumes e arco · E2: coordenadas polares."
-    }
+     "Pontes": "4.7 (trabalho), 4.10.",
+     "Base bibliográfica": "Guidorizzi 1: T1 11.6; 13.3 · T2 13.1–13.2 · T3 13.4–13.6 · T4 13.7–13.8 · T5 11.8; 13.9 | Apoio: Stewart caps. 6 e 8 (polares no vol. 2); Spivak 13 e 19; Courant–John 4"
+    },
+    "disp": "1.12"
    },
    {
     "id": "8.14",
-    "disp": "1.14",
-    "name": "Equações diferenciais de 1ª ordem: separáveis e lineares",
+    "name": "Primeiras equações diferenciais",
     "topics": [
+     "equação diferencial e condição inicial;",
      "equações de variáveis separáveis;",
+     "crescimento, decaimento e resfriamento;",
      "equações lineares de 1ª ordem."
     ],
     "f": {
-     "Pré-requisitos": "8.10, 8.12.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 14. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. Ponte com EDO 1.1.",
-     "Pontes": "14.2, 4.5 (velocidade terminal)."
-    }
-   },
-   {
-    "id": "8.15",
-    "disp": "1.15",
-    "name": "Teoremas de Rolle, do valor médio e de Cauchy",
-    "topics": [
-     "teorema de Rolle;",
-     "teorema do valor médio;",
-     "teorema de Cauchy e regra de L’Hôpital;",
-     "aplicações: monotonicidade e desigualdades."
-    ],
-    "f": {
-     "Pré-requisitos": "8.7, 8.9.",
-     "Âncora sugerida": "“Por que, em algum instante da viagem, o velocímetro marcou exatamente a velocidade média?”",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 15. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro.",
-     "Pontes": "8.9."
-    }
+     "Pré-requisitos": "8.12.",
+     "Âncora sugerida": "“Como prever a temperatura do café daqui a dez minutos?”",
+     "Pontes": "9.5; 14.2; 4.5 (velocidade terminal).",
+     "Base bibliográfica": "Guidorizzi 1: T1 14.1–14.5 · T2 14.6 | Apoio: Stewart vol. 2; Courant–John 3"
+    },
+    "disp": "1.13"
    },
    {
     "id": "8.16",
-    "disp": "1.16",
     "name": "Fórmula de Taylor",
     "topics": [
      "polinômio de Taylor;",
-     "resto e estimativa de erro;",
-     "expansões clássicas e aplicações."
+     "resto de Lagrange;",
+     "estimativa de erro;",
+     "expansões clássicas;",
+     "aplicações: pequenas oscilações e aproximações."
     ],
     "f": {
-     "Pré-requisitos": "8.15, 8.7.",
+     "Pré-requisitos": "8.15; 8.7.",
      "Âncora sugerida": "“Como um polinômio consegue imitar qualquer função perto de um ponto?”",
      "Pontes": "5.1, 6.13, EM 3.",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 16. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro."
-    }
-   },
-   {
-    "id": "8.17",
-    "disp": "1.17",
-    "name": "Arquimedes, Pascal, Fermat e o cálculo de áreas",
-    "topics": [
-     "o cálculo de áreas antes do Cálculo: Arquimedes, Fermat e Pascal (leitura histórica)."
-    ],
-    "f": {
-     "Pré-requisitos": "8.11 (capítulo histórico; sem exigência técnica).",
-     "Observação editorial": "Guidorizzi, vol. 1, cap. 17. Tópicos do vol. 1 pelo título do capítulo; conferir com as seções do livro. Leitura histórica; sem exercícios."
-    }
+     "Base bibliográfica": "Guidorizzi 1: T1 16.1–16.3 · T2 16.1–16.3 · T3 16.3 | Apoio: Stewart vol. 2; Spivak 20; Courant–John 5"
+    },
+    "disp": "1.14"
    }
   ],
-  "ordem": "8.1 → 8.2 → 8.3 → 8.4 → 8.5 → 8.6 → 8.7 → 8.8 → 8.9 → 8.10 → 8.11 → 8.12 → 8.13 → 8.14 → 8.15 → 8.16 → 8.17.",
-  "livros": "Guidorizzi, Um Curso de Cálculo, vol. 1 (6ª ed.)",
+  "ordem": "8.1 → 8.2 → 8.3 → 8.5 → 8.6 → 8.7 → 8.8 → 8.15 → 8.9 → 8.11 → 8.12 → 8.13 → 8.14 → 8.16.",
+  "livros": "Guidorizzi, Um Curso de Cálculo, vol. 1 (6ª ed.) · Stewart, Cálculo, vol. 1 (9ª ed.) · Spivak, Calculus (4ª ed.) · Courant e John, Introduction to Calculus and Analysis, vol. 1",
   "tag": null
  },
  "plano": {
   "1.1": {
    "t": [
     {
-     "t": "Ordem, desigualdades e intervalos",
+     "t": "Ordem, desigualdades e módulo",
      "d": [
       "Operações e ordem dos reais",
-      "Desigualdades"
+      "Desigualdades",
+      "Módulo e distância",
+      "Intervalos"
      ],
      "a": "C1-1.1-T1"
     },
     {
-     "t": "Módulo e distância",
+     "t": "Supremo: por que a reta não tem buracos",
      "d": [
-      "Módulo e distância",
-      "Intervalos"
+      "Racionais e irracionais",
+      "Supremo e ínfimo",
+      "Intervalos encaixantes"
      ],
      "a": "C1-1.1-T2"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.2",
+   "ed": [],
+   "ea": []
+  },
+  "1.2": {
+   "t": [
+    {
+     "t": "Domínio, gráfico e transformações",
+     "d": [
+      "Conceito de função: domínio, imagem e gráfico",
+      "Funções definidas por partes",
+      "Transformações de gráfico, paridade"
+     ],
+     "a": "C1-1.2-T1"
     },
     {
-     "t": "Supremo e ínfimo (aprofundamento)",
+     "t": "Polinomiais e racionais",
      "d": [
-      "Propriedade do supremo (aprofundamento)"
+      "Funções polinomiais",
+      "Funções racionais"
      ],
-     "a": "C1-1.1-T3"
+     "a": "C1-1.2-T2"
+    },
+    {
+     "t": "Trigonométricas",
+     "d": [
+      "Seno e cosseno no ciclo e no gráfico",
+      "Tangente, secante e as identidades"
+     ],
+     "a": "C1-1.2-T3"
+    },
+    {
+     "t": "Composta e inversa",
+     "d": [
+      "Composição de funções",
+      "Função inversa: quando existe e o seu gráfico"
+     ],
+     "a": "C1-1.2-T4"
     }
    ],
    "e": 1,
-   "n": "",
+   "n": "cobre 1.1–1.2",
    "ed": [
     [
      "Operações e ordem dos reais",
      "Desigualdades",
      "Módulo e distância",
      "Intervalos",
-     "Propriedade do supremo (aprofundamento)"
-    ]
-   ],
-   "ea": [
-    "C1-1.1-E1"
-   ]
-  },
-  "1.2": {
-   "t": [
-    {
-     "t": "Função, domínio, imagem e gráfico",
-     "d": [
-      "Conceito de função: domínio, imagem e gráfico"
-     ],
-     "a": "C1-1.2-T1"
-    },
-    {
-     "t": "Composição e transformações de gráfico",
-     "d": [
-      "Operações e composição"
-     ],
-     "a": "C1-1.2-T2"
-    },
-    {
-     "t": "Polinomiais e racionais",
-     "d": [
-      "Funções polinomiais e racionais"
-     ],
-     "a": "C1-1.2-T3"
-    },
-    {
-     "t": "Trigonométricas",
-     "d": [
-      "Funções trigonométricas",
-      "Transformações de gráfico, paridade",
-      "Funções definidas por partes"
-     ],
-     "a": "C1-1.2-T4"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
+     "Racionais e irracionais",
+     "Supremo e ínfimo",
+     "Intervalos encaixantes",
      "Conceito de função: domínio, imagem e gráfico",
-     "Operações e composição",
-     "Funções polinomiais e racionais",
-     "Funções trigonométricas",
+     "Funções definidas por partes",
      "Transformações de gráfico, paridade",
-     "Funções definidas por partes"
+     "Funções polinomiais",
+     "Funções racionais",
+     "Seno e cosseno no ciclo e no gráfico",
+     "Tangente, secante e as identidades",
+     "Composição de funções",
+     "Função inversa: quando existe e o seu gráfico"
     ]
    ],
    "ea": [
@@ -427,9 +435,10 @@
   "1.3": {
    "t": [
     {
-     "t": "Ideia e definição de limite (ε–δ)",
+     "t": "A ideia de limite e a definição com ε e δ",
      "d": [
-      "Ideia de limite e definição"
+      "Ideia intuitiva de limite",
+      "Definição com ε e δ"
      ],
      "a": "C1-1.3-T1"
     },
@@ -437,34 +446,61 @@
      "t": "Propriedades e limites laterais",
      "d": [
       "Propriedades dos limites",
-      "Limites laterais"
+      "Limites laterais",
+      "Limite da função composta"
      ],
      "a": "C1-1.3-T2"
     },
     {
-     "t": "Teorema do confronto e sen x / x",
+     "t": "Teorema do confronto e o limite de sen x / x",
      "d": [
-      "Teorema do confronto e o limite fundamental sen x / x"
+      "Teorema do confronto",
+      "Limite fundamental sen x / x"
      ],
      "a": "C1-1.3-T3"
     },
     {
-     "t": "Continuidade e funções contínuas",
+     "t": "Limites infinitos e assíntotas verticais",
      "d": [
-      "Continuidade e funções contínuas"
+      "Limites infinitos",
+      "Assíntotas verticais"
      ],
      "a": "C1-1.3-T4"
+    },
+    {
+     "t": "Limites no infinito e assíntotas horizontais",
+     "d": [
+      "Limites no infinito",
+      "Assíntotas horizontais e oblíquas"
+     ],
+     "a": "C1-1.3-T5"
+    },
+    {
+     "t": "Indeterminações e técnicas algébricas",
+     "d": [
+      "Formas indeterminadas",
+      "Fatoração, conjugado e mudança de variável"
+     ],
+     "a": "C1-1.3-T6"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Ideia de limite e definição",
+     "Ideia intuitiva de limite",
+     "Definição com ε e δ",
      "Propriedades dos limites",
      "Limites laterais",
-     "Teorema do confronto e o limite fundamental sen x / x",
-     "Continuidade e funções contínuas"
+     "Limite da função composta",
+     "Teorema do confronto",
+     "Limite fundamental sen x / x",
+     "Limites infinitos",
+     "Assíntotas verticais",
+     "Limites no infinito",
+     "Assíntotas horizontais e oblíquas",
+     "Formas indeterminadas",
+     "Fatoração, conjugado e mudança de variável"
     ]
    ],
    "ea": [
@@ -474,67 +510,84 @@
   "1.4": {
    "t": [
     {
-     "t": "Limites infinitos e assíntotas verticais",
+     "t": "Funções contínuas",
      "d": [
-      "Limites infinitos",
-      "Limites no infinito"
+      "Continuidade num ponto e num intervalo",
+      "Tipos de descontinuidade",
+      "Continuidade das funções elementares"
      ],
      "a": "C1-1.4-T1"
     },
     {
-     "t": "Limites no infinito e assíntotas horizontais",
+     "t": "Valor intermediário e a caça às raízes",
      "d": [
-      "Assíntotas verticais e horizontais"
+      "Teorema do anulamento",
+      "Teorema do valor intermediário",
+      "Bissecção"
      ],
      "a": "C1-1.4-T2"
     },
     {
-     "t": "Indeterminações e técnicas algébricas",
+     "t": "Weierstrass: quando o máximo existe",
      "d": [
-      "Indeterminações e técnicas algébricas"
+      "Teorema de Weierstrass",
+      "Contraexemplos: quando uma hipótese falha"
      ],
      "a": "C1-1.4-T3"
     }
    ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Limites infinitos",
-     "Limites no infinito",
-     "Assíntotas verticais e horizontais",
-     "Indeterminações e técnicas algébricas"
-    ]
-   ],
-   "ea": [
-    "C1-1.4-E1"
-   ]
+   "e": 0,
+   "n": "exercícios junto com 1.5",
+   "ed": [],
+   "ea": []
   },
   "1.5": {
    "t": [
     {
-     "t": "Teorema do anulamento e do valor intermediário",
+     "t": "Potência de expoente real e a exponencial",
      "d": [
-      "Teorema do anulamento",
-      "Teorema do valor intermediário e existência de raízes"
+      "Potência com expoente real",
+      "Exponencial: propriedades e gráfico"
      ],
      "a": "C1-1.5-T1"
     },
     {
-     "t": "Teorema de Weierstrass",
+     "t": "O número e e os limites fundamentais",
      "d": [
-      "Teorema de Weierstrass (máximo e mínimo em intervalo fechado)"
+      "Número e como limite",
+      "Limites fundamentais da exponencial"
      ],
      "a": "C1-1.5-T2"
+    },
+    {
+     "t": "Logaritmo, mudança de base e funções hiperbólicas",
+     "d": [
+      "Logaritmo como inversa e suas propriedades",
+      "Mudança de base e escalas logarítmicas",
+      "Funções hiperbólicas"
+     ],
+     "a": "C1-1.5-T3"
     }
    ],
    "e": 1,
-   "n": "",
+   "n": "cobre 1.4–1.5",
    "ed": [
     [
+     "Continuidade num ponto e num intervalo",
+     "Tipos de descontinuidade",
+     "Continuidade das funções elementares",
      "Teorema do anulamento",
-     "Teorema do valor intermediário e existência de raízes",
-     "Teorema de Weierstrass (máximo e mínimo em intervalo fechado)"
+     "Teorema do valor intermediário",
+     "Bissecção",
+     "Teorema de Weierstrass",
+     "Contraexemplos: quando uma hipótese falha",
+     "Potência com expoente real",
+     "Exponencial: propriedades e gráfico",
+     "Número e como limite",
+     "Limites fundamentais da exponencial",
+     "Logaritmo como inversa e suas propriedades",
+     "Mudança de base e escalas logarítmicas",
+     "Funções hiperbólicas"
     ]
    ],
    "ea": [
@@ -544,36 +597,50 @@
   "1.6": {
    "t": [
     {
-     "t": "Exponencial e logaritmo: definição e propriedades",
+     "t": "Da secante à tangente, da média à instantânea",
      "d": [
-      "Definição e propriedades da exponencial e do logaritmo"
+      "Taxa média e taxa instantânea",
+      "Definição de derivada por limite",
+      "Interpretação geométrica e física"
      ],
      "a": "C1-1.6-T1"
     },
     {
-     "t": "O número e e os limites fundamentais",
+     "t": "Derivabilidade, continuidade e as derivadas elementares",
      "d": [
-      "O número e como limite",
-      "Limites fundamentais"
+      "Derivável implica contínua, e a recíproca falha",
+      "Derivadas de potências, exponencial, logaritmo e trigonométricas pela definição"
      ],
      "a": "C1-1.6-T2"
     },
     {
-     "t": "Qualquer base",
+     "t": "Produto, quociente e derivadas de ordem superior",
      "d": [
-      "Exponencial e logaritmo em qualquer base"
+      "Soma, produto e quociente",
+      "Derivadas de ordem superior"
      ],
      "a": "C1-1.6-T3"
+    },
+    {
+     "t": "Regra da cadeia",
+     "d": [
+      "Regra da cadeia"
+     ],
+     "a": "C1-1.6-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Definição e propriedades da exponencial e do logaritmo",
-     "O número e como limite",
-     "Limites fundamentais",
-     "Exponencial e logaritmo em qualquer base"
+     "Taxa média e taxa instantânea",
+     "Definição de derivada por limite",
+     "Interpretação geométrica e física",
+     "Derivável implica contínua, e a recíproca falha",
+     "Derivadas de potências, exponencial, logaritmo e trigonométricas pela definição",
+     "Soma, produto e quociente",
+     "Derivadas de ordem superior",
+     "Regra da cadeia"
     ]
    ],
    "ea": [
@@ -583,125 +650,116 @@
   "1.7": {
    "t": [
     {
-     "t": "Taxa de variação, definição e interpretação da derivada",
+     "t": "Derivada da inversa e os arcos",
      "d": [
-      "Taxa média e instantânea; definição por limite",
-      "Interpretação geométrica e física",
-      "Diferenciabilidade"
+      "Derivada da função inversa",
+      "Arco-seno, arco-cosseno e arco-tangente"
      ],
      "a": "C1-1.7-T1"
     },
     {
-     "t": "Soma, produto e quociente",
+     "t": "Derivação implícita e logarítmica",
      "d": [
-      "Regras de derivação: soma, produto e quociente"
+      "Derivação implícita",
+      "Derivação logarítmica"
      ],
      "a": "C1-1.7-T2"
     },
     {
-     "t": "Regra da cadeia",
+     "t": "Taxas relacionadas",
      "d": [
-      "Regra da cadeia"
+      "Taxas relacionadas"
      ],
      "a": "C1-1.7-T3"
     },
     {
-     "t": "Derivadas das funções elementares",
+     "t": "Aproximação linear, diferencial e o método de Newton",
      "d": [
-      "Derivadas das funções elementares"
+      "Aproximação linear e diferencial",
+      "Método de Newton para raízes"
      ],
      "a": "C1-1.7-T4"
-    },
-    {
-     "t": "Derivação implícita e taxas relacionadas",
-     "d": [
-      "Derivação implícita e taxas relacionadas"
-     ],
-     "a": "C1-1.7-T5"
-    },
-    {
-     "t": "Diferencial e aproximação linear",
-     "d": [
-      "Diferencial e aproximação linear"
-     ],
-     "a": "C1-1.7-T6"
-    }
-   ],
-   "e": 2,
-   "n": "E1: definição, regras e cadeia · E2: implícita, taxas relacionadas e diferencial",
-   "ed": [
-    [
-     "Taxa média e instantânea; definição por limite",
-     "Interpretação geométrica e física",
-     "Diferenciabilidade",
-     "Regras de derivação: soma, produto e quociente"
-    ],
-    [
-     "Regra da cadeia",
-     "Derivadas das funções elementares",
-     "Derivação implícita e taxas relacionadas",
-     "Diferencial e aproximação linear"
-    ]
-   ],
-   "ea": [
-    "C1-1.7-E1",
-    "C1-1.7-E2"
-   ]
-  },
-  "1.8": {
-   "t": [
-    {
-     "t": "Função inversa e derivada da inversa",
-     "d": [
-      "Função inversa e sua derivada"
-     ],
-     "a": "C1-1.8-T1"
-    },
-    {
-     "t": "Funções trigonométricas inversas",
-     "d": [
-      "Funções trigonométricas inversas"
-     ],
-     "a": "C1-1.8-T2"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Função inversa e sua derivada",
-     "Funções trigonométricas inversas"
+     "Derivada da função inversa",
+     "Arco-seno, arco-cosseno e arco-tangente",
+     "Derivação implícita",
+     "Derivação logarítmica",
+     "Taxas relacionadas",
+     "Aproximação linear e diferencial",
+     "Método de Newton para raízes"
     ]
    ],
    "ea": [
-    "C1-1.8-E1"
+    "C1-1.7-E1"
    ]
+  },
+  "1.8": {
+   "t": [
+    {
+     "t": "Fermat, Rolle e o valor médio",
+     "d": [
+      "Fermat: extremo interior tem derivada nula",
+      "Teorema de Rolle",
+      "Teorema do valor médio"
+     ],
+     "a": "C1-1.8-T1"
+    },
+    {
+     "t": "O que o sinal da derivada garante",
+     "d": [
+      "Derivada nula em um intervalo: função constante",
+      "Sinal da derivada e crescimento",
+      "Desigualdades pelo valor médio"
+     ],
+     "a": "C1-1.8-T2"
+    },
+    {
+     "t": "Cauchy e as regras de L’Hospital",
+     "d": [
+      "Teorema de Cauchy",
+      "Regras de L’Hospital"
+     ],
+     "a": "C1-1.8-T3"
+    }
+   ],
+   "e": 0,
+   "n": "exercícios junto com 1.9",
+   "ed": [],
+   "ea": []
   },
   "1.9": {
    "t": [
     {
-     "t": "Crescimento, decrescimento e extremos",
+     "t": "Crescimento e extremos",
      "d": [
-      "Crescimento, decrescimento e extremos"
+      "Crescimento e decrescimento",
+      "Extremos locais e globais",
+      "Testes da primeira e da segunda derivada"
      ],
      "a": "C1-1.9-T1"
     },
     {
-     "t": "Concavidade e inflexões",
+     "t": "Concavidade e inflexão",
      "d": [
-      "Concavidade e pontos de inflexão"
+      "Concavidade",
+      "Pontos de inflexão"
      ],
      "a": "C1-1.9-T2"
     },
     {
-     "t": "Assíntotas e esboço de gráficos",
+     "t": "Esboço completo de gráficos",
      "d": [
       "Assíntotas e esboço de gráficos"
      ],
      "a": "C1-1.9-T3"
     },
     {
-     "t": "Problemas de máximos e mínimos (otimização)",
+     "t": "Máximos e mínimos na prática",
      "d": [
       "Problemas de máximos e mínimos"
      ],
@@ -709,14 +767,25 @@
     }
    ],
    "e": 2,
-   "n": "E1: estudo e esboço · E2: otimização",
+   "n": "E1: cobre 1.8–1.9 (valor médio, L’Hospital e gráficos) · E2: otimização",
    "ed": [
     [
-     "Crescimento, decrescimento e extremos",
-     "Concavidade e pontos de inflexão"
+     "Fermat: extremo interior tem derivada nula",
+     "Teorema de Rolle",
+     "Teorema do valor médio",
+     "Derivada nula em um intervalo: função constante",
+     "Sinal da derivada e crescimento",
+     "Desigualdades pelo valor médio",
+     "Teorema de Cauchy",
+     "Regras de L’Hospital",
+     "Crescimento e decrescimento",
+     "Extremos locais e globais",
+     "Testes da primeira e da segunda derivada",
+     "Concavidade",
+     "Pontos de inflexão",
+     "Assíntotas e esboço de gráficos"
     ],
     [
-     "Assíntotas e esboço de gráficos",
      "Problemas de máximos e mínimos"
     ]
    ],
@@ -728,28 +797,62 @@
   "1.10": {
    "t": [
     {
-     "t": "Primitiva e integral indefinida",
+     "t": "A área, de Arquimedes a Riemann",
      "d": [
-      "Primitiva e integral indefinida"
+      "Áreas antes do Cálculo: Arquimedes, Pascal e Fermat",
+      "Somas de Riemann"
      ],
      "a": "C1-1.10-T1"
     },
     {
-     "t": "Primitivas imediatas e condição inicial",
+     "t": "A integral definida e suas propriedades",
      "d": [
-      "Primitivas imediatas e propriedades",
-      "Condição inicial"
+      "Definição da integral de Riemann",
+      "Funções contínuas são integráveis",
+      "Propriedades da integral e área com sinal"
      ],
      "a": "C1-1.10-T2"
+    },
+    {
+     "t": "Primitivas e condição inicial",
+     "d": [
+      "Primitiva e integral indefinida",
+      "Primitivas imediatas",
+      "Condição inicial"
+     ],
+     "a": "C1-1.10-T3"
+    },
+    {
+     "t": "O Teorema Fundamental do Cálculo",
+     "d": [
+      "Teorema Fundamental do Cálculo: derivar a área e integrar pela primitiva"
+     ],
+     "a": "C1-1.10-T4"
+    },
+    {
+     "t": "Calcular integrais e o logaritmo como área",
+     "d": [
+      "Cálculo de integrais definidas",
+      "Logaritmo como área sob 1/x"
+     ],
+     "a": "C1-1.10-T5"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
+     "Áreas antes do Cálculo: Arquimedes, Pascal e Fermat",
+     "Somas de Riemann",
+     "Definição da integral de Riemann",
+     "Funções contínuas são integráveis",
+     "Propriedades da integral e área com sinal",
      "Primitiva e integral indefinida",
-     "Primitivas imediatas e propriedades",
-     "Condição inicial"
+     "Primitivas imediatas",
+     "Condição inicial",
+     "Teorema Fundamental do Cálculo: derivar a área e integrar pela primitiva",
+     "Cálculo de integrais definidas",
+     "Logaritmo como área sob 1/x"
     ]
    ],
    "ea": [
@@ -759,77 +862,32 @@
   "1.11": {
    "t": [
     {
-     "t": "Somas de Riemann e a definição",
-     "d": [
-      "Somas de Riemann e a definição de integral"
-     ],
-     "a": "C1-1.11-T1"
-    },
-    {
-     "t": "Propriedades da integral e área",
-     "d": [
-      "Propriedades da integral e área"
-     ],
-     "a": "C1-1.11-T2"
-    },
-    {
-     "t": "Teorema Fundamental do Cálculo",
-     "d": [
-      "Teorema Fundamental do Cálculo"
-     ],
-     "a": "C1-1.11-T3"
-    },
-    {
-     "t": "Cálculo de integrais definidas",
-     "d": [
-      "Cálculo de integrais definidas"
-     ],
-     "a": "C1-1.11-T4"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Somas de Riemann e a definição de integral",
-     "Propriedades da integral e área",
-     "Teorema Fundamental do Cálculo",
-     "Cálculo de integrais definidas"
-    ]
-   ],
-   "ea": [
-    "C1-1.11-E1"
-   ]
-  },
-  "1.12": {
-   "t": [
-    {
      "t": "Substituição",
      "d": [
       "Substituição"
      ],
-     "a": "C1-1.12-T1"
+     "a": "C1-1.11-T1"
     },
     {
      "t": "Integração por partes",
      "d": [
       "Integração por partes"
      ],
-     "a": "C1-1.12-T2"
+     "a": "C1-1.11-T2"
     },
     {
      "t": "Integrais e substituições trigonométricas",
      "d": [
       "Integrais trigonométricas e substituições trigonométricas"
      ],
-     "a": "C1-1.12-T3"
+     "a": "C1-1.11-T3"
     },
     {
      "t": "Frações parciais",
      "d": [
       "Frações parciais"
      ],
-     "a": "C1-1.12-T4"
+     "a": "C1-1.11-T4"
     }
    ],
    "e": 2,
@@ -845,6 +903,72 @@
     ]
    ],
    "ea": [
+    "C1-1.11-E1",
+    "C1-1.11-E2"
+   ]
+  },
+  "1.12": {
+   "t": [
+    {
+     "t": "Área entre curvas e volume por fatias",
+     "d": [
+      "Área entre curvas",
+      "Volume por seções transversais"
+     ],
+     "a": "C1-1.12-T1"
+    },
+    {
+     "t": "Sólidos de revolução: discos e cascas",
+     "d": [
+      "Volume de sólidos de revolução por discos e anéis",
+      "Volume por cascas cilíndricas"
+     ],
+     "a": "C1-1.12-T2"
+    },
+    {
+     "t": "Comprimento de curva e área de superfície",
+     "d": [
+      "Comprimento de arco, também em forma paramétrica",
+      "Área de superfície de revolução"
+     ],
+     "a": "C1-1.12-T3"
+    },
+    {
+     "t": "Área e comprimento em coordenadas polares",
+     "d": [
+      "Área em coordenadas polares",
+      "Comprimento em coordenadas polares"
+     ],
+     "a": "C1-1.12-T4"
+    },
+    {
+     "t": "Trabalho e centro de massa",
+     "d": [
+      "Trabalho de uma força variável",
+      "Centro de massa"
+     ],
+     "a": "C1-1.12-T5"
+    }
+   ],
+   "e": 2,
+   "n": "E1: áreas e volumes · E2: comprimentos, polares, trabalho e centro de massa",
+   "ed": [
+    [
+     "Área entre curvas",
+     "Volume por seções transversais",
+     "Volume de sólidos de revolução por discos e anéis",
+     "Volume por cascas cilíndricas"
+    ],
+    [
+     "Comprimento de arco, também em forma paramétrica",
+     "Área de superfície de revolução",
+     "Área em coordenadas polares",
+     "Comprimento em coordenadas polares",
+     "Trabalho de uma força variável",
+     "Centro de massa"
+    ]
+   ],
+   "ea": [
     "C1-1.12-E1",
     "C1-1.12-E2"
    ]
@@ -852,149 +976,60 @@
   "1.13": {
    "t": [
     {
-     "t": "Área entre curvas",
-     "d": [
-      "Área entre curvas"
-     ],
-     "a": "C1-1.13-T1"
-    },
-    {
-     "t": "Volume de sólidos de revolução",
-     "d": [
-      "Volume de sólidos de revolução"
-     ],
-     "a": "C1-1.13-T2"
-    },
-    {
-     "t": "Comprimento de arco e área de superfície de revolução",
-     "d": [
-      "Comprimento de arco e área de superfície de revolução"
-     ],
-     "a": "C1-1.13-T3"
-    },
-    {
-     "t": "Coordenadas polares e curvas polares",
-     "d": [
-      "Coordenadas polares e curvas polares"
-     ],
-     "a": "C1-1.13-T4"
-    },
-    {
-     "t": "Área em coordenadas polares",
-     "d": [
-      "Área em coordenadas polares"
-     ],
-     "a": "C1-1.13-T5"
-    }
-   ],
-   "e": 2,
-   "n": "E1: áreas, volumes e arco · E2: coordenadas polares",
-   "ed": [
-    [
-     "Área entre curvas",
-     "Volume de sólidos de revolução",
-     "Comprimento de arco e área de superfície de revolução"
-    ],
-    [
-     "Coordenadas polares e curvas polares",
-     "Área em coordenadas polares"
-    ]
-   ],
-   "ea": [
-    "C1-1.13-E1",
-    "C1-1.13-E2"
-   ]
-  },
-  "1.14": {
-   "t": [
-    {
      "t": "Equações separáveis",
      "d": [
-      "Equações de variáveis separáveis"
+      "Equação diferencial e condição inicial",
+      "Equações de variáveis separáveis",
+      "Crescimento, decaimento e resfriamento"
      ],
-     "a": "C1-1.14-T1"
+     "a": "C1-1.13-T1"
     },
     {
      "t": "Equações lineares de 1ª ordem",
      "d": [
       "Equações lineares de 1ª ordem"
      ],
-     "a": "C1-1.14-T2"
-    }
-   ],
-   "e": 1,
-   "n": "ponte com EDO 1.1",
-   "ed": [
-    [
-     "Equações de variáveis separáveis",
-     "Equações lineares de 1ª ordem"
-    ]
-   ],
-   "ea": [
-    "C1-1.14-E1"
-   ]
-  },
-  "1.15": {
-   "t": [
-    {
-     "t": "Teorema de Rolle e do valor médio",
-     "d": [
-      "Teorema de Rolle",
-      "Teorema do valor médio"
-     ],
-     "a": "C1-1.15-T1"
-    },
-    {
-     "t": "Teorema de Cauchy e regra de L’Hôpital",
-     "d": [
-      "Teorema de Cauchy e regra de L’Hôpital"
-     ],
-     "a": "C1-1.15-T2"
-    },
-    {
-     "t": "Aplicações",
-     "d": [
-      "Aplicações: monotonicidade e desigualdades"
-     ],
-     "a": "C1-1.15-T3"
+     "a": "C1-1.13-T2"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Teorema de Rolle",
-     "Teorema do valor médio",
-     "Teorema de Cauchy e regra de L’Hôpital",
-     "Aplicações: monotonicidade e desigualdades"
+     "Equação diferencial e condição inicial",
+     "Equações de variáveis separáveis",
+     "Crescimento, decaimento e resfriamento",
+     "Equações lineares de 1ª ordem"
     ]
    ],
    "ea": [
-    "C1-1.15-E1"
+    "C1-1.13-E1"
    ]
   },
-  "1.16": {
+  "1.14": {
    "t": [
     {
-     "t": "Polinômio de Taylor e aproximação",
+     "t": "O polinômio que imita a função",
      "d": [
       "Polinômio de Taylor"
      ],
-     "a": "C1-1.16-T1"
+     "a": "C1-1.14-T1"
     },
     {
-     "t": "Resto e estimativa de erro",
+     "t": "Resto de Lagrange e controle do erro",
      "d": [
-      "Resto e estimativa de erro"
+      "Resto de Lagrange",
+      "Estimativa de erro"
      ],
-     "a": "C1-1.16-T2"
+     "a": "C1-1.14-T2"
     },
     {
-     "t": "Expansões clássicas e aplicações",
+     "t": "Expansões clássicas e uso na física",
      "d": [
-      "Expansões clássicas e aplicações"
+      "Expansões clássicas",
+      "Aplicações: pequenas oscilações e aproximações"
      ],
-     "a": "C1-1.16-T3"
+     "a": "C1-1.14-T3"
     }
    ],
    "e": 1,
@@ -1002,27 +1037,15 @@
    "ed": [
     [
      "Polinômio de Taylor",
-     "Resto e estimativa de erro",
-     "Expansões clássicas e aplicações"
+     "Resto de Lagrange",
+     "Estimativa de erro",
+     "Expansões clássicas",
+     "Aplicações: pequenas oscilações e aproximações"
     ]
    ],
    "ea": [
-    "C1-1.16-E1"
+    "C1-1.14-E1"
    ]
-  },
-  "1.17": {
-   "t": [
-    {
-     "t": "Arquimedes, Pascal e Fermat e o cálculo de áreas",
-     "d": [
-      "O cálculo de áreas antes do Cálculo: Arquimedes, Fermat e Pascal (leitura histórica)"
-     ],
-     "a": "C1-1.17-T1"
-    }
-   ],
-   "e": 0,
-   "n": "leitura histórica; sem exercícios",
-   "ea": []
   }
  }
 }
