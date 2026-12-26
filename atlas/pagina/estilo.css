@@ -851,3 +851,7 @@ body:not(.compact) .pls{margin-top:20px}
 .pmore{background:var(--glass2);border:1px solid var(--edge2);color:var(--fg);border-radius:999px;padding:7px 14px;font:600 13px var(--f-body);cursor:pointer}
 .pmore:hover{border-color:var(--cyan)}
 @media (max-width:700px){.ptab .pc,.ptab th.pc{display:none}.ptab .pq{display:none}}
+
+/* Enfoque da disciplina */
+.dh .enf{margin:8px 0 0;padding:10px 12px;border-left:3px solid var(--cyan);background:var(--glass);border-radius:0 10px 10px 0;font-size:14px;line-height:1.45;color:var(--muted);max-width:76ch}
+.dh .enf b{color:var(--fg)}

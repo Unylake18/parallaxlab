@@ -1,5 +1,5 @@
 const ENG = new Set(['ms', 'et', 'dn']);
-const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'mq', 'fe', 'fc', 'ms', 'et', 'dn', 'e2', 'tm', 'rg', 'co', 'fl', 'pa', 'nu', 'es']);
+const FISICA = new Set(['d4', 'd5', 'd6', 'd7', 'em', 'ma', 'fm', 'mq', 'fe', 'fc', 'ms', 'et', 'dn', 'e2', 'tm', 'rg', 'co', 'fl', 'pa', 'nu', 'es']);
 var DS = {k: 'tudo', s: 'todas', v: 'disc', d: ''};
 var FOCO = (() => { try { return localStorage.getItem('pl-foco') !== '0'; } catch(e) { return true; } })();
 var FASES_ORD = ['pauta', 'roteiro', 'preview', 'voz', 'final'];
@@ -29,8 +29,8 @@ const okTag = id => { const v = VID1(id), nm = x => x.split('_')[1] ? x.replace(
   const cd = DATA.vids.filter(x => x.dv === id).map(x => nm(x.id)).join(', ');
   return `<span class="okv${v && v.s === 'producao' ? ' pr' : pub ? ' on' : ''}">${pub ? '▶ no ar' : v && v.s === 'entregue' ? '✓ entregue' : 'em produção' + (v && v.fase ? ' · ' + esc(FASE[v.fase] || v.fase) : '')}: ${nm(id)}${pub && pub.d ? ' · ' + esc(pub.d) : ''}${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">abrir</a>` : ''}${cd ? ' · curto: ' + esc(cd) : ''}</span>`; };
 const TRILHAS = [
-  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói. Em coral, as disciplinas de engenharia que os cursos de física e matemática não trazem.', ['d4','d5','d6','d7','et','dn','ms','em','e2','ma','tm','mq','fe','es','pa','nu','rg','co','fl']],
-  ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','a2','pe','d14','vc','d15','cn','fm','fc']],];
+  ['Trilha de Física', 'Do movimento à quântica, na ordem em que a física se constrói. Em coral, as disciplinas de engenharia que os cursos de física e matemática não trazem.', ['d4','d5','d6','d7','et','dn','ms','em','e2','ma','fm','tm','mq','fe','es','pa','nu','rg','co','fl']],
+  ['Trilha de Matemática', 'As ferramentas, de limites a equações diferenciais, na ordem didática.', ['ga','d8','d9','d10','d11','d13','a2','pe','d14','vc','d15','cn','fc']],];
 { const seq = TRILHAS.flatMap(t => t[2]); DATA.discs.sort((a,b) => seq.indexOf(a.key) - seq.indexOf(b.key)); }
 const ST = {entregue:['ok','Entregue'], producao:['prod','Em produção']};
 const ORDER = ['entregue','producao'];
@@ -178,7 +178,7 @@ function discView(d){
   const di = DATA.discs.findIndex(x => x.key === d.key), pv = DATA.discs[di-1], nx = DATA.discs[di+1];
   const crumb = trail(FAM[d.key]);
   const pn = `<nav class="pn">${pv ? `<button data-tab="${pv.key}"><small>← Anterior</small>${esc(FAM[pv.key])}</button>` : '<span></span>'}${nx ? `<button data-tab="${nx.key}"><small>Próxima →</small>${esc(FAM[nx.key])}</button>` : '<span></span>'}</nav>`;
-  return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
+  return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${d.enfoque ? `<p class="enf"><b>Enfoque:</b> ${esc(d.enfoque)}</p>` : ''}${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
 function overview(){
   return `<section class="view">${planosH()}${prioH()}${discCards()}${dadosH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
@@ -682,7 +682,7 @@ function promptVideo(slot, etapa){
     ...(pl.eps && pl.eps[(isE ? pl.t.length : 0) + n] ? [`- Numeração: ${serie.toUpperCase()} · EP. ${String(pl.eps[(isE ? pl.t.length : 0) + n]).padStart(2, '0')} · ${me.ok || YTN(pl, (isE ? pl.t.length : 0) + n)} (usar no título, na pasta e nos nomes de arquivo)`] : []),
     `- Tipo: ${isE ? 'exercícios integradores do módulo, cerca de 30 min' : o.t.startsWith('Complemento') ? 'complemento (extensão), 15–20 min' : 'teoria, 15–20 min, uma ideia única'}`,
     `- Situação hoje: ${v ? (v.s === 'entregue' ? `já entregue (${v.id})` : `em produção (${v.id})`) : 'ainda não existe; a numeração yt_NNNN · EP. NN é provisória e eu confirmo'}`,
-    `- Livros de referência: ${livros}`];
+    `- Livros de referência: ${livros}`, ...(d.enfoque ? [`- Enfoque da disciplina (decide o tom e o rigor; siga à risca): ${d.enfoque}`] : [])];
   if (d.serie) { const bl = (d.blocks || []).find(b => (b.ids || []).includes(mod.id)), fio = bl && d.serie.fios && d.serie.fios[bl.name];
     L.push(`- Padrão visual e de forma da série: ${d.serie.arq}. Siga-o à risca (fundo, paleta, tipografia, legenda de símbolos, aplicações sem repetir).`);
     if (fio) L.push(`- Fio condutor do bloco "${bl.name}": ${fio}`); }
