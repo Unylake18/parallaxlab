@@ -1,5 +1,5 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-29",
  "criterios": [
   [
    "pub",
@@ -52,7 +52,7 @@
    "vis": 5,
    "sin": 5,
    "mom": 5,
-   "pq": "Aulas em português são de 2014, de lousa; 22 views/dia no EP. 01."
+   "pq": "Aulas em português são de 2014, de lousa; EP. 02 fez 92 views em 2 dias."
   },
   "d13": {
    "pub": 5,
@@ -61,7 +61,7 @@
    "vis": 5,
    "sin": 5,
    "mom": 5,
-   "pq": "Sem aula longa animada recente em português; melhor views/dia do canal (38–49)."
+   "pq": "Sem aula longa animada recente em português; é a série com mais views no canal (4 vídeos no ar)."
   },
   "d4": {
    "pub": 5,
@@ -69,8 +69,8 @@
    "lac": 3,
    "vis": 5,
    "sin": 5,
-   "mom": 4,
-   "pq": "Concorrência universitária pouca (Poli-USP 2017, Uai Física 2024)."
+   "mom": 5,
+   "pq": "Concorrência universitária pouca; EP. 01 fez 206 views em 6 dias, com 9 curtidas."
   },
   "d6": {
    "pub": 5,
@@ -96,8 +96,8 @@
    "lac": 3,
    "vis": 5,
    "sin": 5,
-   "mom": 2,
-   "pq": "Demanda enorme, mas saturado (Ferretto, Equaciona, Unicamp)."
+   "mom": 3,
+   "pq": "Demanda enorme, mas saturado (Ferretto, Equaciona, Unicamp). Padrão e grade fechados, falta o EP. 01."
   },
   "d14": {
    "pub": 5,
@@ -160,8 +160,8 @@
    "lac": 5,
    "vis": 5,
    "sin": 3,
-   "mom": 3,
-   "pq": "Aula longa mais vista em português: 1,6 mil views."
+   "mom": 4,
+   "pq": "Busca em português é baixa (máx. 1,6 mil views), mas o EP. 01 fez 281 views em 3 dias, a melhor largada das séries."
   },
   "ms": {
    "pub": 4,
@@ -348,52 +348,46 @@
   {
    "vaga": "1",
    "keys": [
-    "d13"
+    "d4"
    ],
-   "txt": ""
+   "txt": "Fechar o módulo das leis de Newton antes de abrir o de atrito."
   },
   {
    "vaga": "2",
    "keys": [
-    "d4"
+    "d6"
    ],
-   "txt": ""
+   "txt": "Dois vídeos de exercícios fecham o módulo do potencial."
   },
   {
    "vaga": "3",
    "keys": [
-    "ga"
+    "d8"
    ],
-   "txt": ""
+   "txt": "Frente nova: começa por números reais e funções."
   },
   {
    "vaga": "4",
    "keys": [
-    "d6"
+    "d13"
    ],
    "txt": ""
   },
   {
    "vaga": "5",
    "keys": [
-    "d5",
-    "d8",
-    "d7"
+    "ga",
+    "d7",
+    "d5"
    ],
-   "txt": "Rotativa: Física II agora; Cálculo I divide a vaga quando abrir; Física IV a cada dois ciclos."
+   "txt": "Rotativa: um módulo de cada, nesta ordem."
   }
  ],
  "regras": [
-  "No máximo 5 frentes abertas; cada vaga anda um módulo inteiro antes de trocar.",
-  {
-   "txt": "Cálculo I abre quando a Geometria Analítica chegar ao EP. 09",
-   "ate": [
-    "ga",
-    9
-   ]
-  },
+  "No máximo 5 vagas; cada uma anda um módulo inteiro antes de trocar.",
+  "Cálculo I já pode abrir: grade e padrão da série fechados em 26/12.",
   "Depois do Cálculo I, a fila é Cálculo II, EDO e Eletromagnetismo.",
   "Trilha nova passa pelo questionário e pelo padrão da série antes do EP. 01."
  ],
- "fontes": "PDF do vidIQ (10/12), buscas no YouTube e números do canal pelo vidIQ (22/12). Feitos e Custo são recalculados pelas marcações do atlas."
+ "fontes": "PDF do vidIQ (10/12), buscas no YouTube (22/12) e números do canal pelo vidIQ (29/12). Feitos e Custo são recalculados pelas marcações do atlas."
 }
