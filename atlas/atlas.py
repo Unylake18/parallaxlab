@@ -549,10 +549,27 @@ def prioridade(data: dict) -> dict:
     return o
 
 
+def calendario(data: dict) -> dict:
+    """Grade de postagem (dados/calendario.json); a página distribui os episódios pelas datas."""
+    p = DADOS / "calendario.json"
+    if not p.exists():
+        return {}
+    o = _ler(p)
+    chaves = {d["key"] for d in data["discs"]}
+    usadas = {v["k"] for vs in o["grade"].values() for v in vs} | {k for k in o.get("excecoes", {}).values() if k}
+    fora = sorted((usadas | set(o["postados"])) - chaves)
+    if fora:
+        sys.exit(f"ERRO: calendario.json cita disciplinas inexistentes: {fora}")
+    if set(o["grade"]) - set("0123456"):
+        sys.exit("ERRO: calendario.json usa dia da semana fora de 0 (domingo) a 6 (sábado)")
+    return o
+
+
 def gerar(data: dict, plans: dict) -> str:
     js = (PAGINA / "app.js").read_text(encoding="utf-8")
     js = js.replace("__DATA__", _json(data), 1).replace("__PLANS__", _json(plans), 1)
     js = js.replace("__PRIO__", _json(prioridade(data)), 1)
+    js = js.replace("__CAL__", _json(calendario(data)), 1)
     html = (PAGINA / "estrutura.html").read_text(encoding="utf-8")
     css = (PAGINA / "estilo.css").read_text(encoding="utf-8")
     logo = (PAGINA / "logo.b64").read_text(encoding="utf-8").strip()

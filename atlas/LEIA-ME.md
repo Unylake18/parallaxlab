@@ -60,11 +60,6 @@ Depois de `videos/entregar.py vid_NNNN` (sem `--dry-run`) a ficha ganha `situaca
 regerado. A GitHub Action `.github/workflows/atlas.yml` roda as regras, o build, confere que a página gerada
 está no commit e faz o teste de fumaça.
 
-**Ementa → cobertura.** Na página inicial, "Conferir ementa" recebe o programa de uma disciplina (colado),
-compara com até 4 disciplinas do atlas e devolve cada item como coberto, parcial ou faltando, com link para o
-módulo. A consulta vai para o Claude pela própria página (pede login e permissão na primeira vez); o botão só
-aparece quando a página tem essa capacidade.
-
 ## Marcação automática na entrega
 
 Na entrega de um longo, o `videos/entregar.py` chama `atlas/marcar.py`, que acha a posição do vídeo no plano (pelo `yt`
@@ -73,6 +68,14 @@ Claude Code grava com a ferramenta de banco do Artifact e tira da fila com `marc
 continua na fila e reaparece na entrega seguinte. A página recalcula na hora feitos, custo e a ordem de Prioridade
 (`dados/prioridade.json` guarda só as notas fixas, a rotação e as regras; o próximo EP. e o "em produção" vêm das marcações). Curtos não têm posição no plano: ficam só na ficha e no
 atlas gerado.
+
+## Calendário de postagens
+
+Fica no fim do Início. `dados/calendario.json` guarda a data de início, quantos episódios já estavam no ar nessa data
+(`postados`), a disciplina de cada dia da semana (`grade`, 0 = domingo; `ate` = último EP. antes de passar para a próxima
+da lista) e exceções por data (vazio = sem postagem). A página distribui os episódios em ordem e supõe que cada dia foi
+cumprido. Em "Marcar vídeos", o dono pode pular um dia: o episódio vai para a próxima vaga da disciplina. Os dias pulados
+ficam no banco, no documento `status/calendario`.
 
 ## Ferramentas do canal (Fase 3)
 

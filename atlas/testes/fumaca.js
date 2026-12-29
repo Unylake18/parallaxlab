@@ -20,9 +20,6 @@ const mock = `(() => {
   window.__store = store;
   window.claude = {use: async n => n === 'db' ? {collection: () => col}
     : n === 'user' ? {isOwner: async () => true, canEdit: async () => true}
-    : n === 'sample' ? Object.assign(async () => ({text: ''}), {json: async p => { window.__prompt = p;
-        return {itens: [{item: 'Oscilador harmônico simples', status: 'coberto', onde: ['5.1'], nota: 'No 2.1-T1.'},
-          {item: 'Assunto ausente', status: 'falta', onde: [], nota: 'Não está no atlas.'}]}; }})
     : null};
 })();`;
 
@@ -124,15 +121,14 @@ const numeros = t => (t.match(/\d[\d.]*/g) || []).join(' ');
     if (nome === 'computador') confere(await p.evaluate(() => { const r = document.querySelector('#panel').getBoundingClientRect(); return r.height === 0; }), `${nome}: Início deveria abrir sem a lateral`);
     // emblema do cabeçalho não pode herdar estilo de outro componente (bug da v57)
     confere(await p.evaluate(() => document.querySelector('header .logo').getBoundingClientRect().width <= 400 && document.querySelector('header .logo').naturalWidth > 0), `${nome}: logo do cabeçalho ausente ou deformada`);
-    // ementa → cobertura (Claude simulado)
-    await p.click('[data-ementa]');
-    await p.fill('#emtx', 'Programa: oscilador harmônico simples, ondas, assunto ausente e mais linhas de texto.');
-    await p.check('#emdiscs input[value="d5"]');
-    await p.click('#emgo');
-    await p.waitForTimeout(400);
-    confere((await p.$$('#emres .emlist li')).length === 2, `${nome}: resultado da ementa não apareceu`);
-    confere(await p.evaluate(() => /cod=5\.1/.test(window.__prompt || '')), `${nome}: currículo não foi enviado na consulta`);
-    await p.click('#emx');
+    // calendário de postagens: pular um dia passa o episódio para a próxima vaga da mesma disciplina
+    confere(await p.$('#cal .clv'), `${nome}: calendário vazio`);
+    const cal = await p.evaluate(() => { CAL_PULOS = []; const x = calPlano(), k = Object.keys(x)[0], prox = Object.keys(x).find(d => d > k && x[d].k === x[k].k); CAL_PULOS = [k]; const y = calPlano(); CAL_PULOS = [];
+      const porK = {}; let ordem = true; Object.values(x).forEach(v => { if (porK[v.k] && v.ep !== porK[v.k] + 1) ordem = false; porK[v.k] = v.ep; });
+      return {pulou: y[k].pulo && y[prox].ep === x[k].ep, ordem}; });
+    confere(cal.pulou, `${nome}: pular o dia não empurrou o episódio`);
+    confere(cal.ordem, `${nome}: calendário fora da ordem dos episódios`);
+    confere(!(await p.$('[data-ementa], #emdlg')), `${nome}: a conferência de ementa deveria ter saído`);
     confere(erros.length === 0, `${nome}: erros na página: ${erros.join(' | ')}`);
     console.log(`${nome}: ok (${numeros(st0)})`);
     await p.close();

@@ -8,6 +8,8 @@ var FASE = {pauta: 'pauta', roteiro: 'roteiro', preview: 'preview', voz: 'voz', 
 const DATA = __DATA__;
 const PLANS = __PLANS__;
 const PRIO = __PRIO__;
+const CAL = __CAL__;
+var CAL_PULOS = [], CAL_MES = null, calSalva = null;
 const planOf = (k, disp) => (PLANS[k] || {})[disp] || null;
 const isRe = x => typeof x !== 'string' && x.r;
 const YTN = (p, i) => (p.yts && p.yts[i]) || 'yt_ a reservar';
@@ -181,7 +183,7 @@ function discView(d){
   return `<section class="view">${crumb}<div class="dh"><div><div><h2>${esc(d.name)}</h2><p class="ref">${esc(TAG[d.key] || d.tag || '')}</p>${d.enfoque ? `<p class="enf"><b>Enfoque:</b> ${esc(d.enfoque)}</p>` : ''}${planSum(d.key) ? `<p class="plsum"><b>${planSum(d.key).t}</b> vídeos de teoria · <b>${planSum(d.key).e}</b> de exercícios · <b>${planSum(d.key).t + planSum(d.key).e}</b> no plano${planSum(d.key).ok ? ` (<b>${planSum(d.key).ok}</b> já existem)` : ''}${planSum(d.key).r ? ` · <b>${planSum(d.key).r}</b> reaproveitados de outras disciplinas` : ''} · <b>${hrs(planSum(d.key).min)}</b> a produzir</p><div class="legend"><span><i class="sg th"></i>teoria 15–20 min</span><span><i class="sg ex"></i>exercícios ≈ 30 min</span><span><i class="sg dn"></i>já existe</span>${planSum(d.key).r ? '<span><i class="sg re"></i>reaproveitado</span>' : ''}<span class="lg2">passe o mouse num vídeo para ver o conteúdo</span></div>` : ''}${d.livros ? `<p class="liv"><b>Livros</b>${esc(d.livros)}</p>` : ''}</div><div class="ring">${ring(c, d.mods.length, 'entregue')}</div>${path}</div></div>${n ? chips + blocks : '<p class="empty">Nenhum módulo com esse filtro.</p>'}<p class="ref" style="color:var(--dim);font-size:13px;margin-top:14px">${c.entregue + c.producao} de ${d.mods.length} módulos ${kl} (entregue ou em produção).</p>${pn}</section>`;
 }
 function overview(){
-  return `<section class="view">${planosH()}${prioH()}${discCards()}${dadosH()}<div class="emwrap"><button type="button" class="embtn" data-ementa>Conferir a ementa de uma disciplina<small>cole o programa e veja o que o atlas já cobre</small></button></div></section>`;
+  return `<section class="view">${planosH()}${prioH()}${discCards()}${dadosH()}${calH()}</section>`;
 }
 function mapa(){
   let legend = `<div class="legend"><span><span class="lamp ok"></span>Entregue</span><span><span class="lamp prod"></span>Em produção</span><span><span class="lamp none"></span>Sem vídeo</span></div>`;
@@ -520,10 +522,12 @@ function slotsOf(d){ const out = []; d.blocks.forEach(b => b.ids.forEach(id => {
   const col = db.collection('status');
   let timer = setTimeout(() => toast('As marcações ainda não carregaram; mostrando o plano base.'), 10000);
   col.onSnapshot(snap => { if (!snap.metadata.fromCache) clearTimeout(timer);
-    const nv = {}; snap.docs.forEach(x => { const b = x.data(); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', f: typeof b.f === 'string' && FASE[b.f] ? b.f : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
+    const nv = {}; CAL_PULOS = []; snap.docs.forEach(x => { const b = x.data(); if (b && Array.isArray(b.pulos)) CAL_PULOS = b.pulos.filter(d => /^\d{4}-\d\d-\d\d$/.test(d)).slice(0, 400); if (b && typeof b.slot === 'string' && SLAB[b.s]) nv[b.slot] = {s: b.s, id: typeof b.id === 'string' ? b.id.slice(0, 24) : '', at: typeof b.at === 'string' ? b.at.slice(0, 30) : '', f: typeof b.f === 'string' && FASE[b.f] ? b.f : '', url: typeof b.url === 'string' && /^https:\/\//.test(b.url) ? b.url.slice(0, 200) : ''}; });
     OV = nv; applyOV(); rerender(); },
     () => { clearTimeout(timer); toast('Não deu para carregar as marcações agora.'); });
   if (!can) return;
+  calSalva = dia => { const p = CAL_PULOS.includes(dia) ? CAL_PULOS.filter(d => d !== dia) : [...CAL_PULOS, dia].sort();
+    return col.doc('calendario').set({pulos: p, at: new Date().toISOString()}).then(() => toast(p.includes(dia) ? 'Dia pulado: o episódio foi para a próxima vaga' : 'Dia de volta ao calendário'), () => toast('Não salvou; tente de novo.')); };
   const fab = $('#editfab'), bar = $('#editbar'), pop = $('#stpop'); fab.hidden = false; $('.bar').insertBefore(fab, $('.bar .nav'));
   const setEdit = on => { document.body.classList.toggle('editing', on); fab.setAttribute('aria-pressed', on); bar.hidden = !on; fab.querySelector('span').textContent = on ? 'Concluir' : 'Marcar vídeos'; if (!on) pop.hidden = true;
     try { localStorage.setItem('pl-edit', on ? '1' : ''); } catch(e){} };
@@ -737,66 +741,8 @@ function abrirPrompt(slot){ const dlg = document.getElementById('pmdlg'); if (!d
   $('#pmcopy').addEventListener('click', async () => { const t = $('#pmtx'); try { await navigator.clipboard.writeText(t.value); toast('Prompt copiado'); } catch(e) { t.select(); toast('Selecionado: copie com Ctrl+C'); } });
 })();
 
-/* ===== Fase 3: fase de produção e ementa → cobertura ===== */
-(() => {
-  const dlg = $('#emdlg'); if (!dlg || !window.claude) return;
-  let sample = null, ctrl = null;
-  const lista = $('#emdiscs');
-  lista.innerHTML = DATA.discs.map(d => `<label><input type="checkbox" value="${esc(d.key)}">${esc(SH[d.key] || FAM[d.key] || d.name)}</label>`).join('');
-  const fechar = () => { dlg.hidden = true; if (ctrl) ctrl.abort(); };
-  const abrir = () => { dlg.hidden = false; $('#emtx').focus(); };
-  document.addEventListener('click', e => { if (e.target.closest('[data-ementa]')) { e.preventDefault(); abrir(); } });
-  $('#emx').addEventListener('click', fechar);
-  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) fechar(); });
-  claude.use('sample').then(s => { sample = s; document.body.classList.toggle('has-sample', !!s); }).catch(() => {});
-  const limpa = t => String(t).replace(/[`*]/g, '').replace(/[;.\s]+$/, '').trim();
-  function contexto(keys){
-    return keys.map(k => { const d = DATA.discs.find(x => x.key === k);
-      return d.mods.map(m => { const pl = planOf(k, m.disp);
-        const vids = pl ? pl.t.map((t, i) => isRe(t) ? '' : `${m.disp}-T${i + 1} ${limpa(t.t || t)}`).filter(Boolean).join('; ') : '';
-        return `cod=${m.id} | ${SH[k] || FAM[k]} ${m.disp} ${limpa(m.name)} | tópicos: ${m.topics.map(t => limpa(t).slice(0, 160)).join('; ')}${vids ? ' | vídeos: ' + vids : ''}`; }).join('\n'); }).join('\n');
-  }
-  // os diálogos saem de .wrap (contexto de empilhamento z-index 1), senão o rodapé e a barra inferior passam por cima
-  ['#emdlg', '#dsdlg'].forEach(sel => { const el = $(sel); if (el) document.body.appendChild(el); });
-  $('#emgo').addEventListener('click', async () => {
-    const txt = $('#emtx').value.trim(), keys = [...lista.querySelectorAll('input:checked')].map(i => i.value), out = $('#emres');
-    if (!sample) { out.innerHTML = '<p class="emerr">Esta conferência precisa estar logado no Claude e permitir que a página consulte o Claude.</p>'; return; }
-    if (txt.length < 30) { out.innerHTML = '<p class="emerr">Cole o programa da disciplina (pelo menos algumas linhas).</p>'; return; }
-    if (!keys.length || keys.length > 4) { out.innerHTML = '<p class="emerr">Escolha de 1 a 4 disciplinas do atlas para comparar.</p>'; return; }
-    if (ctrl) ctrl.abort(); ctrl = new AbortController();
-    out.innerHTML = '<p class="emwait">Comparando a ementa com o atlas…</p>'; $('#emgo').disabled = true;
-    const prompt = `Você compara a ementa de uma disciplina universitária com o currículo de um canal de vídeos de física e matemática.
-Quebre a ementa em itens curtos, na ordem em que aparecem (um assunto por item, sem bibliografia nem critérios de avaliação).
-Para cada item, diga se o currículo abaixo cobre o assunto:
-- "coberto": um módulo ou tópico trata disso diretamente;
-- "parcial": aparece só em parte ou de passagem;
-- "falta": não aparece.
-Em "onde", liste até 3 valores de cod (exatamente como estão no currículo) dos módulos que tratam do item; vazio se falta.
-Em "nota", uma frase curta em português: o que falta, ou em qual vídeo do plano (ex.: 2.6-T2) o assunto entra.
-Responda só com JSON: {"itens":[{"item":"...","status":"coberto|parcial|falta","onde":["5.1"],"nota":"..."}]}
-
-EMENTA:
-${txt.slice(0, 12000)}
-
-CURRÍCULO (uma linha por módulo):
-${contexto(keys)}`;
-    try {
-      const r = await sample.json(prompt, {signal: ctrl.signal, modelTier: 'default'});
-      const itens = Array.isArray(r && r.itens) ? r.itens : [];
-      const ST = {coberto: ['ok', 'coberto'], parcial: ['prod', 'parcial'], falta: ['none', 'falta']};
-      const n = k => itens.filter(x => x.status === k).length;
-      out.innerHTML = `<p class="emsum"><b>${n('coberto')}</b> cobertos · <b>${n('parcial')}</b> parciais · <b>${n('falta')}</b> faltando</p><ol class="emlist">` + itens.map(x => { const st = ST[x.status] || ST.falta;
-        const onde = (Array.isArray(x.onde) ? x.onde : []).filter(id => MODS[id]).map(id => `<a href="#" data-go="${esc(id)}">${esc(lbl(id, ''))}</a>`).join(' ');
-        return `<li><span class="lamp ${st[0]}"></span><div><b>${esc(String(x.item || ''))}</b> <small>${st[1]}</small>${onde ? `<div class="emwhere">${onde}</div>` : ''}${x.nota ? `<p>${esc(String(x.nota))}</p>` : ''}</div></li>`; }).join('') + '</ol>';
-    } catch (e) {
-      const c = e && e.code;
-      out.innerHTML = `<p class="emerr">${c === 'cancelled' ? 'Cancelado.' : c === 'not_granted' ? 'A página não tem permissão para consultar o Claude neste acesso.' : c === 'rate_limited' ? 'Limite de uso atingido; tente mais tarde.' : 'Não deu para comparar agora; tente de novo.'}</p>`;
-    }
-    $('#emgo').disabled = false;
-  });
-  $('#emres').addEventListener('click', e => { if (e.target.closest('[data-go]')) dlg.hidden = true; });
-})();
+// o diálogo sai de .wrap (contexto de empilhamento z-index 1), senão o rodapé e a barra inferior passam por cima
+{ const el = $('#dsdlg'); if (el) document.body.appendChild(el); }
 
 // holofote: guarda a posição do cursor no cartão sob o mouse (uma escrita por quadro)
 (() => {
@@ -1091,3 +1037,49 @@ function prioH(){
 <div class="pfoot"><button type="button" class="pmore" data-prall>${PRIO_ALL ? 'Mostrar só as 10 primeiras' : `Ver as ${R.length} trilhas`}</button><small>${esc(PRIO.fontes || '')} Destacadas: trilhas em rotação. Passe o mouse no critério para ver o que ele mede.</small></div></section>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-prall]'); if (!b) return; PRIO_ALL = !PRIO_ALL; const el = document.getElementById('prio'); if (el) { const y = scrollY; el.outerHTML = prioH(); scrollTo(0, y); } });
+
+/* ===== Calendário de postagens: grade em dados/calendario.json, dias pulados no banco (documento `calendario`) ===== */
+function calIso(d){ return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+function calDt(s){ const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d, 12); }
+function calPlano(){
+  const fila = {}, idx = {}, out = {};
+  const S = k => fila[k] || (fila[k] = (() => { const d = DATA.discs.find(x => x.key === k); return d ? slotsOf(d) : []; })());
+  Object.entries(CAL.postados).forEach(([k, n]) => { idx[k] = n; });
+  const d = calDt(CAL.inicio);
+  for (let i = 0; i < 366; i++, d.setDate(d.getDate() + 1)) {
+    const dia = calIso(d), ex = (CAL.excecoes || {})[dia];
+    const ops = ex !== undefined ? (ex ? [{k: ex}] : []) : CAL.grade[d.getDay()] || [];
+    const v = ops.find(o => (idx[o.k] || 0) < Math.min(o.ate || 1e9, S(o.k).length)); if (!v) continue;
+    const n = idx[v.k] || 0, x = S(v.k)[n], pulo = CAL_PULOS.includes(dia); if (!pulo) idx[v.k] = n + 1;
+    out[dia] = {k: v.k, pulo, ep: epDoSlot(x.slot) || n + 1, st: slotState(x.slot, x.ok), mid: x.mid,
+      t: /-E\d+$/.test(x.lab) ? 'Exercícios: ' + MODS[x.mid].m.name : x.t};
+  }
+  return out;
+}
+function calH(){
+  if (!CAL || !CAL.grade) return '';
+  const P = calPlano(), dias = Object.keys(P), hoje = calIso(new Date());
+  const meses = [...new Set(dias.map(d => d.slice(0, 7)))]; if (!meses.length) return '';
+  if (!meses.includes(CAL_MES)) { const h = hoje.slice(0, 7); CAL_MES = meses.includes(h) ? h : meses[0]; }
+  const mi = meses.indexOf(CAL_MES), [a, m] = CAL_MES.split('-').map(Number), ini = new Date(a, m - 1, 1, 12), nd = new Date(a, m, 0).getDate();
+  const nomeM = ini.toLocaleDateString('pt-BR', {month: 'long', year: 'numeric'}), SEM = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+  const cel = n => { const dia = `${CAL_MES}-${String(n).padStart(2, '0')}`, x = P[dia], w = calDt(dia).getDay();
+    const cls = ['cld', dia === hoje ? 'hj' : '', dia < hoje ? 'ps' : '', x ? '' : 'vz', x && x.pulo ? 'pu' : ''].filter(Boolean).join(' ');
+    return `<div class="${cls}"${x ? ` style="--c:${CAL.cores[x.k] || 'var(--cyan)'}"` : ''}><span class="cln">${n}<i> ${SEM[w]}</i>${dia === hoje ? '<b>hoje</b>' : ''}</span>${x ? (x.pulo ? '<span class="clt">dia pulado</span>' : `<button type="button" class="clv" data-go="${x.mid}" title="${esc(x.t)}"><b>${esc(SHORT[x.k] || FAM[x.k])} · EP. ${String(x.ep).padStart(2, '0')}</b><span class="clt">${esc(x.t)}</span>${x.st === 'entregue' ? '' : `<em>${x.st === 'producao' ? 'em produção' : 'falta produzir'}</em>`}</button>`) + `<button type="button" class="clp" data-clpulo="${dia}">${x.pulo ? 'Voltar o dia' : 'Pular o dia'}</button>` : ''}</div>`; };
+  const vaz = '<div class="cld fora"></div>', antes = (ini.getDay() + 6) % 7, corta = mi ? 0 : Math.floor((antes + calDt(CAL.inicio).getDate() - 1) / 7) * 7, de = Math.max(0, corta - antes), depois = (7 - (antes + nd) % 7) % 7;
+  const falta = dias.find(d => d >= hoje && !P[d].pulo && P[d].st !== 'entregue'), F = falta && P[falta];
+  const leg = Object.keys(CAL.cores).map(k => { const r = dias.filter(d => d >= hoje && P[d].k === k && !P[d].pulo && P[d].st === 'entregue').length;
+    return `<span style="--c:${CAL.cores[k]}"><i></i>${esc(SHORT[k] || FAM[k])} <small>${r} na fila</small></span>`; }).join('');
+  return `<section class="cal" id="cal"><div class="sechr"><h2 class="sech">Calendário de postagens</h2><span class="prd">sugestão de ${calDt(CAL.data).toLocaleDateString('pt-BR')} · ${esc(CAL.hora)}</span></div>
+<p class="prl">${esc(CAL.nota)}</p>
+<div class="clnav"><button type="button" data-clm="-1" aria-label="Mês anterior"${mi ? '' : ' disabled'}>←</button><b>${esc(cap(nomeM))}</b><button type="button" data-clm="1" aria-label="Próximo mês"${mi < meses.length - 1 ? '' : ' disabled'}>→</button></div>
+<div class="clg"><div class="clh">${[1, 2, 3, 4, 5, 6, 0].map(i => `<span>${SEM[i]}</span>`).join('')}</div>${vaz.repeat(corta ? 0 : antes)}${Array.from({length: nd - de}, (_, i) => cel(de + i + 1)).join('')}${vaz.repeat(depois)}</div>
+<div class="cll">${leg}</div>${F ? `<p class="clf">Primeira data sem vídeo pronto: <b>${calDt(falta).toLocaleDateString('pt-BR')}</b>, ${esc(FAM[F.k])} EP. ${String(F.ep).padStart(2, '0')}.</p>` : ''}</section>`;
+}
+function calRefaz(){ const el = document.getElementById('cal'); if (el) { const y = scrollY; el.outerHTML = calH(); scrollTo(0, y); } }
+document.addEventListener('click', e => {
+  const n = e.target.closest('[data-clm]'), p = e.target.closest('[data-clpulo]');
+  if (n) { const meses = [...new Set(Object.keys(calPlano()).map(d => d.slice(0, 7)))]; CAL_MES = meses[meses.indexOf(CAL_MES) + +n.dataset.clm] || CAL_MES; calRefaz();
+    const b = document.querySelector(`[data-clm="${n.dataset.clm}"]`); if (b) b.focus({preventScroll: true}); }
+  else if (p && calSalva) calSalva(p.dataset.clpulo);
+});
