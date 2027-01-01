@@ -242,21 +242,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | C3-3.10 | 10.10 | Fluxo de um campo vetorial: teorema da divergência ou de Gauss |
 | C3-3.11 | 10.11 | Teorema de Stokes no espaço |
 | C3-3.12 | 10.12 | Operadores em coordenadas curvilíneas e laplaciano (extensão) |
-| C4-4.1 | 11.1 | Sequências numéricas |
-| C4-4.2 | 11.2 | Séries numéricas |
-| C4-4.3 | 11.3 | Critérios de convergência e divergência para séries de termos positivos |
-| C4-4.4 | 11.4 | Séries absolutamente convergentes. Critério da razão para séries de termos quaisquer |
-| C4-4.5 | 11.5 | Critérios de Cauchy e de Dirichlet |
-| C4-4.6 | 11.6 | Sequências de funções |
-| C4-4.7 | 11.7 | Série de funções |
-| C4-4.8 | 11.8 | Série de potências |
-| C4-4.9 | 11.9 | Introdução às séries de Fourier |
-| C4-4.10 | 11.10 | Equações diferenciais de 1ª ordem |
-| C4-4.11 | 11.11 | Equações diferenciais lineares de ordem n, com coeficientes constantes |
-| C4-4.12 | 11.12 | Sistemas de duas e três equações diferenciais lineares de 1ª ordem |
-| C4-4.13 | 11.13 | Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis |
-| C4-4.14 | 11.14 | Teoremas de existência e unicidade de soluções |
-| C4-4.15 | 11.15 | Tipos especiais de equações |
+| C4-4.1 | 11.2 | Sequências e séries numéricas |
+| C4-4.2 | 11.3 | Critérios de convergência para séries de termos positivos |
+| C4-4.3 | 11.4 | Séries de termos quaisquer |
+| C4-4.4 | 11.6 | Sequências de funções |
+| C4-4.5 | 11.7 | Séries de funções |
+| C4-4.6 | 11.8 | Séries de potências |
+| C4-4.7 | 11.9 | Séries de Fourier |
+| C4-4.8 | 11.10 | Equações diferenciais de 1ª ordem |
+| C4-4.9 | 11.11 | Equações lineares de ordem n, com coeficientes constantes |
+| C4-4.10 | 11.12 | Sistemas de equações diferenciais lineares de 1ª ordem |
+| C4-4.11 | 11.13 | Equações lineares de 2ª ordem, com coeficientes variáveis |
+| C4-4.12 | 11.14 | Existência e unicidade de soluções |
 | AL-1.1 | 13.1 | Sistemas lineares e eliminação de Gauss |
 | AL-1.2 | 13.10 | Matrizes, inversa e aplicações |
 | AL-1.3 | 13.4 | Determinantes |

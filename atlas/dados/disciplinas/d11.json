@@ -8,11 +8,9 @@
    {
     "name": "Sequências e séries numéricas",
     "ids": [
-     "11.1",
      "11.2",
      "11.3",
-     "11.4",
-     "11.5"
+     "11.4"
     ]
    },
    {
@@ -25,110 +23,97 @@
     ]
    },
    {
-    "name": "Introdução às equações diferenciais (vol. 4)",
+    "name": "Equações diferenciais",
     "ids": [
      "11.10",
      "11.11",
      "11.12",
      "11.13",
-     "11.14",
-     "11.15"
+     "11.14"
     ]
    }
   ],
   "mods": [
    {
-    "id": "11.1",
+    "id": "11.2",
     "disp": "4.1",
-    "name": "Sequências numéricas",
+    "name": "Sequências e séries numéricas",
     "topics": [
      "sequência e limite de sequência;",
-     "sequências crescentes e decrescentes."
+     "sequências crescentes e decrescentes;",
+     "sequências definidas por recorrência;",
+     "série numérica e soma;",
+     "condição necessária e critério do termo geral para divergência;",
+     "critério para série alternada."
     ],
     "f": {
      "Pré-requisitos": "8.3, 8.5.",
-     "Âncora sugerida": "“Uma sequência pode subir para sempre e mesmo assim parar num valor?”",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 1. Exercícios junto com 4.2."
-    }
-   },
-   {
-    "id": "11.2",
-    "disp": "4.2",
-    "name": "Séries numéricas",
-    "topics": [
-     "série numérica e soma;",
-     "critério para série alternada;",
-     "condição necessária e critério do termo geral para divergência."
-    ],
-    "f": {
-     "Pré-requisitos": "11.1, 8.3.",
      "Âncora sugerida": "“Por que 1 + 1/2 + 1/3 + ... cresce sem limite, se os termos vão a zero?”",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 2. Cobre também 4.1."
+     "Pontes": "Cálculo I EP. 02 (supremo) entra como fato pronto.",
+     "Observação editorial": "Abordagem: T1 faixa em volta do limite: a partir de qual índice ninguém mais sai · T2 diagrama de teia · T3 pilha de blocos em balanço · T4 passos para a frente e para trás na reta, cada vez menores.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 1.1 · T2: Guidorizzi 4, 1.2 · T3: Guidorizzi 4, 2.1 · T4: Guidorizzi 4, 2.2–2.3 · apoio: Spivak 22 e 23; Courant–John 1: 7.1; Stewart 2: cap. 11"
     }
    },
    {
     "id": "11.3",
-    "disp": "4.3",
-    "name": "Critérios de convergência e divergência para séries de termos positivos",
+    "disp": "4.2",
+    "name": "Critérios de convergência para séries de termos positivos",
     "topics": [
      "critério da integral;",
      "critérios de comparação e do limite;",
      "critério de comparação de razões;",
      "critérios da razão e da raiz;",
-     "critérios de Raabe e de De Morgan (aprofundamento)."
+     "critérios de Raabe e de De Morgan;",
+     "critério de Kummer."
     ],
     "f": {
-     "Pré-requisitos": "11.2.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 3. E1: integral e comparação · E2: razão e raiz."
+     "Pré-requisitos": "11.2, 9.3.",
+     "Âncora sugerida": "“Dá para saber se a soma é finita sem calcular a soma?”",
+     "Pontes": "Cálculo II 2.2 (impróprias e comparação) entra como fato pronto.",
+     "Observação editorial": "Abordagem: T1 retângulos contra a área, com estimativa do que falta somar · T2 escolher a série de referência pela ordem de grandeza · T3 comparar com uma geométrica e mostrar quando o teste não decide · T4 Kummer como o critério que gera os outros. E1: integral e comparação · E2: razão, raiz e Raabe.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 3.1 · T2: Guidorizzi 4, 3.2 · T3: Guidorizzi 4, 3.3–3.4 · T4: Guidorizzi 4, 3.5–3.6; Apêndice C · apoio: Spivak 23; Courant–John 1: 7.2; Stewart 2: cap. 11"
     }
    },
    {
     "id": "11.4",
-    "disp": "4.4",
-    "name": "Séries absolutamente convergentes. Critério da razão para séries de termos quaisquer",
+    "disp": "4.3",
+    "name": "Séries de termos quaisquer",
     "topics": [
      "série absolutamente e condicionalmente convergente;",
      "critério da razão para termos quaisquer;",
-     "reordenação de uma série."
+     "reordenação de uma série;",
+     "sequências de Cauchy;",
+     "critério de Cauchy para séries;",
+     "critérios de Dirichlet e de Abel."
     ],
     "f": {
      "Pré-requisitos": "11.3.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 4. Cobre também 4.5."
-    }
-   },
-   {
-    "id": "11.5",
-    "disp": "4.5",
-    "name": "Critérios de Cauchy e de Dirichlet",
-    "topics": [
-     "sequências de Cauchy;",
-     "critério de Cauchy para séries;",
-     "critério de Dirichlet."
-    ],
-    "f": {
-     "Pré-requisitos": "11.4.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 5. Exercícios junto com 4.4."
+     "Âncora sugerida": "“Mudar a ordem das parcelas pode mudar a soma?”",
+     "Observação editorial": "Abordagem: T1 duas pilhas, positivos e negativos: as duas finitas ou as duas infinitas · T2 escolher um alvo e montar a soma com as mesmas parcelas · T3 provar que converge sem conhecer o limite · T4 somas parciais como passos que giram no plano e nunca se afastam.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 4.1–4.2 · T2: Guidorizzi 4, 4.3 · T3: Guidorizzi 4, 5.1–5.2 · T4: Guidorizzi 4, 5.3 · apoio: Spivak 22 e 23; Courant–John 1: 7.1"
     }
    },
    {
     "id": "11.6",
-    "disp": "4.6",
+    "disp": "4.4",
     "name": "Sequências de funções",
     "topics": [
-     "sequência de funções e convergência;",
+     "sequência de funções e convergência pontual;",
      "convergência uniforme;",
-     "continuidade, integrabilidade e derivabilidade do limite;",
-     "critério de Cauchy para convergência uniforme."
+     "critério de Cauchy para convergência uniforme;",
+     "continuidade, integrabilidade e derivabilidade do limite."
     ],
     "f": {
-     "Pré-requisitos": "11.1, 8.3.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 6."
+     "Pré-requisitos": "11.2, 8.3.",
+     "Âncora sugerida": "“O limite de curvas contínuas pode ter um salto?”",
+     "Observação editorial": "Abordagem: T1 fixar um x e seguir só ele · T2 o tubo: a curva inteira tem de caber nele de uma vez · T3 o pico que foge e mantém a área.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 6.1 · T2: Guidorizzi 4, 6.2 e 6.4 · T3: Guidorizzi 4, 6.3 e 6.5 · apoio: Spivak 24; Courant–John 1: 7.3–7.4"
     }
    },
    {
     "id": "11.7",
-    "disp": "4.7",
-    "name": "Série de funções",
+    "disp": "4.5",
+    "name": "Séries de funções",
     "topics": [
      "série de funções;",
      "critério M de Weierstrass;",
@@ -136,81 +121,97 @@
      "função contínua e não derivável em nenhum ponto."
     ],
     "f": {
-     "Pré-requisitos": "11.6, 11.5.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 7."
+     "Pré-requisitos": "11.6, 11.4.",
+     "Âncora sugerida": "“Uma curva pode ser contínua e não ter tangente em ponto nenhum?”",
+     "Observação editorial": "Abordagem: T1 uma série de números controla uma série de funções · T2 o que atravessa o somatório e o que exige hipótese a mais · T3 zoom que nunca alisa a curva.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 7.1–7.3 · T2: Guidorizzi 4, 7.4 · T3: Guidorizzi 4, 7.5 · apoio: Spivak 24; Courant–John 1: 7.4"
     }
    },
    {
     "id": "11.8",
-    "disp": "4.8",
-    "name": "Série de potências",
+    "disp": "4.6",
+    "name": "Séries de potências",
     "topics": [
      "série de potências e raio de convergência;",
      "continuidade, integrabilidade e derivabilidade da soma;",
-     "séries de Taylor e expansões clássicas (ponte com Cálculo I, cap. 16)."
+     "séries de Taylor e expansões clássicas;",
+     "série binomial."
     ],
     "f": {
      "Pré-requisitos": "11.7, 8.16.",
      "Âncora sugerida": "“Por que uma série de potências só funciona dentro de um raio?”",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 8.",
-     "Pontes": "14.11."
+     "Pontes": "14.11. O polinômio de Taylor e o resto ficam no Cálculo I 1.14.",
+     "Observação editorial": "Abordagem: T1 as somas colam na curva dentro do raio e disparam fora · T2 da geométrica ao logaritmo e ao arco-tangente, até calcular π; fecha com uma equação diferencial · T3 a função com todas as derivadas nulas em 0 que não é zero; série binomial. E1: raio e intervalo de convergência · E2: somas, Taylor e estimativas.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 8.1–8.2 · T2: Guidorizzi 4, 8.3 · T3: Guidorizzi 4, 8.3 · apoio: Spivak 24; Courant–John 1: 7.5, 7.6 e Ap. I do cap. 5; Stewart 2: cap. 11"
     }
    },
    {
     "id": "11.9",
-    "disp": "4.9",
-    "name": "Introdução às séries de Fourier",
+    "disp": "4.7",
+    "name": "Séries de Fourier",
     "topics": [
      "série de Fourier de uma função;",
      "condição suficiente para convergência uniforme;",
      "convergência para a própria função;",
-     "função de classe C² por partes."
+     "função de classe C² por partes;",
+     "fenômeno de Gibbs."
     ],
     "f": {
      "Pré-requisitos": "11.7, 8.12.",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 9.",
-     "Pontes": "15.5."
+     "Âncora sugerida": "“Como senos lisos conseguem formar um degrau?”",
+     "Pontes": "15.5. Corda, timbre e espectro ficam na Física II; Fourier como projeção, na Álgebra Linear 1.10.",
+     "Observação editorial": "Abordagem: T1 multiplicar e integrar: só um termo sobrevive · T2 a rapidez com que os coeficientes caem decide; sai a soma de 1/n² · T3 a série vai para o meio do salto; o pico de Gibbs não some.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 9.1 · T2: Guidorizzi 4, 9.2–9.3; Apêndice B.1 · T3: Guidorizzi 4, 9.4; Apêndice B.2–B.3 · apoio: Courant–John 1: 8.4–8.6 e Ap. I.2; Boyce 10.2–10.4"
     }
    },
    {
     "id": "11.10",
-    "disp": "4.10",
+    "disp": "4.8",
     "name": "Equações diferenciais de 1ª ordem",
     "topics": [
      "variáveis separáveis e soluções constantes;",
      "equações lineares de 1ª ordem;",
      "equação de Bernoulli;",
+     "equação de Bernoulli generalizada;",
      "equações do tipo y′ = f(y/x);",
+     "equações do tipo y′ = f(ax + by) e outras mudanças de variável;",
+     "equações exatas e fator integrante;",
      "redução de uma equação autônoma de 2ª ordem;",
-     "equações exatas e fator integrante."
+     "equações de 2ª ordem redutíveis à 1ª."
     ],
     "f": {
      "Pré-requisitos": "8.14, 9.5.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.2 e 14.3).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 10. E1: separáveis, lineares e Bernoulli · E2: exatas, fator integrante e reduções."
+     "Âncora sugerida": "“Como saber, só de olhar, qual troca de variável resolve a equação?”",
+     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.2 e 14.3). Citar como complemento: Cálculo I 1.13 (separáveis e lineares) e Cálculo III 3.7 (forma exata).",
+     "Observação editorial": "Abordagem: T1 é aula própria, mais funda que a do Cálculo I: soluções constantes como barreiras, solução que explode em tempo finito, a linear deduzida pelo quociente e pelo fator integrante · T2 trocar a variável para a equação virar linear · T3 ler na equação a simetria que indica a troca · T4 soluções como curvas de nível; o fator que conserta a equação · T5 velocidade em função da posição. E1: escolher o método · E2: curvas, trajetórias ortogonais e movimento.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 10.1–10.4, 11.1, 15.1–15.2 · T2: Guidorizzi 4, 10.5, 15.3 · T3: Guidorizzi 4, 10.6, 15.5–15.9 · T4: Guidorizzi 4, 10.8–10.9 · T5: Guidorizzi 4, 10.7, 15.10–15.13 · E: Guidorizzi 4, 10.10 · apoio: Boyce 2.1, 2.2 e 2.6; Stewart 2: cap. 9"
     }
    },
    {
     "id": "11.11",
-    "disp": "4.11",
-    "name": "Equações diferenciais lineares de ordem n, com coeficientes constantes",
+    "disp": "4.9",
+    "name": "Equações lineares de ordem n, com coeficientes constantes",
     "topics": [
-     "lineares de 1ª e 2ª ordens homogêneas;",
+     "homogêneas de 2ª ordem com exponencial complexa;",
      "equações de ordens 3 e 4;",
      "equações não homogêneas;",
+     "transiente e regime permanente;",
      "variação das constantes;",
-     "solução particular pela transformada de Laplace."
+     "solução particular pela transformada de Laplace;",
+     "força periódica com série de Fourier."
     ],
     "f": {
-     "Pré-requisitos": "11.10, 9.5.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.6).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 11. E1: homogêneas e ordens superiores · E2: não homogêneas, variação das constantes e Laplace."
+     "Pré-requisitos": "11.10, 9.5, 11.9.",
+     "Âncora sugerida": "“O que sobra do movimento quando o começo já foi esquecido?”",
+     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.6). Citar como complemento: Cálculo II 2.4 (os três casos de 2ª ordem e a ressonância).",
+     "Observação editorial": "Abordagem: T1 é aula própria: os casos de 2ª ordem saem de uma ideia só, e a energia que só cai quando há atrito · T2 ler a solução pelas raízes, com viga e deflexão · T3 o palpite pela multiplicidade da raiz; circuito com resistência, o que some e o que fica · T4 deixar as constantes variarem quando o palpite não serve · T5 trocar derivada por multiplicação e voltar pela tabela · T6 responder a cada harmônico e somar. E1: homogêneas e não homogêneas · E2: variação das constantes, Laplace e força periódica.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 11.2 · T2: Guidorizzi 4, 11.3 · T3: Guidorizzi 4, 11.4 · T4: Guidorizzi 4, 11.5 · T5: Guidorizzi 4, 11.6 · T6: Guidorizzi 4, Apêndice B.4 · apoio: Boyce 4.2–4.4, 6.1–6.2"
     }
    },
    {
     "id": "11.12",
-    "disp": "4.12",
-    "name": "Sistemas de duas e três equações diferenciais lineares de 1ª ordem",
+    "disp": "4.10",
+    "name": "Sistemas de equações diferenciais lineares de 1ª ordem",
     "topics": [
      "sistema homogêneo de duas equações;",
      "método prático;",
@@ -219,275 +220,301 @@
     ],
     "f": {
      "Pré-requisitos": "11.11, 13.1; 13.5 ajuda.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.14).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 12."
+     "Âncora sugerida": "“E quando cada grandeza depende da outra?”",
+     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.14). A diagonalização fica na Álgebra Linear 1.9.",
+     "Observação editorial": "Abordagem: T1 dois tanques trocando líquido: da eliminação à equação de 2ª ordem · T2 trajetórias no plano para raízes reais, iguais e complexas · T3 trajetórias no espaço, em Three.js · T4 a entrada constante desloca o equilíbrio; a variável pede variação das constantes.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 12.1 · T2: Guidorizzi 4, 12.2–12.3 · T3: Guidorizzi 4, 12.4 · T4: Guidorizzi 4, 12.5 · apoio: Boyce 7.1, 7.4–7.6, 7.8 e 7.9"
     }
    },
    {
     "id": "11.13",
-    "disp": "4.13",
-    "name": "Equações diferenciais lineares de 2ª ordem, com coeficientes variáveis",
+    "disp": "4.11",
+    "name": "Equações lineares de 2ª ordem, com coeficientes variáveis",
     "topics": [
      "Wronskiano e fórmula de Abel–Liouville;",
      "funções linearmente independentes e dependentes;",
      "solução geral da homogênea;",
      "redução de ordem;",
      "equação de Euler;",
-     "não homogênea: variação das constantes."
+     "não homogênea: variação das constantes;",
+     "equação de Riccati."
     ],
     "f": {
      "Pré-requisitos": "11.11, 11.8.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.7).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 13."
+     "Âncora sugerida": "“De uma solução conhecida dá para tirar a outra?”",
+     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.3 e 14.7).",
+     "Observação editorial": "Abordagem: T1 a área que nunca se anula ou é sempre nula · T2 de uma solução conhecida sai a segunda · T3 o método do 4.9, agora com coeficiente que muda · T4 a equação não linear que esconde uma linear. Exercícios junto com 4.12.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 13.1–13.4 · T2: Guidorizzi 4, 13.5–13.6 · T3: Guidorizzi 4, 13.7 · T4: Guidorizzi 4, 15.4, 15.14–15.15 · apoio: Boyce 3.2, 3.4, 3.6 e 5.4"
     }
    },
    {
     "id": "11.14",
-    "disp": "4.14",
-    "name": "Teoremas de existência e unicidade de soluções",
+    "disp": "4.12",
+    "name": "Existência e unicidade de soluções",
     "topics": [
-     "existência e unicidade para equações de 1ª e 2ª ordens."
+     "existência e unicidade para equações de 1ª e 2ª ordens;",
+     "demonstração por aproximações sucessivas."
     ],
     "f": {
-     "Pré-requisitos": "11.10, 11.13.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.8).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 14. Exercícios junto com 4.15."
-    }
-   },
-   {
-    "id": "11.15",
-    "disp": "4.15",
-    "name": "Tipos especiais de equações",
-    "topics": [
-     "equação de Bernoulli generalizada;",
-     "equação de Riccati;",
-     "equações do tipo y′ = f(ax + by) e y′ = f(ax + by + c)."
-    ],
-    "f": {
-     "Pré-requisitos": "11.10, 11.11.",
-     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.3).",
-     "Observação editorial": "Guidorizzi, vol. 4, cap. 15. Cobre também 4.14."
+     "Pré-requisitos": "11.10, 11.13, 11.6.",
+     "Âncora sugerida": "“Duas soluções podem passar pelo mesmo ponto?”",
+     "Pontes": "EDO (disciplina própria, mais avançada). Reaproveitado na disciplina de EDO (14.8). Picard em espaço métrico fica na Física Matemática II.",
+     "Observação editorial": "Abordagem: T1 duas soluções pelo mesmo ponto: qual hipótese falhou · T2 curvas que se corrigem a cada passo e convergem no tubo do 4.4. O vídeo de exercícios cobre também o 4.11.",
+     "Base bibliográfica": "T1: Guidorizzi 4, 14.1 · T2: Guidorizzi 4, Apêndice A · apoio: Boyce 2.8"
     }
    }
   ],
-  "ordem": "11.1 → 11.2 → 11.3 → 11.4 → 11.5 → 11.6 → 11.7 → 11.8 → 11.9 → 11.10 → 11.11 → 11.12 → 11.13 → 11.14 → 11.15.",
-  "livros": "Guidorizzi, Um Curso de Cálculo, vol. 4 (6ª ed.)",
+  "ordem": "11.2 → 11.3 → 11.4 → 11.6 → 11.7 → 11.8 → 11.9 → 11.10 → 11.11 → 11.12 → 11.13 → 11.14.",
+  "livros": "Guidorizzi, Um Curso de Cálculo, vol. 4 (6ª ed.). Apoio: Spivak; Courant–John 1; Boyce; Stewart 2",
   "tag": null
  },
  "plano": {
   "4.1": {
    "t": [
     {
-     "t": "Sequência e limite de sequência",
+     "t": "Limite de sequência",
      "d": [
       "Sequência e limite de sequência"
      ],
      "a": "C4-4.1-T1"
     },
     {
-     "t": "Sequências crescentes e decrescentes",
+     "t": "Sequências monótonas e recorrências",
      "d": [
-      "Sequências crescentes e decrescentes"
+      "Sequências crescentes e decrescentes",
+      "Sequências definidas por recorrência"
      ],
      "a": "C4-4.1-T2"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 4.2",
-   "ea": []
-  },
-  "4.2": {
-   "t": [
+    },
     {
      "t": "Série numérica e soma",
      "d": [
       "Série numérica e soma"
      ],
-     "a": "C4-4.2-T1"
+     "a": "C4-4.1-T3"
     },
     {
-     "t": "Série alternada",
+     "t": "Termo geral e série alternada",
      "d": [
+      "Condição necessária e critério do termo geral para divergência",
       "Critério para série alternada"
      ],
-     "a": "C4-4.2-T2"
-    },
-    {
-     "t": "Condição necessária e critério do termo geral",
-     "d": [
-      "Condição necessária e critério do termo geral para divergência"
-     ],
-     "a": "C4-4.2-T3"
-    }
-   ],
-   "e": 1,
-   "n": "cobre também 4.1",
-   "ed": [
-    [
-     "Série numérica e soma",
-     "Critério para série alternada",
-     "Condição necessária e critério do termo geral para divergência"
-    ]
-   ],
-   "ea": [
-    "C4-4.2-E1"
-   ]
-  },
-  "4.3": {
-   "t": [
-    {
-     "t": "Critério da integral",
-     "d": [
-      "Critério da integral"
-     ],
-     "a": "C4-4.3-T1"
-    },
-    {
-     "t": "Critérios de comparação e do limite",
-     "d": [
-      "Critérios de comparação e do limite",
-      "Critério de comparação de razões"
-     ],
-     "a": "C4-4.3-T2"
-    },
-    {
-     "t": "Critérios da razão e da raiz",
-     "d": [
-      "Critérios da razão e da raiz"
-     ],
-     "a": "C4-4.3-T3"
-    },
-    {
-     "t": "Raabe e De Morgan (aprofundamento)",
-     "d": [
-      "Critérios de Raabe e de De Morgan (aprofundamento)"
-     ],
-     "a": "C4-4.3-T4"
-    }
-   ],
-   "e": 2,
-   "n": "E1: integral e comparação · E2: razão e raiz",
-   "ed": [
-    [
-     "Critério da integral",
-     "Critérios de comparação e do limite",
-     "Critério de comparação de razões"
-    ],
-    [
-     "Critérios da razão e da raiz",
-     "Critérios de Raabe e de De Morgan (aprofundamento)"
-    ]
-   ],
-   "ea": [
-    "C4-4.3-E1",
-    "C4-4.3-E2"
-   ]
-  },
-  "4.4": {
-   "t": [
-    {
-     "t": "Absoluta e condicional",
-     "d": [
-      "Série absolutamente e condicionalmente convergente"
-     ],
-     "a": "C4-4.4-T1"
-    },
-    {
-     "t": "Critério da razão para termos quaisquer",
-     "d": [
-      "Critério da razão para termos quaisquer"
-     ],
-     "a": "C4-4.4-T2"
-    },
-    {
-     "t": "Reordenação de séries",
-     "d": [
-      "Reordenação de uma série"
-     ],
-     "a": "C4-4.4-T3"
-    }
-   ],
-   "e": 1,
-   "n": "cobre também 4.5",
-   "ed": [
-    [
-     "Série absolutamente e condicionalmente convergente",
-     "Critério da razão para termos quaisquer",
-     "Reordenação de uma série"
-    ]
-   ],
-   "ea": [
-    "C4-4.4-E1"
-   ]
-  },
-  "4.5": {
-   "t": [
-    {
-     "t": "Sequências de Cauchy e critério de Cauchy",
-     "d": [
-      "Sequências de Cauchy",
-      "Critério de Cauchy para séries"
-     ],
-     "a": "C4-4.5-T1"
-    },
-    {
-     "t": "Critério de Dirichlet",
-     "d": [
-      "Critério de Dirichlet"
-     ],
-     "a": "C4-4.5-T2"
-    }
-   ],
-   "e": 0,
-   "n": "exercícios junto com 4.4",
-   "ea": []
-  },
-  "4.6": {
-   "t": [
-    {
-     "t": "Convergência pontual de sequências de funções",
-     "d": [
-      "Sequência de funções e convergência"
-     ],
-     "a": "C4-4.6-T1"
-    },
-    {
-     "t": "Convergência uniforme",
-     "d": [
-      "Convergência uniforme"
-     ],
-     "a": "C4-4.6-T2"
-    },
-    {
-     "t": "Continuidade, integrabilidade e derivabilidade do limite",
-     "d": [
-      "Continuidade, integrabilidade e derivabilidade do limite"
-     ],
-     "a": "C4-4.6-T3"
-    },
-    {
-     "t": "Critério de Cauchy uniforme",
-     "d": [
-      "Critério de Cauchy para convergência uniforme"
-     ],
-     "a": "C4-4.6-T4"
+     "a": "C4-4.1-T4"
     }
    ],
    "e": 1,
    "n": "",
    "ed": [
     [
-     "Sequência de funções e convergência",
-     "Convergência uniforme",
-     "Continuidade, integrabilidade e derivabilidade do limite",
-     "Critério de Cauchy para convergência uniforme"
+     "Sequência e limite de sequência",
+     "Sequências crescentes e decrescentes",
+     "Sequências definidas por recorrência",
+     "Série numérica e soma",
+     "Condição necessária e critério do termo geral para divergência",
+     "Critério para série alternada"
     ]
    ],
    "ea": [
-    "C4-4.6-E1"
+    "C4-4.1-E1"
+   ],
+   "eps": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "yts": [
+    "yt_0516",
+    "yt_0517",
+    "yt_0518",
+    "yt_0519",
+    "yt_0520"
    ]
   },
-  "4.7": {
+  "4.2": {
+   "t": [
+    {
+     "t": "Critério da integral",
+     "d": [
+      "Critério da integral"
+     ],
+     "a": "C4-4.2-T1"
+    },
+    {
+     "t": "Comparação e limite",
+     "d": [
+      "Critérios de comparação e do limite"
+     ],
+     "a": "C4-4.2-T2"
+    },
+    {
+     "t": "Razão e raiz",
+     "d": [
+      "Critério de comparação de razões",
+      "Critérios da razão e da raiz"
+     ],
+     "a": "C4-4.2-T3"
+    },
+    {
+     "t": "Raabe, De Morgan e Kummer",
+     "d": [
+      "Critérios de Raabe e de De Morgan",
+      "Critério de Kummer"
+     ],
+     "a": "C4-4.2-T4"
+    }
+   ],
+   "e": 2,
+   "n": "E1: integral e comparação · E2: razão, raiz e Raabe",
+   "ed": [
+    [
+     "Critério da integral",
+     "Critérios de comparação e do limite"
+    ],
+    [
+     "Critério de comparação de razões",
+     "Critérios da razão e da raiz",
+     "Critérios de Raabe e de De Morgan",
+     "Critério de Kummer"
+    ]
+   ],
+   "ea": [
+    "C4-4.2-E1",
+    "C4-4.2-E2"
+   ],
+   "eps": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "yts": [
+    "yt_0521",
+    "yt_0522",
+    "yt_0523",
+    "yt_0524",
+    "yt_0525",
+    "yt_0526"
+   ]
+  },
+  "4.3": {
+   "t": [
+    {
+     "t": "Convergência absoluta e condicional",
+     "d": [
+      "Série absolutamente e condicionalmente convergente",
+      "Critério da razão para termos quaisquer"
+     ],
+     "a": "C4-4.3-T1"
+    },
+    {
+     "t": "Reordenação de uma série",
+     "d": [
+      "Reordenação de uma série"
+     ],
+     "a": "C4-4.3-T2"
+    },
+    {
+     "t": "Critério de Cauchy",
+     "d": [
+      "Sequências de Cauchy",
+      "Critério de Cauchy para séries"
+     ],
+     "a": "C4-4.3-T3"
+    },
+    {
+     "t": "Critérios de Dirichlet e de Abel",
+     "d": [
+      "Critérios de Dirichlet e de Abel"
+     ],
+     "a": "C4-4.3-T4"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Série absolutamente e condicionalmente convergente",
+     "Critério da razão para termos quaisquer",
+     "Reordenação de uma série",
+     "Sequências de Cauchy",
+     "Critério de Cauchy para séries",
+     "Critérios de Dirichlet e de Abel"
+    ]
+   ],
+   "ea": [
+    "C4-4.3-E1"
+   ],
+   "eps": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "yts": [
+    "yt_0527",
+    "yt_0528",
+    "yt_0529",
+    "yt_0530",
+    "yt_0531"
+   ]
+  },
+  "4.4": {
+   "t": [
+    {
+     "t": "Convergência pontual",
+     "d": [
+      "Sequência de funções e convergência pontual"
+     ],
+     "a": "C4-4.4-T1"
+    },
+    {
+     "t": "Convergência uniforme",
+     "d": [
+      "Convergência uniforme",
+      "Critério de Cauchy para convergência uniforme"
+     ],
+     "a": "C4-4.4-T2"
+    },
+    {
+     "t": "Continuidade, integral e derivada do limite",
+     "d": [
+      "Continuidade, integrabilidade e derivabilidade do limite"
+     ],
+     "a": "C4-4.4-T3"
+    }
+   ],
+   "e": 1,
+   "n": "",
+   "ed": [
+    [
+     "Sequência de funções e convergência pontual",
+     "Convergência uniforme",
+     "Critério de Cauchy para convergência uniforme",
+     "Continuidade, integrabilidade e derivabilidade do limite"
+    ]
+   ],
+   "ea": [
+    "C4-4.4-E1"
+   ],
+   "eps": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "yts": [
+    "yt_0532",
+    "yt_0533",
+    "yt_0534",
+    "yt_0535"
+   ]
+  },
+  "4.5": {
    "t": [
     {
      "t": "Série de funções e critério M de Weierstrass",
@@ -495,21 +522,21 @@
       "Série de funções",
       "Critério M de Weierstrass"
      ],
-     "a": "C4-4.7-T1"
+     "a": "C4-4.5-T1"
     },
     {
-     "t": "Continuidade, integrabilidade e derivabilidade da soma",
+     "t": "Continuidade, integral e derivada da soma",
      "d": [
       "Continuidade, integrabilidade e derivabilidade da soma"
      ],
-     "a": "C4-4.7-T2"
+     "a": "C4-4.5-T2"
     },
     {
-     "t": "Função contínua e não derivável em nenhum ponto",
+     "t": "Contínua e sem derivada em ponto nenhum",
      "d": [
       "Função contínua e não derivável em nenhum ponto"
      ],
-     "a": "C4-4.7-T3"
+     "a": "C4-4.5-T3"
     }
    ],
    "e": 1,
@@ -523,69 +550,101 @@
     ]
    ],
    "ea": [
-    "C4-4.7-E1"
+    "C4-4.5-E1"
+   ],
+   "eps": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "yts": [
+    "yt_0536",
+    "yt_0537",
+    "yt_0538",
+    "yt_0539"
    ]
   },
-  "4.8": {
+  "4.6": {
    "t": [
     {
-     "t": "Série de potências e raio de convergência",
+     "t": "Raio de convergência",
      "d": [
       "Série de potências e raio de convergência"
      ],
-     "a": "C4-4.8-T1"
+     "a": "C4-4.6-T1"
     },
     {
-     "t": "Derivação e integração termo a termo",
+     "t": "Derivar e integrar termo a termo",
      "d": [
       "Continuidade, integrabilidade e derivabilidade da soma"
      ],
-     "a": "C4-4.8-T2"
+     "a": "C4-4.6-T2"
     },
     {
-     "t": "Séries de Taylor e expansões clássicas",
+     "t": "Quando a função é igual à sua série de Taylor",
      "d": [
-      "Séries de Taylor e expansões clássicas (ponte com Cálculo I, cap. 16)"
+      "Séries de Taylor e expansões clássicas",
+      "Série binomial"
      ],
-     "a": "C4-4.8-T3"
+     "a": "C4-4.6-T3"
     }
    ],
-   "e": 1,
-   "n": "",
+   "e": 2,
+   "n": "E1: raio e intervalo de convergência · E2: somas, Taylor e estimativas",
    "ed": [
     [
-     "Série de potências e raio de convergência",
+     "Série de potências e raio de convergência"
+    ],
+    [
      "Continuidade, integrabilidade e derivabilidade da soma",
-     "Séries de Taylor e expansões clássicas (ponte com Cálculo I, cap. 16)"
+     "Séries de Taylor e expansões clássicas",
+     "Série binomial"
     ]
    ],
    "ea": [
-    "C4-4.8-E1"
+    "C4-4.6-E1",
+    "C4-4.6-E2"
+   ],
+   "eps": [
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "yts": [
+    "yt_0540",
+    "yt_0541",
+    "yt_0542",
+    "yt_0543",
+    "yt_0544"
    ]
   },
-  "4.9": {
+  "4.7": {
    "t": [
     {
-     "t": "Série de Fourier de uma função",
+     "t": "Coeficientes de Fourier",
      "d": [
       "Série de Fourier de uma função"
      ],
-     "a": "C4-4.9-T1"
+     "a": "C4-4.7-T1"
     },
     {
-     "t": "Convergência uniforme",
+     "t": "Convergência uniforme para a própria função",
      "d": [
-      "Condição suficiente para convergência uniforme"
+      "Condição suficiente para convergência uniforme",
+      "Convergência para a própria função"
      ],
-     "a": "C4-4.9-T2"
+     "a": "C4-4.7-T2"
     },
     {
-     "t": "Convergência para a própria função",
+     "t": "Funções com salto",
      "d": [
-      "Convergência para a própria função",
-      "Função de classe C² por partes"
+      "Função de classe C² por partes",
+      "Fenômeno de Gibbs"
      ],
-     "a": "C4-4.9-T3"
+     "a": "C4-4.7-T3"
     }
    ],
    "e": 1,
@@ -595,158 +654,226 @@
      "Série de Fourier de uma função",
      "Condição suficiente para convergência uniforme",
      "Convergência para a própria função",
-     "Função de classe C² por partes"
+     "Função de classe C² por partes",
+     "Fenômeno de Gibbs"
     ]
    ],
    "ea": [
-    "C4-4.9-E1"
+    "C4-4.7-E1"
+   ],
+   "eps": [
+    30,
+    31,
+    32,
+    33
+   ],
+   "yts": [
+    "yt_0545",
+    "yt_0546",
+    "yt_0547",
+    "yt_0548"
    ]
   },
-  "4.10": {
+  "4.8": {
    "t": [
     {
-     "t": "Equação de 1ª ordem e variáveis separáveis",
-     "r": "1.13-T1",
-     "u": "8.14",
+     "t": "Separáveis e lineares, mais a fundo",
      "d": [
-      "Mesmo vídeo de Cálculo I 1.13 (Primeiras equações diferenciais)"
-     ]
-    },
-    {
-     "t": "Equações lineares de 1ª ordem",
-     "r": "1.13-T2",
-     "u": "8.14",
-     "d": [
-      "Mesmo vídeo de Cálculo I 1.13 (Primeiras equações diferenciais)"
-     ]
-    },
-    {
-     "t": "Bernoulli e y′ = f(y/x)",
-     "d": [
-      "Variáveis separáveis e soluções constantes"
+      "Variáveis separáveis e soluções constantes",
+      "Equações lineares de 1ª ordem"
      ],
-     "a": "C4-4.10-T3"
+     "a": "C4-4.8-T1"
+    },
+    {
+     "t": "Bernoulli e Bernoulli generalizada",
+     "d": [
+      "Equação de Bernoulli",
+      "Equação de Bernoulli generalizada"
+     ],
+     "a": "C4-4.8-T2"
+    },
+    {
+     "t": "Mudanças de variável",
+     "d": [
+      "Equações do tipo y′ = f(y/x)",
+      "Equações do tipo y′ = f(ax + by) e outras mudanças de variável"
+     ],
+     "a": "C4-4.8-T3"
     },
     {
      "t": "Equações exatas e fator integrante",
      "d": [
-      "Equações lineares de 1ª ordem",
-      "Equação de Bernoulli",
-      "Equações do tipo y′ = f(y/x)",
       "Equações exatas e fator integrante"
      ],
-     "a": "C4-4.10-T4"
+     "a": "C4-4.8-T4"
     },
     {
-     "t": "Redução de autônoma de 2ª ordem",
+     "t": "Equações de 2ª ordem que caem em 1ª",
      "d": [
-      "Redução de uma equação autônoma de 2ª ordem"
+      "Redução de uma equação autônoma de 2ª ordem",
+      "Equações de 2ª ordem redutíveis à 1ª"
      ],
-     "a": "C4-4.10-T5"
+     "a": "C4-4.8-T5"
     }
    ],
-   "e": 1,
-   "n": "Bernoulli, exatas, fator integrante e reduções (separáveis e lineares já têm exercícios no Cálculo I 1.13)",
+   "e": 2,
+   "n": "E1: escolher o método · E2: curvas, trajetórias ortogonais e movimento",
    "ed": [
     [
      "Variáveis separáveis e soluções constantes",
      "Equações lineares de 1ª ordem",
      "Equação de Bernoulli",
+     "Equação de Bernoulli generalizada",
      "Equações do tipo y′ = f(y/x)",
-     "Redução de uma equação autônoma de 2ª ordem",
+     "Equações do tipo y′ = f(ax + by) e outras mudanças de variável",
      "Equações exatas e fator integrante"
+    ],
+    [
+     "Variáveis separáveis e soluções constantes",
+     "Equações lineares de 1ª ordem",
+     "Equações exatas e fator integrante",
+     "Redução de uma equação autônoma de 2ª ordem",
+     "Equações de 2ª ordem redutíveis à 1ª"
     ]
    ],
    "ea": [
-    "C4-4.10-E1"
+    "C4-4.8-E1",
+    "C4-4.8-E2"
+   ],
+   "eps": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "yts": [
+    "yt_0549",
+    "yt_0550",
+    "yt_0551",
+    "yt_0552",
+    "yt_0553",
+    "yt_0554",
+    "yt_0555"
    ]
   },
-  "4.11": {
+  "4.9": {
    "t": [
     {
-     "t": "Homogêneas de 2ª ordem: raízes reais e complexas",
-     "r": "2.4-T2",
-     "u": "9.5",
+     "t": "Segunda ordem com exponencial complexa",
      "d": [
-      "Mesmo vídeo de Cálculo II 2.4 (Equações diferenciais lineares de 2ª ordem, com coeficientes constantes)"
-     ]
+      "Homogêneas de 2ª ordem com exponencial complexa"
+     ],
+     "a": "C4-4.9-T1"
     },
     {
      "t": "Ordens 3 e 4",
      "d": [
-      "Lineares de 1ª e 2ª ordens homogêneas",
-      "Equações de ordens 3 e 4",
-      "Equações não homogêneas"
+      "Equações de ordens 3 e 4"
      ],
-     "a": "C4-4.11-T2"
+     "a": "C4-4.9-T2"
     },
     {
-     "t": "Não homogêneas",
-     "r": "2.4-T4",
-     "u": "9.5",
+     "t": "Não homogêneas e regime permanente",
      "d": [
-      "Mesmo vídeo de Cálculo II 2.4 (Equações diferenciais lineares de 2ª ordem, com coeficientes constantes)"
-     ]
+      "Equações não homogêneas",
+      "Transiente e regime permanente"
+     ],
+     "a": "C4-4.9-T3"
     },
     {
      "t": "Variação das constantes",
      "d": [
       "Variação das constantes"
      ],
-     "a": "C4-4.11-T4"
+     "a": "C4-4.9-T4"
     },
     {
-     "t": "Solução particular pela transformada de Laplace",
+     "t": "Transformada de Laplace",
      "d": [
       "Solução particular pela transformada de Laplace"
      ],
-     "a": "C4-4.11-T5"
+     "a": "C4-4.9-T5"
+    },
+    {
+     "t": "Força periódica com série de Fourier",
+     "d": [
+      "Força periódica com série de Fourier"
+     ],
+     "a": "C4-4.9-T6"
     }
    ],
-   "e": 1,
-   "n": "ordens superiores, variação das constantes e Laplace",
+   "e": 2,
+   "n": "E1: homogêneas e não homogêneas · E2: variação das constantes, Laplace e força periódica",
    "ed": [
     [
-     "Lineares de 1ª e 2ª ordens homogêneas",
+     "Homogêneas de 2ª ordem com exponencial complexa",
      "Equações de ordens 3 e 4",
      "Equações não homogêneas",
+     "Transiente e regime permanente"
+    ],
+    [
      "Variação das constantes",
-     "Solução particular pela transformada de Laplace"
+     "Solução particular pela transformada de Laplace",
+     "Força periódica com série de Fourier"
     ]
    ],
    "ea": [
-    "C4-4.11-E1"
+    "C4-4.9-E1",
+    "C4-4.9-E2"
+   ],
+   "eps": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "yts": [
+    "yt_0556",
+    "yt_0557",
+    "yt_0558",
+    "yt_0559",
+    "yt_0560",
+    "yt_0561",
+    "yt_0562",
+    "yt_0563"
    ]
   },
-  "4.12": {
+  "4.10": {
    "t": [
     {
-     "t": "Sistema homogêneo de duas equações",
+     "t": "Sistema de duas equações",
      "d": [
       "Sistema homogêneo de duas equações"
      ],
-     "a": "C4-4.12-T1"
+     "a": "C4-4.10-T1"
     },
     {
      "t": "Método prático",
      "d": [
       "Método prático"
      ],
-     "a": "C4-4.12-T2"
+     "a": "C4-4.10-T2"
     },
     {
      "t": "Sistemas com três equações",
      "d": [
       "Sistemas com três equações"
      ],
-     "a": "C4-4.12-T3"
+     "a": "C4-4.10-T3"
     },
     {
      "t": "Sistemas não homogêneos",
      "d": [
       "Sistemas não homogêneos e variação das constantes"
      ],
-     "a": "C4-4.12-T4"
+     "a": "C4-4.10-T4"
     }
    ],
    "e": 1,
@@ -760,25 +887,33 @@
     ]
    ],
    "ea": [
-    "C4-4.12-E1"
+    "C4-4.10-E1"
+   ],
+   "eps": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "yts": [
+    "yt_0564",
+    "yt_0565",
+    "yt_0566",
+    "yt_0567",
+    "yt_0568"
    ]
   },
-  "4.13": {
+  "4.11": {
    "t": [
     {
-     "t": "Wronskiano e fórmula de Abel–Liouville",
+     "t": "Wronskiano e solução geral",
      "d": [
-      "Wronskiano e fórmula de Abel–Liouville"
-     ],
-     "a": "C4-4.13-T1"
-    },
-    {
-     "t": "Solução geral e independência linear",
-     "d": [
+      "Wronskiano e fórmula de Abel–Liouville",
       "Funções linearmente independentes e dependentes",
       "Solução geral da homogênea"
      ],
-     "a": "C4-4.13-T2"
+     "a": "C4-4.11-T1"
     },
     {
      "t": "Redução de ordem e equação de Euler",
@@ -786,75 +921,76 @@
       "Redução de ordem",
       "Equação de Euler"
      ],
-     "a": "C4-4.13-T3"
+     "a": "C4-4.11-T2"
     },
     {
-     "t": "Não homogêneas: variação das constantes",
+     "t": "Variação das constantes",
      "d": [
       "Não homogênea: variação das constantes"
      ],
-     "a": "C4-4.13-T4"
-    }
-   ],
-   "e": 1,
-   "n": "",
-   "ed": [
-    [
-     "Wronskiano e fórmula de Abel–Liouville",
-     "Funções linearmente independentes e dependentes",
-     "Solução geral da homogênea",
-     "Redução de ordem",
-     "Equação de Euler",
-     "Não homogênea: variação das constantes"
-    ]
-   ],
-   "ea": [
-    "C4-4.13-E1"
-   ]
-  },
-  "4.14": {
-   "t": [
+     "a": "C4-4.11-T3"
+    },
     {
-     "t": "Teoremas de existência e unicidade",
+     "t": "Riccati e a linear de 2ª ordem",
      "d": [
-      "Existência e unicidade para equações de 1ª e 2ª ordens"
+      "Equação de Riccati"
      ],
-     "a": "C4-4.14-T1"
+     "a": "C4-4.11-T4"
     }
    ],
    "e": 0,
-   "n": "exercícios junto com 4.15",
-   "ea": []
+   "n": "exercícios junto com 4.12",
+   "ea": [],
+   "eps": [
+    54,
+    55,
+    56,
+    57
+   ],
+   "yts": [
+    "yt_0569",
+    "yt_0570",
+    "yt_0571",
+    "yt_0572"
+   ]
   },
-  "4.15": {
+  "4.12": {
    "t": [
     {
-     "t": "Bernoulli generalizada e Riccati",
+     "t": "O que os teoremas garantem",
      "d": [
-      "Equação de Bernoulli generalizada",
-      "Equação de Riccati"
+      "Existência e unicidade para equações de 1ª e 2ª ordens"
      ],
-     "a": "C4-4.15-T1"
+     "a": "C4-4.12-T1"
     },
     {
-     "t": "Equações do tipo y′ = f(ax + by) e f(ax + by + c)",
+     "t": "A demonstração por aproximações",
      "d": [
-      "Equações do tipo y′ = f(ax + by) e y′ = f(ax + by + c)"
+      "Demonstração por aproximações sucessivas"
      ],
-     "a": "C4-4.15-T2"
+     "a": "C4-4.12-T2"
     }
    ],
    "e": 1,
-   "n": "cobre também 4.14",
+   "n": "cobre também 4.11",
    "ed": [
     [
-     "Equação de Bernoulli generalizada",
-     "Equação de Riccati",
-     "Equações do tipo y′ = f(ax + by) e y′ = f(ax + by + c)"
+     "Existência e unicidade para equações de 1ª e 2ª ordens",
+     "Demonstração por aproximações sucessivas"
     ]
    ],
    "ea": [
-    "C4-4.15-E1"
+    "C4-4.12-E1"
+   ],
+   "eps": [
+    58,
+    59,
+    60
+   ],
+   "yts": [
+    "yt_0573",
+    "yt_0574",
+    "yt_0575"
    ]
   }
  }
