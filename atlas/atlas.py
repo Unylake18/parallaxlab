@@ -460,6 +460,8 @@ def validar(data: dict, plans: dict) -> tuple[list[str], list[str]]:
             if pl.get("eps") and len(pl.get("yts") or []) != len(pl["eps"]):
                 erros.append(f"plano {k} {disp}: yts deve ter um yt_NNNN para cada EP")
             for y in pl.get("yts") or []:
+                if not y:  # vídeo reaproveitado de outro curso: sem EP. nem yt próprios
+                    continue
                 if y in yts_vistos:
                     erros.append(f"{y} repetido: {yts_vistos[y]} e {k} {disp}")
                 yts_vistos[y] = f"{k} {disp}"

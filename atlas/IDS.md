@@ -218,23 +218,18 @@ Código de módulo = prefixo da disciplina + número exibido. atlas_id = módulo
 | C1-1.12 | 8.13 | Aplicações da integral |
 | C1-1.13 | 8.14 | Primeiras equações diferenciais |
 | C1-1.14 | 8.16 | Fórmula de Taylor |
-| C2-2.1 | 9.1 | Funções integráveis |
-| C2-2.2 | 9.2 | Função dada por integral |
-| C2-2.3 | 9.3 | Extensões do conceito de integral |
-| C2-2.4 | 9.4 | Aplicações à estatística |
-| C2-2.5 | 9.5 | Equações diferenciais lineares de 1ª e 2ª ordens, com coeficientes constantes |
-| C2-2.6 | 9.6 | Os espaços ℝⁿ |
-| C2-2.7 | 9.7 | Função de uma variável real a valores em ℝⁿ: curvas |
-| C2-2.8 | 9.8 | Funções de várias variáveis reais a valores reais |
-| C2-2.9 | 9.9 | Limite e continuidade |
-| C2-2.10 | 9.10 | Derivadas parciais |
-| C2-2.11 | 9.11 | Funções diferenciáveis |
-| C2-2.12 | 9.12 | Regra da cadeia |
-| C2-2.13 | 9.13 | Gradiente e derivada direcional |
-| C2-2.14 | 9.14 | Derivadas parciais de ordens superiores |
-| C2-2.15 | 9.15 | Teorema do valor médio. Fórmula de Taylor com resto de Lagrange |
-| C2-2.16 | 9.16 | Máximos e mínimos |
-| C2-2.17 | 9.17 | Mínimos quadrados: solução LSQ de um sistema linear |
+| C2-2.1 | 9.2 | Função dada por integral |
+| C2-2.2 | 9.3 | Integrais impróprias |
+| C2-2.3 | 9.4 | Probabilidade com integrais |
+| C2-2.4 | 9.5 | Equações diferenciais lineares de 2ª ordem, com coeficientes constantes |
+| C2-2.5 | 9.7 | Curvas |
+| C2-2.6 | 9.8 | Funções de várias variáveis, limite e continuidade |
+| C2-2.7 | 9.11 | Derivadas parciais e diferenciabilidade |
+| C2-2.8 | 9.12 | Regra da cadeia e funções implícitas |
+| C2-2.9 | 9.13 | Gradiente e derivada direcional |
+| C2-2.10 | 9.15 | Derivadas de ordem superior e fórmula de Taylor |
+| C2-2.11 | 9.16 | Máximos e mínimos |
+| C2-2.12 | 9.17 | Mínimos quadrados |
 | C3-3.1 | 10.1 | Funções de várias variáveis reais a valores vetoriais |
 | C3-3.2 | 10.2 | Integrais duplas |
 | C3-3.3 | 10.3 | Cálculo de integral dupla: teorema de Fubini |
